@@ -1,0 +1,624 @@
+{
+  "version": "1.0.0",
+  "modules": [
+    {
+      "id": "collocations",
+      "title": "高频实用词块",
+      "category": "Collocations",
+      "scene": "both",
+      "description": "在短句中练习常用的动词搭配和介词短语。",
+      "items": [
+        {
+          "id": "collocations-01",
+          "text": "Let's break down the problem.",
+          "meaning": "我们把问题拆开来看。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Let's",
+              "note": ""
+            },
+            {
+              "phrase": "break down",
+              "note": "break down 表示把复杂的问题分解成小部分。"
+            },
+            {
+              "phrase": "the problem.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "break",
+            "down"
+          ]
+        },
+        {
+          "id": "collocations-02",
+          "text": "We can narrow down the options.",
+          "meaning": "我们可以缩小选择范围。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "We can",
+              "note": ""
+            },
+            {
+              "phrase": "narrow down",
+              "note": "narrow down 表示逐步缩小范围。"
+            },
+            {
+              "phrase": "the options.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "narrow",
+            "down"
+          ]
+        },
+        {
+          "id": "collocations-03",
+          "text": "Please make sure the tests pass.",
+          "meaning": "请确保测试通过。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Please",
+              "note": ""
+            },
+            {
+              "phrase": "make sure",
+              "note": "make sure 后面可以直接接完整的句子。"
+            },
+            {
+              "phrase": "the tests pass.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "make",
+            "sure"
+          ]
+        },
+        {
+          "id": "collocations-04",
+          "text": "I will take care of dinner.",
+          "meaning": "晚饭由我来安排。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "I will",
+              "note": ""
+            },
+            {
+              "phrase": "take care of",
+              "note": "take care of 表示负责或照顾。"
+            },
+            {
+              "phrase": "dinner.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "care",
+            "of"
+          ]
+        },
+        {
+          "id": "collocations-05",
+          "text": "Can you look into the error?",
+          "meaning": "你能查一下这个错误吗？",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Can you",
+              "note": ""
+            },
+            {
+              "phrase": "look into",
+              "note": "look into 表示调查原因。"
+            },
+            {
+              "phrase": "the error?",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "look",
+            "into"
+          ]
+        },
+        {
+          "id": "collocations-06",
+          "text": "Let's keep in touch after the trip.",
+          "meaning": "旅行结束后我们保持联系吧。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Let's",
+              "note": ""
+            },
+            {
+              "phrase": "keep in touch",
+              "note": "keep in touch 表示保持联系。"
+            },
+            {
+              "phrase": "after the trip.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "keep",
+            "touch"
+          ]
+        },
+        {
+          "id": "collocations-07",
+          "text": "We should keep track of changes.",
+          "meaning": "我们应该记录这些变化。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "We should",
+              "note": ""
+            },
+            {
+              "phrase": "keep track of",
+              "note": "keep track of 表示持续记录或关注。"
+            },
+            {
+              "phrase": "changes.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "track",
+            "of"
+          ]
+        },
+        {
+          "id": "collocations-08",
+          "text": "It depends on the weather.",
+          "meaning": "这取决于天气。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "It depends",
+              "note": ""
+            },
+            {
+              "phrase": "on",
+              "note": "depend on 表示取决于。"
+            },
+            {
+              "phrase": "the weather.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "depends",
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clause-patterns",
+      "title": "核心从句与句型",
+      "category": "Clause Patterns",
+      "scene": "both",
+      "description": "练习条件、让步、原因和强调重点的句型。",
+      "items": [
+        {
+          "id": "clause-patterns-01",
+          "text": "What matters most is that the core logic stays clear.",
+          "meaning": "最重要的是核心逻辑保持清晰。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "What matters most",
+              "note": ""
+            },
+            {
+              "phrase": "is that",
+              "note": "What matters most 作主语，is that 引出最重要的内容。"
+            },
+            {
+              "phrase": "the core logic stays clear.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "matters",
+            "core",
+            "stays"
+          ]
+        },
+        {
+          "id": "clause-patterns-02",
+          "text": "Unless we leave now, we will miss the train.",
+          "meaning": "除非现在出发，否则我们会错过火车。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Unless we leave now,",
+              "note": ""
+            },
+            {
+              "phrase": "we will",
+              "note": "unless 表示除非。"
+            },
+            {
+              "phrase": "miss the train.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "unless",
+            "leave",
+            "miss"
+          ]
+        },
+        {
+          "id": "clause-patterns-03",
+          "text": "Even though it works, we should test it again.",
+          "meaning": "尽管它可以运行，我们还是应该再测试一次。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Even though it works,",
+              "note": ""
+            },
+            {
+              "phrase": "we should",
+              "note": "even though 引出让步条件。"
+            },
+            {
+              "phrase": "test it again.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "even",
+            "though",
+            "test"
+          ]
+        },
+        {
+          "id": "clause-patterns-04",
+          "text": "The reason I called is that I need a ride.",
+          "meaning": "我打电话是因为需要搭个便车。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "The reason I called",
+              "note": ""
+            },
+            {
+              "phrase": "is that",
+              "note": "The reason ... is that ... 用来说明原因。"
+            },
+            {
+              "phrase": "I need a ride.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "reason",
+            "called",
+            "ride"
+          ]
+        },
+        {
+          "id": "clause-patterns-05",
+          "text": "If the build fails, check the error log.",
+          "meaning": "如果构建失败，请查看错误日志。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "If the build fails,",
+              "note": ""
+            },
+            {
+              "phrase": "check",
+              "note": "if 引出条件，后半句给出操作。"
+            },
+            {
+              "phrase": "the error log.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "if",
+            "fails",
+            "check"
+          ]
+        },
+        {
+          "id": "clause-patterns-06",
+          "text": "This is the cafe where we first met.",
+          "meaning": "这是我们初次见面的咖啡馆。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "This is the cafe",
+              "note": ""
+            },
+            {
+              "phrase": "where",
+              "note": "where 引出描述地点的从句。"
+            },
+            {
+              "phrase": "we first met.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "where",
+            "first",
+            "met"
+          ]
+        },
+        {
+          "id": "clause-patterns-07",
+          "text": "We can deploy once the tests pass.",
+          "meaning": "测试一通过，我们就可以部署。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "We can deploy",
+              "note": ""
+            },
+            {
+              "phrase": "once",
+              "note": "once 表示一旦某件事发生。"
+            },
+            {
+              "phrase": "the tests pass.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "deploy",
+            "once",
+            "pass"
+          ]
+        },
+        {
+          "id": "clause-patterns-08",
+          "text": "I wonder whether the shop is open.",
+          "meaning": "我想知道商店是否开门。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "I wonder",
+              "note": ""
+            },
+            {
+              "phrase": "whether",
+              "note": "whether 引出想知道的事情。"
+            },
+            {
+              "phrase": "the shop is open.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "wonder",
+            "whether",
+            "open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paired-scenes",
+      "title": "工作与生活对照",
+      "category": "Tech + Daily Life",
+      "scene": "both",
+      "description": "在工作和生活中交替使用同一个表达骨架。",
+      "items": [
+        {
+          "id": "paired-scenes-01",
+          "text": "Could you help me review this change?",
+          "meaning": "你可以帮我审查这处修改吗？",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Could you help me",
+              "note": ""
+            },
+            {
+              "phrase": "review",
+              "note": "Could you help me 后接动词原形，礼貌地请求帮助。"
+            },
+            {
+              "phrase": "this change?",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "could",
+            "help",
+            "review"
+          ]
+        },
+        {
+          "id": "paired-scenes-02",
+          "text": "Could you help me carry this bag?",
+          "meaning": "你可以帮我提这个包吗？",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Could you help me",
+              "note": ""
+            },
+            {
+              "phrase": "carry",
+              "note": "Could you help me 后接动词原形，礼貌地请求帮助。"
+            },
+            {
+              "phrase": "this bag?",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "could",
+            "help",
+            "carry"
+          ]
+        },
+        {
+          "id": "paired-scenes-03",
+          "text": "Let me know when the build is ready.",
+          "meaning": "构建完成时请告诉我。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Let me know",
+              "note": ""
+            },
+            {
+              "phrase": "when",
+              "note": "Let me know when ... 请对方在某个时间通知自己。"
+            },
+            {
+              "phrase": "the build is ready.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "let",
+            "know",
+            "ready"
+          ]
+        },
+        {
+          "id": "paired-scenes-04",
+          "text": "Let me know when dinner is ready.",
+          "meaning": "晚饭准备好时请告诉我。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Let me know",
+              "note": ""
+            },
+            {
+              "phrase": "when",
+              "note": "Let me know when ... 请对方在某个时间通知自己。"
+            },
+            {
+              "phrase": "dinner is ready.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "let",
+            "know",
+            "ready"
+          ]
+        },
+        {
+          "id": "paired-scenes-05",
+          "text": "As long as we have a backup, we can recover.",
+          "meaning": "只要有备份，我们就能恢复。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "As long as",
+              "note": ""
+            },
+            {
+              "phrase": "we have a backup,",
+              "note": "as long as 引出足以让结果成立的条件。"
+            },
+            {
+              "phrase": "we can recover.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "as",
+            "long",
+            "backup"
+          ]
+        },
+        {
+          "id": "paired-scenes-06",
+          "text": "As long as we have tickets, we can get in.",
+          "meaning": "只要有票，我们就能进去。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "As long as",
+              "note": ""
+            },
+            {
+              "phrase": "we have tickets,",
+              "note": "as long as 引出足以让结果成立的条件。"
+            },
+            {
+              "phrase": "we can get in.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "as",
+            "long",
+            "tickets"
+          ]
+        },
+        {
+          "id": "paired-scenes-07",
+          "text": "Before we start, let's check the requirements.",
+          "meaning": "开始前我们先检查一下需求。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Before we start,",
+              "note": ""
+            },
+            {
+              "phrase": "let's check",
+              "note": "Before we start 用来引出准备工作。"
+            },
+            {
+              "phrase": "the requirements.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "before",
+            "check",
+            "requirements"
+          ]
+        },
+        {
+          "id": "paired-scenes-08",
+          "text": "Before we start, let's check the shopping list.",
+          "meaning": "开始前我们先核对一下购物清单。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Before we start,",
+              "note": ""
+            },
+            {
+              "phrase": "let's check",
+              "note": "Before we start 用来引出准备工作。"
+            },
+            {
+              "phrase": "the shopping list.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "before",
+            "check",
+            "list"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["version", "modules"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "modules": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/module" }
+    }
+  },
+  "definitions": {
+    "string": { "type": "string", "minLength": 1 },
+    "module": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "category", "scene", "description", "items"],
+      "properties": {
+        "id": { "$ref": "#/definitions/string" },
+        "title": { "$ref": "#/definitions/string" },
+        "category": { "$ref": "#/definitions/string" },
+        "scene": { "enum": ["both", "tech", "daily"] },
+        "description": { "$ref": "#/definitions/string" },
+        "items": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 15,
+          "items": { "$ref": "#/definitions/item" }
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "text",
+        "meaning",
+        "contextTag",
+        "chunks",
+        "recallBlanks"
+      ],
+      "properties": {
+        "id": { "$ref": "#/definitions/string" },
+        "text": { "type": "string", "pattern": "^[ -~]+$" },
+        "meaning": { "$ref": "#/definitions/string" },
+        "contextTag": { "$ref": "#/definitions/string" },
+        "chunks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["phrase", "note"],
+            "properties": {
+              "phrase": { "$ref": "#/definitions/string" },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "recallBlanks": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/definitions/string" }
+        }
+      }
+    }
+  }
+}

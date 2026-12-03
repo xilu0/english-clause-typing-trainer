@@ -1,0 +1,884 @@
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { createRoot } from 'react-dom/client'
+import {
+  AudioLines,
+  BookOpen,
+  ChartNoAxesColumnIncreasing,
+  Check,
+  ChevronRight,
+  CircleCheck,
+  Clock3,
+  Command,
+  Crosshair,
+  Download,
+  Eye,
+  Gauge,
+  Headphones,
+  Keyboard as Keys,
+  Layers3,
+  ListFilter,
+  Monitor,
+  PanelLeft,
+  Repeat2,
+  RotateCcw,
+  Settings2,
+  SlidersHorizontal,
+  Sparkles,
+  Upload,
+  Volume2,
+  Workflow,
+  X,
+} from 'lucide-react'
+import curriculum from './data/curriculum.json'
+import {
+  accuracy,
+  blanks,
+  freshDraft,
+  initial,
+  input,
+  parseBackup,
+  reviewQueue,
+  speed,
+  weakest,
+  type Count,
+  type Settings,
+  type State,
+} from './model'
+import { Keyboard } from './components/Keyboard'
+import { ttsService } from './services/tts'
+import './style.css'
+
+const modules = curriculum.modules
+const items = modules.flatMap((m) => m.items)
+const storageKey = 'clause-studio.v1'
+const moduleIcons = [Layers3, Workflow, Repeat2]
+const pad = (n: number) => String(n).padStart(2, '0')
+function load() {
+  try {
+    const saved = localStorage.getItem(storageKey)
+    return {
+      state: saved ? parseBackup(saved, items) : initial(items[0].id),
+      notice: '',
+    }
+  } catch {
+    return {
+      state: initial(items[0].id),
+      notice: '无法读取本地进度，已打开新练习。',
+    }
+  }
+}
+function Dialog({
+  title,
+  close,
+  children,
+}: {
+  title: string
+  close: () => void
+  children: ReactNode
+}) {
+  const dialog = useRef<HTMLDialogElement>(null)
+  useEffect(() => {
+    dialog.current?.showModal()
+  }, [])
+  return (
+    <dialog
+      ref={dialog}
+      onCancel={close}
+      onClick={(e) => {
+        if (e.target === dialog.current) close()
+      }}
+    >
+      <div className="dialog-inner">
+        <div className="section-line">
+          <h2>{title}</h2>
+          <button aria-label="关闭" className="icon-btn" onClick={close}>
+            <X size={18} />
+          </button>
+        </div>
+        {children}
+      </div>
+    </dialog>
+  )
+}
+function App() {
+  const [loaded] = useState(load)
+  const [s, setState] = useState(loaded.state)
+  const ref = useRef(s)
+  const [page, setPage] = useState<'practice' | 'stats'>('practice')
+  const [modal, setModal] = useState<'settings' | 'modules' | null>(null)
+  const [notice, setNotice] = useState(loaded.notice)
+  const [storageFailed, setStorageFailed] = useState(false)
+  const [bad, setBad] = useState(false)
+  const field = useRef<HTMLInputElement>(null)
+  const upload = useRef<HTMLInputElement>(null)
+  const clock = useRef<number | null>(null)
+  const [, refresh] = useState(0)
+  const item = items.find((i) => i.id === s.draft.id)!
+  const mod = modules.find((m) => m.items.some((i) => i.id === item.id))!
+  const sequence = s.review.length ? s.review : mod.items.map((i) => i.id)
+  const idx = sequence.indexOf(item.id)
+  const d = s.draft,
+    cfg = s.settings
+  const total = Object.keys(s.completed).length
+  const masked = cfg.mode === 'recall' ? blanks(item) : []
+  const hidden = (pos: number) =>
+    masked.some(
+      (m) =>
+        pos >= m.index &&
+        pos < m.index + m[0].length &&
+        !d.revealed.includes(m.index) &&
+        pos >= d.attemptedTo,
+    )
+  const activeBlank = masked.find(
+    (m) =>
+      m.index + m[0].length > d.typed.length && !d.revealed.includes(m.index),
+  )
+  const elapsed =
+    d.elapsed +
+    (clock.current === null
+      ? 0
+      : Math.max(0, Math.floor(performance.now() - clock.current)))
+  function save(next: State) {
+    ref.current = next
+    setState(next)
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(next))
+      setStorageFailed(false)
+    } catch {
+      setStorageFailed(true)
+    }
+  }
+  function snapshot() {
+    const state = ref.current
+    if (clock.current === null) return state
+    const now = performance.now()
+    const elapsed =
+      state.draft.elapsed + Math.max(0, Math.floor(now - clock.current))
+    clock.current = now
+    return { ...state, draft: { ...state.draft, elapsed } }
+  }
+  function pause() {
+    if (clock.current === null) return
+    const state = snapshot()
+    clock.current = null
+    save(state)
+  }
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      if (clock.current !== null) refresh((v) => v + 1)
+    }, 250)
+    function visibility() {
+      if (document.hidden) pause()
+    }
+    window.addEventListener('pagehide', pause)
+    window.addEventListener('blur', pause)
+    document.addEventListener('visibilitychange', visibility)
+    return () => {
+      clearInterval(timer)
+      window.removeEventListener('pagehide', pause)
+      window.removeEventListener('blur', pause)
+      document.removeEventListener('visibilitychange', visibility)
+    }
+  }, [])
+  useEffect(() => {
+    if (page === 'practice' && !modal)
+      field.current?.focus({ preventScroll: true })
+  }, [page, modal, item.id])
+  useEffect(() => {
+    if (notice) {
+      const t = setTimeout(() => setNotice(''), 5500)
+      return () => clearTimeout(t)
+    }
+  }, [notice])
+  const focus = () => field.current?.focus({ preventScroll: true })
+  function setting<K extends keyof Settings>(key: K, value: Settings[K]) {
+    const state = snapshot()
+    if (key === 'mode' && value !== state.settings.mode) {
+      clock.current = null
+      setBad(false)
+      ttsService.stop()
+      save({
+        ...state,
+        draft: freshDraft(state.draft.id),
+        settings: { ...state.settings, [key]: value },
+      })
+      return
+    }
+    save({ ...state, settings: { ...state.settings, [key]: value } })
+  }
+  function start(id: string, review: string[] = []) {
+    clock.current = null
+    setBad(false)
+    ttsService.stop()
+    save({ ...ref.current, draft: freshDraft(id), review })
+    setPage('practice')
+    setModal(null)
+    focus()
+  }
+  function next() {
+    if (s.review.length && idx === sequence.length - 1) {
+      start(item.id)
+      setPage('stats')
+      setNotice('本次复习已结束。')
+      return
+    }
+    start(sequence[(idx + 1) % sequence.length], s.review)
+  }
+  const speak = () => {
+    if (!ttsService.available()) {
+      setNotice('当前浏览器无法朗读。')
+      return
+    }
+    ttsService.speak(item.text, cfg.accent, cfg.rate)
+  }
+  function type(char: string) {
+    if (ref.current.draft.done || !/^[ -~]$/.test(char)) return
+    if (clock.current === null) clock.current = performance.now()
+    const state = snapshot(),
+      pos = state.draft.typed.length
+    const result = input(state, item, char)
+    setBad(cfg.strict && char !== item.text[pos])
+    if (result.draft.done) {
+      clock.current = null
+      if (cfg.sentenceAudio) speak()
+      else ttsService.stop()
+    } else if (result.draft.typed.length > pos && char === item.text[pos]) {
+      const prefix = item.text.slice(0, pos + 1)
+      const word =
+        cfg.cue === 'word' && char === ' '
+          ? prefix.trimEnd().split(' ').at(-1)
+          : undefined
+      let end = -1
+      const chunk =
+        cfg.cue === 'chunk'
+          ? item.chunks.find((c) => {
+              end += c.phrase.length + 1
+              return pos === end - 1
+            })
+          : undefined
+      if (word || chunk)
+        ttsService.speak(word || chunk!.phrase, cfg.accent, cfg.rate, true)
+    }
+    save(result)
+  }
+  function backspace() {
+    if (bad) {
+      setBad(false)
+      return
+    }
+    const state = snapshot()
+    if (!state.draft.done)
+      save({
+        ...state,
+        draft: { ...state.draft, typed: state.draft.typed.slice(0, -1) },
+      })
+    setBad(false)
+  }
+  useEffect(() => {
+    function shortcuts(e: KeyboardEvent) {
+      if (page !== 'practice' || modal || e.isComposing) return
+      const modKey = e.metaKey || e.ctrlKey
+      if (
+        (modKey && e.key === ';') ||
+        (e.target === field.current && e.key === 'Tab' && !e.shiftKey)
+      ) {
+        e.preventDefault()
+        speak()
+      } else if (modKey && e.key === 'Enter') {
+        e.preventDefault()
+        next()
+      } else if (e.key === 'Escape') {
+        e.preventDefault()
+        start(item.id, s.review)
+      }
+    }
+    window.addEventListener('keydown', shortcuts)
+    return () => window.removeEventListener('keydown', shortcuts)
+  })
+  function openModal(m: 'settings' | 'modules') {
+    pause()
+    setModal(m)
+  }
+  function exportBackup() {
+    const url = URL.createObjectURL(
+      new Blob([JSON.stringify(snapshot(), null, 2)], {
+        type: 'application/json',
+      }),
+    )
+    const a = document.createElement('a')
+    a.href = url
+    a.download = 'clause-studio-backup.json'
+    a.click()
+    setTimeout(() => URL.revokeObjectURL(url), 1000)
+  }
+  async function importBackup(file?: File) {
+    if (!file) return
+    try {
+      const restored = parseBackup(await file.text(), items)
+      if (!window.confirm('使用备份替换当前设备的学习进度和设置？')) return
+      clock.current = null
+      ttsService.stop()
+      setBad(false)
+      save(restored)
+      setNotice('已恢复备份。')
+      setModal(null)
+      setPage('practice')
+    } catch {
+      setNotice('备份无效，当前进度已保留。')
+    } finally {
+      if (upload.current) upload.current.value = ''
+    }
+  }
+  const queue = reviewQueue(s, items)
+  function beginReview() {
+    if (queue.length) start(queue[0], queue)
+  }
+  function moduleCards() {
+    return modules.map((m, k) => {
+      const complete = m.items.filter((i) => s.completed[i.id]).length
+      const Icon = moduleIcons[k % 3]
+      return (
+        <button
+          key={m.id}
+          className={
+            'module-card ' + (m === mod && !s.review.length ? 'selected' : '')
+          }
+          onClick={() => {
+            if (m === mod && !s.review.length) {
+              setModal(null)
+              setPage('practice')
+              focus()
+              return
+            }
+            start((m.items.find((i) => !s.completed[i.id]) || m.items[0]).id)
+          }}
+        >
+          <span className={'module-icon tint' + k}>
+            <Icon size={19} />
+          </span>
+          <b>{m.title}</b>
+          <small>{m.category}</small>
+          <span className="module-progress">
+            <i style={{ width: (complete / m.items.length) * 100 + '%' }} />
+          </span>
+          <em>
+            {complete}/{m.items.length}
+          </em>
+        </button>
+      )
+    })
+  }
+  let offset = 0
+  return (
+    <>
+      <header>
+        <div className="header-inner">
+          <a
+            className="brand"
+            href="#"
+            onClick={(e) => {
+              e.preventDefault()
+              setPage('practice')
+              focus()
+            }}
+          >
+            <span className="brand-mark">
+              <AudioLines size={25} strokeWidth={2.5} />
+            </span>
+            句练<span className="brand-en">Clause Studio</span>
+          </a>
+          <nav>
+            <button
+              className={page === 'practice' ? 'active' : ''}
+              onClick={() => setPage('practice')}
+            >
+              <Keys />
+              练习台
+            </button>
+            <button
+              className={page === 'stats' ? 'active' : ''}
+              onClick={() => {
+                pause()
+                setPage('stats')
+              }}
+            >
+              <ChartNoAxesColumnIncreasing />
+              学习统计
+            </button>
+          </nav>
+          <button
+            className="settings-btn"
+            onClick={() => openModal('settings')}
+          >
+            <Settings2 size={16} />
+            设置
+          </button>
+        </div>
+      </header>
+      <main>
+        <div className="page-title">
+          <div>
+            <div className="eyebrow">
+              <i />
+              {page === 'practice' ? 'PRACTICE WORKSPACE' : 'LEARNING PROGRESS'}
+            </div>
+            <h1>{page === 'practice' ? '语块练习台' : '学习统计'}</h1>
+          </div>
+          <span className="local">
+            <i className={storageFailed ? 'warn' : ''} />
+            {storageFailed ? '本地保存失败' : '本地学习空间'}
+          </span>
+        </div>
+        {page === 'practice' ? (
+          <div className="workspace">
+            <aside>
+              <div className="section-line side-heading">
+                <h2>
+                  <BookOpen size={18} />
+                  学习模块
+                </h2>
+                <small>{pad(modules.length)}</small>
+              </div>
+              <div className="module-list">{moduleCards()}</div>
+              <div className="overall">
+                <div className="section-line">
+                  <h3>总体进度</h3>
+                  <span>{Math.round((total / items.length) * 100)}%</span>
+                </div>
+                <div className="bar">
+                  <i style={{ width: (total / items.length) * 100 + '%' }} />
+                </div>
+                <small>
+                  已完成 {total} / {items.length} 句
+                </small>
+              </div>
+              <button
+                className="review-link"
+                onClick={() => {
+                  pause()
+                  setPage('stats')
+                }}
+              >
+                <RotateCcw size={16} />
+                易错专项复习
+                <ChevronRight size={15} />
+              </button>
+            </aside>
+            <div className="main-column">
+              <button
+                className="mobile-mod"
+                onClick={() => openModal('modules')}
+              >
+                <PanelLeft size={16} /> {mod.title} · 切换模块
+              </button>
+              <section className="panel arena">
+                <div className="arena-top">
+                  <span className="lesson-name">
+                    <i />
+                    {s.review.length ? '专项复习' : mod.title}
+                  </span>
+                  <div className="segmented">
+                    {(['guided', 'recall'] as const).map((mode, k) => (
+                      <button
+                        key={mode}
+                        aria-pressed={cfg.mode === mode}
+                        className={cfg.mode === mode ? 'on' : ''}
+                        onClick={() => {
+                          if (cfg.mode !== mode) setting('mode', mode)
+                          focus()
+                        }}
+                      >
+                        {k ? <Sparkles size={14} /> : <Keys size={14} />}{' '}
+                        {k ? '回忆' : '跟打'}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                <div className="exercise">
+                  <div className="exercise-meta">
+                    <span className="counter">
+                      练习 {pad(idx + 1)} <em>/ {pad(sequence.length)}</em>
+                    </span>
+                    <span className="scene">
+                      <Monitor size={12} />
+                      {item.contextTag}
+                    </span>
+                  </div>
+                  <h2 className="meaning">{item.meaning}</h2>
+                  <div
+                    className={'typing ' + (d.done ? 'done' : '')}
+                    onClick={focus}
+                  >
+                    <input
+                      ref={field}
+                      aria-label="输入完整英文句子"
+                      aria-describedby="practice-target"
+                      className="type-field"
+                      autoCapitalize="off"
+                      autoCorrect="off"
+                      autoComplete="off"
+                      spellCheck={false}
+                      value=""
+                      onBlur={pause}
+                      onPaste={(e) => e.preventDefault()}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Backspace') {
+                          e.preventDefault()
+                          backspace()
+                        }
+                      }}
+                      onChange={(e) => {
+                        if (e.target.value.length === 1) type(e.target.value)
+                      }}
+                    />
+                    <div className="target" id="practice-target">
+                      {item.chunks.map((c, k) => {
+                        const begin = offset
+                        offset += c.phrase.length + 1
+                        return (
+                          <span key={k}>
+                            <span
+                              className={cfg.chunks ? 'chunk c' + (k % 3) : ''}
+                            >
+                              {[...c.phrase].map((ch, j) =>
+                                letter(ch, begin + j),
+                              )}
+                            </span>
+                            {k < item.chunks.length - 1 &&
+                              letter(' ', offset - 1)}
+                          </span>
+                        )
+                      })}
+                    </div>
+                  </div>
+                  <div className="exercise-tools">
+                    <button
+                      onClick={() => {
+                        speak()
+                        focus()
+                      }}
+                    >
+                      <Volume2 size={16} />
+                      重读 <kbd>Tab</kbd>
+                    </button>
+                    <button
+                      aria-pressed={cfg.chunks}
+                      onClick={() => {
+                        setting('chunks', !cfg.chunks)
+                        focus()
+                      }}
+                    >
+                      <SlidersHorizontal size={14} />
+                      语块{' '}
+                      <span className={'switch ' + (cfg.chunks ? 'yes' : '')} />
+                    </button>
+                    {cfg.mode === 'recall' && (
+                      <button
+                        disabled={!activeBlank}
+                        onClick={() => {
+                          if (activeBlank)
+                            save({
+                              ...s,
+                              draft: {
+                                ...d,
+                                revealed: [...d.revealed, activeBlank.index],
+                              },
+                            })
+                          focus()
+                        }}
+                      >
+                        <Eye size={15} />
+                        提示
+                      </button>
+                    )}
+                  </div>
+                  {cfg.chunks && d.done && (
+                    <p className="note">
+                      {item.chunks
+                        .map((c) => c.note)
+                        .filter(Boolean)
+                        .join(' ')}
+                    </p>
+                  )}
+                </div>
+                <div className="arena-bottom">
+                  <span>
+                    {d.done ? (
+                      <>
+                        <CircleCheck size={16} />
+                        本句已完成
+                      </>
+                    ) : (
+                      <>
+                        <span className="live-dot" />
+                        {d.attempts ? '正在练习' : '等待输入'}
+                      </>
+                    )}
+                  </span>
+                  <div>
+                    <button
+                      className="reset"
+                      title="重置当前句 (Esc)"
+                      onClick={() => start(item.id, s.review)}
+                    >
+                      <RotateCcw size={15} />
+                      重置
+                    </button>
+                    <button className="primary" onClick={next}>
+                      {s.review.length && idx === sequence.length - 1
+                        ? '结束复习'
+                        : '下一句'}
+                      <ChevronRight size={16} />
+                    </button>
+                  </div>
+                </div>
+              </section>
+              <div className="metrics">
+                {[
+                  [
+                    Gauge,
+                    '打字速度',
+                    speed({ ...d, elapsed }, item.text),
+                    'WPM',
+                  ],
+                  [Crosshair, '准确率', accuracy(d), '%'],
+                  [
+                    Clock3,
+                    '本轮用时',
+                    pad(Math.floor(elapsed / 60000)) +
+                      ':' +
+                      pad(Math.floor(elapsed / 1000) % 60),
+                    '',
+                  ],
+                ].map(([Icon, label, val, unit], k) => {
+                  const I = Icon as typeof Gauge
+                  return (
+                    <div className="metric" key={k}>
+                      <div className={'metric-icon m' + k}>
+                        <I size={19} />
+                      </div>
+                      <div>
+                        <small>{String(label)}</small>
+                        <strong>
+                          {String(val)} <em>{String(unit)}</em>
+                        </strong>
+                      </div>
+                    </div>
+                  )
+                })}
+              </div>
+              <Keyboard
+                target={
+                  d.done || hidden(d.typed.length)
+                    ? undefined
+                    : item.text[d.typed.length]
+                }
+                open={cfg.keyboard}
+                toggle={() => {
+                  setting('keyboard', !cfg.keyboard)
+                  focus()
+                }}
+              />
+              <div className="shortcuts">
+                <Command size={13} />
+                <span>
+                  <kbd>Tab</kbd> 重读
+                </span>
+                <span>
+                  <kbd>Esc</kbd> 重置
+                </span>
+                <span>
+                  <kbd>Ctrl / ⌘ + Enter</kbd> 下一句
+                </span>
+              </div>
+            </div>
+          </div>
+        ) : (
+          <section className="stats-grid">
+            <div className="panel stats">
+              <h2>
+                <BookOpen size={19} /> 模块掌握度
+              </h2>
+              {modules.map((m) => {
+                const scores = m.items
+                  .map((i) => s.completed[i.id])
+                  .filter(Boolean)
+                const sum = scores.reduce(
+                  (a, b) => ({
+                    attempts: a.attempts + b.attempts,
+                    errors: a.errors + b.errors,
+                  }),
+                  { attempts: 0, errors: 0 },
+                )
+                return (
+                  <div className="stat-row" key={m.id}>
+                    <strong>{m.title}</strong>
+                    <p>
+                      已完成 {scores.length} / {m.items.length} 句 · 平均准确率{' '}
+                      {sum.attempts ? accuracy(sum) + '%' : '—'}
+                    </p>
+                    <div className="bar">
+                      <i
+                        style={{
+                          width: (scores.length / m.items.length) * 100 + '%',
+                        }}
+                      />
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
+            <div className="panel stats">
+              <h2>
+                <ListFilter size={19} /> 易错专项复习
+              </h2>
+              {(['words', 'keys'] as const).map((k, i) => (
+                <div className="stat-row" key={k}>
+                  <h3>{i ? '易错按键' : '易错单词'}</h3>
+                  {weakest(s[k]).length ? (
+                    weakest(s[k])
+                      .slice(0, 5)
+                      .map(([w, c]: [string, Count]) => (
+                        <p className="weak" key={w}>
+                          <b>{w === ' ' ? 'Space' : w}</b> {100 - accuracy(c)}%
+                          · {c.errors} / {c.attempts} 次
+                        </p>
+                      ))
+                  ) : (
+                    <p>还没有错误记录</p>
+                  )}
+                </div>
+              ))}
+              <button
+                className="primary"
+                disabled={!queue.length}
+                onClick={beginReview}
+              >
+                <RotateCcw size={15} />
+                开始复习（{queue.length} 句）
+              </button>
+            </div>
+          </section>
+        )}
+      </main>
+      {modal === 'modules' && (
+        <Dialog title="学习模块" close={() => setModal(null)}>
+          {moduleCards()}
+        </Dialog>
+      )}
+      {modal === 'settings' && (
+        <Dialog title="练习设置" close={() => setModal(null)}>
+          <h3 className="group-label">
+            <Keys size={15} />
+            输入
+          </h3>
+          <label>
+            错误处理
+            <select
+              value={cfg.strict ? 'strict' : 'flow'}
+              onChange={(e) => setting('strict', e.target.value === 'strict')}
+            >
+              <option value="flow">标红并继续</option>
+              <option value="strict">修正后继续</option>
+            </select>
+          </label>
+          <h3 className="group-label">
+            <Headphones size={15} />
+            发音
+          </h3>
+          {!ttsService.available() && <p>当前浏览器无法朗读。</p>}
+          <label>
+            英语口音
+            <select
+              value={cfg.accent}
+              onChange={(e) =>
+                setting('accent', e.target.value as Settings['accent'])
+              }
+            >
+              <option value="en-US">美式英语</option>
+              <option value="en-GB">英式英语</option>
+            </select>
+          </label>
+          <label>
+            语速
+            <select
+              value={cfg.rate}
+              onChange={(e) => setting('rate', Number(e.target.value))}
+            >
+              {[0.85, 1, 1.15].map((n) => (
+                <option key={n} value={n}>
+                  {n.toFixed(n === 1 ? 1 : 2)}×
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            输入时朗读
+            <select
+              value={cfg.cue}
+              onChange={(e) =>
+                setting('cue', e.target.value as Settings['cue'])
+              }
+            >
+              <option value="off">关闭</option>
+              <option value="word">单词末尾</option>
+              <option value="chunk">语块末尾</option>
+            </select>
+          </label>
+          <label>
+            完成后朗读整句
+            <input
+              type="checkbox"
+              checked={cfg.sentenceAudio}
+              onChange={(e) => setting('sentenceAudio', e.target.checked)}
+            />
+          </label>
+          <h3 className="group-label">
+            <Layers3 size={15} />
+            本地备份
+          </h3>
+          <div className="backup">
+            <button onClick={exportBackup}>
+              <Download size={15} />
+              导出 JSON
+            </button>
+            <button onClick={() => upload.current?.click()}>
+              <Upload size={15} />
+              导入 JSON
+            </button>
+          </div>
+          <input
+            hidden
+            ref={upload}
+            type="file"
+            accept=".json,application/json"
+            onChange={(e) => void importBackup(e.target.files?.[0])}
+          />
+          {notice && <p role="status">{notice}</p>}
+        </Dialog>
+      )}
+      {notice && !modal && (
+        <div className="toast" role="status">
+          <Check size={15} />
+          {notice}
+        </div>
+      )}
+    </>
+  )
+  function letter(ch: string, pos: number) {
+    const cls =
+      pos < d.typed.length
+        ? d.typed[pos] === ch
+          ? 'correct'
+          : 'wrong'
+        : pos === d.typed.length
+          ? 'cursor' + (bad ? ' wrong' : '')
+          : ''
+    return (
+      <span key={pos} className={cls}>
+        {hidden(pos) ? '_' : ch}
+      </span>
+    )
+  }
+}
+createRoot(document.getElementById('root')!).render(<App />)
