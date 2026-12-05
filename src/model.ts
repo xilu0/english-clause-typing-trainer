@@ -15,6 +15,7 @@ export interface Settings {
   strict: boolean
   chunks: boolean
   keyboard: boolean
+  autoAdvance: boolean
   sentenceAudio: boolean
   cue: 'off' | 'word' | 'chunk'
   accent: 'en-US' | 'en-GB'
@@ -59,6 +60,7 @@ export const initial = (id: string): State => ({
     strict: false,
     chunks: true,
     keyboard: true,
+    autoAdvance: false,
     sentenceAudio: true,
     cue: 'off',
     accent: 'en-US',
@@ -192,6 +194,7 @@ export function parseBackup(raw: string, items: Item[]): State {
     !['strict', 'chunks', 'keyboard', 'sentenceAudio'].every(
       (k) => typeof p[k] === 'boolean',
     ) ||
+    ('autoAdvance' in p && typeof p.autoAdvance !== 'boolean') ||
     !count(d) ||
     typeof d.typed !== 'string' ||
     !/^[ -~]*$/.test(d.typed) ||
@@ -213,5 +216,6 @@ export function parseBackup(raw: string, items: Item[]): State {
     (s.review.length && !s.review.includes(item.id))
   )
     throw Error('备份格式无效，或题库版本不匹配。')
+  s.settings.autoAdvance ??= false
   return s as State
 }

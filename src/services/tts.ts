@@ -1,4 +1,5 @@
 export interface SpeechService {
+  isSpeaking(): boolean
   available(): boolean
   speak(text: string, accent: string, rate: number, cue?: boolean): void
   stop(): void
@@ -6,6 +7,9 @@ export interface SpeechService {
 export const ttsService: SpeechService = {
   available: () =>
     'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window,
+  isSpeaking() {
+    return this.available() && (window.speechSynthesis.speaking || window.speechSynthesis.pending)
+  },
   stop() {
     if (this.available()) window.speechSynthesis.cancel()
   },

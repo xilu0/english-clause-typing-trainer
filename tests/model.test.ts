@@ -53,6 +53,7 @@ test('backup rejects invalid types, missing lesson IDs and incomplete results', 
     { ...s, draft: freshDraft('missing') },
     { ...s, draft: { ...s.draft, done: true } },
     { ...s, settings: { ...s.settings, strict: 'true' } },
+    { ...s, settings: { ...s.settings, autoAdvance: null } },
     { ...s, words: { go: { errors: 2, attempts: 1 } } },
   ]) {
     assert.throws(() => parseBackup(JSON.stringify(value), [item]))
@@ -63,4 +64,14 @@ test('recall matches complete words, case independently, including repeats', () 
     blanks({ ...item, text: 'Go, go again. Going?' }).map((m) => m.index),
     [0, 4],
   )
+})
+
+test('backups preserve auto-advance and default older saves to manual practice', () => {
+  const state = input(initial(item.id), item, 'G')
+  const { autoAdvance, ...legacySettings } = state.settings
+  assert.equal(autoAdvance, false)
+  const legacy = { ...state, settings: legacySettings }
+  assert.deepEqual(parseBackup(JSON.stringify(legacy), [item]), state)
+  state.settings.autoAdvance = true
+  assert.deepEqual(parseBackup(JSON.stringify(state), [item]), state)
 })

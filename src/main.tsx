@@ -51,6 +51,7 @@ import './style.css'
 const modules = curriculum.modules
 const items = modules.flatMap((m) => m.items)
 const storageKey = 'clause-studio.v1'
+const autoAdvanceDelayMs = 1200
 const moduleIcons = [Layers3, Workflow, Repeat2]
 const pad = (n: number) => String(n).padStart(2, '0')
 function load() {
@@ -224,6 +225,33 @@ function App() {
     }
     start(sequence[(idx + 1) % sequence.length], s.review)
   }
+  useEffect(() => {
+    if (!d.done || !cfg.autoAdvance || page !== 'practice' || modal) return
+    let timer: number
+    function advanceWhenReady() {
+      if (ref.current.draft !== d || document.hidden || !document.hasFocus()) return
+      if (ttsService.isSpeaking()) {
+        timer = window.setTimeout(advanceWhenReady, 150)
+        return
+      }
+      next()
+    }
+    function schedule() {
+      window.clearTimeout(timer)
+      if (!document.hidden && document.hasFocus())
+        timer = window.setTimeout(advanceWhenReady, autoAdvanceDelayMs)
+    }
+    schedule()
+    window.addEventListener('focus', schedule)
+    window.addEventListener('blur', schedule)
+    document.addEventListener('visibilitychange', schedule)
+    return () => {
+      window.clearTimeout(timer)
+      window.removeEventListener('focus', schedule)
+      window.removeEventListener('blur', schedule)
+      document.removeEventListener('visibilitychange', schedule)
+    }
+  }, [d, cfg.autoAdvance, page, modal, s.review])
   const speak = () => {
     if (!ttsService.available()) {
       setNotice('当前浏览器无法朗读。')
@@ -606,7 +634,7 @@ function App() {
                     {d.done ? (
                       <>
                         <CircleCheck size={16} />
-                        本句已完成
+                        {cfg.autoAdvance ? '已完成 · 即将自动继续' : '本句已完成'}
                       </>
                     ) : (
                       <>
@@ -781,6 +809,14 @@ function App() {
               <option value="flow">标红并继续</option>
               <option value="strict">修正后继续</option>
             </select>
+          </label>
+          <label>
+            自动下一句（停留 1.2 秒）
+            <input
+              type="checkbox"
+              checked={cfg.autoAdvance}
+              onChange={(e) => setting('autoAdvance', e.target.checked)}
+            />
           </label>
           <h3 className="group-label">
             <Headphones size={15} />
