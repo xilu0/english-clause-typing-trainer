@@ -1,14 +1,22 @@
 # 句练 · Clause Studio
 
+[简体中文](README.zh-CN.md)
+
 Practice English phrases by typing from a Chinese prompt. The app runs locally and stores progress in your browser.
 
 ## Why practice English by typing?
 
 Writing a whole sentence from a Chinese prompt means choosing words, spelling them, and putting them in order. Guided typing (跟打) keeps the English sentence on screen. Your eyes can return to the phrase while your hands type it. If typing already feels familiar, this gives you a small first step on days when English practice feels tiring.
 
-**Type a phrase with its meaning in mind.** In one lesson, you type “Let's break down the problem.” The lesson groups *break down* together and explains how it means 拆解 here. In recall mode (回忆), those two words are hidden. The rest of the sentence gives you context while you try to remember the phrase. This uses retrieval practice, which can help learners remember material later. [Roediger and Karpicke on retrieval practice](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+In one lesson, you type “Let's break down the problem.” The lesson groups *break down* together and explains how it means 拆解 here. You can focus on a phrase and see how it works in a full sentence.
 
-**Choose how much help you need.** You can copy a new phrase, try recalling it, or reveal a word when stuck. This design draws on self-determination theory: having a choice and feeling capable can support motivation. The aim is to make practice easier to return to. To check what you learned, try using yesterday’s phrase in a new sentence without looking. [Deci and Ryan on motivation](https://doi.org/10.1037/a0012801)
+### Learning theory behind the design
+
+- **Attention and meaning.** A task can feel boring when it asks for too little or too much attention, or when it feels unrelated to your goals. If typing feels familiar, it gives you a steady rhythm while the sentence gives you something useful to think about. [Westgate and Wilson on boredom](https://pubmed.ncbi.nlm.nih.gov/29963873/)
+- **Challenge that fits your skill.** Guided mode shows the whole sentence. Recall mode hides selected words to make the same sentence more challenging. A manageable challenge, a clear goal, and clear feedback can support flow, the feeling of being absorbed in an activity. [Review of flow research](https://www.tandfonline.com/doi/full/10.1080/1750984X.2021.1929402)
+- **Immediate feedback.** The app shows where an input differs from the target. In 标红并继续 mode, the app marks the typo, counts it, and lets you keep typing. You can correct it when you choose. Timely, specific feedback helps you see where to adjust. [Shute on formative feedback](https://doi.org/10.3102/0034654307313795)
+- **Retrieval practice.** In recall mode, the rest of the sentence gives you context while you try to remember the hidden words. Bringing a phrase to mind can help you remember it later. To check what you learned, try using yesterday’s phrase in a new sentence without looking. [Roediger and Karpicke on retrieval practice](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+- **Autonomy and a sense of progress.** You can copy a new phrase, try recalling it, or reveal a word when stuck. Self-determination theory explains how choice and feeling capable can support motivation. [Deci and Ryan on motivation](https://doi.org/10.1037/a0012801)
 
 ## Run locally
 
