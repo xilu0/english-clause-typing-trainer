@@ -24,6 +24,7 @@ export interface Settings {
   chunks: boolean
   keyboard: boolean
   autoAdvance: boolean
+  typingSound: boolean
   sentenceAudio: boolean
   cue: 'off' | 'word' | 'chunk'
   accent: 'en-US' | 'en-GB'
@@ -83,6 +84,7 @@ export const initial = (id: string): State => ({
     chunks: true,
     keyboard: true,
     autoAdvance: false,
+    typingSound: true,
     sentenceAudio: true,
     cue: 'off',
     accent: 'en-US',
@@ -312,6 +314,7 @@ export function parseBackup(raw: string, items: Item[]): State {
       (k) => typeof p[k] === 'boolean',
     ) ||
     ('autoAdvance' in p && typeof p.autoAdvance !== 'boolean') ||
+    ('typingSound' in p && typeof p.typingSound !== 'boolean') ||
     !count(d) ||
     typeof d.typed !== 'string' ||
     !/^[ -~]*$/.test(d.typed) ||
@@ -346,5 +349,6 @@ export function parseBackup(raw: string, items: Item[]): State {
     throw Error(invalidBackup)
   }
   s.settings.autoAdvance ??= false
+  s.settings.typingSound ??= true
   return s as State
 }

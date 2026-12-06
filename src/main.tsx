@@ -53,12 +53,14 @@ import {
 } from './model'
 import { Keyboard } from './components/Keyboard'
 import { ttsService } from './services/tts'
+import { typingSound } from './services/typing-sound'
 import './style.css'
 
 const modules = curriculum.modules
 const items = modules.flatMap((m) => m.items)
 const storageKey = 'clause-studio.v1'
 const autoAdvanceDelayMs = 1200
+const englishLetter = /^[a-z]$/i
 const moduleIcons = [Layers3, Workflow, Repeat2]
 const pad = (n: number) => String(n).padStart(2, '0')
 const noPractice = emptyPracticeMetrics()
@@ -316,6 +318,8 @@ function App() {
   function type(char: string) {
     if (ref.current.draft.done || !/^[ -~]$/.test(char)) return
     const now = performance.now()
+    if (ref.current.settings.typingSound && englishLetter.test(char))
+      typingSound.play(() => ref.current.settings.typingSound)
     const timestamp = Math.floor(now)
     if (clock.current === null) clock.current = now
     const state = settleFocus(snapshot(now), timestamp)
@@ -612,7 +616,10 @@ function App() {
                   <h2 className="meaning">{item.meaning}</h2>
                   <div
                     className={'typing ' + (d.done ? 'done' : '')}
-                    onClick={focus}
+                    onClick={() => {
+                      if (cfg.typingSound && !d.done) typingSound.prepare()
+                      focus()
+                    }}
                   >
                     <input
                       ref={field}
@@ -630,6 +637,16 @@ function App() {
                         if (e.key === 'Backspace') {
                           e.preventDefault()
                           backspace()
+                        } else if (
+                          cfg.typingSound &&
+                          !d.done &&
+                          !e.nativeEvent.isComposing &&
+                          !e.ctrlKey &&
+                          !e.metaKey &&
+                          !e.altKey &&
+                          englishLetter.test(e.key)
+                        ) {
+                          typingSound.prepare()
                         }
                       }}
                       onChange={(e) => {
@@ -903,6 +920,14 @@ function App() {
               type="checkbox"
               checked={cfg.autoAdvance}
               onChange={(e) => setting('autoAdvance', e.target.checked)}
+            />
+          </label>
+          <label>
+            打字音效
+            <input
+              type="checkbox"
+              checked={cfg.typingSound}
+              onChange={(e) => setting('typingSound', e.target.checked)}
             />
           </label>
           <h3 className="group-label">

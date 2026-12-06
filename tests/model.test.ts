@@ -58,6 +58,7 @@ test('backup rejects invalid types, missing lesson IDs and incomplete results', 
     { ...s, draft: { ...s.draft, done: true } },
     { ...s, settings: { ...s.settings, strict: 'true' } },
     { ...s, settings: { ...s.settings, autoAdvance: null } },
+    { ...s, settings: { ...s.settings, typingSound: 'false' } },
     { ...s, words: { go: { errors: 2, attempts: 1 } } },
   ]) {
     assert.throws(() => parseBackup(JSON.stringify(value), [item]))
@@ -77,6 +78,16 @@ test('backups preserve auto-advance and default older saves to manual practice',
   const legacy = { ...state, settings: legacySettings }
   assert.deepEqual(parseBackup(JSON.stringify(legacy), [item]), state)
   state.settings.autoAdvance = true
+  assert.deepEqual(parseBackup(JSON.stringify(state), [item]), state)
+})
+
+test('typing sound defaults to on and backups preserve an explicit off', () => {
+  const state = input(initial(item.id), item, 'G')
+  const { typingSound, ...legacySettings } = state.settings
+  assert.equal(typingSound, true)
+  const legacy = { ...state, settings: legacySettings }
+  assert.deepEqual(parseBackup(JSON.stringify(legacy), [item]), state)
+  state.settings.typingSound = false
   assert.deepEqual(parseBackup(JSON.stringify(state), [item]), state)
 })
 
