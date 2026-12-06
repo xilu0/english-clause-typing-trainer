@@ -33,14 +33,21 @@ import curriculum from './data/curriculum.json'
 import {
   accuracy,
   blanks,
+  checkpointFocus,
+  emptyPracticeMetrics,
+  focusCheckpointAt,
+  focusMinutes,
   freshDraft,
   initial,
   input,
   parseBackup,
+  practiceAccuracy,
   reviewQueue,
   speed,
   weakest,
   type Count,
+  type FocusClock,
+  type PracticeMetrics,
   type Settings,
   type State,
 } from './model'
@@ -54,6 +61,25 @@ const storageKey = 'clause-studio.v1'
 const autoAdvanceDelayMs = 1200
 const moduleIcons = [Layers3, Workflow, Repeat2]
 const pad = (n: number) => String(n).padStart(2, '0')
+const noPractice = emptyPracticeMetrics()
+function PracticeMeasures({
+  metrics,
+  current = false,
+}: {
+  metrics: PracticeMetrics
+  current?: boolean
+}) {
+  const percent = practiceAccuracy(metrics)
+  return (
+    <ul className="practice-measures">
+      <li>
+        {current ? '本次专注' : '专注'} <strong>{focusMinutes(metrics.focusMs)}</strong> 分钟
+      </li>
+      <li>完成 <strong>{metrics.chunks}</strong> 个意群</li>
+      <li>准确率 <strong>{percent === null ? '—' : percent + '%'}</strong></li>
+    </ul>
+  )
+}
 function load() {
   try {
     const saved = localStorage.getItem(storageKey)
@@ -113,6 +139,9 @@ function App() {
   const field = useRef<HTMLInputElement>(null)
   const upload = useRef<HTMLInputElement>(null)
   const clock = useRef<number | null>(null)
+  const focusClock = useRef<FocusClock | null>(null)
+  const focusTimer = useRef<number | undefined>(undefined)
+  const sessionStarted = useRef(false)
   const [, refresh] = useState(0)
   const item = items.find((i) => i.id === s.draft.id)!
   const mod = modules.find((m) => m.items.some((i) => i.id === item.id))!
@@ -120,6 +149,7 @@ function App() {
   const idx = sequence.indexOf(item.id)
   const d = s.draft,
     cfg = s.settings
+  const sessionMetrics = sessionStarted.current ? s.practice.latest : null
   const total = Object.keys(s.completed).length
   const masked = cfg.mode === 'recall' ? blanks(item) : []
   const hidden = (pos: number) =>
@@ -149,20 +179,42 @@ function App() {
       setStorageFailed(true)
     }
   }
-  function snapshot() {
+  function snapshot(now = performance.now()) {
     const state = ref.current
     if (clock.current === null) return state
-    const now = performance.now()
     const elapsed =
       state.draft.elapsed + Math.max(0, Math.floor(now - clock.current))
     clock.current = now
     return { ...state, draft: { ...state.draft, elapsed } }
   }
-  function pause() {
+  function pauseSentence() {
     if (clock.current === null) return
     const state = snapshot()
     clock.current = null
     save(state)
+  }
+  function settleFocus(state: State, now: number, stop = false) {
+    const checkpoint = checkpointFocus(state, focusClock.current, now, stop)
+    focusClock.current = checkpoint.clock
+    if (stop) window.clearTimeout(focusTimer.current)
+    return checkpoint.state
+  }
+  function scheduleFocusCheckpoint() {
+    window.clearTimeout(focusTimer.current)
+    const focus = focusClock.current
+    if (focus === null) return
+    const due = focusCheckpointAt(focus, ref.current.practice.latest?.focusMs ?? 0)
+    focusTimer.current = window.setTimeout(() => {
+      const state = settleFocus(ref.current, Math.floor(performance.now()))
+      if (state !== ref.current) save(state)
+      scheduleFocusCheckpoint()
+    }, Math.max(0, due - Math.floor(performance.now())))
+  }
+  function pause() {
+    const now = performance.now()
+    const state = settleFocus(snapshot(now), Math.floor(now), true)
+    clock.current = null
+    if (state !== ref.current) save(state)
   }
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -176,6 +228,7 @@ function App() {
     document.addEventListener('visibilitychange', visibility)
     return () => {
       clearInterval(timer)
+      window.clearTimeout(focusTimer.current)
       window.removeEventListener('pagehide', pause)
       window.removeEventListener('blur', pause)
       document.removeEventListener('visibilitychange', visibility)
@@ -208,10 +261,11 @@ function App() {
     save({ ...state, settings: { ...state.settings, [key]: value } })
   }
   function start(id: string, review: string[] = []) {
+    const state = settleFocus(ref.current, Math.floor(performance.now()), true)
     clock.current = null
     setBad(false)
     ttsService.stop()
-    save({ ...ref.current, draft: freshDraft(id), review })
+    save({ ...state, draft: freshDraft(id), review })
     setPage('practice')
     setModal(null)
     focus()
@@ -261,10 +315,16 @@ function App() {
   }
   function type(char: string) {
     if (ref.current.draft.done || !/^[ -~]$/.test(char)) return
-    if (clock.current === null) clock.current = performance.now()
-    const state = snapshot(),
-      pos = state.draft.typed.length
-    const result = input(state, item, char)
+    const now = performance.now()
+    const timestamp = Math.floor(now)
+    if (clock.current === null) clock.current = now
+    const state = settleFocus(snapshot(now), timestamp)
+    const pos = state.draft.typed.length
+    const result = input(state, item, char, !sessionStarted.current)
+    sessionStarted.current = true
+    focusClock.current = result.draft.done
+      ? null
+      : { savedThrough: timestamp, lastInput: timestamp }
     setBad(cfg.strict && char !== item.text[pos])
     if (result.draft.done) {
       clock.current = null
@@ -288,18 +348,26 @@ function App() {
         ttsService.speak(word || chunk!.phrase, cfg.accent, cfg.rate, true)
     }
     save(result)
+    scheduleFocusCheckpoint()
   }
   function backspace() {
-    if (bad) {
-      setBad(false)
-      return
+    const { draft } = ref.current
+    if (draft.done || (!bad && !draft.typed)) return
+    const now = performance.now()
+    const timestamp = Math.floor(now)
+    let state = bad ? ref.current : snapshot(now)
+    if (sessionStarted.current) {
+      state = settleFocus(state, timestamp)
+      focusClock.current = { savedThrough: timestamp, lastInput: timestamp }
     }
-    const state = snapshot()
-    if (!state.draft.done)
-      save({
+    if (!bad) {
+      state = {
         ...state,
         draft: { ...state.draft, typed: state.draft.typed.slice(0, -1) },
-      })
+      }
+    }
+    if (state !== ref.current) save(state)
+    scheduleFocusCheckpoint()
     setBad(false)
   }
   useEffect(() => {
@@ -328,8 +396,9 @@ function App() {
     setModal(m)
   }
   function exportBackup() {
+    pause()
     const url = URL.createObjectURL(
-      new Blob([JSON.stringify(snapshot(), null, 2)], {
+      new Blob([JSON.stringify(ref.current, null, 2)], {
         type: 'application/json',
       }),
     )
@@ -345,6 +414,9 @@ function App() {
       const restored = parseBackup(await file.text(), items)
       if (!window.confirm('使用备份替换当前设备的学习进度和设置？')) return
       clock.current = null
+      window.clearTimeout(focusTimer.current)
+      focusClock.current = null
+      sessionStarted.current = false
       ttsService.stop()
       setBad(false)
       save(restored)
@@ -444,7 +516,7 @@ function App() {
         </div>
       </header>
       <main>
-        <div className="page-title">
+        <div className={'page-title' + (page === 'practice' ? ' practice-title' : '')}>
           <div>
             <div className="eyebrow">
               <i />
@@ -456,6 +528,11 @@ function App() {
             <i className={storageFailed ? 'warn' : ''} />
             {storageFailed ? '本地保存失败' : '本地学习空间'}
           </span>
+          {page === 'practice' && (
+            <div className="practice-summary">
+              <PracticeMeasures metrics={sessionMetrics ?? noPractice} current />
+            </div>
+          )}
         </div>
         {page === 'practice' ? (
           <div className="workspace">
@@ -547,7 +624,7 @@ function App() {
                       autoComplete="off"
                       spellCheck={false}
                       value=""
-                      onBlur={pause}
+                      onBlur={pauseSentence}
                       onPaste={(e) => e.preventDefault()}
                       onKeyDown={(e) => {
                         if (e.key === 'Backspace') {
@@ -673,9 +750,9 @@ function App() {
                   [
                     Clock3,
                     '本轮用时',
-                    pad(Math.floor(elapsed / 60000)) +
-                      ':' +
-                      pad(Math.floor(elapsed / 1000) % 60),
+                    d.done
+                      ? pad(focusMinutes(elapsed)) + ':' + pad(Math.floor(elapsed / 1000) % 60)
+                      : '—',
                     '',
                   ],
                 ].map(([Icon, label, val, unit], k) => {
@@ -723,6 +800,16 @@ function App() {
           </div>
         ) : (
           <section className="stats-grid">
+            <div className="panel stats practice-stats">
+              <section>
+                <h2>{sessionMetrics || !s.practice.latest ? '本次练习' : '最近一次练习'}</h2>
+                <PracticeMeasures metrics={s.practice.latest ?? noPractice} />
+              </section>
+              <section>
+                <h2>累计练习</h2>
+                <PracticeMeasures metrics={s.practice.totals} />
+              </section>
+            </div>
             <div className="panel stats">
               <h2>
                 <BookOpen size={19} /> 模块掌握度

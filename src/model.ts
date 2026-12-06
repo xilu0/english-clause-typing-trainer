@@ -10,6 +10,14 @@ export interface Count {
   attempts: number
   errors: number
 }
+export interface PracticeMetrics extends Count {
+  focusMs: number
+  chunks: number
+}
+interface TrackedProgress {
+  latest: PracticeMetrics | null
+  totals: PracticeMetrics
+}
 export interface Settings {
   mode: 'guided' | 'recall'
   strict: boolean
@@ -27,6 +35,7 @@ export interface Draft extends Count {
   elapsed: number
   revealed: number[]
   attemptedTo: number
+  reachedChunks: number
   done: boolean
 }
 export interface State {
@@ -37,7 +46,18 @@ export interface State {
   words: Record<string, Count>
   keys: Record<string, Count>
   review: string[]
+  practice: TrackedProgress
 }
+export const emptyPracticeMetrics = (): PracticeMetrics => ({
+  focusMs: 0,
+  chunks: 0,
+  attempts: 0,
+  errors: 0,
+})
+const emptyPractice = (): TrackedProgress => ({
+  latest: null,
+  totals: emptyPracticeMetrics(),
+})
 export const freshDraft = (id: string): Draft => ({
   id,
   typed: '',
@@ -46,6 +66,7 @@ export const freshDraft = (id: string): Draft => ({
   errors: 0,
   revealed: [],
   attemptedTo: 0,
+  reachedChunks: 0,
   done: false,
 })
 export const initial = (id: string): State => ({
@@ -55,6 +76,7 @@ export const initial = (id: string): State => ({
   words: {},
   keys: {},
   review: [],
+  practice: emptyPractice(),
   settings: {
     mode: 'guided',
     strict: false,
@@ -72,6 +94,70 @@ export const wordsOf = (text: string) => [
 ]
 export const accuracy = (c: Count) =>
   c.attempts ? Math.round(100 * (1 - c.errors / c.attempts)) : 100
+const minuteMs = 60_000
+export const focusMinutes = (focusMs: number) => Math.floor(focusMs / minuteMs)
+export function practiceAccuracy({ attempts, errors }: Count) {
+  if (attempts === 0) return null
+  // Round with integer arithmetic so exact half percentages round up.
+  const total = BigInt(attempts)
+  const correct = BigInt(attempts - errors)
+  return Number((200n * correct + total) / (2n * total))
+}
+function addPractice(
+  progress: TrackedProgress,
+  delta: Partial<PracticeMetrics>,
+  startSession = false,
+): TrackedProgress {
+  const add = (metrics: PracticeMetrics): PracticeMetrics => ({
+    focusMs: metrics.focusMs + (delta.focusMs ?? 0),
+    chunks: metrics.chunks + (delta.chunks ?? 0),
+    attempts: metrics.attempts + (delta.attempts ?? 0),
+    errors: metrics.errors + (delta.errors ?? 0),
+  })
+  return {
+    latest: add((startSession ? null : progress.latest) ?? emptyPracticeMetrics()),
+    totals: add(progress.totals),
+  }
+}
+function chunksReached(item: Item, length: number) {
+  let end = 0
+  let reached = 0
+  for (const { phrase } of item.chunks) {
+    end += phrase.length
+    if (end > length) break
+    reached++
+    end++ // The space between chunks.
+  }
+  return reached
+}
+const focusIdleMs = 60_000
+export interface FocusClock {
+  savedThrough: number
+  lastInput: number
+}
+export function focusCheckpointAt(clock: FocusClock, focusMs: number) {
+  return Math.min(
+    clock.lastInput + focusIdleMs,
+    clock.savedThrough + minuteMs - (focusMs % minuteMs),
+  )
+}
+export function checkpointFocus(
+  state: State,
+  clock: FocusClock | null,
+  now: number,
+  stop = false,
+) {
+  if (clock === null) return { state, clock }
+  const idleAt = clock.lastInput + focusIdleMs
+  const savedThrough = Math.min(now, idleAt)
+  const focusMs = Math.max(0, savedThrough - clock.savedThrough)
+  return {
+    state: focusMs
+      ? { ...state, practice: addPractice(state.practice, { focusMs }) }
+      : state,
+    clock: stop || now >= idleAt ? null : { ...clock, savedThrough },
+  }
+}
 export function speed(d: Draft, target: string) {
   const correct = [...d.typed].filter((c, i) => c === target[i]).length
   return d.elapsed ? Math.round((correct * 12000) / d.elapsed) : 0
@@ -88,19 +174,26 @@ function add(
     [key]: { attempts: prev.attempts + attempts, errors: prev.errors + errors },
   }
 }
-export function input(state: State, item: Item, char: string): State {
+export function input(
+  state: State,
+  item: Item,
+  char: string,
+  startSession = false,
+): State {
   const old = state.draft
   if (old.done || char.length !== 1) return state
   const pos = old.typed.length
   const expected = item.text[pos]
   const error = Number(expected !== char)
   const typed = error && state.settings.strict ? old.typed : old.typed + char
+  const reachedChunks = Math.max(old.reachedChunks, chunksReached(item, typed.length))
   const draft = {
     ...old,
     typed,
     attempts: old.attempts + 1,
     errors: old.errors + error,
     attemptedTo: Math.max(old.attemptedTo, pos + 1),
+    reachedChunks,
     done: typed.length === item.text.length,
   }
   const word = wordsOf(item.text).find(
@@ -109,6 +202,11 @@ export function input(state: State, item: Item, char: string): State {
   return {
     ...state,
     draft,
+    practice: addPractice(
+      state.practice,
+      { attempts: 1, errors: error, chunks: reachedChunks - old.reachedChunks },
+      startSession,
+    ),
     keys: add(state.keys, expected, 1, error),
     words: word
       ? add(state.words, word[0].toLowerCase(), 1, error)
@@ -159,6 +257,25 @@ const object = (v: unknown): v is Record<string, unknown> =>
   !!v && typeof v === 'object' && !Array.isArray(v)
 const count = (v: unknown) =>
   object(v) && nat(v.attempts) && nat(v.errors) && v.errors <= v.attempts
+const practiceMetrics = (v: unknown): v is PracticeMetrics =>
+  object(v) && count(v) && nat(v.focusMs) && nat(v.chunks)
+function validPractice(v: unknown) {
+  if (!object(v) || !practiceMetrics(v.totals)) return false
+  const { latest, totals } = v
+  if (latest === null) {
+    return totals.focusMs === 0 && totals.chunks === 0 && totals.attempts === 0
+  }
+  return (
+    practiceMetrics(latest) &&
+    latest.focusMs <= totals.focusMs &&
+    latest.chunks <= totals.chunks &&
+    count({
+      attempts: totals.attempts - latest.attempts,
+      errors: totals.errors - latest.errors,
+    })
+  )
+}
+const invalidBackup = '备份格式无效，或题库版本不匹配。'
 export function parseBackup(raw: string, items: Item[]): State {
   const s = JSON.parse(raw)
   const ids = new Set(items.map((i) => i.id))
@@ -215,7 +332,19 @@ export function parseBackup(raw: string, items: Item[]): State {
     new Set(s.review).size !== s.review.length ||
     (s.review.length && !s.review.includes(item.id))
   )
-    throw Error('备份格式无效，或题库版本不匹配。')
+    throw Error(invalidBackup)
+  const reached = chunksReached(item, d.typed.length)
+  if (!Object.hasOwn(s, 'practice') && !Object.hasOwn(d, 'reachedChunks')) {
+    s.practice = emptyPractice()
+    d.reachedChunks = reached
+  } else if (
+    !validPractice(s.practice) ||
+    !nat(d.reachedChunks) ||
+    d.reachedChunks < reached ||
+    d.reachedChunks > chunksReached(item, d.attemptedTo)
+  ) {
+    throw Error(invalidBackup)
+  }
   s.settings.autoAdvance ??= false
   return s as State
 }

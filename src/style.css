@@ -7,9 +7,10 @@
     'PingFang SC',
     'Microsoft YaHei',
     sans-serif;
-  color: #252823;
+  color: var(--ink);
   background: #f5f6f3;
   font-synthesis: none;
+  --ink: #252823;
   --orange: #e55b35;
   --line: #dedfd9;
   --muted: #666b62;
@@ -158,6 +159,43 @@ nav .active:after {
   align-items: center;
   justify-content: space-between;
   padding: 2rem 0 1.45rem;
+}
+.practice-title {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-areas: 'title summary status';
+  gap: 0.75rem;
+}
+.practice-title > :first-child {
+  grid-area: title;
+}
+.practice-title > .local {
+  grid-area: status;
+  justify-self: end;
+}
+.practice-summary {
+  grid-area: summary;
+  max-width: 100%;
+  justify-self: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+}
+.practice-measures {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.85rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+.practice-summary .practice-measures {
+  justify-content: center;
+}
+.practice-measures strong {
+  color: var(--ink);
+  font-weight: 650;
 }
 .eyebrow {
   font: 600 0.66rem var(--mono);
@@ -699,6 +737,19 @@ kbd {
 .stats {
   padding: 1.5rem;
 }
+.practice-stats {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+}
+.practice-stats > section + section {
+  border-inline-start: 1px solid var(--line);
+  padding-inline-start: 1.5rem;
+}
+.practice-stats .practice-measures {
+  margin-top: 0.65rem;
+}
 .stat-row {
   padding: 1rem 0;
   border-top: 1px solid var(--line);
@@ -810,6 +861,14 @@ input[type='checkbox'] {
   .stats-grid {
     grid-template-columns: 1fr;
   }
+  .practice-stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .practice-stats > section + section {
+    border-inline-start: 0;
+    border-top: 1px solid var(--line);
+    padding: 1rem 0 0;
+  }
   aside {
     display: none;
   }
@@ -824,6 +883,12 @@ input[type='checkbox'] {
   }
   .page-title {
     padding: 1.35rem 0 0.9rem;
+  }
+  .practice-title {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'title status'
+      'summary summary';
   }
   .header-inner,
   main {
