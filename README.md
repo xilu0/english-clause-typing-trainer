@@ -47,7 +47,7 @@ Accuracy counts all character attempts. Correcting a mistake keeps the original 
 Edit `src/data/curriculum.json`. Its JSON Schema lives beside it in `curriculum.schema.json`. Follow an existing item for a complete example.
 
 - Give each module and item a unique, permanent ID. Progress uses item IDs. Keep existing IDs when appending new material. Give a replacement exercise a new ID.
-- Add 8–15 items per module. Set its title, category, description, and scene (`tech`, `daily`, or `both`).
+- Add 8–25 items per module. Set its title, category, description, and scene (`tech`, `daily`, or `both`).
 - Write a short English target using printable ASCII punctuation and ordinary spaces. Add a natural Chinese meaning and a context tag.
 - Split the target into ordered chunks. Joining the phrases with one space must reproduce the exact target. Include punctuation in the phrase. Write a Chinese note for the main teaching point. Other notes may be empty.
 - Choose whole target words for `recallBlanks`. Matching ignores case and masks all occurrences. A hint reveals one occurrence.
