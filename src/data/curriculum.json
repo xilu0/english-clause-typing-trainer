@@ -619,6 +619,1505 @@
           ]
         }
       ]
+    },
+    {
+      "id": "devsecops-a1",
+      "title": "A1 · 基础操作",
+      "category": "DevSecOps",
+      "scene": "tech",
+      "description": "用简单短句给出操作指令，说明构建、测试和发布状态。",
+      "items": [
+        {
+          "id": "devsecops-a1-01",
+          "text": "Check the logs.",
+          "meaning": "检查日志。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Check",
+              "note": "用动词原形 Check 开头，直接给出操作指令。"
+            },
+            {
+              "phrase": "the logs.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "check"
+          ]
+        },
+        {
+          "id": "devsecops-a1-02",
+          "text": "Run the tests.",
+          "meaning": "运行测试。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Run",
+              "note": "run the tests 表示运行已有的测试。"
+            },
+            {
+              "phrase": "the tests.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "run"
+          ]
+        },
+        {
+          "id": "devsecops-a1-03",
+          "text": "Open the report.",
+          "meaning": "打开报告。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Open",
+              "note": ""
+            },
+            {
+              "phrase": "the report.",
+              "note": "the report 指双方都知道的那份报告。"
+            }
+          ],
+          "recallBlanks": [
+            "report"
+          ]
+        },
+        {
+          "id": "devsecops-a1-04",
+          "text": "Save the file here.",
+          "meaning": "把文件保存在这里。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Save the file",
+              "note": ""
+            },
+            {
+              "phrase": "here.",
+              "note": "here 放在句尾，说明保存的位置。"
+            }
+          ],
+          "recallBlanks": [
+            "save"
+          ]
+        },
+        {
+          "id": "devsecops-a1-05",
+          "text": "The build is ready.",
+          "meaning": "构建已就绪。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The build",
+              "note": ""
+            },
+            {
+              "phrase": "is ready.",
+              "note": "is ready 表示现在已经准备好。"
+            }
+          ],
+          "recallBlanks": [
+            "ready"
+          ]
+        },
+        {
+          "id": "devsecops-a1-06",
+          "text": "The test failed.",
+          "meaning": "测试失败了。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The test",
+              "note": ""
+            },
+            {
+              "phrase": "failed.",
+              "note": "failed 用过去式，表示这次测试已经失败。"
+            }
+          ],
+          "recallBlanks": [
+            "failed"
+          ]
+        },
+        {
+          "id": "devsecops-a1-07",
+          "text": "The key is new.",
+          "meaning": "这是新的密钥。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The key",
+              "note": ""
+            },
+            {
+              "phrase": "is new.",
+              "note": "这里的 key 指用于身份验证的密钥。"
+            }
+          ],
+          "recallBlanks": [
+            "key"
+          ]
+        },
+        {
+          "id": "devsecops-a1-08",
+          "text": "I have access.",
+          "meaning": "我有访问权限。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "I have",
+              "note": "have access 表示有权访问。"
+            },
+            {
+              "phrase": "access.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "access"
+          ]
+        },
+        {
+          "id": "devsecops-a1-09",
+          "text": "Is the server online?",
+          "meaning": "服务器在线吗？",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Is the server",
+              "note": "把 Is 放在主语前面，构成一般疑问句。"
+            },
+            {
+              "phrase": "online?",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "online"
+          ]
+        },
+        {
+          "id": "devsecops-a1-10",
+          "text": "Please wait for my update.",
+          "meaning": "请等我更新消息。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Please wait",
+              "note": "Please 加在动词前，让请求更礼貌。"
+            },
+            {
+              "phrase": "for my update.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "wait"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devsecops-a2",
+      "title": "A2 · 日常协作",
+      "category": "DevSecOps",
+      "scene": "tech",
+      "description": "在代码审查、权限申请和发布交接中提出请求并给出简短更新。",
+      "items": [
+        {
+          "id": "devsecops-a2-01",
+          "text": "Can you review this change before lunch?",
+          "meaning": "你能在午饭前审查这项改动吗？",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Can you review",
+              "note": "Can you 加动词原形，用来请同事帮忙。"
+            },
+            {
+              "phrase": "this change",
+              "note": ""
+            },
+            {
+              "phrase": "before lunch?",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "review"
+          ]
+        },
+        {
+          "id": "devsecops-a2-02",
+          "text": "Please send me the scan report after the meeting.",
+          "meaning": "请在会议结束后把扫描报告发给我。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Please send me",
+              "note": "send me the report 中，me 表示接收人。"
+            },
+            {
+              "phrase": "the scan report",
+              "note": ""
+            },
+            {
+              "phrase": "after the meeting.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "send",
+            "scan"
+          ]
+        },
+        {
+          "id": "devsecops-a2-03",
+          "text": "I need read access to the logs.",
+          "meaning": "我需要日志的读取权限。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "I need",
+              "note": "need 加名词短语，直接说明自己需要什么。"
+            },
+            {
+              "phrase": "read access",
+              "note": ""
+            },
+            {
+              "phrase": "to the logs.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "read",
+            "access"
+          ]
+        },
+        {
+          "id": "devsecops-a2-04",
+          "text": "We fixed the build error this morning.",
+          "meaning": "我们今天早上修复了构建错误。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "We fixed",
+              "note": "fixed 用过去式，和已发生的时间 this morning 搭配。"
+            },
+            {
+              "phrase": "the build error",
+              "note": ""
+            },
+            {
+              "phrase": "this morning.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "fixed"
+          ]
+        },
+        {
+          "id": "devsecops-a2-05",
+          "text": "The next scan starts at nine.",
+          "meaning": "下一次扫描九点开始。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The next scan",
+              "note": ""
+            },
+            {
+              "phrase": "starts at",
+              "note": "at 加具体时间点。"
+            },
+            {
+              "phrase": "nine.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "starts"
+          ]
+        },
+        {
+          "id": "devsecops-a2-06",
+          "text": "Please check the test results before you deploy.",
+          "meaning": "请先检查测试结果，再部署。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Please check",
+              "note": ""
+            },
+            {
+              "phrase": "the test results",
+              "note": ""
+            },
+            {
+              "phrase": "before you deploy.",
+              "note": "before you deploy 说明两项操作的先后顺序。"
+            }
+          ],
+          "recallBlanks": [
+            "before",
+            "deploy"
+          ]
+        },
+        {
+          "id": "devsecops-a2-07",
+          "text": "I can check the logs, but I need more time.",
+          "meaning": "我可以检查日志，但需要更多时间。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "I can check",
+              "note": ""
+            },
+            {
+              "phrase": "the logs,",
+              "note": ""
+            },
+            {
+              "phrase": "but I need",
+              "note": "but 连接前后两句，说明自己能做什么以及面临的限制。"
+            },
+            {
+              "phrase": "more time.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "but"
+          ]
+        },
+        {
+          "id": "devsecops-a2-08",
+          "text": "Which account needs access to the dashboard?",
+          "meaning": "哪个账号需要访问仪表盘？",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Which account",
+              "note": "Which account 直接作主语，后面接 needs。"
+            },
+            {
+              "phrase": "needs access",
+              "note": ""
+            },
+            {
+              "phrase": "to the dashboard?",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "which",
+            "account"
+          ]
+        },
+        {
+          "id": "devsecops-a2-09",
+          "text": "We are waiting for the release approval.",
+          "meaning": "我们正在等待发布审批。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "We are waiting for",
+              "note": "are waiting for 表示等待还在继续。"
+            },
+            {
+              "phrase": "the release approval.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "waiting",
+            "approval"
+          ]
+        },
+        {
+          "id": "devsecops-a2-10",
+          "text": "I'll update the ticket after the call.",
+          "meaning": "通话结束后我会更新工单。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "I'll update",
+              "note": "I'll 加动词原形，在这里表示承诺接下来会做的事。"
+            },
+            {
+              "phrase": "the ticket",
+              "note": ""
+            },
+            {
+              "phrase": "after the call.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "update",
+            "ticket"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devsecops-b1",
+      "title": "B1 · 问题与处理",
+      "category": "DevSecOps",
+      "scene": "tech",
+      "description": "在交接、工单和故障更新中，用从句说明原因、条件和下一步。",
+      "items": [
+        {
+          "id": "devsecops-b1-01",
+          "text": "We paused the release because the security check failed.",
+          "meaning": "我们暂停了发布，因为安全检查没有通过。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "We paused the release",
+              "note": ""
+            },
+            {
+              "phrase": "because the security check failed.",
+              "note": "because 引出暂停发布的原因。"
+            }
+          ],
+          "recallBlanks": [
+            "paused",
+            "because"
+          ]
+        },
+        {
+          "id": "devsecops-b1-02",
+          "text": "The alert cleared after we restarted the service.",
+          "meaning": "我们重启服务后，告警解除了。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The alert cleared",
+              "note": ""
+            },
+            {
+              "phrase": "after we restarted the service.",
+              "note": "after 说明事件先后顺序。"
+            }
+          ],
+          "recallBlanks": [
+            "after",
+            "restarted"
+          ]
+        },
+        {
+          "id": "devsecops-b1-03",
+          "text": "If the tests pass, we can deploy the update tomorrow.",
+          "meaning": "如果测试通过，我们明天就可以部署这次更新。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "If the tests pass,",
+              "note": "用 If 加一般现在时表示未来可能满足的条件。"
+            },
+            {
+              "phrase": "we can deploy",
+              "note": ""
+            },
+            {
+              "phrase": "the update tomorrow.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "if",
+            "deploy"
+          ]
+        },
+        {
+          "id": "devsecops-b1-04",
+          "text": "Please add the scan results to the ticket so the next shift can review them.",
+          "meaning": "请把扫描结果添加到工单里，方便下一班同事查看。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Please add the scan results",
+              "note": ""
+            },
+            {
+              "phrase": "to the ticket",
+              "note": ""
+            },
+            {
+              "phrase": "so the next shift can review them.",
+              "note": "so 引出这样做的目的。"
+            }
+          ],
+          "recallBlanks": [
+            "shift",
+            "review"
+          ]
+        },
+        {
+          "id": "devsecops-b1-05",
+          "text": "We found that the test account still had access after the project ended.",
+          "meaning": "我们发现，项目结束后，测试账号仍有访问权限。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "We found",
+              "note": ""
+            },
+            {
+              "phrase": "that the test account still had access",
+              "note": "that 引出发现的情况，still 表示状态仍在持续。"
+            },
+            {
+              "phrase": "after the project ended.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "found",
+            "still"
+          ]
+        },
+        {
+          "id": "devsecops-b1-06",
+          "text": "The update was delayed until the team approved the change.",
+          "meaning": "这次更新推迟到了团队批准改动之后。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The update was delayed",
+              "note": "until 说明推迟持续到什么时候。"
+            },
+            {
+              "phrase": "until the team",
+              "note": ""
+            },
+            {
+              "phrase": "approved the change.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "delayed",
+            "until"
+          ]
+        },
+        {
+          "id": "devsecops-b1-07",
+          "text": "I checked the logs to find out why the service stopped.",
+          "meaning": "我检查了日志，想弄清服务为什么停止运行。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "I checked the logs",
+              "note": ""
+            },
+            {
+              "phrase": "to find out why",
+              "note": "find out why 后接陈述语序 the service stopped。"
+            },
+            {
+              "phrase": "the service stopped.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "find",
+            "why"
+          ]
+        },
+        {
+          "id": "devsecops-b1-08",
+          "text": "Since the first scan was incomplete, we ran it again before the release.",
+          "meaning": "由于第一次扫描没有完成，我们在发布前又运行了一次。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Since the first scan was incomplete,",
+              "note": "Since 在这里说明原因。"
+            },
+            {
+              "phrase": "we ran it again",
+              "note": ""
+            },
+            {
+              "phrase": "before the release.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "since",
+            "incomplete"
+          ]
+        },
+        {
+          "id": "devsecops-b1-09",
+          "text": "The dashboard shows which teams have finished their access reviews.",
+          "meaning": "仪表盘显示了哪些团队已经完成权限审查。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The dashboard shows",
+              "note": ""
+            },
+            {
+              "phrase": "which teams have finished",
+              "note": "have finished 表示这些团队已经完成审查，结果与当前状态有关。"
+            },
+            {
+              "phrase": "their access reviews.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "finished",
+            "reviews"
+          ]
+        },
+        {
+          "id": "devsecops-b1-10",
+          "text": "Once we confirm the fix, we will tell the support team what changed.",
+          "meaning": "确认修复有效后，我们会告诉支持团队改了什么。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Once we confirm the fix,",
+              "note": "Once 表示一旦完成某件事，就会采取下一步行动。"
+            },
+            {
+              "phrase": "we will tell the support team",
+              "note": ""
+            },
+            {
+              "phrase": "what changed.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "once",
+            "confirm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devsecops-b2",
+      "title": "B2 · 风险与取舍",
+      "category": "DevSecOps",
+      "scene": "tech",
+      "description": "比较防护和发布方案，说明收益、限制和采用方案的条件。",
+      "items": [
+        {
+          "id": "devsecops-b2-01",
+          "text": "Pausing a release for every alert would slow delivery, whereas pausing only for confirmed issues would leave some findings for manual review.",
+          "meaning": "每次出现告警都暂停发布会拖慢交付，而只在确认有问题时暂停发布，则会留下部分发现供人工审查。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Pausing a release for every alert would slow delivery,",
+              "note": ""
+            },
+            {
+              "phrase": "whereas pausing only for confirmed issues",
+              "note": "whereas 对比两种方案及其后果。"
+            },
+            {
+              "phrase": "would leave some findings for manual review.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "whereas",
+            "confirmed",
+            "manual"
+          ]
+        },
+        {
+          "id": "devsecops-b2-02",
+          "text": "A shared build runner is cheaper, but dedicated runners give us more control over who can access each build.",
+          "meaning": "共享构建运行器成本更低，但专用运行器让我们能更好地控制谁可以访问各次构建。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "A shared build runner is cheaper,",
+              "note": ""
+            },
+            {
+              "phrase": "but dedicated runners give us",
+              "note": ""
+            },
+            {
+              "phrase": "more control over",
+              "note": "more control over 后面接要控制的事项。"
+            },
+            {
+              "phrase": "who can access each build.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "dedicated",
+            "control"
+          ]
+        },
+        {
+          "id": "devsecops-b2-03",
+          "text": "We can release the patch today provided that the rollback plan has been tested.",
+          "meaning": "只要回滚方案已经通过测试，我们今天就可以发布补丁。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "We can release the patch today",
+              "note": ""
+            },
+            {
+              "phrase": "provided that",
+              "note": "provided that 引出同意发布的前提。"
+            },
+            {
+              "phrase": "the rollback plan has been tested.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "provided",
+            "rollback"
+          ]
+        },
+        {
+          "id": "devsecops-b2-04",
+          "text": "Although a full scan provides broader coverage, a targeted scan gives us faster feedback on this small change.",
+          "meaning": "虽然全面扫描覆盖范围更广，但针对性扫描能更快地反馈这项小改动的情况。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Although a full scan provides broader coverage,",
+              "note": "Although 引出先承认的一项优点，再说明另一种选择的好处。"
+            },
+            {
+              "phrase": "a targeted scan gives us faster feedback",
+              "note": ""
+            },
+            {
+              "phrase": "on this small change.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "although",
+            "coverage",
+            "targeted"
+          ]
+        },
+        {
+          "id": "devsecops-b2-05",
+          "text": "I recommend restricting access by team because this approach limits the impact if a token is exposed.",
+          "meaning": "我建议按团队限制访问权限，因为一旦令牌泄露，这种做法可以缩小影响范围。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "I recommend restricting access by team",
+              "note": ""
+            },
+            {
+              "phrase": "because this approach limits the impact",
+              "note": ""
+            },
+            {
+              "phrase": "if a token is exposed.",
+              "note": "recommend 后接动词的 ing 形式，提出具体建议。"
+            }
+          ],
+          "recallBlanks": [
+            "restricting",
+            "impact",
+            "exposed"
+          ]
+        },
+        {
+          "id": "devsecops-b2-06",
+          "text": "The automatic check catches common mistakes, while manual review is better suited to judging whether an exception is justified.",
+          "meaning": "自动检查能发现常见错误，而人工审查更适合判断例外是否合理。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The automatic check catches common mistakes,",
+              "note": ""
+            },
+            {
+              "phrase": "while manual review is better suited to",
+              "note": "be better suited to 后接名词或动词的 ing 形式，说明更适合的用途。"
+            },
+            {
+              "phrase": "judging whether an exception is justified.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "suited",
+            "exception",
+            "justified"
+          ]
+        },
+        {
+          "id": "devsecops-b2-07",
+          "text": "Rolling out the update in stages makes it easier to spot problems, although it takes longer to reach every server.",
+          "meaning": "分阶段推出更新更容易发现问题，不过覆盖所有服务器需要更长时间。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Rolling out the update in stages",
+              "note": "in stages 表示分阶段推进，although 引出代价。"
+            },
+            {
+              "phrase": "makes it easier to spot problems,",
+              "note": ""
+            },
+            {
+              "phrase": "although it takes longer",
+              "note": ""
+            },
+            {
+              "phrase": "to reach every server.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "stages",
+            "spot",
+            "although"
+          ]
+        },
+        {
+          "id": "devsecops-b2-08",
+          "text": "Rather than removing a noisy alert, we should narrow its scope to keep it useful for the on-call team.",
+          "meaning": "对于频繁误报的告警，我们应该缩小它的触发范围，以便它继续为值班团队提供有用信息。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Rather than removing a noisy alert,",
+              "note": "Rather than 后接动词的 ing 形式，引出建议放弃的做法。"
+            },
+            {
+              "phrase": "we should narrow its scope",
+              "note": ""
+            },
+            {
+              "phrase": "to keep it useful for the on-call team.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "removing",
+            "scope"
+          ]
+        },
+        {
+          "id": "devsecops-b2-09",
+          "text": "The main drawback of upgrading now is that we have less time to test the integration.",
+          "meaning": "现在升级的主要缺点是留给集成测试的时间更少。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The main drawback of",
+              "note": "The main drawback of 用来指出某个选择的主要缺点。"
+            },
+            {
+              "phrase": "upgrading now",
+              "note": ""
+            },
+            {
+              "phrase": "is that we have less time",
+              "note": ""
+            },
+            {
+              "phrase": "to test the integration.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "drawback",
+            "upgrading",
+            "integration"
+          ]
+        },
+        {
+          "id": "devsecops-b2-10",
+          "text": "Unless the service owner can verify the exception, we should keep the standard approval step in place.",
+          "meaning": "除非服务负责人能核实例外情况，否则我们应该保留标准审批步骤。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Unless the service owner can verify the exception,",
+              "note": "Unless 引出允许偏离常规做法的条件。"
+            },
+            {
+              "phrase": "we should keep the standard approval step in place.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "unless",
+            "verify",
+            "approval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devsecops-c1",
+      "title": "C1 · 事件与审计",
+      "category": "DevSecOps",
+      "scene": "tech",
+      "description": "在事件报告和审计记录中，说明证据、判断、适用范围和后续责任。",
+      "items": [
+        {
+          "id": "devsecops-c1-01",
+          "text": "The available logs suggest that the failure began during deployment, although the exact trigger remains unclear.",
+          "meaning": "现有日志表明故障可能始于部署期间，但具体触发因素仍不明确。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The available logs suggest that",
+              "note": "suggest that 表示证据支持一种判断，同时保留不确定性。"
+            },
+            {
+              "phrase": "the failure began during deployment,",
+              "note": ""
+            },
+            {
+              "phrase": "although the exact trigger remains unclear.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "suggest",
+            "trigger",
+            "remains"
+          ]
+        },
+        {
+          "id": "devsecops-c1-02",
+          "text": "For audit purposes, the record should distinguish between who approved the exception and who applied it.",
+          "meaning": "为便于审计，记录应区分谁批准了例外，以及谁执行了这项例外。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "For audit purposes,",
+              "note": ""
+            },
+            {
+              "phrase": "the record should distinguish between",
+              "note": "distinguish between A and B 用于明确区分两项内容。"
+            },
+            {
+              "phrase": "who approved the exception",
+              "note": ""
+            },
+            {
+              "phrase": "and who applied it.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "distinguish",
+            "approved",
+            "applied"
+          ]
+        },
+        {
+          "id": "devsecops-c1-03",
+          "text": "The fact that the service recovered does not establish that the underlying issue has been resolved.",
+          "meaning": "服务恢复这一事实，并不能证明根本问题已得到解决。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The fact that the service recovered",
+              "note": ""
+            },
+            {
+              "phrase": "does not establish that",
+              "note": "does not establish that 表示手头的事实不足以证实某个结论。"
+            },
+            {
+              "phrase": "the underlying issue has been resolved.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "establish",
+            "underlying",
+            "resolved"
+          ]
+        },
+        {
+          "id": "devsecops-c1-04",
+          "text": "Because the access review covered only production accounts, its findings should not be generalized to the wider environment.",
+          "meaning": "由于权限审查只覆盖生产账号，不能把这些发现推广到更广的环境。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Because the access review covered only production accounts,",
+              "note": ""
+            },
+            {
+              "phrase": "its findings should not be generalized to",
+              "note": "be generalized to 表示把局部结论推广到更大的范围。"
+            },
+            {
+              "phrase": "the wider environment.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "covered",
+            "generalized",
+            "wider"
+          ]
+        },
+        {
+          "id": "devsecops-c1-05",
+          "text": "Pending confirmation from the service owners, the incident report will list the affected services as provisional.",
+          "meaning": "在服务负责人确认前，事件报告会将受影响的服务名单标为暂定。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Pending confirmation from the service owners,",
+              "note": "Pending confirmation 用于说明在得到确认前如何处理。"
+            },
+            {
+              "phrase": "the incident report will list the affected services",
+              "note": ""
+            },
+            {
+              "phrase": "as provisional.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "pending",
+            "affected",
+            "provisional"
+          ]
+        },
+        {
+          "id": "devsecops-c1-06",
+          "text": "The report attributes the delay to a gap in the handover process, citing two conflicting approval records.",
+          "meaning": "报告将延误归因于交接流程的缺口，并引用了两份相互矛盾的审批记录。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The report attributes the delay to",
+              "note": "attribute A to B 表示把 A 归因于 B，citing 引出所依据的材料。"
+            },
+            {
+              "phrase": "a gap in the handover process,",
+              "note": ""
+            },
+            {
+              "phrase": "citing two conflicting approval records.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "attributes",
+            "citing",
+            "conflicting"
+          ]
+        },
+        {
+          "id": "devsecops-c1-07",
+          "text": "Had the approval record been complete, the reviewers could have verified the decision without contacting the release team.",
+          "meaning": "如果审批记录当时是完整的，审查人员本可以在不联系发布团队的情况下核实这项决定。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Had the approval record been complete,",
+              "note": "Had the record been complete 是过去反事实条件句的倒装形式。"
+            },
+            {
+              "phrase": "the reviewers could have verified the decision",
+              "note": ""
+            },
+            {
+              "phrase": "without contacting the release team.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "had",
+            "verified",
+            "contacting"
+          ]
+        },
+        {
+          "id": "devsecops-c1-08",
+          "text": "Any exception granted during the incident should be documented alongside its expiry date and the name of its owner.",
+          "meaning": "事件期间批准的任何例外都应记录在案，同时注明到期日期和负责人姓名。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Any exception granted during the incident",
+              "note": ""
+            },
+            {
+              "phrase": "should be documented alongside",
+              "note": "alongside 表示把相关信息一并记录。"
+            },
+            {
+              "phrase": "its expiry date",
+              "note": ""
+            },
+            {
+              "phrase": "and the name of its owner.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "granted",
+            "alongside",
+            "expiry"
+          ]
+        },
+        {
+          "id": "devsecops-c1-09",
+          "text": "The corrective action addresses the immediate configuration error, while the follow-up review will examine how the error went unnoticed.",
+          "meaning": "纠正措施解决眼前的配置错误，后续复盘则会调查这个错误为何未被发现。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The corrective action addresses",
+              "note": "address 在这里表示处理问题，while 用来区分眼前措施和后续工作。"
+            },
+            {
+              "phrase": "the immediate configuration error,",
+              "note": ""
+            },
+            {
+              "phrase": "while the follow-up review will examine",
+              "note": ""
+            },
+            {
+              "phrase": "how the error went unnoticed.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "addresses",
+            "immediate",
+            "unnoticed"
+          ]
+        },
+        {
+          "id": "devsecops-c1-10",
+          "text": "To the extent that the available evidence permits, the timeline should separate confirmed events from estimates.",
+          "meaning": "在现有证据允许的范围内，时间线应将已确认的事件与推测区分开来。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "To the extent that",
+              "note": "To the extent that 为陈述设定适用范围。"
+            },
+            {
+              "phrase": "the available evidence permits,",
+              "note": ""
+            },
+            {
+              "phrase": "the timeline should separate confirmed events",
+              "note": ""
+            },
+            {
+              "phrase": "from estimates.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "extent",
+            "permits",
+            "estimates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devsecops-c2",
+      "title": "C2 · 证据与决策",
+      "category": "DevSecOps",
+      "scene": "tech",
+      "description": "综合不同来源的证据，用精确措辞表达把握程度、影响和决策依据。",
+      "items": [
+        {
+          "id": "devsecops-c2-01",
+          "text": "The deployment records corroborate the reported start time, but the monitoring gap leaves the duration of the disruption open to question.",
+          "meaning": "部署记录印证了已报告的开始时间，但由于监控有空档，中断持续了多久仍有待确认。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The deployment records corroborate",
+              "note": "corroborate 表示用另一来源的证据印证说法，open to question 表示仍有疑问。"
+            },
+            {
+              "phrase": "the reported start time,",
+              "note": ""
+            },
+            {
+              "phrase": "but the monitoring gap leaves the duration of the disruption",
+              "note": ""
+            },
+            {
+              "phrase": "open to question.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "corroborate",
+            "duration",
+            "disruption"
+          ]
+        },
+        {
+          "id": "devsecops-c2-02",
+          "text": "Read together, the alert history and the support tickets suggest that the impact was uneven, although neither source establishes its full extent.",
+          "meaning": "综合告警历史和支持工单来看，各处受到的影响可能不同，但两个来源都不足以确定完整的影响范围。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Read together,",
+              "note": "Read together 表示综合解读多个来源，neither source 分别限定两者的证明力。"
+            },
+            {
+              "phrase": "the alert history and the support tickets suggest that the impact was uneven,",
+              "note": ""
+            },
+            {
+              "phrase": "although neither source establishes its full extent.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "together",
+            "uneven",
+            "neither"
+          ]
+        },
+        {
+          "id": "devsecops-c2-03",
+          "text": "The discrepancy is consistent with a reporting delay, but that explanation carries less weight given the conflicting timestamps in the approval records.",
+          "meaning": "这项差异与报告延迟的解释相符，但审批记录中的时间戳相互矛盾，削弱了这种解释的说服力。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The discrepancy is consistent with a reporting delay,",
+              "note": ""
+            },
+            {
+              "phrase": "but that explanation carries less weight",
+              "note": "carry less weight 表示论据或解释的说服力变弱。"
+            },
+            {
+              "phrase": "given the conflicting timestamps in the approval records.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "discrepancy",
+            "consistent",
+            "weight"
+          ]
+        },
+        {
+          "id": "devsecops-c2-04",
+          "text": "The review provides grounds for narrowing the exception, though its reliance on sampled records makes it a weaker basis for removing the exception altogether.",
+          "meaning": "这次审查为缩小例外范围提供了依据，但由于审查只依赖抽样记录，这些依据对完全取消例外的支持较弱。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The review provides grounds for narrowing the exception,",
+              "note": "provide grounds for 表示提供依据，后半句对比证据支持两项决定的程度。"
+            },
+            {
+              "phrase": "though its reliance on sampled records makes it a weaker basis",
+              "note": ""
+            },
+            {
+              "phrase": "for removing the exception altogether.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "grounds",
+            "reliance",
+            "altogether"
+          ]
+        },
+        {
+          "id": "devsecops-c2-05",
+          "text": "What appears to be a decline in failures may reflect a change in reporting practice, especially if fewer teams were submitting data during the same period.",
+          "meaning": "表面上失败次数有所下降，但这可能反映了报告方式的变化，尤其是在同一时期提交数据的团队变少的情况下。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "What appears to be a decline in failures",
+              "note": "What appears to be 描述表面现象，为其他解释留出空间。"
+            },
+            {
+              "phrase": "may reflect a change in reporting practice,",
+              "note": ""
+            },
+            {
+              "phrase": "especially if fewer teams were submitting data",
+              "note": ""
+            },
+            {
+              "phrase": "during the same period.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "appears",
+            "reflect",
+            "submitting"
+          ]
+        },
+        {
+          "id": "devsecops-c2-06",
+          "text": "Even accepting the team's estimate of likely impact, we would need stronger evidence of recovery before shortening the observation period.",
+          "meaning": "即使接受团队对可能影响的估计，我们也需要更有力的恢复证据，才能缩短观察期。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Even accepting the team's estimate of likely impact,",
+              "note": "Even accepting 先暂时接受对方的估计，再说明决定仍需满足的条件。"
+            },
+            {
+              "phrase": "we would need stronger evidence of recovery",
+              "note": ""
+            },
+            {
+              "phrase": "before shortening the observation period.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "accepting",
+            "estimate",
+            "shortening"
+          ]
+        },
+        {
+          "id": "devsecops-c2-07",
+          "text": "The proposed control may be proportionate for privileged accounts, yet applying it to every account would require a separate case for the additional overhead.",
+          "meaning": "拟议的控制措施对特权账号而言可能是适度的，但若要将它用于所有账号，就需要另行说明增加的成本为何合理。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The proposed control may be proportionate",
+              "note": "proportionate 表示措施与风险相称，a separate case 指需要单独说明的理由。"
+            },
+            {
+              "phrase": "for privileged accounts,",
+              "note": ""
+            },
+            {
+              "phrase": "yet applying it to every account would require a separate case",
+              "note": ""
+            },
+            {
+              "phrase": "for the additional overhead.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "proportionate",
+            "privileged",
+            "overhead"
+          ]
+        },
+        {
+          "id": "devsecops-c2-08",
+          "text": "The two accounts can be reconciled if the support team was describing the first visible symptoms and the incident report was dating the underlying failure.",
+          "meaning": "如果支持团队说的是首次出现的可见症状，而事件报告标注的是底层故障的发生时间，那么两种说法可以相互吻合。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The two accounts can be reconciled",
+              "note": "reconcile 表示解释两种看似不同的说法如何同时成立。"
+            },
+            {
+              "phrase": "if the support team was describing the first visible symptoms",
+              "note": ""
+            },
+            {
+              "phrase": "and the incident report was dating the underlying failure.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "reconciled",
+            "symptoms",
+            "underlying"
+          ]
+        },
+        {
+          "id": "devsecops-c2-09",
+          "text": "On balance, the evidence supports a staged rollout, with the transition to full deployment contingent on stable results from the initial group.",
+          "meaning": "综合权衡后，证据支持分阶段发布，是否转为全面部署取决于首批发布结果是否稳定。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "On balance,",
+              "note": "On balance 引出权衡后的结论，contingent on 说明进一步行动取决于什么。"
+            },
+            {
+              "phrase": "the evidence supports a staged rollout,",
+              "note": ""
+            },
+            {
+              "phrase": "with the transition to full deployment contingent on stable results",
+              "note": ""
+            },
+            {
+              "phrase": "from the initial group.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "balance",
+            "contingent",
+            "initial"
+          ]
+        },
+        {
+          "id": "devsecops-c2-10",
+          "text": "The absence of new alerts is reassuring only insofar as the monitoring system can detect the kind of failure described in the incident report.",
+          "meaning": "只有当监控系统能检测到事件报告所述的这类故障时，没有新告警才是个让人放心的信号。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "The absence of new alerts is reassuring only insofar as",
+              "note": "only insofar as 限定了前面判断在哪种条件或范围内成立。"
+            },
+            {
+              "phrase": "the monitoring system can detect the kind of failure",
+              "note": ""
+            },
+            {
+              "phrase": "described in the incident report.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "absence",
+            "reassuring",
+            "insofar"
+          ]
+        }
+      ]
     }
   ]
 }
