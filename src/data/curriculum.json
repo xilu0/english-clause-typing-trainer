@@ -2091,6 +2091,342 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sentence-patterns-c1",
+      "title": "C1 · 常用特殊句型",
+      "category": "Grammar · Tech + Daily Life",
+      "scene": "both",
+      "description": "用日常和工作例句练习否定倒装、条件倒装、强调句和助动词强调。",
+      "items": [
+        {
+          "id": "sentence-patterns-c1-01",
+          "text": "Never had I seen snow before that trip.",
+          "meaning": "那次旅行之前，我从没见过雪。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Never had I seen snow",
+              "note": "Never 放在句首表示强调，助动词 had 放在主语 I 前。常规语序是 I had never seen snow。"
+            },
+            {
+              "phrase": "before that trip.",
+              "note": "过去完成时 had seen 以那次旅行作为过去的时间参照。"
+            }
+          ],
+          "recallBlanks": [
+            "never",
+            "had"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-02",
+          "text": "Never have I heard such a strange sound.",
+          "meaning": "我从来没听过这么奇怪的声音。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Never have I heard",
+              "note": "Never 放在句首时，have 放在主语 I 前。这里的 have heard 表示截至现在的经历。"
+            },
+            {
+              "phrase": "such a strange sound.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "never",
+            "have"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-03",
+          "text": "Rarely do we see a test fail on both machines.",
+          "meaning": "我们很少看到测试在两台机器上都失败。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Rarely do we see",
+              "note": "Rarely 放在句首表示强调。一般现在时用 do 放在主语 we 前，see 用原形。"
+            },
+            {
+              "phrase": "a test fail on both machines.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "rarely",
+            "do"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-04",
+          "text": "Only after checking the logs did we find the cause.",
+          "meaning": "查看日志后，我们才找到原因。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Only after checking the logs",
+              "note": "Only after 引出时间条件，表示只有在这之后才发生。"
+            },
+            {
+              "phrase": "did we find the cause.",
+              "note": "主句用 did we find 的语序，find 用原形。"
+            }
+          ],
+          "recallBlanks": [
+            "only",
+            "did"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-05",
+          "text": "Only when the rain stops can we walk home.",
+          "meaning": "只有雨停了，我们才能走路回家。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Only when the rain stops",
+              "note": "when 从句内部使用常规语序 the rain stops。"
+            },
+            {
+              "phrase": "can we walk home.",
+              "note": "Only when 引导的条件放在句首时，主句中的 can 放在主语 we 前。"
+            }
+          ],
+          "recallBlanks": [
+            "only",
+            "can"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-06",
+          "text": "Not until I got on the bus did I realize I had left my keys behind.",
+          "meaning": "直到上了公交车，我才发现钥匙忘带了。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Not until I got on the bus",
+              "note": "Not until 表示“直到……才……”。"
+            },
+            {
+              "phrase": "did I realize",
+              "note": "Not until 引导的时间从句放在句首时，主句用 did I realize 的语序。"
+            },
+            {
+              "phrase": "I had left my keys behind.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "until",
+            "did"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-07",
+          "text": "Not only did she fix the bug, but she also added a test.",
+          "meaning": "她不仅修复了这个 bug，还加了一个测试。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Not only did she fix the bug,",
+              "note": "Not only 放在分句开头时，did 放在主语 she 前，fix 用原形。"
+            },
+            {
+              "phrase": "but she also added a test.",
+              "note": "but ... also 补充第二件事，使用常规语序 she also added。"
+            }
+          ],
+          "recallBlanks": [
+            "only",
+            "did",
+            "also"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-08",
+          "text": "No sooner had we left the house than it started to rain.",
+          "meaning": "我们刚走出家门，就下起了雨。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "No sooner had we left the house",
+              "note": "No sooner 放在句首时，had 放在主语 we 前，had left 表示先发生的动作。"
+            },
+            {
+              "phrase": "than it started to rain.",
+              "note": "用 than 引出紧接着发生的事。"
+            }
+          ],
+          "recallBlanks": [
+            "sooner",
+            "had",
+            "than"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-09",
+          "text": "Hardly had I sat down when the phone rang.",
+          "meaning": "我刚坐下，电话就响了。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Hardly had I sat down",
+              "note": "Hardly 放在句首时，had 放在主语 I 前。"
+            },
+            {
+              "phrase": "when the phone rang.",
+              "note": "Hardly ... when 表示“刚……就……”。"
+            }
+          ],
+          "recallBlanks": [
+            "hardly",
+            "had",
+            "when"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-10",
+          "text": "Had I known the shop was closed, I would have stayed home.",
+          "meaning": "如果我早知道商店关门了，我就会待在家里。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "Had I known the shop was closed,",
+              "note": "Had I known 等于 If I had known，用来假设过去的另一种情况。"
+            },
+            {
+              "phrase": "I would have stayed home.",
+              "note": "would have stayed 表示在那个假设下会发生的事。"
+            }
+          ],
+          "recallBlanks": [
+            "had",
+            "would"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-11",
+          "text": "Should you need access to the report, please send me a message.",
+          "meaning": "如果你需要访问报告，请给我发消息。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Should you need access to the report,",
+              "note": "Should you need 相当于 If you need，常用于较正式的邮件。"
+            },
+            {
+              "phrase": "please send me a message.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "should"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-12",
+          "text": "Were we to change suppliers, we would need to run the tests again.",
+          "meaning": "如果我们换一个供应商，就得重新运行测试。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "Were we to change suppliers,",
+              "note": "Were we to change 等于 If we were to change，用来假设将来可能发生的事。"
+            },
+            {
+              "phrase": "we would need to run the tests again.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "were",
+            "would"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-13",
+          "text": "It was the last update that caused the problem.",
+          "meaning": "出问题的是最后一次更新。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "It was the last update",
+              "note": "It was ... that 是强调句，这里强调出问题的是哪一次更新。"
+            },
+            {
+              "phrase": "that caused the problem.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "it",
+            "was",
+            "that"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-14",
+          "text": "It was only yesterday that I got your message.",
+          "meaning": "我是昨天才收到你的消息的。",
+          "contextTag": "Daily Life",
+          "chunks": [
+            {
+              "phrase": "It was only yesterday",
+              "note": "It was ... that 也能强调时间。这里强调 only yesterday，表示直到昨天才收到。"
+            },
+            {
+              "phrase": "that I got your message.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "it",
+            "was",
+            "that"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-15",
+          "text": "What we really need is a clearer error message.",
+          "meaning": "我们真正需要的是一个更清楚的错误提示。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "What we really need",
+              "note": "What we really need 表示“我们真正需要的东西”，整个部分作主语。"
+            },
+            {
+              "phrase": "is a clearer error message.",
+              "note": "is 后面点明真正需要的是什么。"
+            }
+          ],
+          "recallBlanks": [
+            "what",
+            "is"
+          ]
+        },
+        {
+          "id": "sentence-patterns-c1-16",
+          "text": "I did run the tests, but only on my laptop.",
+          "meaning": "我确实运行了测试，不过只在我的笔记本电脑上跑了。",
+          "contextTag": "Tech",
+          "chunks": [
+            {
+              "phrase": "I did run the tests,",
+              "note": "肯定句中可以用 did 加动词原形来加强语气，did run 表示“确实运行了”。"
+            },
+            {
+              "phrase": "but only on my laptop.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "did"
+          ]
+        }
+      ]
     }
   ]
 }
