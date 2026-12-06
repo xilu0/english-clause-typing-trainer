@@ -2,6 +2,14 @@
 
 Practice English phrases by typing from a Chinese prompt. The app runs locally and stores progress in your browser.
 
+## Why practice English by typing?
+
+Writing a whole sentence from a Chinese prompt means choosing words, spelling them, and putting them in order. Guided typing (跟打) keeps the English sentence on screen. Your eyes can return to the phrase while your hands type it. If typing already feels familiar, this gives you a small first step on days when English practice feels tiring.
+
+**Type a phrase with its meaning in mind.** In one lesson, you type “Let's break down the problem.” The lesson groups *break down* together and explains how it means 拆解 here. In recall mode (回忆), those two words are hidden. The rest of the sentence gives you context while you try to remember the phrase. This uses retrieval practice, which can help learners remember material later. [Roediger and Karpicke on retrieval practice](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+
+**Choose how much help you need.** You can copy a new phrase, try recalling it, or reveal a word when stuck. This design draws on self-determination theory: having a choice and feeling capable can support motivation. The aim is to make practice easier to return to. To check what you learned, try using yesterday’s phrase in a new sentence without looking. [Deci and Ryan on motivation](https://doi.org/10.1037/a0012801)
+
 ## Run locally
 
 Use Node.js 22.17 or later with npm.
