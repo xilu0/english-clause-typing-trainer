@@ -18,6 +18,9 @@ function checkId(id) {
 }
 for (const module of data.modules) {
   checkId(module.id)
+  const graded = module.items.some((item) => item.level)
+  if (graded && module.items.some((item) => !item.level))
+    throw Error('Missing exercise level in module: ' + module.id)
   for (const item of module.items) {
     checkId(item.id)
     if (item.chunks.map((c) => c.phrase).join(' ') !== item.text)

@@ -3,6 +3,7 @@ export interface Item {
   text: string
   meaning: string
   contextTag: string
+  level?: string
   chunks: { phrase: string; note: string }[]
   recallBlanks: string[]
 }

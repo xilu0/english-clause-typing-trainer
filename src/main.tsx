@@ -47,6 +47,7 @@ import {
   weakest,
   type Count,
   type FocusClock,
+  type Item,
   type PracticeMetrics,
   type Settings,
   type State,
@@ -58,7 +59,7 @@ import { typingSound } from './services/typing-sound'
 import './style.css'
 
 const modules = curriculum.modules
-const items = modules.flatMap((m) => m.items)
+const items: Item[] = modules.flatMap((m) => m.items)
 const storageKey = 'clause-studio.v1'
 const autoAdvanceDelayMs = 1200
 const englishLetter = /^[a-z]$/i
@@ -148,7 +149,13 @@ function App() {
   const [, refresh] = useState(0)
   const item = items.find((i) => i.id === s.draft.id)!
   const mod = modules.find((m) => m.items.some((i) => i.id === item.id))!
-  const sequence = s.review.length ? s.review : mod.items.map((i) => i.id)
+  const moduleItems: Item[] = mod.items
+  const moduleLevels = [
+    ...new Set(moduleItems.map((exercise) => exercise.level).filter((level) => level !== undefined)),
+  ]
+  const sequence = s.review.length
+    ? s.review
+    : moduleItems.filter((exercise) => exercise.level === item.level).map((exercise) => exercise.id)
   const idx = sequence.indexOf(item.id)
   const d = s.draft,
     cfg = s.settings
@@ -273,6 +280,9 @@ function App() {
     setModal(null)
     focus()
   }
+  function startFirstIncomplete(exercises: Item[]) {
+    start((exercises.find((exercise) => !s.completed[exercise.id]) ?? exercises[0]).id)
+  }
   function next() {
     if (s.review.length && idx === sequence.length - 1) {
       start(item.id)
@@ -377,7 +387,7 @@ function App() {
   }
   useEffect(() => {
     function shortcuts(e: KeyboardEvent) {
-      if (page !== 'practice' || modal || e.isComposing) return
+      if (page !== 'practice' || modal || e.isComposing || e.target instanceof HTMLSelectElement) return
       const modKey = e.metaKey || e.ctrlKey
       if (
         (modKey && e.key === ';') ||
@@ -455,7 +465,7 @@ function App() {
               focus()
               return
             }
-            start((m.items.find((i) => !s.completed[i.id]) || m.items[0]).id)
+            startFirstIncomplete(m.items)
           }}
         >
           <span className={'module-icon tint' + k}>
@@ -630,10 +640,29 @@ function App() {
                     <span className="counter">
                       练习 {pad(idx + 1)} <em>/ {pad(sequence.length)}</em>
                     </span>
-                    <span className="scene">
-                      <Monitor size={12} />
-                      {item.contextTag}
-                    </span>
+                    <div className="exercise-tags">
+                      {moduleLevels.length > 0 && !s.review.length && (
+                        <label className="practice-level">
+                          练习级别
+                          <select
+                            value={item.level}
+                            onChange={(event) => {
+                              const level = event.target.value
+                              startFirstIncomplete(moduleItems.filter((exercise) => exercise.level === level))
+                            }}
+                          >
+                            {moduleLevels.map((level) => (
+                              <option key={level} value={level}>{level}</option>
+                            ))}
+                          </select>
+                        </label>
+                      )}
+                      <span className="scene">
+                        {item.level ? <BookOpen size={12} /> : <Monitor size={12} />}
+                        {s.review.length && item.level ? `${item.level} · ` : ''}
+                        {item.contextTag}
+                      </span>
+                    </div>
                   </div>
                   <h2 className="meaning">{item.meaning}</h2>
                   <div
