@@ -52,6 +52,7 @@ import {
   type State,
 } from './model'
 import { Keyboard } from './components/Keyboard'
+import { GrammarLessons } from './components/GrammarLessons'
 import { ttsService } from './services/tts'
 import { typingSound } from './services/typing-sound'
 import './style.css'
@@ -133,7 +134,7 @@ function App() {
   const [loaded] = useState(load)
   const [s, setState] = useState(loaded.state)
   const ref = useRef(s)
-  const [page, setPage] = useState<'practice' | 'stats'>('practice')
+  const [page, setPage] = useState<'practice' | 'grammar' | 'stats'>('practice')
   const [modal, setModal] = useState<'settings' | 'modules' | null>(null)
   const [notice, setNotice] = useState(loaded.notice)
   const [storageFailed, setStorageFailed] = useState(false)
@@ -473,6 +474,11 @@ function App() {
     })
   }
   let offset = 0
+  const pageTitles = {
+    practice: '语块练习台',
+    grammar: '语法概念',
+    stats: '学习统计',
+  }
   return (
     <>
       <header>
@@ -494,13 +500,27 @@ function App() {
           <nav>
             <button
               className={page === 'practice' ? 'active' : ''}
+              aria-current={page === 'practice' ? 'page' : undefined}
               onClick={() => setPage('practice')}
             >
               <Keys />
               练习台
             </button>
             <button
+              className={page === 'grammar' ? 'active' : ''}
+              aria-current={page === 'grammar' ? 'page' : undefined}
+              onClick={() => {
+                pause()
+                ttsService.stop()
+                setPage('grammar')
+              }}
+            >
+              <BookOpen />
+              语法概念
+            </button>
+            <button
               className={page === 'stats' ? 'active' : ''}
+              aria-current={page === 'stats' ? 'page' : undefined}
               onClick={() => {
                 pause()
                 setPage('stats')
@@ -522,11 +542,13 @@ function App() {
       <main>
         <div className={'page-title' + (page === 'practice' ? ' practice-title' : '')}>
           <div>
-            <div className="eyebrow">
-              <i />
-              {page === 'practice' ? 'PRACTICE WORKSPACE' : 'LEARNING PROGRESS'}
-            </div>
-            <h1>{page === 'practice' ? '语块练习台' : '学习统计'}</h1>
+            {page !== 'grammar' && (
+              <div className="eyebrow">
+                <i />
+                {page === 'practice' ? 'PRACTICE WORKSPACE' : 'LEARNING PROGRESS'}
+              </div>
+            )}
+            <h1>{pageTitles[page]}</h1>
           </div>
           <span className="local">
             <i className={storageFailed ? 'warn' : ''} />
@@ -815,7 +837,7 @@ function App() {
               </div>
             </div>
           </div>
-        ) : (
+        ) : page === 'stats' ? (
           <section className="stats-grid">
             <div className="panel stats practice-stats">
               <section>
@@ -891,7 +913,8 @@ function App() {
               </button>
             </div>
           </section>
-        )}
+        ) : null}
+        <GrammarLessons active={page === 'grammar'} />
       </main>
       {modal === 'modules' && (
         <Dialog title="学习模块" close={() => setModal(null)}>

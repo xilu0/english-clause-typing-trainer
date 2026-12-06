@@ -5,10 +5,12 @@ const read = (name) =>
     fs.readFileSync(new URL('../src/data/' + name, import.meta.url), 'utf8'),
   )
 const data = read('curriculum.json')
-const validate = new Ajv({ allErrors: true }).compile(
-  read('curriculum.schema.json'),
-)
-if (!validate(data)) throw Error(JSON.stringify(validate.errors, null, 2))
+const ajv = new Ajv({ allErrors: true })
+function checkSchema(data, name) {
+  const validate = ajv.compile(read(name))
+  if (!validate(data)) throw Error(name + ': ' + JSON.stringify(validate.errors, null, 2))
+}
+checkSchema(data, 'curriculum.schema.json')
 const ids = new Set()
 function checkId(id) {
   if (ids.has(id)) throw Error('Duplicate ID: ' + id)
@@ -25,10 +27,25 @@ for (const module of data.modules) {
       throw Error('Unknown recall word: ' + item.id)
   }
 }
+const grammar = read('grammar.json')
+checkSchema(grammar, 'grammar.schema.json')
+const levelCounts = new Map()
+for (const lesson of grammar.lessons) {
+  checkId(lesson.id)
+  levelCounts.set(lesson.level, (levelCounts.get(lesson.level) ?? 0) + 1)
+  if (lesson.check.answer >= lesson.check.options.length)
+    throw Error('Invalid grammar answer: ' + lesson.id)
+}
+for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
+  if (levelCounts.get(level) !== 2)
+    throw Error('Expected two grammar lessons at level ' + level)
+}
 console.log(
   'Validated ' +
     data.modules.length +
     ' modules and ' +
     data.modules.flatMap((m) => m.items).length +
-    ' exercises.',
+    ' exercises, and ' +
+    grammar.lessons.length +
+    ' grammar lessons.',
 )

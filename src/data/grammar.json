@@ -1,0 +1,292 @@
+{
+  "lessons": [
+    {
+      "id": "nouns-and-verbs",
+      "level": "A1",
+      "title": "Nouns and verbs",
+      "titleZh": "名词和动词",
+      "labels": ["noun", "n.", "verb", "v."],
+      "explanation": "A noun names a person, place, thing, or idea. A verb tells what happens or what something is like. One word can have both uses.",
+      "explanationZh": "名词给人、地方、事物或想法命名。动词表示动作或状态。同一个词可以有两种用法。",
+      "example": {
+        "entry": "plant (n.) — a living thing that grows",
+        "sentence": "This plant needs water.",
+        "guide": "The label n. means noun. Plant names a thing here.",
+        "translation": "这株植物需要水。",
+        "guideZh": "n. 是 noun（名词）的缩写。这里的 plant 指一株植物。"
+      },
+      "check": {
+        "entry": "plant (v.) — to put a seed in the ground",
+        "question": "What does the label v. tell you here?",
+        "options": ["Plant names a place.", "Plant describes an action.", "Plant tells you how often something happens."],
+        "answer": 1,
+        "feedback": "The label v. means verb. Plant is an action here. It means to put a seed in the ground.",
+        "feedbackZh": "v. 是 verb（动词）的缩写。这里的 plant 表示一个动作，也就是把种子种进土里。"
+      }
+    },
+    {
+      "id": "adjectives-and-adverbs",
+      "level": "A1",
+      "title": "Adjectives and adverbs",
+      "titleZh": "形容词和副词",
+      "labels": ["adjective", "adj.", "adverb", "adv."],
+      "explanation": "An adjective can describe a noun. An adverb can tell how an action happens.",
+      "explanationZh": "形容词可以描述名词。副词可以说明一个动作是怎样发生的。",
+      "example": {
+        "entry": "quiet (adj.) — making little or no noise",
+        "sentence": "We found a quiet room.",
+        "guide": "The label adj. means adjective. Quiet describes the room.",
+        "translation": "我们找到了一间安静的房间。",
+        "guideZh": "adj. 是 adjective（形容词）的缩写。quiet 描述的是房间。"
+      },
+      "check": {
+        "entry": "quietly (adv.) — with very little noise",
+        "question": "Which sentence uses quietly as shown in the entry?",
+        "options": ["It is a quietly room.", "The room is very quietly.", "Please close the door quietly."],
+        "answer": 2,
+        "feedback": "In “close the door quietly,” the adverb tells you how to close the door.",
+        "feedbackZh": "在 close the door quietly 中，副词 quietly 告诉你怎样关门。"
+      }
+    },
+    {
+      "id": "determiners",
+      "level": "A2",
+      "title": "Determiners and articles",
+      "titleZh": "限定词和冠词",
+      "labels": ["determiner", "det.", "article", "definite article", "indefinite article"],
+      "explanation": "A determiner helps tell which thing, whose thing, or how many. It comes before a noun or before an adjective that describes the noun. The words a, an, and the are articles, a type of determiner. A and an are indefinite articles. The is the definite article and points to something the reader can identify.",
+      "explanationZh": "限定词帮助说明是哪一个、是谁的，或有多少。它放在名词前，也可以放在修饰该名词的形容词前。冠词是一类限定词。a 和 an 是不定冠词，the 是定冠词，指读者可以确定的人或事物。",
+      "example": {
+        "entry": "this (det.) — points to one thing near you",
+        "sentence": "This blue bag is mine.",
+        "guide": "The label det. means determiner. This points to a particular bag. It comes before blue bag.",
+        "translation": "这个蓝色的包是我的。",
+        "guideZh": "det. 是 determiner（限定词）的缩写。this 放在 blue bag 前，指明是这个包。"
+      },
+      "check": {
+        "entry": "the (definite article) — points to something the reader can identify",
+        "question": "Which word is the article in “The small box is open”?",
+        "options": ["The", "small", "box"],
+        "answer": 0,
+        "feedback": "The is an article. It tells the reader which box to think of.",
+        "feedbackZh": "The 是冠词，表示读者可以根据上下文知道说的是哪个盒子。"
+      }
+    },
+    {
+      "id": "synonyms-and-antonyms",
+      "level": "A2",
+      "title": "Synonyms and antonyms",
+      "titleZh": "同义词和反义词",
+      "labels": ["synonym", "syn.", "antonym", "ant.", "opposite", "opp."],
+      "explanation": "A synonym has the same or a similar meaning. An antonym has an opposite meaning. These links apply to a particular meaning of a word.",
+      "explanationZh": "同义词的意思相同或相近，反义词的意思相反。词典里的这些关系针对一个词的某个义项。",
+      "example": {
+        "entry": "begin (verb) — to do the first part of something · synonym: start",
+        "sentence": "We can begin the lesson now.",
+        "guide": "Start is close in meaning to begin here. You can also say “We can start the lesson now.”",
+        "translation": "我们现在可以开始上课。",
+        "guideZh": "这里 start 和 begin 的意思相近，所以也可以说 We can start the lesson now。"
+      },
+      "check": {
+        "entry": "light (adj.) — easy to carry · opposite: heavy",
+        "question": "When is heavy the opposite of light?",
+        "options": ["When light means pale in color.", "When light means easy to carry.", "When light means full of sunlight."],
+        "answer": 1,
+        "feedback": "Heavy is the opposite in this entry because the meaning is about weight.",
+        "feedbackZh": "这个义项说的是重量，所以 heavy 是这里 light 的反义词。"
+      }
+    },
+    {
+      "id": "countable-and-uncountable",
+      "level": "B1",
+      "title": "Countable and uncountable nouns",
+      "titleZh": "可数名词和不可数名词",
+      "labels": ["countable", "uncountable", "[C]", "[U]", "count noun", "noncount noun"],
+      "explanation": "A countable noun can take a number directly. An uncountable noun usually needs a unit if you want to count it. Some nouns are countable in one meaning and uncountable in another.",
+      "explanationZh": "可数名词可以直接跟在数字后面。数不可数名词所指的东西时，通常要加一个单位。同一个名词的不同义项可能有不同的可数性。",
+      "example": {
+        "entry": "advice (noun [U]) — ideas about what someone could do",
+        "sentence": "She gave me two pieces of advice.",
+        "guide": "[U] means uncountable. Count pieces when you want to say how many separate suggestions you got.",
+        "translation": "她给了我两条建议。",
+        "guideZh": "[U] 表示不可数。要说明有几条建议，可以用 piece 作为计数单位。"
+      },
+      "check": {
+        "entry": "receipt (noun [C]) — a record that shows you paid",
+        "question": "Which phrase fits the label [C]?",
+        "options": ["much receipts", "two receipt", "two receipts"],
+        "answer": 2,
+        "feedback": "[C] means countable. Use receipts, the plural form, after two.",
+        "feedbackZh": "[C] 表示可数。two 后要用复数 receipts。"
+      }
+    },
+    {
+      "id": "transitive-and-intransitive",
+      "level": "B1",
+      "title": "Transitive and intransitive verbs",
+      "titleZh": "及物动词和不及物动词",
+      "labels": ["transitive", "intransitive", "[T]", "[I]", "direct object"],
+      "explanation": "A transitive use has a direct object. The object tells what or whom the action affects. An intransitive use has no direct object. A dictionary can mark both uses for one verb.",
+      "explanationZh": "动词作及物用法时有直接宾语，说明动作涉及谁或什么。不及物用法没有直接宾语。词典可以给一个动词标出两种用法。",
+      "example": {
+        "entry": "repair (verb [T]) — to make something work again",
+        "sentence": "I repaired the bike.",
+        "guide": "[T] means transitive. The bike is the direct object of repaired.",
+        "translation": "我修好了自行车。",
+        "guideZh": "[T] 表示及物。the bike 是 repaired 的直接宾语。"
+      },
+      "check": {
+        "entry": "arrive (verb [I]) — to reach a place",
+        "question": "Which sentence fits this use of arrive?",
+        "options": ["We arrived at the station.", "We arrived the station.", "We arrived the train."],
+        "answer": 0,
+        "feedback": "[I] means intransitive. The station follows the preposition at. Arrived has no direct object here.",
+        "feedbackZh": "[I] 表示不及物。the station 跟在介词 at 后面，这里的 arrived 没有直接宾语。"
+      }
+    },
+    {
+      "id": "auxiliary-verbs",
+      "level": "B2",
+      "title": "Auxiliary verbs",
+      "titleZh": "助动词",
+      "labels": ["auxiliary verb", "aux.", "helping verb", "modal verb"],
+      "explanation": "An auxiliary verb helps the main verb form a question, a negative, or a verb form such as have finished. Be, do, and have can also be main verbs. Modal verbs such as can and must can show ability or necessity.",
+      "explanationZh": "助动词帮助主要动词构成疑问句、否定句，或 have finished 这样的动词形式。be、do 和 have 也可以作主要动词。can 和 must 等情态动词可以表示能力或必要性。",
+      "example": {
+        "entry": "do (auxiliary verb) — helps form questions in the present or past simple",
+        "sentence": "Did you save the file?",
+        "guide": "Did marks the past and helps form the question. Save is the main verb and stays in its base form.",
+        "translation": "你保存文件了吗？",
+        "guideZh": "did 表示过去，并帮助构成疑问句。主要动词 save 保持原形。"
+      },
+      "check": {
+        "entry": "have (auxiliary verb) — combines with a form such as sent or finished",
+        "question": "Which sentence uses have as an auxiliary verb?",
+        "options": ["We have a new ticket.", "We have sent the ticket.", "They have lunch at noon."],
+        "answer": 1,
+        "feedback": "Have works with sent here. In the other sentences, have is the main verb.",
+        "feedbackZh": "这里 have 和 sent 一起构成现在完成时。在另外两个句子里，have 是主要动词。"
+      }
+    },
+    {
+      "id": "particles-and-prepositions",
+      "level": "B2",
+      "title": "Particles and prepositions",
+      "titleZh": "小品词（助词）和介词",
+      "labels": ["particle", "adverb particle", "preposition", "prep.", "phrasal verb", "multi-word verb"],
+      "explanation": "A particle is a short word that can form a phrasal verb with a main verb, as in off in turn off. A preposition can introduce a phrase, as in at the screen. Some phrasal verbs let the object go before the particle. The dictionary entry can show where an object goes.",
+      "explanationZh": "小品词也常译为助词。它可以和主要动词组成短语动词，例如 turn off 里的 off。介词可以引出短语，例如 at the screen。某些短语动词的宾语可以放在小品词前。词条可以提示宾语的位置。",
+      "example": {
+        "entry": "turn something off (phrasal verb) — to stop a device from working",
+        "sentence": "Please turn it off.",
+        "guide": "Off is the particle. Something shows the object position. Use turn it off when the object is it.",
+        "translation": "请把它关掉。",
+        "guideZh": "off 是小品词。something 标出宾语位置。宾语是 it 时，要说 turn it off。"
+      },
+      "check": {
+        "entry": "rely on someone (verb pattern) — to depend on a person",
+        "question": "Where does the object them go?",
+        "options": ["Before on, as in rely them on.", "Before rely, as in them rely on.", "After on, as in rely on them."],
+        "answer": 2,
+        "feedback": "On is a preposition here. Its object them follows it, as someone does in the entry.",
+        "feedbackZh": "这里 on 是介词。它的宾语 them 放在 on 后面，位置和词条里的 someone 一样。"
+      }
+    },
+    {
+      "id": "negative-and-restrictive-inversion",
+      "level": "C1",
+      "title": "Inversion after negative or limiting phrases",
+      "titleZh": "否定或限制性短语引起的倒装",
+      "labels": ["inversion", "negative inversion", "subject–auxiliary inversion", "only after", "never"],
+      "explanation": "Starting a statement with never or a phrase like only after the meeting can change the word order. The auxiliary goes before the subject in the main clause. Use do, does, or did when the main verb needs an auxiliary.",
+      "explanationZh": "陈述句以 never 或 only after the meeting 这样的短语开头时，词序可能会变化。主句的助动词放在主语前。如果原来没有助动词，就根据主语和时态用 do、does 或 did。",
+      "example": {
+        "entry": "never (adverb) — at no time · at the start of a clause: inversion",
+        "sentence": "Never have I seen such a clear report.",
+        "guide": "After initial never, have goes before I. The usual order in “I have never seen that” is I have.",
+        "translation": "我从未见过这么清楚的报告。",
+        "guideZh": "never 放在句首时，have 放到 I 前面。普通语序的 I have never seen that 则是 I 在前。"
+      },
+      "check": {
+        "entry": "only after (phrase) — used when something happens later and no sooner · inversion when placed first",
+        "question": "Which sentence follows the pattern shown in the entry?",
+        "options": ["Only after lunch did I read the note.", "Only after lunch I read the note.", "Only after lunch did I readed the note."],
+        "answer": 0,
+        "feedback": "Did goes before the subject I. The main verb read keeps its base form.",
+        "feedbackZh": "did 放在主语 I 前面。主要动词 read 用原形。"
+      }
+    },
+    {
+      "id": "formal-and-informal",
+      "level": "C1",
+      "title": "Formal and informal usage labels",
+      "titleZh": "正式和非正式用法标签",
+      "labels": ["usage label", "register", "formal", "informal"],
+      "explanation": "A usage label helps you choose a word for a situation. Formal words suit contexts such as official notices. Informal words suit contexts such as relaxed conversations and casual messages. A label may apply to just one meaning.",
+      "explanationZh": "用法标签帮助你根据场合选词。正式用语适合公告等场合，非正式用语适合轻松交谈和随意的消息。标签可能只适用于某个义项。",
+      "example": {
+        "entry": "commence (verb, formal) — to begin",
+        "sentence": "The hearing will commence at nine.",
+        "guide": "The formal label fits the official setting. Begin is also common in everyday speech.",
+        "translation": "听证会将于九点开始。",
+        "guideZh": "正式标签符合听证会这个场合。begin 也常用于日常交流。"
+      },
+      "check": {
+        "entry": "hang out (phrasal verb, informal) — to spend time somewhere or with someone",
+        "question": "Which situation best fits the label informal?",
+        "options": ["Writing a court order.", "Texting a friend about the weekend.", "Writing the terms of a contract."],
+        "answer": 1,
+        "feedback": "Informal language fits a casual text to a friend. Hang out is a natural choice there.",
+        "feedbackZh": "非正式用语适合给朋友发随意的消息。在这种场合用 hang out 很自然。"
+      }
+    },
+    {
+      "id": "conditional-inversion",
+      "level": "C2",
+      "title": "Conditional inversion",
+      "titleZh": "条件句倒装",
+      "labels": ["conditional inversion", "if-clause", "had", "were", "should"],
+      "explanation": "Some formal condition clauses start with had, were, or should before the subject and leave out if. Had can introduce an imagined past. Were to can introduce an imagined situation. Should can introduce a possible future event.",
+      "explanationZh": "有些正式条件句省略 if，并把 had、were 或 should 放在主语前。had 可以引出对过去的假设，were to 可以引出假想情况，should 可以引出未来可能发生的情况。",
+      "example": {
+        "entry": "should (modal verb, formal) · should + subject + base verb — introduces a possible condition",
+        "sentence": "Should the link fail, ask for a new one.",
+        "guide": "Should the link fail means “If the link fails.” Should goes before the subject the link.",
+        "translation": "如果链接失效，请索取一个新链接。",
+        "guideZh": "Should the link fail 意思是 If the link fails。should 放在主语 the link 前。"
+      },
+      "check": {
+        "entry": "had + subject + past participle (formal condition) — imagines a different past",
+        "question": "Which clause matches “If we had saved the draft”?",
+        "options": ["Should we save the draft", "Were we to save the draft", "Had we saved the draft"],
+        "answer": 2,
+        "feedback": "Had we saved keeps the past condition. Had moves before we and if drops out.",
+        "feedbackZh": "Had we saved 保留了对过去的假设。had 移到 we 前，if 被省略。"
+      }
+    },
+    {
+      "id": "dated-offensive-and-figurative",
+      "level": "C2",
+      "title": "Dated, offensive, and figurative labels",
+      "titleZh": "过时、冒犯和比喻用法标签",
+      "labels": ["usage label", "dated", "offensive", "figurative", "literal"],
+      "explanation": "Dated means a word or meaning sounds out of date. Offensive warns that a use can insult people. Figurative marks an image or comparison that gives a word a different meaning. Check which meaning the label appears beside.",
+      "explanationZh": "dated 表示某个词或义项听起来过时。offensive 提醒你这种用法可能冒犯他人。figurative 表示这个义项借助形象或比喻来表达。看清标签标在哪个义项旁边。",
+      "example": {
+        "entry": "spark (noun, figurative) — a small event that starts a larger change",
+        "sentence": "That short email was the spark for a long debate.",
+        "guide": "Spark borrows the image of a fire starting. Here it describes what started the debate.",
+        "translation": "那封简短的邮件引发了一场长时间的争论。",
+        "guideZh": "spark 借用了火花引燃的形象。这里它指引发争论的事情。"
+      },
+      "check": {
+        "entry": "wire (verb, dated) — to send a message by telegram",
+        "question": "What does the label dated tell you about this meaning of wire?",
+        "options": ["It may insult people.", "It sounds out of date.", "It uses the image of a wire to explain another idea."],
+        "answer": 1,
+        "feedback": "Dated tells you this use sounds out of date. Offensive is about the effect on people. Figurative is about meaning.",
+        "feedbackZh": "dated 表示这个义项听起来过时。offensive 提醒你这种用法可能冒犯他人。figurative 标记比喻义。"
+      }
+    }
+  ]
+}

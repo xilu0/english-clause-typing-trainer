@@ -967,3 +967,218 @@ input[type='checkbox'] {
   .key { transition: background-color 90ms, transform 90ms; }
   .key.lit { transform: translateY(1px); }
 }
+
+.grammar-layout {
+  display: grid;
+  grid-template-columns: minmax(235px, 1fr) minmax(0, 2.7fr);
+  align-items: start;
+  gap: 1.3rem;
+  padding-bottom: 2rem;
+}
+.grammar-browser,
+.grammar-content {
+  min-width: 0;
+  padding: clamp(1rem, 2.5vw, 1.75rem);
+}
+.grammar-browser > p,
+.grammar-title-zh,
+.grammar-level {
+  color: var(--muted);
+}
+.grammar-browser > p {
+  margin-top: 0.35rem;
+  font-size: 0.83rem;
+}
+.grammar-search {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+.grammar-search span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-inline: 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.grammar-search svg {
+  flex-shrink: 0;
+  color: var(--muted);
+}
+.grammar-search input {
+  width: 100%;
+  min-width: 0;
+  padding-block: 0.55rem;
+  font-weight: 400;
+  outline: none;
+}
+.grammar-search span:focus-within {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+}
+.grammar-levels {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.3rem;
+  margin-block: 0.85rem;
+}
+.grammar-levels button {
+  min-height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+}
+.grammar-levels [aria-pressed='true'],
+.grammar-lessons [aria-current='true'] {
+  border-color: #dc9d87;
+  background: #fff3ed;
+  color: #93381e;
+}
+.grammar-results:empty {
+  margin: 0;
+}
+.grammar-lessons {
+  display: grid;
+  gap: 0.45rem;
+}
+.grammar-lessons button {
+  width: 100%;
+  justify-content: flex-start;
+  align-items: baseline;
+  padding: 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-align: left;
+}
+.grammar-level {
+  font: 650 0.8rem var(--mono);
+}
+.grammar-lessons strong,
+.grammar-lessons small {
+  display: block;
+}
+.grammar-lessons strong {
+  font-size: 0.87rem;
+  line-height: 1.35;
+}
+.grammar-lessons small {
+  color: var(--muted);
+  margin-top: 0.2rem;
+}
+.grammar-content h2 {
+  margin-top: 0.35rem;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+.grammar-title-zh {
+  margin-block: 0.4rem 1rem;
+}
+.grammar-example,
+.grammar-check {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+}
+.grammar-example {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #f6f7f3;
+}
+.grammar-content h3,
+.grammar-entry,
+.grammar-check legend {
+  font-weight: 650;
+}
+.grammar-sentence {
+  padding-inline-start: 0.65rem;
+  border-inline-start: 2px solid #bf6b50;
+}
+.grammar-content details {
+  font-size: 0.9rem;
+}
+.grammar-content details p {
+  margin-top: 0.4rem;
+}
+.grammar-content summary {
+  width: fit-content;
+  color: #8e3922;
+  cursor: pointer;
+  padding-block: 0.35rem;
+}
+.grammar-chinese {
+  margin-top: 0.7rem;
+}
+.grammar-check {
+  border-top: 1px solid var(--line);
+  padding-top: 1.15rem;
+}
+.grammar-check form,
+.grammar-check fieldset {
+  display: grid;
+  gap: 0.45rem;
+}
+.grammar-check legend {
+  margin-bottom: 0.5rem;
+}
+.grammar-option {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.grammar-option:has(input:checked) {
+  border-color: #dc9d87;
+  background: #fff3ed;
+}
+.grammar-option input {
+  flex-shrink: 0;
+  accent-color: #a64225;
+}
+.grammar-feedback {
+  padding: 0.65rem;
+  margin-block: 0.2rem;
+  border-radius: 7px;
+  background: #fff3ed;
+}
+.grammar-feedback[data-correct='true'] {
+  background: #edf5e9;
+}
+.grammar-action {
+  justify-self: start;
+  padding: 0.5rem 0.85rem;
+  border-radius: 7px;
+  background: #a64225;
+  color: white;
+  font-weight: 650;
+}
+@media (max-width: 740px) {
+  .grammar-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.85rem;
+  }
+}
+@media (max-width: 390px) {
+  .header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    height: auto;
+    gap: 0;
+    padding-top: 0.55rem;
+  }
+  .header-inner nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    gap: 0;
+  }
+  .header-inner nav button {
+    flex: 1;
+    min-height: 40px;
+  }
+}
