@@ -18,7 +18,9 @@ export const ttsService: SpeechService = {
     const engine = window.speechSynthesis
     if (cue && (engine.speaking || engine.pending)) return
     this.stop()
-    const utterance = new SpeechSynthesisUtterance(text)
+    // Some voices announce the capitalization of an isolated “I”.
+    const spokenText = cue && text === 'I' ? 'eye' : text
+    const utterance = new SpeechSynthesisUtterance(spokenText)
     utterance.lang = accent
     utterance.rate = rate
     const voice = engine
