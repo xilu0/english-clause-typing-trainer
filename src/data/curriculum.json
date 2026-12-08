@@ -2806,6 +2806,549 @@
           ]
         }
       ]
+    },
+    {
+      "id": "interview-self-intro",
+      "title": "面试 · 英文自我介绍",
+      "category": "高级基础设施工程师",
+      "scene": "tech",
+      "description": "约 3 分钟的英文面试自我介绍。每次用 1～3 分钟练一句，卡住就先听读一个语块，再跟打整句、回忆关键词，最后看中文提示说出整句。",
+      "speakingCues": [
+        "开场 · 姓名 → 十二年以上基础设施经验 → 云运维、发布自动化、安全",
+        "当前工作 · BitSmart AI → AWS 实时数据 → Azure 与值班 → 部署与发布安全",
+        "实时数据项目 · 行情数据过时 → 按区块高度告警 → 调优同步 → NATS 分发",
+        "企业安全项目 · 四年企业安全 → Go 工具 → 客户日常使用 → 系统升级保留数据",
+        "收尾 · 从用户角度看可靠性 → 对目标岗位的期待 → 感谢"
+      ],
+      "items": [
+        {
+          "id": "interview-self-intro-01",
+          "text": "Hi, I'm Lin Wang.",
+          "meaning": "你好，我叫 Lin Wang。",
+          "contextTag": "开场",
+          "chunks": [
+            {
+              "phrase": "Hi,",
+              "note": "I'm 加名字，是自然的面试开场。"
+            },
+            {
+              "phrase": "I'm Lin Wang.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "lin"
+          ]
+        },
+        {
+          "id": "interview-self-intro-02",
+          "text": "I'm a senior infrastructure engineer with more than twelve years of experience in IT infrastructure.",
+          "meaning": "我是一名高级基础设施工程师，有十二年以上的 IT 基础设施工作经验。",
+          "contextTag": "开场",
+          "chunks": [
+            {
+              "phrase": "I'm a senior infrastructure engineer",
+              "note": "用 with ... years of experience 接在职位后面，补充经验年限。"
+            },
+            {
+              "phrase": "with more than twelve years of experience",
+              "note": ""
+            },
+            {
+              "phrase": "in IT infrastructure.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "infrastructure",
+            "experience"
+          ]
+        },
+        {
+          "id": "interview-self-intro-03",
+          "text": "My work focuses on cloud operations, release automation, and security.",
+          "meaning": "我的工作主要集中在云运维、发布自动化和安全方面。",
+          "contextTag": "开场",
+          "chunks": [
+            {
+              "phrase": "My work focuses on",
+              "note": "用 My work focuses on ... 概括工作重点。"
+            },
+            {
+              "phrase": "cloud operations,",
+              "note": ""
+            },
+            {
+              "phrase": "release automation,",
+              "note": ""
+            },
+            {
+              "phrase": "and security.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "focuses",
+            "automation"
+          ]
+        },
+        {
+          "id": "interview-self-intro-04",
+          "text": "I currently work at BitSmart AI, where I run real-time data services on AWS.",
+          "meaning": "我目前在 BitSmart AI 工作，负责 AWS 上的实时数据服务。",
+          "contextTag": "当前工作",
+          "chunks": [
+            {
+              "phrase": "I currently work at BitSmart AI,",
+              "note": "用 where I ... 补充自己在这家公司的职责。"
+            },
+            {
+              "phrase": "where I run real-time data services",
+              "note": ""
+            },
+            {
+              "phrase": "on AWS.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "currently",
+            "services"
+          ]
+        },
+        {
+          "id": "interview-self-intro-05",
+          "text": "I also support production workloads on Azure and share on-call duty with my team.",
+          "meaning": "我也负责支持 Azure 上的生产工作负载，并和团队轮流值班。",
+          "contextTag": "当前工作",
+          "chunks": [
+            {
+              "phrase": "I also support production workloads",
+              "note": "share on-call duty with my team 表示和团队分担值班。"
+            },
+            {
+              "phrase": "on Azure",
+              "note": ""
+            },
+            {
+              "phrase": "and share on-call duty with my team.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "workloads",
+            "duty"
+          ]
+        },
+        {
+          "id": "interview-self-intro-06",
+          "text": "I use Terraform to manage cloud resources and Argo CD to deploy changes to Kubernetes.",
+          "meaning": "我用 Terraform 管理云资源，用 Argo CD 将变更部署到 Kubernetes。",
+          "contextTag": "当前工作",
+          "chunks": [
+            {
+              "phrase": "I use Terraform",
+              "note": "用 use A to do X and B to do Y 说明两种工具各自的用途。"
+            },
+            {
+              "phrase": "to manage cloud resources",
+              "note": ""
+            },
+            {
+              "phrase": "and Argo CD",
+              "note": ""
+            },
+            {
+              "phrase": "to deploy changes to Kubernetes.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "manage",
+            "deploy"
+          ]
+        },
+        {
+          "id": "interview-self-intro-07",
+          "text": "I also add security checks to our release pipelines so the team can follow up on issues.",
+          "meaning": "我也把安全检查加入发布流水线，让团队可以跟进发现的问题。",
+          "contextTag": "当前工作",
+          "chunks": [
+            {
+              "phrase": "I also add security checks",
+              "note": "用 so the team can ... 说明做这件事的目的。"
+            },
+            {
+              "phrase": "to our release pipelines",
+              "note": ""
+            },
+            {
+              "phrase": "so the team can follow up on issues.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "pipelines",
+            "follow"
+          ]
+        },
+        {
+          "id": "interview-self-intro-08",
+          "text": "One recent project was about making sure our market data stayed up to date.",
+          "meaning": "最近有个项目是为了确保行情数据保持最新。",
+          "contextTag": "实时数据项目",
+          "chunks": [
+            {
+              "phrase": "One recent project",
+              "note": "用 One recent project was about ... 引出一个项目。"
+            },
+            {
+              "phrase": "was about making sure",
+              "note": ""
+            },
+            {
+              "phrase": "our market data stayed up to date.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "making",
+            "stayed"
+          ]
+        },
+        {
+          "id": "interview-self-intro-09",
+          "text": "A node could look healthy while still serving old data.",
+          "meaning": "一个节点看起来健康，却可能还在提供过时的数据。",
+          "contextTag": "实时数据项目",
+          "chunks": [
+            {
+              "phrase": "A node could look healthy",
+              "note": "用 while still ... 说明两个看似矛盾的情况同时发生。"
+            },
+            {
+              "phrase": "while still serving old data.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "healthy",
+            "serving"
+          ]
+        },
+        {
+          "id": "interview-self-intro-10",
+          "text": "I set up alerts that compared block heights to detect when either node fell behind.",
+          "meaning": "我设置了告警，通过比较两个节点的区块高度来发现同步落后。",
+          "contextTag": "实时数据项目",
+          "chunks": [
+            {
+              "phrase": "I set up alerts",
+              "note": "用 fell behind 表达进度落后。"
+            },
+            {
+              "phrase": "that compared block heights",
+              "note": ""
+            },
+            {
+              "phrase": "to detect when either node fell behind.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "heights",
+            "behind"
+          ]
+        },
+        {
+          "id": "interview-self-intro-11",
+          "text": "I also tuned disk performance and network connections to help the nodes stay in sync.",
+          "meaning": "我也优化了磁盘性能和网络连接，帮助节点保持同步。",
+          "contextTag": "实时数据项目",
+          "chunks": [
+            {
+              "phrase": "I also tuned disk performance",
+              "note": "stay in sync 表示保持同步。"
+            },
+            {
+              "phrase": "and network connections",
+              "note": ""
+            },
+            {
+              "phrase": "to help the nodes stay in sync.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "tuned",
+            "sync"
+          ]
+        },
+        {
+          "id": "interview-self-intro-12",
+          "text": "We used NATS to publish live updates for other services to consume.",
+          "meaning": "我们用 NATS 发布实时更新，供其他服务使用。",
+          "contextTag": "实时数据项目",
+          "chunks": [
+            {
+              "phrase": "We used NATS",
+              "note": "for other services to consume 说明谁会消费这些数据。"
+            },
+            {
+              "phrase": "to publish live updates",
+              "note": ""
+            },
+            {
+              "phrase": "for other services to consume.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "publish",
+            "consume"
+          ]
+        },
+        {
+          "id": "interview-self-intro-13",
+          "text": "Before joining BitSmart AI, I spent four years working on enterprise security products.",
+          "meaning": "加入 BitSmart AI 之前，我花了四年时间开发企业安全产品。",
+          "contextTag": "企业安全项目",
+          "chunks": [
+            {
+              "phrase": "Before joining BitSmart AI,",
+              "note": "用 spend + 时间 + doing 表达一段工作经历。"
+            },
+            {
+              "phrase": "I spent four years",
+              "note": ""
+            },
+            {
+              "phrase": "working on enterprise security products.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "spent",
+            "enterprise"
+          ]
+        },
+        {
+          "id": "interview-self-intro-14",
+          "text": "I led the design of a Go toolkit for a privileged access management product.",
+          "meaning": "我主导设计了一套 Go 工具，用于一款特权访问管理产品。",
+          "contextTag": "企业安全项目",
+          "chunks": [
+            {
+              "phrase": "I led the design",
+              "note": "用 I led the design of ... 说明自己主导了设计。"
+            },
+            {
+              "phrase": "of a Go toolkit",
+              "note": ""
+            },
+            {
+              "phrase": "for a privileged access management product.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "led",
+            "privileged"
+          ]
+        },
+        {
+          "id": "interview-self-intro-15",
+          "text": "The toolkit let customers and field engineers check services, change settings, and run upgrades.",
+          "meaning": "这套工具让客户和现场工程师可以检查服务、修改设置和执行升级。",
+          "contextTag": "企业安全项目",
+          "chunks": [
+            {
+              "phrase": "The toolkit let customers and field engineers",
+              "note": "let somebody do something 中，let 后的三个动作都用动词原形。"
+            },
+            {
+              "phrase": "check services,",
+              "note": ""
+            },
+            {
+              "phrase": "change settings,",
+              "note": ""
+            },
+            {
+              "phrase": "and run upgrades.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "settings",
+            "upgrades"
+          ]
+        },
+        {
+          "id": "interview-self-intro-16",
+          "text": "After the first release, I maintained the toolkit and added new features.",
+          "meaning": "首个版本发布后，我负责维护这套工具并加入新功能。",
+          "contextTag": "企业安全项目",
+          "chunks": [
+            {
+              "phrase": "After the first release,",
+              "note": "用 After the first release 交代自己何时开始承担后续工作。"
+            },
+            {
+              "phrase": "I maintained the toolkit",
+              "note": ""
+            },
+            {
+              "phrase": "and added new features.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "maintained",
+            "features"
+          ]
+        },
+        {
+          "id": "interview-self-intro-17",
+          "text": "I also worked on an operating system upgrade for the appliances.",
+          "meaning": "我也参与了这些设备的操作系统升级。",
+          "contextTag": "企业安全项目",
+          "chunks": [
+            {
+              "phrase": "I also worked on",
+              "note": "用 worked on ... 说明自己参与的工作。"
+            },
+            {
+              "phrase": "an operating system upgrade",
+              "note": ""
+            },
+            {
+              "phrase": "for the appliances.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "operating",
+            "appliances"
+          ]
+        },
+        {
+          "id": "interview-self-intro-18",
+          "text": "The upgrade kept customer data and application settings in place.",
+          "meaning": "这次升级保留了客户数据和应用配置。",
+          "contextTag": "企业安全项目",
+          "chunks": [
+            {
+              "phrase": "The upgrade kept",
+              "note": "keep ... in place 在这里表示保留原有数据和设置。"
+            },
+            {
+              "phrase": "customer data and application settings",
+              "note": ""
+            },
+            {
+              "phrase": "in place.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "kept",
+            "place"
+          ]
+        },
+        {
+          "id": "interview-self-intro-19",
+          "text": "These projects taught me to look at reliability from the user's point of view.",
+          "meaning": "这些项目让我学会从用户的角度看待可靠性。",
+          "contextTag": "收尾",
+          "chunks": [
+            {
+              "phrase": "These projects taught me",
+              "note": "from the user's point of view 表示从用户的角度出发。"
+            },
+            {
+              "phrase": "to look at reliability",
+              "note": ""
+            },
+            {
+              "phrase": "from the user's point of view.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "reliability",
+            "view"
+          ]
+        },
+        {
+          "id": "interview-self-intro-20",
+          "text": "I'm looking for a senior infrastructure role where I can take ownership of production systems.",
+          "meaning": "我希望找一个高级基础设施岗位，可以负责生产系统。",
+          "contextTag": "收尾",
+          "chunks": [
+            {
+              "phrase": "I'm looking for a senior infrastructure role",
+              "note": "take ownership of ... 表示主动承担对某项工作的责任。"
+            },
+            {
+              "phrase": "where I can take ownership",
+              "note": ""
+            },
+            {
+              "phrase": "of production systems.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "role",
+            "ownership"
+          ]
+        },
+        {
+          "id": "interview-self-intro-21",
+          "text": "I'd like to help the team make releases safer and handle incidents with more confidence.",
+          "meaning": "我想帮助团队提高发布安全性，更有把握地处理生产事件。",
+          "contextTag": "收尾",
+          "chunks": [
+            {
+              "phrase": "I'd like to help the team",
+              "note": "用 I'd like to help the team ... 表达自己希望给团队带来的帮助。"
+            },
+            {
+              "phrase": "make releases safer",
+              "note": ""
+            },
+            {
+              "phrase": "and handle incidents with more confidence.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "incidents",
+            "confidence"
+          ]
+        },
+        {
+          "id": "interview-self-intro-22",
+          "text": "Thank you for the opportunity to introduce myself.",
+          "meaning": "感谢您给我机会介绍自己。",
+          "contextTag": "收尾",
+          "chunks": [
+            {
+              "phrase": "Thank you for the opportunity",
+              "note": "用 Thank you for the opportunity to ... 礼貌收尾。"
+            },
+            {
+              "phrase": "to introduce myself.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "opportunity",
+            "introduce"
+          ]
+        }
+      ]
     }
   ]
 }

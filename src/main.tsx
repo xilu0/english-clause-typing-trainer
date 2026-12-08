@@ -777,6 +777,25 @@ function App() {
                   </div>
                 </div>
               </section>
+              {mod.speakingCues && !s.review.length && (
+                <details className="panel speaking-practice" key={mod.id}>
+                  <summary>口语练习 · 从一句到三分钟</summary>
+                  <p>{mod.description}</p>
+                  <p>
+                    先看提示连说一段，再连说全文。卡住时回练那一句，然后从段首重说。
+                    最后一轮把提示也盖住，试着完整介绍自己。
+                  </p>
+                  <ol>
+                    {mod.speakingCues.map((cue) => (
+                      <li key={cue}>{cue}</li>
+                    ))}
+                  </ol>
+                  <details>
+                    <summary>查看英文全文</summary>
+                    <p lang="en">{mod.items.map(({ text }) => text).join(' ')}</p>
+                  </details>
+                </details>
+              )}
               <div className="metrics">
                 {[
                   [

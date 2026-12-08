@@ -23,6 +23,11 @@
         "category": { "$ref": "#/definitions/string" },
         "scene": { "enum": ["both", "tech", "daily"] },
         "description": { "$ref": "#/definitions/string" },
+        "speakingCues": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/string" }
+        },
         "items": {
           "type": "array",
           "minItems": 8,
