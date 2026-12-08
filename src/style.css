@@ -448,26 +448,6 @@ kbd {
   font-style: normal;
   color: #898e83;
 }
-.exercise-tags,
-.practice-level {
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
-}
-.exercise-tags {
-  justify-content: flex-end;
-  flex-wrap: wrap;
-}
-.practice-level {
-  color: var(--muted);
-}
-.practice-level select {
-  min-height: 28px;
-  padding-inline: 0.35rem;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  color: var(--ink);
-}
 .scene {
   display: inline-flex;
   align-items: center;

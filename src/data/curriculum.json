@@ -2431,13 +2431,12 @@
     {
       "id": "grammar-concepts",
       "title": "语法概念练习",
-      "category": "A1–C2 · 词典与语法",
+      "category": "词典与语法",
       "scene": "both",
       "description": "从词性和词典标签开始，练习限定词、助动词、小品词和倒装句。",
       "items": [
         {
           "id": "grammar-concepts-a1-01",
-          "level": "A1",
           "text": "A noun can name a place.",
           "meaning": "名词可以给地点命名。",
           "contextTag": "名词",
@@ -2457,7 +2456,6 @@
         },
         {
           "id": "grammar-concepts-a1-02",
-          "level": "A1",
           "text": "We walk to school.",
           "meaning": "我们走路去上学。",
           "contextTag": "动词",
@@ -2477,7 +2475,6 @@
         },
         {
           "id": "grammar-concepts-a1-03",
-          "level": "A1",
           "text": "The quiet dog walks slowly.",
           "meaning": "那只安静的狗慢慢地走。",
           "contextTag": "形容词和副词",
@@ -2498,7 +2495,6 @@
         },
         {
           "id": "grammar-concepts-a2-01",
-          "level": "A2",
           "text": "This bag has an apple inside.",
           "meaning": "这个包里有一个苹果。",
           "contextTag": "限定词",
@@ -2523,7 +2519,6 @@
         },
         {
           "id": "grammar-concepts-a2-02",
-          "level": "A2",
           "text": "Start is a synonym for begin.",
           "meaning": "start 是 begin 的同义词。",
           "contextTag": "同义词",
@@ -2544,7 +2539,6 @@
         },
         {
           "id": "grammar-concepts-a2-03",
-          "level": "A2",
           "text": "Cold is an antonym of hot.",
           "meaning": "cold 是 hot 的反义词。",
           "contextTag": "反义词",
@@ -2565,7 +2559,6 @@
         },
         {
           "id": "grammar-concepts-b1-01",
-          "level": "B1",
           "text": "I need two cups of rice.",
           "meaning": "我需要两杯米。",
           "contextTag": "可数与不可数名词",
@@ -2586,7 +2579,6 @@
         },
         {
           "id": "grammar-concepts-b1-02",
-          "level": "B1",
           "text": "Mia fixed the broken chair.",
           "meaning": "米娅修好了坏掉的椅子。",
           "contextTag": "及物动词",
@@ -2607,7 +2599,6 @@
         },
         {
           "id": "grammar-concepts-b1-03",
-          "level": "B1",
           "text": "The guests arrived after lunch.",
           "meaning": "客人们在午饭后到了。",
           "contextTag": "不及物动词",
@@ -2628,7 +2619,6 @@
         },
         {
           "id": "grammar-concepts-b2-01",
-          "level": "B2",
           "text": "Did you lock the door before leaving?",
           "meaning": "你离开前锁门了吗？",
           "contextTag": "助动词",
@@ -2649,7 +2639,6 @@
         },
         {
           "id": "grammar-concepts-b2-02",
-          "level": "B2",
           "text": "Please put it back on the shelf.",
           "meaning": "请把它放回架子上。",
           "contextTag": "小品词（助词）",
@@ -2670,7 +2659,6 @@
         },
         {
           "id": "grammar-concepts-b2-03",
-          "level": "B2",
           "text": "You can count on us for help.",
           "meaning": "你可以指望我们帮忙。",
           "contextTag": "介词",
@@ -2691,7 +2679,6 @@
         },
         {
           "id": "grammar-concepts-c1-01",
-          "level": "C1",
           "text": "Rarely have I heard such a clear explanation.",
           "meaning": "我很少听到这么清楚的解释。",
           "contextTag": "否定倒装",
@@ -2712,7 +2699,6 @@
         },
         {
           "id": "grammar-concepts-c1-02",
-          "level": "C1",
           "text": "Only after the meeting did we see the full report.",
           "meaning": "直到会议结束后，我们才看到完整的报告。",
           "contextTag": "限制性短语倒装",
@@ -2733,7 +2719,6 @@
         },
         {
           "id": "grammar-concepts-c1-03",
-          "level": "C1",
           "text": "Please retain this receipt for your records.",
           "meaning": "请保留这张收据作为记录。",
           "contextTag": "正式用法标签",
@@ -2754,7 +2739,6 @@
         },
         {
           "id": "grammar-concepts-c2-01",
-          "level": "C2",
           "text": "Were the plan to change, we would need more time.",
           "meaning": "如果计划有变，我们就需要更多时间。",
           "contextTag": "条件倒装",
@@ -2775,7 +2759,6 @@
         },
         {
           "id": "grammar-concepts-c2-02",
-          "level": "C2",
           "text": "Had I checked the address, I would have found the right office.",
           "meaning": "如果我核对过地址，就会找到正确的办公室。",
           "contextTag": "条件倒装",
@@ -2800,7 +2783,6 @@
         },
         {
           "id": "grammar-concepts-c2-03",
-          "level": "C2",
           "text": "Her first question opened the door to a wider debate.",
           "meaning": "她的第一个问题引出了更广泛的讨论。",
           "contextTag": "比喻用法标签",

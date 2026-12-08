@@ -47,7 +47,6 @@
         "text": { "type": "string", "pattern": "^[ -~]+$" },
         "meaning": { "$ref": "#/definitions/string" },
         "contextTag": { "$ref": "#/definitions/string" },
-        "level": { "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] },
         "chunks": {
           "type": "array",
           "minItems": 1,
