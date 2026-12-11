@@ -1,8 +1,26 @@
 {
   "version": "1.0.0",
+  "categories": [
+    { "id": "grammar", "title": "语法" },
+    { "id": "job-description", "title": "JD（岗位描述）" },
+    { "id": "resume", "title": "简历" },
+    { "id": "interview", "title": "面试" },
+    {
+      "id": "technology",
+      "title": "技术",
+      "children": [
+        { "id": "aws", "title": "AWS" },
+        { "id": "kubernetes", "title": "Kubernetes" },
+        { "id": "terraform", "title": "Terraform" },
+        { "id": "postgresql", "title": "PostgreSQL" },
+        { "id": "devsecops", "title": "DevSecOps" }
+      ]
+    }
+  ],
   "modules": [
     {
       "id": "devsecops-a1",
+      "categoryId": "devsecops",
       "title": "A1 · 基础操作",
       "category": "DevSecOps",
       "scene": "tech",
@@ -202,6 +220,7 @@
     },
     {
       "id": "devsecops-a2",
+      "categoryId": "devsecops",
       "title": "A2 · 日常协作",
       "category": "DevSecOps + Daily Life",
       "scene": "both",
@@ -643,6 +662,7 @@
     },
     {
       "id": "devsecops-b1",
+      "categoryId": "devsecops",
       "title": "B1 · 问题与处理",
       "category": "DevSecOps + Daily Life",
       "scene": "both",
@@ -1255,6 +1275,7 @@
     },
     {
       "id": "devsecops-b2",
+      "categoryId": "devsecops",
       "title": "B2 · 风险与取舍",
       "category": "DevSecOps",
       "scene": "tech",
@@ -1544,6 +1565,7 @@
     },
     {
       "id": "devsecops-c1",
+      "categoryId": "devsecops",
       "title": "C1 · 事件与审计",
       "category": "DevSecOps",
       "scene": "tech",
@@ -1819,6 +1841,7 @@
     },
     {
       "id": "devsecops-c2",
+      "categoryId": "devsecops",
       "title": "C2 · 证据与决策",
       "category": "DevSecOps",
       "scene": "tech",
@@ -2094,6 +2117,7 @@
     },
     {
       "id": "sentence-patterns-c1",
+      "categoryId": "grammar",
       "title": "C1 · 常用特殊句型",
       "category": "Grammar · Tech + Daily Life",
       "scene": "both",
@@ -2430,6 +2454,7 @@
     },
     {
       "id": "grammar-concepts",
+      "categoryId": "grammar",
       "title": "语法概念练习",
       "category": "词典与语法",
       "scene": "both",
@@ -2809,6 +2834,7 @@
     },
     {
       "id": "interview-self-intro",
+      "categoryId": "interview",
       "title": "面试 · 英文自我介绍",
       "category": "高级基础设施工程师",
       "scene": "tech",

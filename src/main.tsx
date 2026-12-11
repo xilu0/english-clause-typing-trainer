@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   AudioLines,
@@ -19,14 +19,12 @@ import {
   ListFilter,
   Monitor,
   PanelLeft,
-  Repeat2,
   RotateCcw,
   Settings2,
   SlidersHorizontal,
   Sparkles,
   Upload,
   Volume2,
-  Workflow,
   X,
 } from 'lucide-react'
 import curriculum from './data/curriculum.json'
@@ -53,6 +51,7 @@ import {
 } from './model'
 import { Keyboard } from './components/Keyboard'
 import { GrammarLessons } from './components/GrammarLessons'
+import { ModuleBrowser } from './components/ModuleBrowser'
 import { ttsService } from './services/tts'
 import { typingSound } from './services/typing-sound'
 import './style.css'
@@ -62,7 +61,6 @@ const items = modules.flatMap((m) => m.items)
 const storageKey = 'clause-studio.v1'
 const autoAdvanceDelayMs = 1200
 const englishLetter = /^[a-z]$/i
-const moduleIcons = [Layers3, Workflow, Repeat2]
 const pad = (n: number) => String(n).padStart(2, '0')
 const noPractice = emptyPracticeMetrics()
 function PracticeMeasures({
@@ -107,12 +105,14 @@ function Dialog({
   children: ReactNode
 }) {
   const dialog = useRef<HTMLDialogElement>(null)
+  const titleId = useId()
   useEffect(() => {
     dialog.current?.showModal()
   }, [])
   return (
     <dialog
       ref={dialog}
+      aria-labelledby={titleId}
       onCancel={close}
       onClick={(e) => {
         if (e.target === dialog.current) close()
@@ -120,7 +120,7 @@ function Dialog({
     >
       <div className="dialog-inner">
         <div className="section-line">
-          <h2>{title}</h2>
+          <h2 id={titleId}>{title}</h2>
           <button aria-label="关闭" className="icon-btn" onClick={close}>
             <X size={18} />
           </button>
@@ -438,41 +438,23 @@ function App() {
   function beginReview() {
     if (queue.length) start(queue[0], queue)
   }
-  function moduleCards() {
-    return modules.map((m, k) => {
-      const complete = m.items.filter((i) => s.completed[i.id]).length
-      const Icon = moduleIcons[k % 3]
-      return (
-        <button
-          key={m.id}
-          className={
-            'module-card ' + (m === mod && !s.review.length ? 'selected' : '')
-          }
-          onClick={() => {
-            if (m === mod && !s.review.length) {
-              setModal(null)
-              setPage('practice')
-              focus()
-              return
-            }
-            start((m.items.find((i) => !s.completed[i.id]) || m.items[0]).id)
-          }}
-        >
-          <span className={'module-icon tint' + k}>
-            <Icon size={19} />
-          </span>
-          <b>{m.title}</b>
-          <small>{m.category}</small>
-          <span className="module-progress">
-            <i style={{ width: (complete / m.items.length) * 100 + '%' }} />
-          </span>
-          <em>
-            {complete}/{m.items.length}
-          </em>
-        </button>
-      )
-    })
+  function selectModule(module: (typeof modules)[number]) {
+    if (module === mod && !s.review.length) {
+      setModal(null)
+      setPage('practice')
+      focus()
+      return
+    }
+    start((module.items.find((item) => !s.completed[item.id]) ?? module.items[0]).id)
   }
+  const moduleBrowser = (
+    <ModuleBrowser
+      currentCategoryId={mod.categoryId}
+      selectedModuleId={s.review.length ? undefined : mod.id}
+      completed={s.completed}
+      onSelect={selectModule}
+    />
+  )
   let offset = 0
   const pageTitles = {
     practice: '语块练习台',
@@ -570,7 +552,7 @@ function App() {
                 </h2>
                 <small>{pad(modules.length)}</small>
               </div>
-              <div className="module-list">{moduleCards()}</div>
+              {moduleBrowser}
               <div className="overall">
                 <div className="section-line">
                   <h3>总体进度</h3>
@@ -937,7 +919,7 @@ function App() {
       </main>
       {modal === 'modules' && (
         <Dialog title="学习模块" close={() => setModal(null)}>
-          {moduleCards()}
+          {moduleBrowser}
         </Dialog>
       )}
       {modal === 'settings' && (

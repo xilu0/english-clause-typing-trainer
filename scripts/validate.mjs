@@ -11,6 +11,16 @@ function checkSchema(data, name) {
   if (!validate(data)) throw Error(name + ': ' + JSON.stringify(validate.errors, null, 2))
 }
 checkSchema(data, 'curriculum.schema.json')
+const categoryIds = new Set()
+function checkCategories(categories) {
+  for (const { id, children = [] } of categories) {
+    if (categoryIds.has(id)) throw Error('Duplicate category ID: ' + id)
+    categoryIds.add(id)
+    checkCategories(children)
+  }
+}
+checkCategories(data.categories)
+
 const ids = new Set()
 function checkId(id) {
   if (ids.has(id)) throw Error('Duplicate ID: ' + id)
@@ -18,6 +28,8 @@ function checkId(id) {
 }
 for (const module of data.modules) {
   checkId(module.id)
+  if (!categoryIds.has(module.categoryId))
+    throw Error('Unknown category ID for ' + module.id + ': ' + module.categoryId)
   for (const item of module.items) {
     checkId(item.id)
     if (item.chunks.map((c) => c.phrase).join(' ') !== item.text)
