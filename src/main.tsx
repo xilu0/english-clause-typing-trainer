@@ -718,7 +718,7 @@ function App() {
                       </button>
                     )}
                   </div>
-                  {cfg.chunks && d.done && (
+                  {cfg.chunks && (
                     <p className="note">
                       {item.chunks
                         .map((c) => c.note)
