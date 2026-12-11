@@ -3375,6 +3375,467 @@
           ]
         }
       ]
+    },
+    {
+      "id": "interview-self-intro-case-2",
+      "categoryId": "interview",
+      "title": "面试 · 英文自我介绍 · 案例 2",
+      "category": "基础设施与安全工程师",
+      "scene": "tech",
+      "description": "练习如何用英文介绍基础设施与安全工程经验，并向面试官了解团队当前的挑战和岗位优先事项。",
+      "speakingCues": [
+        "开场 · 12 年经验 → 复杂、高敏感业务 → 系统稳定与资金安全",
+        "方向一 · 高可用云原生与多云架构 → Kubernetes 与核心中间件 → 精细化成本控制",
+        "方向二 · 企业级 DevSecOps → 密钥与访问权限治理 → 代码扫描、零信任接入、自动轮转 → 防范内部泄露和外部攻击",
+        "方向三 · AI 辅助运维 → 用脚本和工具替代低效人工交付",
+        "收尾 · 有挑战的业务 → 高稳定性与安全要求 → 将跨云架构和安全风控经验用到实际工作中",
+        "向面试官提问 · 基础设施最大痛点 → 研发和运维中最想加强的安全环节 → 入职前三个月的首要任务"
+      ],
+      "items": [
+        {
+          "id": "interview-self-intro-case-2-01",
+          "text": "Hi, and thanks for taking the time to speak with me.",
+          "meaning": "您好，感谢您抽时间和我交流。",
+          "contextTag": "开场",
+          "chunks": [
+            {
+              "phrase": "Hi,",
+              "note": "Thanks for taking the time to speak with me 是自然的面试开场。"
+            },
+            {
+              "phrase": "and thanks for taking the time",
+              "note": ""
+            },
+            {
+              "phrase": "to speak with me.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "taking",
+            "speak"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-02",
+          "text": "I have twelve years of experience in infrastructure and security engineering.",
+          "meaning": "我有 12 年基础设施与安全工程经验。",
+          "contextTag": "开场",
+          "chunks": [
+            {
+              "phrase": "I have twelve years of experience",
+              "note": "用 years of experience in ... 说明自己在某个领域的经验年限。"
+            },
+            {
+              "phrase": "in infrastructure and security engineering.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "experience",
+            "security"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-03",
+          "text": "My main strength is keeping systems stable and protecting funds in complex, highly sensitive business environments.",
+          "meaning": "我的强项是在复杂、高敏感的业务场景中保持系统稳定、保障资金安全。",
+          "contextTag": "开场",
+          "chunks": [
+            {
+              "phrase": "My main strength is keeping systems stable",
+              "note": "keep systems stable 表示保持系统稳定，protect funds 表示保障资金安全。"
+            },
+            {
+              "phrase": "and protecting funds",
+              "note": ""
+            },
+            {
+              "phrase": "in complex, highly sensitive business environments.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "stable",
+            "funds"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-04",
+          "text": "I do this through cloud-native architecture and a defense-in-depth strategy.",
+          "meaning": "为此，我采用云原生架构和纵深防御策略。",
+          "contextTag": "开场",
+          "chunks": [
+            {
+              "phrase": "I do this through cloud-native architecture",
+              "note": "defense in depth 指用多层安全措施保护系统。"
+            },
+            {
+              "phrase": "and a defense-in-depth strategy.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "native",
+            "strategy"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-05",
+          "text": "Over the past few years, I've focused on three areas.",
+          "meaning": "过去几年，我主要聚焦在三个方向。",
+          "contextTag": "工作重点",
+          "chunks": [
+            {
+              "phrase": "Over the past few years,",
+              "note": "Over the past few years 常与现在完成时搭配，用于回顾近几年的经历。"
+            },
+            {
+              "phrase": "I've focused on three areas.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "past",
+            "focused"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-06",
+          "text": "The first is highly available cloud-native and multi-cloud architectures.",
+          "meaning": "第一个方向是高可用云原生架构和多云架构。",
+          "contextTag": "云原生与多云",
+          "chunks": [
+            {
+              "phrase": "The first is",
+              "note": "highly available 表示高可用，即系统能在故障发生时继续提供服务。"
+            },
+            {
+              "phrase": "highly available cloud-native and multi-cloud architectures.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "available",
+            "architectures"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-07",
+          "text": "I can build large Kubernetes clusters and core middleware from scratch, then optimize them while tracking and managing cloud costs in detail.",
+          "meaning": "我能从零搭建并优化大规模 Kubernetes 集群和核心中间件，同时精细管理云成本。",
+          "contextTag": "云原生与多云",
+          "chunks": [
+            {
+              "phrase": "I can build large Kubernetes clusters and core middleware from scratch,",
+              "note": "from scratch 表示从零开始。while managing ... 表示同时管理另一项工作。"
+            },
+            {
+              "phrase": "then optimize them",
+              "note": ""
+            },
+            {
+              "phrase": "while tracking and managing cloud costs in detail.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "scratch",
+            "middleware"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-08",
+          "text": "The second is enterprise DevSecOps, along with governance for secrets and access rights.",
+          "meaning": "第二个方向是企业级 DevSecOps，以及密钥和访问权限治理。",
+          "contextTag": "DevSecOps 与治理",
+          "chunks": [
+            {
+              "phrase": "The second is enterprise DevSecOps,",
+              "note": "governance 指通过规则和流程来管理某个领域。"
+            },
+            {
+              "phrase": "along with governance for secrets and access rights.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "enterprise",
+            "governance"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-09",
+          "text": "I've put end-to-end controls in place for code scanning, zero-trust access, and automated secret rotation.",
+          "meaning": "我搭建过完整的代码扫描、零信任接入和密钥自动轮转体系。",
+          "contextTag": "DevSecOps 与治理",
+          "chunks": [
+            {
+              "phrase": "I've put end-to-end controls in place",
+              "note": "put ... in place 表示建立某套流程或措施。secret rotation 指定期更换密钥等凭证。"
+            },
+            {
+              "phrase": "for code scanning, zero-trust access, and automated secret rotation.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "scanning",
+            "rotation"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-10",
+          "text": "I implemented these controls at a major cybersecurity company and in finance and Web3 environments.",
+          "meaning": "我在一家大型网络安全公司，以及金融和 Web3 场景中，都实施过这些措施。",
+          "contextTag": "DevSecOps 与治理",
+          "chunks": [
+            {
+              "phrase": "I implemented these controls",
+              "note": "用 implement ... at ... and in ... 说明在哪些公司和业务场景中实施措施。"
+            },
+            {
+              "phrase": "at a major cybersecurity company",
+              "note": ""
+            },
+            {
+              "phrase": "and in finance and Web3 environments.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "implemented",
+            "cybersecurity"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-11",
+          "text": "These controls help prevent internal leaks and defend against external attacks.",
+          "meaning": "这些措施有助于防止内部泄露，并抵御外部攻击。",
+          "contextTag": "DevSecOps 与治理",
+          "chunks": [
+            {
+              "phrase": "These controls help prevent internal leaks",
+              "note": "help prevent ... and defend against ... 用于说明两类防护目标。"
+            },
+            {
+              "phrase": "and defend against external attacks.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "leaks",
+            "attacks"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-12",
+          "text": "The third is AI-assisted operations automation.",
+          "meaning": "第三个方向是 AI 辅助运维自动化。",
+          "contextTag": "运维自动化",
+          "chunks": [
+            {
+              "phrase": "The third is",
+              "note": "AI-assisted 表示由 AI 辅助。operations automation 指运维自动化。"
+            },
+            {
+              "phrase": "AI-assisted operations automation.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "assisted",
+            "automation"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-13",
+          "text": "I often use scripts and automation tools to replace inefficient manual steps in the delivery process.",
+          "meaning": "我经常用脚本和自动化工具替代低效的人工交付步骤。",
+          "contextTag": "运维自动化",
+          "chunks": [
+            {
+              "phrase": "I often use scripts and automation tools",
+              "note": "use A to replace B 表示用 A 替代 B。"
+            },
+            {
+              "phrase": "to replace inefficient manual steps",
+              "note": ""
+            },
+            {
+              "phrase": "in the delivery process.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "replace",
+            "manual"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-14",
+          "text": "I'm looking to join a team that tackles challenging business problems and has high standards for reliability and security.",
+          "meaning": "我希望加入一个面对有挑战的业务问题、对可靠性和安全性要求很高的团队。",
+          "contextTag": "收尾",
+          "chunks": [
+            {
+              "phrase": "I'm looking to join a team",
+              "note": "用 a team that ... 说明你想加入什么样的团队。"
+            },
+            {
+              "phrase": "that tackles challenging business problems",
+              "note": ""
+            },
+            {
+              "phrase": "and has high standards for reliability and security.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "challenging",
+            "reliability"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-15",
+          "text": "I'd like to apply my experience in multi-cloud architecture and security risk management to help the team solve real problems.",
+          "meaning": "我希望用自己的跨云架构和安全风险管理经验，帮助团队解决实际问题。",
+          "contextTag": "收尾",
+          "chunks": [
+            {
+              "phrase": "I'd like to apply my experience",
+              "note": "apply my experience in ... 表示把某个领域的经验用到实际工作中。"
+            },
+            {
+              "phrase": "in multi-cloud architecture and security risk management",
+              "note": ""
+            },
+            {
+              "phrase": "to help the team solve real problems.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "apply",
+            "risk"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-16",
+          "text": "I'd also like to ask a few questions about the team and the role.",
+          "meaning": "我也想问几个关于团队和这个岗位的问题。",
+          "contextTag": "向面试官提问",
+          "chunks": [
+            {
+              "phrase": "I'd also like to ask a few questions",
+              "note": "用 I'd also like to ask ... 从自我介绍自然过渡到提问。"
+            },
+            {
+              "phrase": "about the team and the role.",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "questions",
+            "role"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-17",
+          "text": "Is your biggest infrastructure challenge right now handling more concurrent traffic and keeping latency low as the business grows, or controlling costs and enforcing architecture standards across multiple clouds?",
+          "meaning": "目前基础设施最大的挑战是什么？是业务增长带来的更高并发和低延迟要求，还是多云部署下的成本控制与架构治理？",
+          "contextTag": "向面试官提问",
+          "chunks": [
+            {
+              "phrase": "Is your biggest infrastructure challenge right now",
+              "note": "用 Is your biggest challenge A or B? 询问两个方向中哪个是当前最大的挑战。"
+            },
+            {
+              "phrase": "handling more concurrent traffic",
+              "note": "concurrent traffic 指同时到达的请求或流量。"
+            },
+            {
+              "phrase": "and keeping latency low as the business grows,",
+              "note": ""
+            },
+            {
+              "phrase": "or controlling costs and enforcing architecture standards",
+              "note": "enforce architecture standards 指落实架构标准，是架构治理的一部分。"
+            },
+            {
+              "phrase": "across multiple clouds?",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "concurrent",
+            "latency",
+            "architecture"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-18",
+          "text": "In your current development and operations workflows, is the team's top security priority isolating access to secrets, preventing accidental actions in production, or defending against external attacks?",
+          "meaning": "在目前的研发和运维流程中，团队最想加强哪个环节？是隔离密钥访问权限、防止生产环境误操作，还是防御外部攻击？",
+          "contextTag": "向面试官提问",
+          "chunks": [
+            {
+              "phrase": "In your current development and operations workflows,",
+              "note": "development and operations workflows 指研发和运维流程。"
+            },
+            {
+              "phrase": "is the team's top security priority",
+              "note": "top security priority 指当前最优先处理的安全事项。"
+            },
+            {
+              "phrase": "isolating access to secrets,",
+              "note": ""
+            },
+            {
+              "phrase": "preventing accidental actions in production,",
+              "note": ""
+            },
+            {
+              "phrase": "or defending against external attacks?",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "priority",
+            "isolating",
+            "accidental"
+          ]
+        },
+        {
+          "id": "interview-self-intro-case-2-19",
+          "text": "If I join the team, what problem would you most like me to help solve in my first three months?",
+          "meaning": "如果我有机会加入团队，您最希望我在前三个月帮团队解决的首要问题是什么？",
+          "contextTag": "向面试官提问",
+          "chunks": [
+            {
+              "phrase": "If I join the team,",
+              "note": "用 If I join the team ... 自然地询问入职后的工作期待。"
+            },
+            {
+              "phrase": "what problem would you most like me",
+              "note": "问前三个月的首要任务，能表达你想尽快做出贡献。也可以从回答判断团队是否需要这个岗位解决紧急的核心问题，以及团队愿意为这个岗位投入多少资源。"
+            },
+            {
+              "phrase": "to help solve",
+              "note": ""
+            },
+            {
+              "phrase": "in my first three months?",
+              "note": ""
+            }
+          ],
+          "recallBlanks": [
+            "problem",
+            "solve",
+            "months"
+          ]
+        }
+      ]
     }
   ]
 }
