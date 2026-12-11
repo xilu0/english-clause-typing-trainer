@@ -44,7 +44,9 @@ npm run dev
 
 ## 添加练习
 
-编辑 `src/data/curriculum.json`。同一目录下的 `curriculum.schema.json` 定义了数据格式。可以参考已有的练习条目。
+编辑 `src/data/curriculum/` 下对应的模块文件。目录与模块选择器的分类一致。例如，技术 → DevSecOps → A1 对应 `technology/devsecops/devsecops-a1.json`。
+
+添加模块时，将相对于 `src/data/curriculum/` 的文件路径加入 `src/data/curriculum.json` 的 `modules` 数组。数组决定模块顺序。模块格式参见 `curriculum.schema.json`。
 
 - 为每个模块和练习分配唯一且固定的 ID。学习进度依赖练习 ID。追加内容时保留已有 ID。替换练习时使用新 ID。
 - 在 `categories` 中定义学习模块的分类，为每个分类填写唯一的 ID 和标题。用 `children` 添加子分类。

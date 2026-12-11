@@ -1,0 +1,290 @@
+{
+  "id": "devsecops-b2",
+  "categoryId": "devsecops",
+  "title": "B2 · 风险与取舍",
+  "category": "DevSecOps",
+  "scene": "tech",
+  "description": "比较防护和发布方案，说明收益、限制和采用方案的条件。",
+  "items": [
+    {
+      "id": "devsecops-b2-01",
+      "text": "Pausing a release for every alert would slow delivery, whereas pausing only for confirmed issues would leave some findings for manual review.",
+      "meaning": "每次出现告警都暂停发布会拖慢交付，而只在确认有问题时暂停发布，则会留下部分发现供人工审查。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Pausing a release for every alert would slow delivery,",
+          "note": ""
+        },
+        {
+          "phrase": "whereas pausing only for confirmed issues",
+          "note": "whereas 对比两种方案及其后果。"
+        },
+        {
+          "phrase": "would leave some findings for manual review.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "whereas",
+        "confirmed",
+        "manual"
+      ]
+    },
+    {
+      "id": "devsecops-b2-02",
+      "text": "A shared build runner is cheaper, but dedicated runners give us more control over who can access each build.",
+      "meaning": "共享构建运行器成本更低，但专用运行器让我们能更好地控制谁可以访问各次构建。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "A shared build runner is cheaper,",
+          "note": ""
+        },
+        {
+          "phrase": "but dedicated runners give us",
+          "note": ""
+        },
+        {
+          "phrase": "more control over",
+          "note": "more control over 后面接要控制的事项。"
+        },
+        {
+          "phrase": "who can access each build.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "dedicated",
+        "control"
+      ]
+    },
+    {
+      "id": "devsecops-b2-03",
+      "text": "We can release the patch today provided that the rollback plan has been tested.",
+      "meaning": "只要回滚方案已经通过测试，我们今天就可以发布补丁。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "We can release the patch today",
+          "note": ""
+        },
+        {
+          "phrase": "provided that",
+          "note": "provided that 引出同意发布的前提。"
+        },
+        {
+          "phrase": "the rollback plan has been tested.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "provided",
+        "rollback"
+      ]
+    },
+    {
+      "id": "devsecops-b2-04",
+      "text": "Although a full scan provides broader coverage, a targeted scan gives us faster feedback on this small change.",
+      "meaning": "虽然全面扫描覆盖范围更广，但针对性扫描能更快地反馈这项小改动的情况。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Although a full scan provides broader coverage,",
+          "note": "Although 引出先承认的一项优点，再说明另一种选择的好处。"
+        },
+        {
+          "phrase": "a targeted scan gives us faster feedback",
+          "note": ""
+        },
+        {
+          "phrase": "on this small change.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "although",
+        "coverage",
+        "targeted"
+      ]
+    },
+    {
+      "id": "devsecops-b2-05",
+      "text": "I recommend restricting access by team because this approach limits the impact if a token is exposed.",
+      "meaning": "我建议按团队限制访问权限，因为一旦令牌泄露，这种做法可以缩小影响范围。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "I recommend restricting access by team",
+          "note": ""
+        },
+        {
+          "phrase": "because this approach limits the impact",
+          "note": ""
+        },
+        {
+          "phrase": "if a token is exposed.",
+          "note": "recommend 后接动词的 ing 形式，提出具体建议。"
+        }
+      ],
+      "recallBlanks": [
+        "restricting",
+        "impact",
+        "exposed"
+      ]
+    },
+    {
+      "id": "devsecops-b2-06",
+      "text": "The automatic check catches common mistakes, while manual review is better suited to judging whether an exception is justified.",
+      "meaning": "自动检查能发现常见错误，而人工审查更适合判断例外是否合理。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The automatic check catches common mistakes,",
+          "note": ""
+        },
+        {
+          "phrase": "while manual review is better suited to",
+          "note": "be better suited to 后接名词或动词的 ing 形式，说明更适合的用途。"
+        },
+        {
+          "phrase": "judging whether an exception is justified.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "suited",
+        "exception",
+        "justified"
+      ]
+    },
+    {
+      "id": "devsecops-b2-07",
+      "text": "Rolling out the update in stages makes it easier to spot problems, although it takes longer to reach every server.",
+      "meaning": "分阶段推出更新更容易发现问题，不过覆盖所有服务器需要更长时间。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Rolling out the update in stages",
+          "note": "in stages 表示分阶段推进，although 引出代价。"
+        },
+        {
+          "phrase": "makes it easier to spot problems,",
+          "note": ""
+        },
+        {
+          "phrase": "although it takes longer",
+          "note": ""
+        },
+        {
+          "phrase": "to reach every server.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "stages",
+        "spot",
+        "although"
+      ]
+    },
+    {
+      "id": "devsecops-b2-08",
+      "text": "Rather than removing a noisy alert, we should narrow its scope to keep it useful for the on-call team.",
+      "meaning": "对于频繁误报的告警，我们应该缩小它的触发范围，以便它继续为值班团队提供有用信息。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Rather than removing a noisy alert,",
+          "note": "Rather than 后接动词的 ing 形式，引出建议放弃的做法。"
+        },
+        {
+          "phrase": "we should narrow its scope",
+          "note": ""
+        },
+        {
+          "phrase": "to keep it useful for the on-call team.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "removing",
+        "scope"
+      ]
+    },
+    {
+      "id": "devsecops-b2-09",
+      "text": "The main drawback of upgrading now is that we have less time to test the integration.",
+      "meaning": "现在升级的主要缺点是留给集成测试的时间更少。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The main drawback of",
+          "note": "The main drawback of 用来指出某个选择的主要缺点。"
+        },
+        {
+          "phrase": "upgrading now",
+          "note": ""
+        },
+        {
+          "phrase": "is that we have less time",
+          "note": ""
+        },
+        {
+          "phrase": "to test the integration.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "drawback",
+        "upgrading",
+        "integration"
+      ]
+    },
+    {
+      "id": "devsecops-b2-10",
+      "text": "Unless the service owner can verify the exception, we should keep the standard approval step in place.",
+      "meaning": "除非服务负责人能核实例外情况，否则我们应该保留标准审批步骤。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Unless the service owner can verify the exception,",
+          "note": "Unless 引出允许偏离常规做法的条件。"
+        },
+        {
+          "phrase": "we should keep the standard approval step in place.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "unless",
+        "verify",
+        "approval"
+      ]
+    },
+    {
+      "id": "clause-patterns-01",
+      "text": "What matters most is that the core logic stays clear.",
+      "meaning": "最重要的是核心逻辑保持清晰。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "What matters most",
+          "note": ""
+        },
+        {
+          "phrase": "is that",
+          "note": "What matters most 作主语，is that 引出最重要的内容。"
+        },
+        {
+          "phrase": "the core logic stays clear.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "matters",
+        "core",
+        "stays"
+      ]
+    }
+  ]
+}

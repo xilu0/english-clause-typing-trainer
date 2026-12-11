@@ -1,0 +1,200 @@
+{
+  "id": "devsecops-a1",
+  "categoryId": "devsecops",
+  "title": "A1 · 基础操作",
+  "category": "DevSecOps",
+  "scene": "tech",
+  "description": "用简单短句给出操作指令，说明构建、测试和发布状态。",
+  "items": [
+    {
+      "id": "devsecops-a1-01",
+      "text": "Check the logs.",
+      "meaning": "检查日志。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Check",
+          "note": "用动词原形 Check 开头，直接给出操作指令。"
+        },
+        {
+          "phrase": "the logs.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "check"
+      ]
+    },
+    {
+      "id": "devsecops-a1-02",
+      "text": "Run the tests.",
+      "meaning": "运行测试。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Run",
+          "note": "run the tests 表示运行已有的测试。"
+        },
+        {
+          "phrase": "the tests.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "run"
+      ]
+    },
+    {
+      "id": "devsecops-a1-03",
+      "text": "Open the report.",
+      "meaning": "打开报告。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Open",
+          "note": ""
+        },
+        {
+          "phrase": "the report.",
+          "note": "the report 指双方都知道的那份报告。"
+        }
+      ],
+      "recallBlanks": [
+        "report"
+      ]
+    },
+    {
+      "id": "devsecops-a1-04",
+      "text": "Save the file here.",
+      "meaning": "把文件保存在这里。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Save the file",
+          "note": ""
+        },
+        {
+          "phrase": "here.",
+          "note": "here 放在句尾，说明保存的位置。"
+        }
+      ],
+      "recallBlanks": [
+        "save"
+      ]
+    },
+    {
+      "id": "devsecops-a1-05",
+      "text": "The build is ready.",
+      "meaning": "构建已就绪。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The build",
+          "note": ""
+        },
+        {
+          "phrase": "is ready.",
+          "note": "is ready 表示现在已经准备好。"
+        }
+      ],
+      "recallBlanks": [
+        "ready"
+      ]
+    },
+    {
+      "id": "devsecops-a1-06",
+      "text": "The test failed.",
+      "meaning": "测试失败了。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The test",
+          "note": ""
+        },
+        {
+          "phrase": "failed.",
+          "note": "failed 用过去式，表示这次测试已经失败。"
+        }
+      ],
+      "recallBlanks": [
+        "failed"
+      ]
+    },
+    {
+      "id": "devsecops-a1-07",
+      "text": "The key is new.",
+      "meaning": "这是新的密钥。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The key",
+          "note": ""
+        },
+        {
+          "phrase": "is new.",
+          "note": "这里的 key 指用于身份验证的密钥。"
+        }
+      ],
+      "recallBlanks": [
+        "key"
+      ]
+    },
+    {
+      "id": "devsecops-a1-08",
+      "text": "I have access.",
+      "meaning": "我有访问权限。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "I have",
+          "note": "have access 表示有权访问。"
+        },
+        {
+          "phrase": "access.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "access"
+      ]
+    },
+    {
+      "id": "devsecops-a1-09",
+      "text": "Is the server online?",
+      "meaning": "服务器在线吗？",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Is the server",
+          "note": "把 Is 放在主语前面，构成一般疑问句。"
+        },
+        {
+          "phrase": "online?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "online"
+      ]
+    },
+    {
+      "id": "devsecops-a1-10",
+      "text": "Please wait for my update.",
+      "meaning": "请等我更新消息。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Please wait",
+          "note": "Please 加在动词前，让请求更礼貌。"
+        },
+        {
+          "phrase": "for my update.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "wait"
+      ]
+    }
+  ]
+}

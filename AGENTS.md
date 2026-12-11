@@ -23,7 +23,7 @@ Follow the existing TypeScript style. Use two-space indentation, single quotes, 
 
 ## Curriculum changes
 
-Edit `src/data/curriculum.json` and follow the adjacent JSON schema. Saved progress uses exercise IDs. Preserve IDs for existing exercises and assign a new ID to a replacement. Joining chunk phrases with one space must reproduce the target sentence exactly, including punctuation. Choose whole target words for recall blanks.
+Edit module files under `src/data/curriculum/` and follow `src/data/curriculum.schema.json`. Use a folder that matches the module picker's category path. List new module paths in order in `src/data/curriculum.json`. Saved progress uses exercise IDs. Preserve IDs for existing exercises and assign a new ID to a replacement. Joining chunk phrases with one space must reproduce the target sentence exactly, including punctuation. Choose whole target words for recall blanks.
 
 ## Testing
 

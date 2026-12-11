@@ -1,0 +1,276 @@
+{
+  "id": "devsecops-c2",
+  "categoryId": "devsecops",
+  "title": "C2 · 证据与决策",
+  "category": "DevSecOps",
+  "scene": "tech",
+  "description": "综合不同来源的证据，用精确措辞表达把握程度、影响和决策依据。",
+  "items": [
+    {
+      "id": "devsecops-c2-01",
+      "text": "The deployment records corroborate the reported start time, but the monitoring gap leaves the duration of the disruption open to question.",
+      "meaning": "部署记录印证了已报告的开始时间，但由于监控有空档，中断持续了多久仍有待确认。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The deployment records corroborate",
+          "note": "corroborate 表示用另一来源的证据印证说法，open to question 表示仍有疑问。"
+        },
+        {
+          "phrase": "the reported start time,",
+          "note": ""
+        },
+        {
+          "phrase": "but the monitoring gap leaves the duration of the disruption",
+          "note": ""
+        },
+        {
+          "phrase": "open to question.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "corroborate",
+        "duration",
+        "disruption"
+      ]
+    },
+    {
+      "id": "devsecops-c2-02",
+      "text": "Read together, the alert history and the support tickets suggest that the impact was uneven, although neither source establishes its full extent.",
+      "meaning": "综合告警历史和支持工单来看，各处受到的影响可能不同，但两个来源都不足以确定完整的影响范围。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Read together,",
+          "note": "Read together 表示综合解读多个来源，neither source 分别限定两者的证明力。"
+        },
+        {
+          "phrase": "the alert history and the support tickets suggest that the impact was uneven,",
+          "note": ""
+        },
+        {
+          "phrase": "although neither source establishes its full extent.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "together",
+        "uneven",
+        "neither"
+      ]
+    },
+    {
+      "id": "devsecops-c2-03",
+      "text": "The discrepancy is consistent with a reporting delay, but that explanation carries less weight given the conflicting timestamps in the approval records.",
+      "meaning": "这项差异与报告延迟的解释相符，但审批记录中的时间戳相互矛盾，削弱了这种解释的说服力。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The discrepancy is consistent with a reporting delay,",
+          "note": ""
+        },
+        {
+          "phrase": "but that explanation carries less weight",
+          "note": "carry less weight 表示论据或解释的说服力变弱。"
+        },
+        {
+          "phrase": "given the conflicting timestamps in the approval records.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "discrepancy",
+        "consistent",
+        "weight"
+      ]
+    },
+    {
+      "id": "devsecops-c2-04",
+      "text": "The review provides grounds for narrowing the exception, though its reliance on sampled records makes it a weaker basis for removing the exception altogether.",
+      "meaning": "这次审查为缩小例外范围提供了依据，但由于审查只依赖抽样记录，这些依据对完全取消例外的支持较弱。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The review provides grounds for narrowing the exception,",
+          "note": "provide grounds for 表示提供依据，后半句对比证据支持两项决定的程度。"
+        },
+        {
+          "phrase": "though its reliance on sampled records makes it a weaker basis",
+          "note": ""
+        },
+        {
+          "phrase": "for removing the exception altogether.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "grounds",
+        "reliance",
+        "altogether"
+      ]
+    },
+    {
+      "id": "devsecops-c2-05",
+      "text": "What appears to be a decline in failures may reflect a change in reporting practice, especially if fewer teams were submitting data during the same period.",
+      "meaning": "表面上失败次数有所下降，但这可能反映了报告方式的变化，尤其是在同一时期提交数据的团队变少的情况下。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "What appears to be a decline in failures",
+          "note": "What appears to be 描述表面现象，为其他解释留出空间。"
+        },
+        {
+          "phrase": "may reflect a change in reporting practice,",
+          "note": ""
+        },
+        {
+          "phrase": "especially if fewer teams were submitting data",
+          "note": ""
+        },
+        {
+          "phrase": "during the same period.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "appears",
+        "reflect",
+        "submitting"
+      ]
+    },
+    {
+      "id": "devsecops-c2-06",
+      "text": "Even accepting the team's estimate of likely impact, we would need stronger evidence of recovery before shortening the observation period.",
+      "meaning": "即使接受团队对可能影响的估计，我们也需要更有力的恢复证据，才能缩短观察期。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Even accepting the team's estimate of likely impact,",
+          "note": "Even accepting 先暂时接受对方的估计，再说明决定仍需满足的条件。"
+        },
+        {
+          "phrase": "we would need stronger evidence of recovery",
+          "note": ""
+        },
+        {
+          "phrase": "before shortening the observation period.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "accepting",
+        "estimate",
+        "shortening"
+      ]
+    },
+    {
+      "id": "devsecops-c2-07",
+      "text": "The proposed control may be proportionate for privileged accounts, yet applying it to every account would require a separate case for the additional overhead.",
+      "meaning": "拟议的控制措施对特权账号而言可能是适度的，但若要将它用于所有账号，就需要另行说明增加的成本为何合理。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The proposed control may be proportionate",
+          "note": "proportionate 表示措施与风险相称，a separate case 指需要单独说明的理由。"
+        },
+        {
+          "phrase": "for privileged accounts,",
+          "note": ""
+        },
+        {
+          "phrase": "yet applying it to every account would require a separate case",
+          "note": ""
+        },
+        {
+          "phrase": "for the additional overhead.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "proportionate",
+        "privileged",
+        "overhead"
+      ]
+    },
+    {
+      "id": "devsecops-c2-08",
+      "text": "The two accounts can be reconciled if the support team was describing the first visible symptoms and the incident report was dating the underlying failure.",
+      "meaning": "如果支持团队说的是首次出现的可见症状，而事件报告标注的是底层故障的发生时间，那么两种说法可以相互吻合。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The two accounts can be reconciled",
+          "note": "reconcile 表示解释两种看似不同的说法如何同时成立。"
+        },
+        {
+          "phrase": "if the support team was describing the first visible symptoms",
+          "note": ""
+        },
+        {
+          "phrase": "and the incident report was dating the underlying failure.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "reconciled",
+        "symptoms",
+        "underlying"
+      ]
+    },
+    {
+      "id": "devsecops-c2-09",
+      "text": "On balance, the evidence supports a staged rollout, with the transition to full deployment contingent on stable results from the initial group.",
+      "meaning": "综合权衡后，证据支持分阶段发布，是否转为全面部署取决于首批发布结果是否稳定。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "On balance,",
+          "note": "On balance 引出权衡后的结论，contingent on 说明进一步行动取决于什么。"
+        },
+        {
+          "phrase": "the evidence supports a staged rollout,",
+          "note": ""
+        },
+        {
+          "phrase": "with the transition to full deployment contingent on stable results",
+          "note": ""
+        },
+        {
+          "phrase": "from the initial group.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "balance",
+        "contingent",
+        "initial"
+      ]
+    },
+    {
+      "id": "devsecops-c2-10",
+      "text": "The absence of new alerts is reassuring only insofar as the monitoring system can detect the kind of failure described in the incident report.",
+      "meaning": "只有当监控系统能检测到事件报告所述的这类故障时，没有新告警才是个让人放心的信号。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The absence of new alerts is reassuring only insofar as",
+          "note": "only insofar as 限定了前面判断在哪种条件或范围内成立。"
+        },
+        {
+          "phrase": "the monitoring system can detect the kind of failure",
+          "note": ""
+        },
+        {
+          "phrase": "described in the incident report.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "absence",
+        "reassuring",
+        "insofar"
+      ]
+    }
+  ]
+}

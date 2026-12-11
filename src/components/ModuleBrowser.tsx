@@ -1,6 +1,6 @@
 import { useEffect, useId, useState } from 'react'
 import { ChevronRight, Layers3, Repeat2, Workflow } from 'lucide-react'
-import curriculum from '../data/curriculum.json'
+import curriculum from '../data/curriculum'
 import type { State } from '../model'
 
 type Module = (typeof curriculum.modules)[number]

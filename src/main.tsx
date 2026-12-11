@@ -27,7 +27,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react'
-import curriculum from './data/curriculum.json'
+import curriculum from './data/curriculum'
 import {
   accuracy,
   blanks,

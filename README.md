@@ -44,7 +44,9 @@ Accuracy counts all character attempts. Correcting a mistake keeps the original 
 
 ## Add exercises
 
-Edit `src/data/curriculum.json`. Its JSON Schema lives beside it in `curriculum.schema.json`. Follow an existing item for a complete example.
+Edit the module file under `src/data/curriculum/`. The folders follow the categories in the module picker. For example, Technology → DevSecOps → A1 lives in `technology/devsecops/devsecops-a1.json`.
+
+When adding a module, list its path relative to `src/data/curriculum/` in the `modules` array in `src/data/curriculum.json`. The array sets the module order. See `curriculum.schema.json` for the module format.
 
 - Give each module and item a unique, permanent ID. Progress uses item IDs. Keep existing IDs when appending new material. Give a replacement exercise a new ID.
 - Use `categories` to define the topics in the module picker. Give each topic a unique ID and title. Add subtopics under `children`.

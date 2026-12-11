@@ -1,0 +1,442 @@
+{
+  "id": "devsecops-a2",
+  "categoryId": "devsecops",
+  "title": "A2 · 日常协作",
+  "category": "DevSecOps + Daily Life",
+  "scene": "both",
+  "description": "在代码审查、权限申请和发布交接中提出请求并给出简短更新。也会用相同难度的句型练习日常交流。",
+  "items": [
+    {
+      "id": "devsecops-a2-01",
+      "text": "Can you review this change before lunch?",
+      "meaning": "你能在午饭前审查这项改动吗？",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Can you review",
+          "note": "Can you 加动词原形，用来请同事帮忙。"
+        },
+        {
+          "phrase": "this change",
+          "note": ""
+        },
+        {
+          "phrase": "before lunch?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "review"
+      ]
+    },
+    {
+      "id": "devsecops-a2-02",
+      "text": "Please send me the scan report after the meeting.",
+      "meaning": "请在会议结束后把扫描报告发给我。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Please send me",
+          "note": "send me the report 中，me 表示接收人。"
+        },
+        {
+          "phrase": "the scan report",
+          "note": ""
+        },
+        {
+          "phrase": "after the meeting.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "send",
+        "scan"
+      ]
+    },
+    {
+      "id": "devsecops-a2-03",
+      "text": "I need read access to the logs.",
+      "meaning": "我需要日志的读取权限。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "I need",
+          "note": "need 加名词短语，直接说明自己需要什么。"
+        },
+        {
+          "phrase": "read access",
+          "note": ""
+        },
+        {
+          "phrase": "to the logs.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "read",
+        "access"
+      ]
+    },
+    {
+      "id": "devsecops-a2-04",
+      "text": "We fixed the build error this morning.",
+      "meaning": "我们今天早上修复了构建错误。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "We fixed",
+          "note": "fixed 用过去式，和已发生的时间 this morning 搭配。"
+        },
+        {
+          "phrase": "the build error",
+          "note": ""
+        },
+        {
+          "phrase": "this morning.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "fixed"
+      ]
+    },
+    {
+      "id": "devsecops-a2-05",
+      "text": "The next scan starts at nine.",
+      "meaning": "下一次扫描九点开始。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The next scan",
+          "note": ""
+        },
+        {
+          "phrase": "starts at",
+          "note": "at 加具体时间点。"
+        },
+        {
+          "phrase": "nine.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "starts"
+      ]
+    },
+    {
+      "id": "devsecops-a2-06",
+      "text": "Please check the test results before you deploy.",
+      "meaning": "请先检查测试结果，再部署。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Please check",
+          "note": ""
+        },
+        {
+          "phrase": "the test results",
+          "note": ""
+        },
+        {
+          "phrase": "before you deploy.",
+          "note": "before you deploy 说明两项操作的先后顺序。"
+        }
+      ],
+      "recallBlanks": [
+        "before",
+        "deploy"
+      ]
+    },
+    {
+      "id": "devsecops-a2-07",
+      "text": "I can check the logs, but I need more time.",
+      "meaning": "我可以检查日志，但需要更多时间。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "I can check",
+          "note": ""
+        },
+        {
+          "phrase": "the logs,",
+          "note": ""
+        },
+        {
+          "phrase": "but I need",
+          "note": "but 连接前后两句，说明自己能做什么以及面临的限制。"
+        },
+        {
+          "phrase": "more time.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "but"
+      ]
+    },
+    {
+      "id": "devsecops-a2-08",
+      "text": "Which account needs access to the dashboard?",
+      "meaning": "哪个账号需要访问仪表盘？",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Which account",
+          "note": "Which account 直接作主语，后面接 needs。"
+        },
+        {
+          "phrase": "needs access",
+          "note": ""
+        },
+        {
+          "phrase": "to the dashboard?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "which",
+        "account"
+      ]
+    },
+    {
+      "id": "devsecops-a2-09",
+      "text": "We are waiting for the release approval.",
+      "meaning": "我们正在等待发布审批。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "We are waiting for",
+          "note": "are waiting for 表示等待还在继续。"
+        },
+        {
+          "phrase": "the release approval.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "waiting",
+        "approval"
+      ]
+    },
+    {
+      "id": "devsecops-a2-10",
+      "text": "I'll update the ticket after the call.",
+      "meaning": "通话结束后我会更新工单。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "I'll update",
+          "note": "I'll 加动词原形，在这里表示承诺接下来会做的事。"
+        },
+        {
+          "phrase": "the ticket",
+          "note": ""
+        },
+        {
+          "phrase": "after the call.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "update",
+        "ticket"
+      ]
+    },
+    {
+      "id": "collocations-03",
+      "text": "Please make sure the tests pass.",
+      "meaning": "请确保测试通过。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Please",
+          "note": ""
+        },
+        {
+          "phrase": "make sure",
+          "note": "make sure 后面可以直接接完整的句子。"
+        },
+        {
+          "phrase": "the tests pass.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "make",
+        "sure"
+      ]
+    },
+    {
+      "id": "collocations-04",
+      "text": "I will take care of dinner.",
+      "meaning": "晚饭由我来安排。",
+      "contextTag": "Daily Life",
+      "chunks": [
+        {
+          "phrase": "I will",
+          "note": ""
+        },
+        {
+          "phrase": "take care of",
+          "note": "take care of 表示负责或照顾。"
+        },
+        {
+          "phrase": "dinner.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "care",
+        "of"
+      ]
+    },
+    {
+      "id": "collocations-06",
+      "text": "Let's keep in touch after the trip.",
+      "meaning": "旅行结束后我们保持联系吧。",
+      "contextTag": "Daily Life",
+      "chunks": [
+        {
+          "phrase": "Let's",
+          "note": ""
+        },
+        {
+          "phrase": "keep in touch",
+          "note": "keep in touch 表示保持联系。"
+        },
+        {
+          "phrase": "after the trip.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "keep",
+        "touch"
+      ]
+    },
+    {
+      "id": "collocations-08",
+      "text": "It depends on the weather.",
+      "meaning": "这取决于天气。",
+      "contextTag": "Daily Life",
+      "chunks": [
+        {
+          "phrase": "It depends",
+          "note": ""
+        },
+        {
+          "phrase": "on",
+          "note": "depend on 表示取决于。"
+        },
+        {
+          "phrase": "the weather.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "depends",
+        "on"
+      ]
+    },
+    {
+      "id": "paired-scenes-01",
+      "text": "Could you help me review this change?",
+      "meaning": "你可以帮我审查这处修改吗？",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Could you help me",
+          "note": ""
+        },
+        {
+          "phrase": "review",
+          "note": "Could you help me 后接动词原形，礼貌地请求帮助。"
+        },
+        {
+          "phrase": "this change?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "could",
+        "help",
+        "review"
+      ]
+    },
+    {
+      "id": "paired-scenes-02",
+      "text": "Could you help me carry this bag?",
+      "meaning": "你可以帮我提这个包吗？",
+      "contextTag": "Daily Life",
+      "chunks": [
+        {
+          "phrase": "Could you help me",
+          "note": ""
+        },
+        {
+          "phrase": "carry",
+          "note": "Could you help me 后接动词原形，礼貌地请求帮助。"
+        },
+        {
+          "phrase": "this bag?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "could",
+        "help",
+        "carry"
+      ]
+    },
+    {
+      "id": "paired-scenes-03",
+      "text": "Let me know when the build is ready.",
+      "meaning": "构建完成时请告诉我。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Let me know",
+          "note": ""
+        },
+        {
+          "phrase": "when",
+          "note": "Let me know when ... 请对方在某个时间通知自己。"
+        },
+        {
+          "phrase": "the build is ready.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "let",
+        "know",
+        "ready"
+      ]
+    },
+    {
+      "id": "paired-scenes-04",
+      "text": "Let me know when dinner is ready.",
+      "meaning": "晚饭准备好时请告诉我。",
+      "contextTag": "Daily Life",
+      "chunks": [
+        {
+          "phrase": "Let me know",
+          "note": ""
+        },
+        {
+          "phrase": "when",
+          "note": "Let me know when ... 请对方在某个时间通知自己。"
+        },
+        {
+          "phrase": "dinner is ready.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "let",
+        "know",
+        "ready"
+      ]
+    }
+  ]
+}

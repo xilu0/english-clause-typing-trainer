@@ -1,0 +1,276 @@
+{
+  "id": "devsecops-c1",
+  "categoryId": "devsecops",
+  "title": "C1 · 事件与审计",
+  "category": "DevSecOps",
+  "scene": "tech",
+  "description": "在事件报告和审计记录中，说明证据、判断、适用范围和后续责任。",
+  "items": [
+    {
+      "id": "devsecops-c1-01",
+      "text": "The available logs suggest that the failure began during deployment, although the exact trigger remains unclear.",
+      "meaning": "现有日志表明故障可能始于部署期间，但具体触发因素仍不明确。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The available logs suggest that",
+          "note": "suggest that 表示证据支持一种判断，同时保留不确定性。"
+        },
+        {
+          "phrase": "the failure began during deployment,",
+          "note": ""
+        },
+        {
+          "phrase": "although the exact trigger remains unclear.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "suggest",
+        "trigger",
+        "remains"
+      ]
+    },
+    {
+      "id": "devsecops-c1-02",
+      "text": "For audit purposes, the record should distinguish between who approved the exception and who applied it.",
+      "meaning": "为便于审计，记录应区分谁批准了例外，以及谁执行了这项例外。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "For audit purposes,",
+          "note": ""
+        },
+        {
+          "phrase": "the record should distinguish between",
+          "note": "distinguish between A and B 用于明确区分两项内容。"
+        },
+        {
+          "phrase": "who approved the exception",
+          "note": ""
+        },
+        {
+          "phrase": "and who applied it.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "distinguish",
+        "approved",
+        "applied"
+      ]
+    },
+    {
+      "id": "devsecops-c1-03",
+      "text": "The fact that the service recovered does not establish that the underlying issue has been resolved.",
+      "meaning": "服务恢复这一事实，并不能证明根本问题已得到解决。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The fact that the service recovered",
+          "note": ""
+        },
+        {
+          "phrase": "does not establish that",
+          "note": "does not establish that 表示手头的事实不足以证实某个结论。"
+        },
+        {
+          "phrase": "the underlying issue has been resolved.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "establish",
+        "underlying",
+        "resolved"
+      ]
+    },
+    {
+      "id": "devsecops-c1-04",
+      "text": "Because the access review covered only production accounts, its findings should not be generalized to the wider environment.",
+      "meaning": "由于权限审查只覆盖生产账号，不能把这些发现推广到更广的环境。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Because the access review covered only production accounts,",
+          "note": ""
+        },
+        {
+          "phrase": "its findings should not be generalized to",
+          "note": "be generalized to 表示把局部结论推广到更大的范围。"
+        },
+        {
+          "phrase": "the wider environment.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "covered",
+        "generalized",
+        "wider"
+      ]
+    },
+    {
+      "id": "devsecops-c1-05",
+      "text": "Pending confirmation from the service owners, the incident report will list the affected services as provisional.",
+      "meaning": "在服务负责人确认前，事件报告会将受影响的服务名单标为暂定。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Pending confirmation from the service owners,",
+          "note": "Pending confirmation 用于说明在得到确认前如何处理。"
+        },
+        {
+          "phrase": "the incident report will list the affected services",
+          "note": ""
+        },
+        {
+          "phrase": "as provisional.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "pending",
+        "affected",
+        "provisional"
+      ]
+    },
+    {
+      "id": "devsecops-c1-06",
+      "text": "The report attributes the delay to a gap in the handover process, citing two conflicting approval records.",
+      "meaning": "报告将延误归因于交接流程的缺口，并引用了两份相互矛盾的审批记录。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The report attributes the delay to",
+          "note": "attribute A to B 表示把 A 归因于 B，citing 引出所依据的材料。"
+        },
+        {
+          "phrase": "a gap in the handover process,",
+          "note": ""
+        },
+        {
+          "phrase": "citing two conflicting approval records.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "attributes",
+        "citing",
+        "conflicting"
+      ]
+    },
+    {
+      "id": "devsecops-c1-07",
+      "text": "Had the approval record been complete, the reviewers could have verified the decision without contacting the release team.",
+      "meaning": "如果审批记录当时是完整的，审查人员本可以在不联系发布团队的情况下核实这项决定。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Had the approval record been complete,",
+          "note": "Had the record been complete 是过去反事实条件句的倒装形式。"
+        },
+        {
+          "phrase": "the reviewers could have verified the decision",
+          "note": ""
+        },
+        {
+          "phrase": "without contacting the release team.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had",
+        "verified",
+        "contacting"
+      ]
+    },
+    {
+      "id": "devsecops-c1-08",
+      "text": "Any exception granted during the incident should be documented alongside its expiry date and the name of its owner.",
+      "meaning": "事件期间批准的任何例外都应记录在案，同时注明到期日期和负责人姓名。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Any exception granted during the incident",
+          "note": ""
+        },
+        {
+          "phrase": "should be documented alongside",
+          "note": "alongside 表示把相关信息一并记录。"
+        },
+        {
+          "phrase": "its expiry date",
+          "note": ""
+        },
+        {
+          "phrase": "and the name of its owner.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "granted",
+        "alongside",
+        "expiry"
+      ]
+    },
+    {
+      "id": "devsecops-c1-09",
+      "text": "The corrective action addresses the immediate configuration error, while the follow-up review will examine how the error went unnoticed.",
+      "meaning": "纠正措施解决眼前的配置错误，后续复盘则会调查这个错误为何未被发现。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The corrective action addresses",
+          "note": "address 在这里表示处理问题，while 用来区分眼前措施和后续工作。"
+        },
+        {
+          "phrase": "the immediate configuration error,",
+          "note": ""
+        },
+        {
+          "phrase": "while the follow-up review will examine",
+          "note": ""
+        },
+        {
+          "phrase": "how the error went unnoticed.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "addresses",
+        "immediate",
+        "unnoticed"
+      ]
+    },
+    {
+      "id": "devsecops-c1-10",
+      "text": "To the extent that the available evidence permits, the timeline should separate confirmed events from estimates.",
+      "meaning": "在现有证据允许的范围内，时间线应将已确认的事件与推测区分开来。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "To the extent that",
+          "note": "To the extent that 为陈述设定适用范围。"
+        },
+        {
+          "phrase": "the available evidence permits,",
+          "note": ""
+        },
+        {
+          "phrase": "the timeline should separate confirmed events",
+          "note": ""
+        },
+        {
+          "phrase": "from estimates.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "extent",
+        "permits",
+        "estimates"
+      ]
+    }
+  ]
+}

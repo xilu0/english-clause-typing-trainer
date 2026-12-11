@@ -1,0 +1,380 @@
+{
+  "id": "grammar-concepts",
+  "categoryId": "grammar",
+  "title": "语法概念练习",
+  "category": "词典与语法",
+  "scene": "both",
+  "description": "从词性和词典标签开始，练习限定词、助动词、小品词和倒装句。",
+  "items": [
+    {
+      "id": "grammar-concepts-a1-01",
+      "text": "A noun can name a place.",
+      "meaning": "名词可以给地点命名。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "A noun",
+          "note": "noun 表示名词，词典里也可能缩写为 n.。"
+        },
+        {
+          "phrase": "can name a place.",
+          "note": "例如 park 可以用来指一个公园。"
+        }
+      ],
+      "recallBlanks": [
+        "noun"
+      ]
+    },
+    {
+      "id": "grammar-concepts-a1-02",
+      "text": "We walk to school.",
+      "meaning": "我们走路去上学。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "We walk",
+          "note": "walk 在这里表示动作，是动词。词典可能用 v. 标出动词。"
+        },
+        {
+          "phrase": "to school.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "walk"
+      ]
+    },
+    {
+      "id": "grammar-concepts-a1-03",
+      "text": "The quiet dog walks slowly.",
+      "meaning": "那只安静的狗慢慢地走。",
+      "contextTag": "形容词和副词",
+      "chunks": [
+        {
+          "phrase": "The quiet dog",
+          "note": "quiet 描述名词 dog，是形容词（adj.）。"
+        },
+        {
+          "phrase": "walks slowly.",
+          "note": "slowly 说明 walks 的方式，是副词（adv.）。"
+        }
+      ],
+      "recallBlanks": [
+        "quiet",
+        "slowly"
+      ]
+    },
+    {
+      "id": "grammar-concepts-a2-01",
+      "text": "This bag has an apple inside.",
+      "meaning": "这个包里有一个苹果。",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "This bag",
+          "note": "this 是限定词（det.），指明是这个包。"
+        },
+        {
+          "phrase": "has an apple",
+          "note": "an 是不定冠词，放在以元音音素开头的 apple 前。"
+        },
+        {
+          "phrase": "inside.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "this",
+        "an"
+      ]
+    },
+    {
+      "id": "grammar-concepts-a2-02",
+      "text": "Start is a synonym for begin.",
+      "meaning": "start 是 begin 的同义词。",
+      "contextTag": "同义词",
+      "chunks": [
+        {
+          "phrase": "Start is a synonym",
+          "note": "synonym 表示同义词，意思相同或相近。"
+        },
+        {
+          "phrase": "for begin.",
+          "note": "说开始一节课时，可以用 start 或 begin。"
+        }
+      ],
+      "recallBlanks": [
+        "synonym",
+        "begin"
+      ]
+    },
+    {
+      "id": "grammar-concepts-a2-03",
+      "text": "Cold is an antonym of hot.",
+      "meaning": "cold 是 hot 的反义词。",
+      "contextTag": "反义词",
+      "chunks": [
+        {
+          "phrase": "Cold is an antonym",
+          "note": "antonym 表示反义词。词典也可能用 opposite。"
+        },
+        {
+          "phrase": "of hot.",
+          "note": "指温度时，cold 和 hot 的意思相反。"
+        }
+      ],
+      "recallBlanks": [
+        "antonym",
+        "hot"
+      ]
+    },
+    {
+      "id": "grammar-concepts-b1-01",
+      "text": "I need two cups of rice.",
+      "meaning": "我需要两杯米。",
+      "contextTag": "可数与不可数名词",
+      "chunks": [
+        {
+          "phrase": "I need",
+          "note": ""
+        },
+        {
+          "phrase": "two cups of rice.",
+          "note": "在这里 rice 是不可数名词（[U]）。用可数名词 cups 来计量。"
+        }
+      ],
+      "recallBlanks": [
+        "cups",
+        "rice"
+      ]
+    },
+    {
+      "id": "grammar-concepts-b1-02",
+      "text": "Mia fixed the broken chair.",
+      "meaning": "米娅修好了坏掉的椅子。",
+      "contextTag": "及物动词",
+      "chunks": [
+        {
+          "phrase": "Mia fixed",
+          "note": "fixed 在这里是及物用法，词典可能标为 [T]。"
+        },
+        {
+          "phrase": "the broken chair.",
+          "note": "the broken chair 是 fixed 的直接宾语。"
+        }
+      ],
+      "recallBlanks": [
+        "fixed",
+        "chair"
+      ]
+    },
+    {
+      "id": "grammar-concepts-b1-03",
+      "text": "The guests arrived after lunch.",
+      "meaning": "客人们在午饭后到了。",
+      "contextTag": "不及物动词",
+      "chunks": [
+        {
+          "phrase": "The guests arrived",
+          "note": "arrived 在这里没有直接宾语，是不及物用法（[I]）。"
+        },
+        {
+          "phrase": "after lunch.",
+          "note": "after lunch 是介词短语，说明什么时候到。"
+        }
+      ],
+      "recallBlanks": [
+        "arrived",
+        "after"
+      ]
+    },
+    {
+      "id": "grammar-concepts-b2-01",
+      "text": "Did you lock the door before leaving?",
+      "meaning": "你离开前锁门了吗？",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "Did you lock the door",
+          "note": "助动词 did 放在主语 you 前构成过去时的疑问句。主要动词 lock 用原形。"
+        },
+        {
+          "phrase": "before leaving?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did",
+        "lock"
+      ]
+    },
+    {
+      "id": "grammar-concepts-b2-02",
+      "text": "Please put it back on the shelf.",
+      "meaning": "请把它放回架子上。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "Please put it back",
+          "note": "back 是小品词。宾语是代词 it 时，要放在 put 和 back 之间。"
+        },
+        {
+          "phrase": "on the shelf.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "it",
+        "back"
+      ]
+    },
+    {
+      "id": "grammar-concepts-b2-03",
+      "text": "You can count on us for help.",
+      "meaning": "你可以指望我们帮忙。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "You can count on us",
+          "note": "count on 表示指望。介词 on 的宾语 us 放在它后面。"
+        },
+        {
+          "phrase": "for help.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "on",
+        "us"
+      ]
+    },
+    {
+      "id": "grammar-concepts-c1-01",
+      "text": "Rarely have I heard such a clear explanation.",
+      "meaning": "我很少听到这么清楚的解释。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "Rarely have I heard",
+          "note": "rarely 放在句首时，助动词 have 放在主语 I 前。"
+        },
+        {
+          "phrase": "such a clear explanation.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "rarely",
+        "have"
+      ]
+    },
+    {
+      "id": "grammar-concepts-c1-02",
+      "text": "Only after the meeting did we see the full report.",
+      "meaning": "直到会议结束后，我们才看到完整的报告。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only after the meeting",
+          "note": "only after 引出的时间短语放在句首。"
+        },
+        {
+          "phrase": "did we see the full report.",
+          "note": "主句的助动词 did 放在主语 we 前，see 用原形。"
+        }
+      ],
+      "recallBlanks": [
+        "only",
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-concepts-c1-03",
+      "text": "Please retain this receipt for your records.",
+      "meaning": "请保留这张收据作为记录。",
+      "contextTag": "正式用法标签",
+      "chunks": [
+        {
+          "phrase": "Please retain this receipt",
+          "note": "retain 是比 keep 更正式的用词，适合收据上的说明。"
+        },
+        {
+          "phrase": "for your records.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "retain",
+        "records"
+      ]
+    },
+    {
+      "id": "grammar-concepts-c2-01",
+      "text": "Were the plan to change, we would need more time.",
+      "meaning": "如果计划有变，我们就需要更多时间。",
+      "contextTag": "条件倒装",
+      "chunks": [
+        {
+          "phrase": "Were the plan to change,",
+          "note": "正式语境中，Were the plan to change 相当于 If the plan were to change。"
+        },
+        {
+          "phrase": "we would need more time.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were",
+        "would"
+      ]
+    },
+    {
+      "id": "grammar-concepts-c2-02",
+      "text": "Had I checked the address, I would have found the right office.",
+      "meaning": "如果我核对过地址，就会找到正确的办公室。",
+      "contextTag": "条件倒装",
+      "chunks": [
+        {
+          "phrase": "Had I checked the address,",
+          "note": "Had I checked 相当于 If I had checked，表示与过去事实相反的条件。"
+        },
+        {
+          "phrase": "I would have found",
+          "note": "would have found 表示这个条件本来会带来的结果。"
+        },
+        {
+          "phrase": "the right office.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had",
+        "checked"
+      ]
+    },
+    {
+      "id": "grammar-concepts-c2-03",
+      "text": "Her first question opened the door to a wider debate.",
+      "meaning": "她的第一个问题引出了更广泛的讨论。",
+      "contextTag": "比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "Her first question",
+          "note": ""
+        },
+        {
+          "phrase": "opened the door to",
+          "note": "opened the door to 在这里表示为某事创造条件。词典可能将这一义项标为 figurative（比喻）。"
+        },
+        {
+          "phrase": "a wider debate.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "opened",
+        "debate"
+      ]
+    }
+  ]
+}

@@ -4,19 +4,30 @@ const read = (name) =>
   JSON.parse(
     fs.readFileSync(new URL('../src/data/' + name, import.meta.url), 'utf8'),
   )
-const data = read('curriculum.json')
+const { modules: modulePaths, ...metadata } = read('curriculum.json')
+const modulePathPattern = /^(?:[a-z0-9-]+\/)+[a-z0-9-]+\.json$/
+if (!Array.isArray(modulePaths) || modulePaths.some((path) => (
+  typeof path !== 'string' || !modulePathPattern.test(path)
+))) {
+  throw Error('Expected a list of module paths in curriculum.json')
+}
+const data = {
+  ...metadata,
+  modules: modulePaths.map((path) => read('curriculum/' + path)),
+}
 const ajv = new Ajv({ allErrors: true })
 function checkSchema(data, name) {
   const validate = ajv.compile(read(name))
   if (!validate(data)) throw Error(name + ': ' + JSON.stringify(validate.errors, null, 2))
 }
 checkSchema(data, 'curriculum.schema.json')
-const categoryIds = new Set()
-function checkCategories(categories) {
+const categoryFolders = new Map()
+function checkCategories(categories, parent = '') {
   for (const { id, children = [] } of categories) {
-    if (categoryIds.has(id)) throw Error('Duplicate category ID: ' + id)
-    categoryIds.add(id)
-    checkCategories(children)
+    if (categoryFolders.has(id)) throw Error('Duplicate category ID: ' + id)
+    const folder = parent + id + '/'
+    categoryFolders.set(id, folder)
+    checkCategories(children, folder)
   }
 }
 checkCategories(data.categories)
@@ -26,10 +37,14 @@ function checkId(id) {
   if (ids.has(id)) throw Error('Duplicate ID: ' + id)
   ids.add(id)
 }
-for (const module of data.modules) {
+for (const [index, module] of data.modules.entries()) {
   checkId(module.id)
-  if (!categoryIds.has(module.categoryId))
+  const folder = categoryFolders.get(module.categoryId)
+  if (!folder)
     throw Error('Unknown category ID for ' + module.id + ': ' + module.categoryId)
+  const expectedPath = folder + module.id + '.json'
+  if (modulePaths[index] !== expectedPath)
+    throw Error('Expected module file at ' + expectedPath + ', found ' + modulePaths[index])
   for (const item of module.items) {
     checkId(item.id)
     if (item.chunks.map((c) => c.phrase).join(' ') !== item.text)
