@@ -1,0 +1,250 @@
+{
+  "id": "jd-devops",
+  "title": "DevOps · 开发运维工程师",
+  "categoryId": "job-description",
+  "category": "持续交付与环境管理",
+  "scene": "tech",
+  "description": "根据 BlueMatrix 的英文招聘信息改编，练习持续交付与环境管理相关的岗位职责和任职要求。",
+  "items": [
+    {
+      "id": "jd-devops-01",
+      "text": "You will support deployments across several environments.",
+      "meaning": "你将为多个环境的部署提供支持。",
+      "contextTag": "岗位概况",
+      "chunks": [
+        {
+          "phrase": "You will support deployments",
+          "note": "你将支持部署工作"
+        },
+        {
+          "phrase": "across several environments.",
+          "note": "覆盖多个环境"
+        }
+      ],
+      "recallBlanks": [
+        "deployments",
+        "environments"
+      ]
+    },
+    {
+      "id": "jd-devops-02",
+      "text": "Build delivery pipelines with GoCD and GitLab.",
+      "meaning": "使用 GoCD 和 GitLab 构建交付流水线。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Build delivery pipelines",
+          "note": "构建交付流水线"
+        },
+        {
+          "phrase": "with GoCD and GitLab.",
+          "note": "使用 GoCD 和 GitLab"
+        }
+      ],
+      "recallBlanks": [
+        "pipelines",
+        "GitLab"
+      ]
+    },
+    {
+      "id": "jd-devops-03",
+      "text": "Keep Terraform modules easy to reuse.",
+      "meaning": "确保 Terraform 模块易于复用。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Keep Terraform modules",
+          "note": "确保 Terraform 模块"
+        },
+        {
+          "phrase": "easy to reuse.",
+          "note": "方便复用"
+        }
+      ],
+      "recallBlanks": [
+        "Terraform",
+        "reuse"
+      ]
+    },
+    {
+      "id": "jd-devops-04",
+      "text": "Use Terragrunt to manage infrastructure configurations.",
+      "meaning": "使用 Terragrunt 管理基础设施配置。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Use Terragrunt",
+          "note": "使用 Terragrunt"
+        },
+        {
+          "phrase": "to manage infrastructure configurations.",
+          "note": "管理基础设施配置"
+        }
+      ],
+      "recallBlanks": [
+        "Terragrunt",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "jd-devops-05",
+      "text": "Automate environment setup with Ansible playbooks.",
+      "meaning": "使用 Ansible 剧本自动搭建环境。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Automate environment setup",
+          "note": "自动化环境搭建"
+        },
+        {
+          "phrase": "with Ansible playbooks.",
+          "note": "使用 Ansible 剧本"
+        }
+      ],
+      "recallBlanks": [
+        "environment",
+        "playbooks"
+      ]
+    },
+    {
+      "id": "jd-devops-06",
+      "text": "Tune Linux systems in a hybrid cloud.",
+      "meaning": "优化混合云中的 Linux 系统。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Tune Linux systems",
+          "note": "优化 Linux 系统"
+        },
+        {
+          "phrase": "in a hybrid cloud.",
+          "note": "在混合云中"
+        }
+      ],
+      "recallBlanks": [
+        "systems",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "jd-devops-07",
+      "text": "Package applications as Docker images.",
+      "meaning": "将应用打包成 Docker 镜像。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Package applications",
+          "note": "打包应用"
+        },
+        {
+          "phrase": "as Docker images.",
+          "note": "制作为 Docker 镜像"
+        }
+      ],
+      "recallBlanks": [
+        "applications",
+        "Docker"
+      ]
+    },
+    {
+      "id": "jd-devops-08",
+      "text": "Maintain Kubernetes clusters across deployment stages.",
+      "meaning": "维护各个部署阶段的 Kubernetes 集群。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Maintain Kubernetes clusters",
+          "note": "维护 Kubernetes 集群"
+        },
+        {
+          "phrase": "across deployment stages.",
+          "note": "覆盖各个部署阶段"
+        }
+      ],
+      "recallBlanks": [
+        "Kubernetes",
+        "deployment"
+      ]
+    },
+    {
+      "id": "jd-devops-09",
+      "text": "Help diagnose database cluster issues.",
+      "meaning": "协助诊断数据库集群问题。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Help diagnose",
+          "note": "协助诊断"
+        },
+        {
+          "phrase": "database cluster issues.",
+          "note": "数据库集群问题"
+        }
+      ],
+      "recallBlanks": [
+        "diagnose",
+        "database"
+      ]
+    },
+    {
+      "id": "jd-devops-10",
+      "text": "Set up log pipelines for application teams.",
+      "meaning": "为应用团队搭建日志流水线。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Set up log pipelines",
+          "note": "搭建日志流水线"
+        },
+        {
+          "phrase": "for application teams.",
+          "note": "为应用团队服务"
+        }
+      ],
+      "recallBlanks": [
+        "pipelines",
+        "application"
+      ]
+    },
+    {
+      "id": "jd-devops-11",
+      "text": "The role requires at least four years of DevOps experience.",
+      "meaning": "该岗位要求至少四年 DevOps 经验。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "The role requires",
+          "note": "该岗位要求"
+        },
+        {
+          "phrase": "at least four years of DevOps experience.",
+          "note": "至少四年 DevOps 经验"
+        }
+      ],
+      "recallBlanks": [
+        "requires",
+        "experience"
+      ]
+    },
+    {
+      "id": "jd-devops-12",
+      "text": "Candidates should have practical experience with AWS and Linux.",
+      "meaning": "候选人应具备 AWS 和 Linux 实操经验。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "Candidates should have",
+          "note": "候选人应具备"
+        },
+        {
+          "phrase": "practical experience with AWS and Linux.",
+          "note": "AWS 和 Linux 实操经验"
+        }
+      ],
+      "recallBlanks": [
+        "Candidates",
+        "experience"
+      ]
+    }
+  ]
+}

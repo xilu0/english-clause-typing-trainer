@@ -1,0 +1,250 @@
+{
+  "id": "jd-infra",
+  "title": "基础设施运维 · Infrastructure Operations Engineer",
+  "categoryId": "job-description",
+  "category": "GPU 集群与硬件运维",
+  "scene": "tech",
+  "description": "根据 Mirantis 的英文招聘信息改编，练习GPU 集群与硬件运维相关的岗位职责和任职要求。",
+  "items": [
+    {
+      "id": "jd-infra-01",
+      "text": "You will support large clusters of NVIDIA GPUs.",
+      "meaning": "你将维护大规模 NVIDIA GPU 集群。",
+      "contextTag": "岗位概况",
+      "chunks": [
+        {
+          "phrase": "You will support",
+          "note": "你将维护"
+        },
+        {
+          "phrase": "large clusters of NVIDIA GPUs.",
+          "note": "大规模 NVIDIA GPU 集群"
+        }
+      ],
+      "recallBlanks": [
+        "support",
+        "clusters"
+      ]
+    },
+    {
+      "id": "jd-infra-02",
+      "text": "Lead the response to major infrastructure incidents.",
+      "meaning": "牵头响应重大基础设施故障。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Lead the response",
+          "note": "牵头响应"
+        },
+        {
+          "phrase": "to major infrastructure incidents.",
+          "note": "重大基础设施故障"
+        }
+      ],
+      "recallBlanks": [
+        "response",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "jd-infra-03",
+      "text": "Help other engineers resolve complex platform issues.",
+      "meaning": "帮助其他工程师解决复杂的平台问题。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Help other engineers",
+          "note": "帮助其他工程师"
+        },
+        {
+          "phrase": "resolve complex platform issues.",
+          "note": "解决复杂的平台问题"
+        }
+      ],
+      "recallBlanks": [
+        "engineers",
+        "platform"
+      ]
+    },
+    {
+      "id": "jd-infra-04",
+      "text": "Trace network delays between compute nodes.",
+      "meaning": "追查计算节点之间的网络延迟。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Trace network delays",
+          "note": "追查网络延迟"
+        },
+        {
+          "phrase": "between compute nodes.",
+          "note": "计算节点之间的"
+        }
+      ],
+      "recallBlanks": [
+        "network",
+        "between"
+      ]
+    },
+    {
+      "id": "jd-infra-05",
+      "text": "Determine whether storage is limiting performance.",
+      "meaning": "判断存储是否限制了性能。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Determine whether storage",
+          "note": "判断存储是否"
+        },
+        {
+          "phrase": "is limiting performance.",
+          "note": "限制了性能"
+        }
+      ],
+      "recallBlanks": [
+        "Determine",
+        "performance"
+      ]
+    },
+    {
+      "id": "jd-infra-06",
+      "text": "Investigate hardware faults with equipment vendors.",
+      "meaning": "与设备供应商一起排查硬件故障。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Investigate hardware faults",
+          "note": "排查硬件故障"
+        },
+        {
+          "phrase": "with equipment vendors.",
+          "note": "与设备供应商合作"
+        }
+      ],
+      "recallBlanks": [
+        "Investigate",
+        "equipment"
+      ]
+    },
+    {
+      "id": "jd-infra-07",
+      "text": "Coordinate repairs with data center staff.",
+      "meaning": "与数据中心人员协调维修工作。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Coordinate repairs",
+          "note": "协调维修工作"
+        },
+        {
+          "phrase": "with data center staff.",
+          "note": "与数据中心人员合作"
+        }
+      ],
+      "recallBlanks": [
+        "Coordinate",
+        "center"
+      ]
+    },
+    {
+      "id": "jd-infra-08",
+      "text": "Review capacity trends to identify risks early.",
+      "meaning": "分析容量变化趋势，尽早发现风险。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Review capacity trends",
+          "note": "分析容量变化趋势"
+        },
+        {
+          "phrase": "to identify risks early.",
+          "note": "尽早发现风险"
+        }
+      ],
+      "recallBlanks": [
+        "capacity",
+        "identify"
+      ]
+    },
+    {
+      "id": "jd-infra-09",
+      "text": "Restore service after a platform outage.",
+      "meaning": "平台中断后恢复服务。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Restore service",
+          "note": "恢复服务"
+        },
+        {
+          "phrase": "after a platform outage.",
+          "note": "平台中断后"
+        }
+      ],
+      "recallBlanks": [
+        "Restore",
+        "platform"
+      ]
+    },
+    {
+      "id": "jd-infra-10",
+      "text": "Lead technical reviews to prevent repeat incidents.",
+      "meaning": "主持技术复盘，避免同类故障再次发生。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Lead technical reviews",
+          "note": "主持技术复盘"
+        },
+        {
+          "phrase": "to prevent repeat incidents.",
+          "note": "避免同类故障再次发生"
+        }
+      ],
+      "recallBlanks": [
+        "technical",
+        "incidents"
+      ]
+    },
+    {
+      "id": "jd-infra-11",
+      "text": "This senior role requires strong Linux troubleshooting skills.",
+      "meaning": "该高级岗位要求扎实的 Linux 排障能力。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "This senior role requires",
+          "note": "该高级岗位要求"
+        },
+        {
+          "phrase": "strong Linux troubleshooting skills.",
+          "note": "扎实的 Linux 排障能力"
+        }
+      ],
+      "recallBlanks": [
+        "requires",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "jd-infra-12",
+      "text": "You should be comfortable diagnosing Kubernetes issues.",
+      "meaning": "你应能熟练诊断 Kubernetes 问题。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "You should be comfortable",
+          "note": "你应能熟练地"
+        },
+        {
+          "phrase": "diagnosing Kubernetes issues.",
+          "note": "诊断 Kubernetes 问题"
+        }
+      ],
+      "recallBlanks": [
+        "comfortable",
+        "diagnosing"
+      ]
+    }
+  ]
+}

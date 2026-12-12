@@ -1,0 +1,249 @@
+{
+  "id": "jd-sre",
+  "title": "SRE · 站点可靠性工程师",
+  "categoryId": "job-description",
+  "category": "数据库可靠性",
+  "scene": "tech",
+  "description": "根据 Backblaze 的英文招聘信息改编，练习数据库可靠性相关的岗位职责和任职要求。",
+  "items": [
+    {
+      "id": "jd-sre-01",
+      "text": "You will help keep production databases available.",
+      "meaning": "你将协助保障生产数据库的可用性。",
+      "contextTag": "岗位概况",
+      "chunks": [
+        {
+          "phrase": "You will help keep",
+          "note": "你将协助保障"
+        },
+        {
+          "phrase": "production databases available.",
+          "note": "生产数据库可用"
+        }
+      ],
+      "recallBlanks": [
+        "production"
+      ]
+    },
+    {
+      "id": "jd-sre-02",
+      "text": "Our team supports both Vitess and Cassandra.",
+      "meaning": "我们团队负责维护 Vitess 和 Cassandra。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Our team supports",
+          "note": "团队负责维护"
+        },
+        {
+          "phrase": "both Vitess and Cassandra.",
+          "note": "两种数据库系统 Vitess 和 Cassandra"
+        }
+      ],
+      "recallBlanks": [
+        "supports",
+        "Cassandra"
+      ]
+    },
+    {
+      "id": "jd-sre-03",
+      "text": "Work with service owners to define reliability targets.",
+      "meaning": "与服务负责人共同制定可靠性目标。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Work with service owners",
+          "note": "与服务负责人合作"
+        },
+        {
+          "phrase": "to define reliability targets.",
+          "note": "制定可靠性目标"
+        }
+      ],
+      "recallBlanks": [
+        "service",
+        "reliability"
+      ]
+    },
+    {
+      "id": "jd-sre-04",
+      "text": "Choose indicators that reflect user experience.",
+      "meaning": "选择能反映用户体验的指标。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Choose indicators",
+          "note": "选择指标"
+        },
+        {
+          "phrase": "that reflect user experience.",
+          "note": "能够反映用户体验"
+        }
+      ],
+      "recallBlanks": [
+        "indicators",
+        "experience"
+      ]
+    },
+    {
+      "id": "jd-sre-05",
+      "text": "Track how much of the error budget remains.",
+      "meaning": "跟踪剩余的错误预算。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Track how much",
+          "note": "跟踪还剩多少"
+        },
+        {
+          "phrase": "of the error budget remains.",
+          "note": "可容许的错误额度"
+        }
+      ],
+      "recallBlanks": [
+        "Track",
+        "remains"
+      ]
+    },
+    {
+      "id": "jd-sre-06",
+      "text": "Adjust alerts when service objectives change.",
+      "meaning": "服务目标变化时，调整告警。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Adjust alerts",
+          "note": "调整告警"
+        },
+        {
+          "phrase": "when service objectives change.",
+          "note": "当服务目标变化时"
+        }
+      ],
+      "recallBlanks": [
+        "Adjust",
+        "objectives"
+      ]
+    },
+    {
+      "id": "jd-sre-07",
+      "text": "Join the on-call rotation and respond to incidents.",
+      "meaning": "参加轮值并响应故障。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Join the on-call rotation",
+          "note": "参加轮值"
+        },
+        {
+          "phrase": "and respond to incidents.",
+          "note": "并响应故障"
+        }
+      ],
+      "recallBlanks": [
+        "rotation",
+        "incidents"
+      ]
+    },
+    {
+      "id": "jd-sre-08",
+      "text": "Handle database issues that other teams escalate.",
+      "meaning": "处理其他团队升级上报的数据库问题。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Handle database issues",
+          "note": "处理数据库问题"
+        },
+        {
+          "phrase": "that other teams escalate.",
+          "note": "由其他团队升级上报的"
+        }
+      ],
+      "recallBlanks": [
+        "database",
+        "escalate"
+      ]
+    },
+    {
+      "id": "jd-sre-09",
+      "text": "After each incident, help identify the root cause.",
+      "meaning": "每次故障后，协助查明根因。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "After each incident,",
+          "note": "每次故障后"
+        },
+        {
+          "phrase": "help identify the root cause.",
+          "note": "协助查明根因"
+        }
+      ],
+      "recallBlanks": [
+        "incident",
+        "identify"
+      ]
+    },
+    {
+      "id": "jd-sre-10",
+      "text": "Automate routine maintenance to reduce manual work.",
+      "meaning": "将日常维护自动化，减少人工操作。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Automate routine maintenance",
+          "note": "将日常维护自动化"
+        },
+        {
+          "phrase": "to reduce manual work.",
+          "note": "减少人工操作"
+        }
+      ],
+      "recallBlanks": [
+        "maintenance",
+        "reduce"
+      ]
+    },
+    {
+      "id": "jd-sre-11",
+      "text": "You should understand how distributed databases scale.",
+      "meaning": "你需要了解分布式数据库如何扩展。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "You should understand",
+          "note": "你需要了解"
+        },
+        {
+          "phrase": "how distributed databases scale.",
+          "note": "分布式数据库如何扩展"
+        }
+      ],
+      "recallBlanks": [
+        "understand",
+        "distributed"
+      ]
+    },
+    {
+      "id": "jd-sre-12",
+      "text": "We value engineers who follow problems through to resolution.",
+      "meaning": "我们看重能跟进问题直至解决的工程师。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "We value engineers",
+          "note": "我们看重这样的工程师"
+        },
+        {
+          "phrase": "who follow problems through to resolution.",
+          "note": "能跟进问题直至解决"
+        }
+      ],
+      "recallBlanks": [
+        "engineers",
+        "resolution"
+      ]
+    }
+  ]
+}

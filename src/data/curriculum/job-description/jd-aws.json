@@ -1,0 +1,250 @@
+{
+  "id": "jd-aws",
+  "title": "AWS 云平台运维 · Cloud Operations Engineer",
+  "categoryId": "job-description",
+  "category": "云监控与补丁管理",
+  "scene": "tech",
+  "description": "根据 IT Associates 的英文招聘信息改编，练习云监控与补丁管理相关的岗位职责和任职要求。",
+  "items": [
+    {
+      "id": "jd-aws-01",
+      "text": "You will monitor workloads running on AWS.",
+      "meaning": "你将监控运行在 AWS 上的工作负载。",
+      "contextTag": "岗位概况",
+      "chunks": [
+        {
+          "phrase": "You will monitor",
+          "note": "你将监控"
+        },
+        {
+          "phrase": "workloads running on AWS.",
+          "note": "运行在 AWS 上的工作负载"
+        }
+      ],
+      "recallBlanks": [
+        "monitor",
+        "workloads"
+      ]
+    },
+    {
+      "id": "jd-aws-02",
+      "text": "This remote contract lasts six months.",
+      "meaning": "这份远程工作合同为期六个月。",
+      "contextTag": "岗位概况",
+      "chunks": [
+        {
+          "phrase": "This remote contract",
+          "note": "这份远程工作合同"
+        },
+        {
+          "phrase": "lasts six months.",
+          "note": "期限为六个月"
+        }
+      ],
+      "recallBlanks": [
+        "contract",
+        "months"
+      ]
+    },
+    {
+      "id": "jd-aws-03",
+      "text": "Use CloudWatch to track service health.",
+      "meaning": "使用 CloudWatch 跟踪服务健康状况。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Use CloudWatch",
+          "note": "使用 CloudWatch"
+        },
+        {
+          "phrase": "to track service health.",
+          "note": "跟踪服务健康状况"
+        }
+      ],
+      "recallBlanks": [
+        "CloudWatch",
+        "service"
+      ]
+    },
+    {
+      "id": "jd-aws-04",
+      "text": "Review Grafana dashboards for unusual activity.",
+      "meaning": "查看 Grafana 仪表盘，留意异常活动。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Review Grafana dashboards",
+          "note": "查看 Grafana 仪表盘"
+        },
+        {
+          "phrase": "for unusual activity.",
+          "note": "留意异常活动"
+        }
+      ],
+      "recallBlanks": [
+        "dashboards",
+        "activity"
+      ]
+    },
+    {
+      "id": "jd-aws-05",
+      "text": "Investigate alerts as they come in.",
+      "meaning": "收到告警后及时排查。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Investigate alerts",
+          "note": "调查告警"
+        },
+        {
+          "phrase": "as they come in.",
+          "note": "收到后及时处理"
+        }
+      ],
+      "recallBlanks": [
+        "Investigate",
+        "they"
+      ]
+    },
+    {
+      "id": "jd-aws-06",
+      "text": "Assess how an incident affects running services.",
+      "meaning": "评估故障对运行中服务的影响。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Assess how an incident",
+          "note": "评估一次故障如何"
+        },
+        {
+          "phrase": "affects running services.",
+          "note": "影响正在运行的服务"
+        }
+      ],
+      "recallBlanks": [
+        "incident",
+        "services"
+      ]
+    },
+    {
+      "id": "jd-aws-07",
+      "text": "Keep incident records up to date.",
+      "meaning": "及时更新故障记录。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Keep incident records",
+          "note": "确保故障记录"
+        },
+        {
+          "phrase": "up to date.",
+          "note": "保持最新"
+        }
+      ],
+      "recallBlanks": [
+        "incident",
+        "date"
+      ]
+    },
+    {
+      "id": "jd-aws-08",
+      "text": "Apply security patches to Linux servers.",
+      "meaning": "为 Linux 服务器安装安全补丁。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Apply security patches",
+          "note": "安装安全补丁"
+        },
+        {
+          "phrase": "to Linux servers.",
+          "note": "在 Linux 服务器上"
+        }
+      ],
+      "recallBlanks": [
+        "security",
+        "servers"
+      ]
+    },
+    {
+      "id": "jd-aws-09",
+      "text": "Verify that services recover after patching.",
+      "meaning": "确认服务在打补丁后恢复正常。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Verify that services",
+          "note": "确认服务"
+        },
+        {
+          "phrase": "recover after patching.",
+          "note": "打补丁后恢复正常"
+        }
+      ],
+      "recallBlanks": [
+        "services",
+        "patching"
+      ]
+    },
+    {
+      "id": "jd-aws-10",
+      "text": "Track reported vulnerabilities until teams resolve them.",
+      "meaning": "跟踪已报告的漏洞，直到团队完成修复。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Track reported vulnerabilities",
+          "note": "跟踪已报告的漏洞"
+        },
+        {
+          "phrase": "until teams resolve them.",
+          "note": "直到团队完成修复"
+        }
+      ],
+      "recallBlanks": [
+        "vulnerabilities",
+        "resolve"
+      ]
+    },
+    {
+      "id": "jd-aws-11",
+      "text": "You should have experience supporting AWS environments.",
+      "meaning": "你应具备维护 AWS 环境的经验。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "You should have experience",
+          "note": "你应具备相关经验"
+        },
+        {
+          "phrase": "supporting AWS environments.",
+          "note": "维护 AWS 环境"
+        }
+      ],
+      "recallBlanks": [
+        "experience",
+        "environments"
+      ]
+    },
+    {
+      "id": "jd-aws-12",
+      "text": "The role suits engineers early in their cloud careers.",
+      "meaning": "该岗位适合刚进入云计算领域的工程师。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "The role suits engineers",
+          "note": "该岗位适合工程师"
+        },
+        {
+          "phrase": "early in their cloud careers.",
+          "note": "刚进入云计算领域的"
+        }
+      ],
+      "recallBlanks": [
+        "engineers",
+        "careers"
+      ]
+    }
+  ]
+}

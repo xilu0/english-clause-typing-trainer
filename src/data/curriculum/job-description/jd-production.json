@@ -1,0 +1,250 @@
+{
+  "id": "jd-production",
+  "title": "运维开发 · Production Engineer",
+  "categoryId": "job-description",
+  "category": "交易系统与工具开发",
+  "scene": "tech",
+  "description": "根据 MARGO 的英文招聘信息改编，练习交易系统与工具开发相关的岗位职责和任职要求。",
+  "items": [
+    {
+      "id": "jd-production-01",
+      "text": "You will support electronic trading systems.",
+      "meaning": "你将维护电子交易系统。",
+      "contextTag": "岗位概况",
+      "chunks": [
+        {
+          "phrase": "You will support",
+          "note": "你将维护"
+        },
+        {
+          "phrase": "electronic trading systems.",
+          "note": "电子交易系统"
+        }
+      ],
+      "recallBlanks": [
+        "support",
+        "electronic"
+      ]
+    },
+    {
+      "id": "jd-production-02",
+      "text": "Build tools that speed up incident investigations.",
+      "meaning": "开发能加快故障排查的工具。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Build tools",
+          "note": "开发工具"
+        },
+        {
+          "phrase": "that speed up incident investigations.",
+          "note": "加快故障排查"
+        }
+      ],
+      "recallBlanks": [
+        "Build",
+        "investigations"
+      ]
+    },
+    {
+      "id": "jd-production-03",
+      "text": "Write scripts to collect diagnostic data.",
+      "meaning": "编写脚本收集诊断数据。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Write scripts",
+          "note": "编写脚本"
+        },
+        {
+          "phrase": "to collect diagnostic data.",
+          "note": "收集诊断数据"
+        }
+      ],
+      "recallBlanks": [
+        "scripts",
+        "diagnostic"
+      ]
+    },
+    {
+      "id": "jd-production-04",
+      "text": "Compare application logs with database events.",
+      "meaning": "将应用日志与数据库事件进行比对。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Compare application logs",
+          "note": "对比应用日志"
+        },
+        {
+          "phrase": "with database events.",
+          "note": "与数据库事件进行比对"
+        }
+      ],
+      "recallBlanks": [
+        "application",
+        "database"
+      ]
+    },
+    {
+      "id": "jd-production-05",
+      "text": "Investigate sudden increases in order processing time.",
+      "meaning": "调查订单处理耗时突然上升的原因。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Investigate sudden increases",
+          "note": "调查突然上升的情况"
+        },
+        {
+          "phrase": "in order processing time.",
+          "note": "订单处理耗时方面"
+        }
+      ],
+      "recallBlanks": [
+        "Investigate",
+        "processing"
+      ]
+    },
+    {
+      "id": "jd-production-06",
+      "text": "Measure throughput under different workloads.",
+      "meaning": "衡量不同工作负载下的吞吐量。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Measure throughput",
+          "note": "衡量吞吐量"
+        },
+        {
+          "phrase": "under different workloads.",
+          "note": "在不同工作负载下"
+        }
+      ],
+      "recallBlanks": [
+        "throughput",
+        "different"
+      ]
+    },
+    {
+      "id": "jd-production-07",
+      "text": "Help developers locate performance bottlenecks.",
+      "meaning": "协助开发人员定位性能瓶颈。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Help developers locate",
+          "note": "协助开发人员定位"
+        },
+        {
+          "phrase": "performance bottlenecks.",
+          "note": "性能瓶颈"
+        }
+      ],
+      "recallBlanks": [
+        "developers",
+        "performance"
+      ]
+    },
+    {
+      "id": "jd-production-08",
+      "text": "Turn repeated manual steps into reusable scripts.",
+      "meaning": "把重复的手动步骤转化为可复用的脚本。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Turn repeated manual steps",
+          "note": "把重复的手动步骤"
+        },
+        {
+          "phrase": "into reusable scripts.",
+          "note": "转化为可复用的脚本"
+        }
+      ],
+      "recallBlanks": [
+        "repeated",
+        "reusable"
+      ]
+    },
+    {
+      "id": "jd-production-09",
+      "text": "Test deployment changes in a pre-production environment.",
+      "meaning": "在预生产环境中测试部署变更。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Test deployment changes",
+          "note": "测试部署变更"
+        },
+        {
+          "phrase": "in a pre-production environment.",
+          "note": "在预生产环境中"
+        }
+      ],
+      "recallBlanks": [
+        "deployment",
+        "environment"
+      ]
+    },
+    {
+      "id": "jd-production-10",
+      "text": "Recommend lasting fixes during incident reviews.",
+      "meaning": "在故障复盘时提出长效解决方案。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Recommend lasting fixes",
+          "note": "提出长效解决方案"
+        },
+        {
+          "phrase": "during incident reviews.",
+          "note": "在故障复盘时"
+        }
+      ],
+      "recallBlanks": [
+        "Recommend",
+        "incident"
+      ]
+    },
+    {
+      "id": "jd-production-11",
+      "text": "You need a solid understanding of Linux or UNIX.",
+      "meaning": "你需要扎实掌握 Linux 或 UNIX 知识。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "You need a solid understanding",
+          "note": "你需要扎实掌握"
+        },
+        {
+          "phrase": "of Linux or UNIX.",
+          "note": "Linux 或 UNIX 的知识"
+        }
+      ],
+      "recallBlanks": [
+        "understanding",
+        "Linux"
+      ]
+    },
+    {
+      "id": "jd-production-12",
+      "text": "We look for experience in developing operational tools.",
+      "meaning": "我们看重开发运维工具的经验。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "We look for experience",
+          "note": "我们看重实践经验"
+        },
+        {
+          "phrase": "in developing operational tools.",
+          "note": "开发运维工具方面"
+        }
+      ],
+      "recallBlanks": [
+        "experience",
+        "operational"
+      ]
+    }
+  ]
+}

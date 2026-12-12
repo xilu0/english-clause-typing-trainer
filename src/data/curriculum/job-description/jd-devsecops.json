@@ -1,0 +1,247 @@
+{
+  "id": "jd-devsecops",
+  "title": "DevSecOps · 安全开发运维工程师",
+  "categoryId": "job-description",
+  "category": "云权限与交付安全",
+  "scene": "tech",
+  "description": "根据 Zeta 的英文招聘信息改编，练习云权限与交付安全相关的岗位职责和任职要求。",
+  "items": [
+    {
+      "id": "jd-devsecops-01",
+      "text": "You will help protect our software delivery process.",
+      "meaning": "你将协助保护我们的软件交付流程。",
+      "contextTag": "岗位概况",
+      "chunks": [
+        {
+          "phrase": "You will help protect",
+          "note": "你将协助保护"
+        },
+        {
+          "phrase": "our software delivery process.",
+          "note": "软件交付流程"
+        }
+      ],
+      "recallBlanks": [
+        "protect",
+        "software"
+      ]
+    },
+    {
+      "id": "jd-devsecops-02",
+      "text": "Review cloud settings against security standards.",
+      "meaning": "对照安全标准审查云配置。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Review cloud settings",
+          "note": "审查云配置"
+        },
+        {
+          "phrase": "against security standards.",
+          "note": "对照安全标准"
+        }
+      ],
+      "recallBlanks": [
+        "settings",
+        "standards"
+      ]
+    },
+    {
+      "id": "jd-devsecops-03",
+      "text": "Report configuration gaps to the teams responsible.",
+      "meaning": "向负责团队报告配置偏差。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Report configuration gaps",
+          "note": "报告配置偏差"
+        },
+        {
+          "phrase": "to the teams responsible.",
+          "note": "告知负责团队"
+        }
+      ],
+      "recallBlanks": [
+        "configuration",
+        "responsible"
+      ]
+    },
+    {
+      "id": "jd-devsecops-04",
+      "text": "Check whether users still need their permissions.",
+      "meaning": "检查用户是否仍需要现有权限。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Check whether users",
+          "note": "检查用户是否"
+        },
+        {
+          "phrase": "still need their permissions.",
+          "note": "仍需要现有权限"
+        }
+      ],
+      "recallBlanks": [
+        "permissions"
+      ]
+    },
+    {
+      "id": "jd-devsecops-05",
+      "text": "Include service accounts in regular access reviews.",
+      "meaning": "将服务账号纳入定期权限审查。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Include service accounts",
+          "note": "将服务账号纳入"
+        },
+        {
+          "phrase": "in regular access reviews.",
+          "note": "定期权限审查"
+        }
+      ],
+      "recallBlanks": [
+        "accounts",
+        "regular"
+      ]
+    },
+    {
+      "id": "jd-devsecops-06",
+      "text": "Flag cloud resources that allow unnecessary public access.",
+      "meaning": "标记无需对公网开放却允许公网访问的云资源。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Flag cloud resources",
+          "note": "标记云资源"
+        },
+        {
+          "phrase": "that allow unnecessary public access.",
+          "note": "不必要地允许公网访问的"
+        }
+      ],
+      "recallBlanks": [
+        "resources",
+        "unnecessary"
+      ]
+    },
+    {
+      "id": "jd-devsecops-07",
+      "text": "Add security checks to the build pipeline.",
+      "meaning": "在构建流水线中加入安全检查。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Add security checks",
+          "note": "加入安全检查"
+        },
+        {
+          "phrase": "to the build pipeline.",
+          "note": "在构建流水线中"
+        }
+      ],
+      "recallBlanks": [
+        "security",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "jd-devsecops-08",
+      "text": "Check dependencies for known vulnerabilities.",
+      "meaning": "检查依赖项是否存在已知漏洞。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Check dependencies",
+          "note": "检查依赖项"
+        },
+        {
+          "phrase": "for known vulnerabilities.",
+          "note": "是否存在已知漏洞"
+        }
+      ],
+      "recallBlanks": [
+        "dependencies",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "id": "jd-devsecops-09",
+      "text": "Scan container images before deployment.",
+      "meaning": "部署前扫描容器镜像。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Scan container images",
+          "note": "扫描容器镜像"
+        },
+        {
+          "phrase": "before deployment.",
+          "note": "在部署之前"
+        }
+      ],
+      "recallBlanks": [
+        "container",
+        "deployment"
+      ]
+    },
+    {
+      "id": "jd-devsecops-10",
+      "text": "Help developers address issues found during code analysis.",
+      "meaning": "帮助开发人员处理代码分析发现的问题。",
+      "contextTag": "岗位职责",
+      "chunks": [
+        {
+          "phrase": "Help developers address",
+          "note": "帮助开发人员处理"
+        },
+        {
+          "phrase": "issues found during code analysis.",
+          "note": "代码分析发现的问题"
+        }
+      ],
+      "recallBlanks": [
+        "developers",
+        "analysis"
+      ]
+    },
+    {
+      "id": "jd-devsecops-11",
+      "text": "You should know at least one major cloud platform.",
+      "meaning": "你需要熟悉至少一个主流云平台。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "You should know",
+          "note": "你需要熟悉"
+        },
+        {
+          "phrase": "at least one major cloud platform.",
+          "note": "至少一个主流云平台"
+        }
+      ],
+      "recallBlanks": [
+        "platform"
+      ]
+    },
+    {
+      "id": "jd-devsecops-12",
+      "text": "Experience with Kubernetes security will help you in this role.",
+      "meaning": "Kubernetes 安全经验有助于你胜任该岗位。",
+      "contextTag": "任职要求",
+      "chunks": [
+        {
+          "phrase": "Experience with Kubernetes security",
+          "note": "Kubernetes 安全经验"
+        },
+        {
+          "phrase": "will help you in this role.",
+          "note": "有助于胜任该岗位"
+        }
+      ],
+      "recallBlanks": [
+        "Experience"
+      ]
+    }
+  ]
+}
