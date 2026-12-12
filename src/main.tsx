@@ -13,6 +13,7 @@ import {
   Download,
   Eye,
   Gauge,
+  Github,
   Headphones,
   Keyboard as Keys,
   Layers3,
@@ -512,13 +513,25 @@ function App() {
               学习统计
             </button>
           </nav>
-          <button
-            className="settings-btn"
-            onClick={() => openModal('settings')}
-          >
-            <Settings2 size={16} />
-            设置
-          </button>
+          <div className="header-actions">
+            <button
+              className="settings-btn"
+              onClick={() => openModal('settings')}
+            >
+              <Settings2 size={16} />
+              设置
+            </button>
+            <a
+              className="github-link"
+              href="https://github.com/xilu0/english-clause-typing-trainer"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub 项目（在新标签页打开）"
+            >
+              <Github size={16} aria-hidden="true" />
+              GitHub
+            </a>
+          </div>
         </div>
       </header>
       <main>

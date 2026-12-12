@@ -142,6 +142,7 @@ nav .active:after {
   border-radius: 2px;
 }
 .settings-btn,
+.github-link,
 .backup button,
 .icon-btn,
 .mobile-mod {
@@ -150,9 +151,25 @@ nav .active:after {
   border-radius: 7px;
   padding: 0.4rem 0.75rem;
 }
-.settings-btn {
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   margin-left: auto;
+}
+.settings-btn,
+.github-link {
   font-size: 0.86rem;
+  white-space: nowrap;
+}
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  text-decoration: none;
+}
+.github-link:hover {
+  background: #f5f6f3;
 }
 .page-title {
   display: flex;
@@ -1226,7 +1243,7 @@ input[type='checkbox'] {
     gap: 0.85rem;
   }
 }
-@media (max-width: 390px) {
+@media (max-width: 480px) {
   .header-inner {
     display: grid;
     grid-template-columns: 1fr auto;
