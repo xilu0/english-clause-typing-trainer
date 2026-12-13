@@ -1,5 +1,7 @@
 # 句练 · Clause Studio
 
+[句练 · Clause Studio 原作者为 xilu0](https://github.com/xilu0/english-clause-typing-trainer)
+
 [English](README.md)
 
 根据中文提示，用键盘练习英语短语。应用在本地运行，学习进度保存在浏览器中。
@@ -65,3 +67,7 @@ npm run build
 ```
 
 Vite 将静态文件输出到 `dist/`。运行 `npm run preview` 可以在本地预览构建结果。
+
+## 许可协议
+
+分享分支、应用或课程时，请在醒目位置保留原作者署名和原项目链接。如有修改，请在署名旁明确标注。详见 [Clause Studio 署名许可协议 1.0](LICENSE)。

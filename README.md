@@ -1,5 +1,7 @@
 # 句练 · Clause Studio
 
+[Original Clause Studio by xilu0](https://github.com/xilu0/english-clause-typing-trainer)
+
 [简体中文](README.zh-CN.md)
 
 Practice English phrases by typing from a Chinese prompt. The app runs locally and stores progress in your browser.
@@ -65,3 +67,7 @@ npm run build
 ```
 
 Vite writes the static app to `dist/`. Use `npm run preview` to serve that build locally.
+
+## License
+
+When sharing a fork, app, or lesson, keep the credit and link visible. Clearly mark modified versions. See the [Clause Studio Attribution License 1.0](LICENSE).
