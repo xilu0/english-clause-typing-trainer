@@ -731,7 +731,7 @@ function App() {
                       </button>
                     )}
                   </div>
-                  {cfg.chunks && (
+                  {cfg.chunks && (cfg.mode === 'guided' || d.done) && (
                     <p className="note">
                       {item.chunks
                         .map((c) => c.note)
