@@ -249,6 +249,21 @@ function App() {
     }
   }, [notice])
   const focus = () => field.current?.focus({ preventScroll: true })
+  useEffect(() => {
+    if (page !== 'practice' || modal) return
+    function focusPractice(e: MouseEvent) {
+      const target = e.target
+      if (!(target instanceof Element) || e.defaultPrevented) return
+      if (target !== field.current && target.closest(
+        'button, a, input, select, textarea, label, summary, dialog, [contenteditable]'
+      )) return
+      if (window.getSelection()?.isCollapsed === false) return
+      if (cfg.typingSound && !d.done) typingSound.prepare()
+      focus()
+    }
+    document.addEventListener('click', focusPractice)
+    return () => document.removeEventListener('click', focusPractice)
+  }, [page, modal, cfg.typingSound, d.done])
   function setting<K extends keyof Settings>(key: K, value: Settings[K]) {
     const state = snapshot()
     if (key === 'mode' && value !== state.settings.mode) {
@@ -484,7 +499,10 @@ function App() {
             <button
               className={page === 'practice' ? 'active' : ''}
               aria-current={page === 'practice' ? 'page' : undefined}
-              onClick={() => setPage('practice')}
+              onClick={() => {
+                setPage('practice')
+                focus()
+              }}
             >
               <Keys />
               练习台
@@ -631,13 +649,7 @@ function App() {
                     </span>
                   </div>
                   <h2 className="meaning">{item.meaning}</h2>
-                  <div
-                    className={'typing ' + (d.done ? 'done' : '')}
-                    onClick={() => {
-                      if (cfg.typingSound && !d.done) typingSound.prepare()
-                      focus()
-                    }}
-                  >
+                  <div className={'typing ' + (d.done ? 'done' : '')}>
                     <input
                       ref={field}
                       aria-label="输入完整英文句子"
