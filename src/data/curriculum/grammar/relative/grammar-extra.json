@@ -1,0 +1,200 @@
+{
+  "id": "grammar-extra",
+  "categoryId": "relative",
+  "title": "非限制性定语从句",
+  "category": "定语从句",
+  "scene": "both",
+  "description": "逗号隔开补充信息，关系词不能省略，也不能用 that。",
+  "items": [
+    {
+      "id": "grammar-extra-01",
+      "text": "I called Anna, who lives nearby.",
+      "meaning": "我给安娜打了电话，她住在附近。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "I called Anna,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "who lives nearby.",
+          "note": "who 引出补充说明的定语从句。逗号隔开补充信息，关系词不能省略，也不能用 that。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    },
+    {
+      "id": "grammar-extra-02",
+      "text": "We visited Rome, which was beautiful.",
+      "meaning": "我们去了罗马，那里很美。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "We visited Rome,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "which was beautiful.",
+          "note": "which 引出补充说明的定语从句。逗号隔开补充信息，关系词不能省略，也不能用 that。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "which"
+      ]
+    },
+    {
+      "id": "grammar-extra-03",
+      "text": "I met Tom, whose son is six.",
+      "meaning": "我见到了汤姆，他儿子六岁。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "I met Tom,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "whose son is six.",
+          "note": "whose 引出补充说明的定语从句。逗号隔开补充信息，关系词不能省略，也不能用 that。whose 表示所属关系。"
+        }
+      ],
+      "recallBlanks": [
+        "whose"
+      ]
+    },
+    {
+      "id": "grammar-extra-04",
+      "text": "She missed the bus, which surprised me.",
+      "meaning": "她错过了公交车，这让我很意外。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "She missed the bus,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "which surprised me.",
+          "note": "which 引出补充说明的定语从句。逗号隔开补充信息，关系词不能省略，也不能用 that。这里的关系词作主语。which 指代前面整件事。"
+        }
+      ],
+      "recallBlanks": [
+        "which"
+      ]
+    },
+    {
+      "id": "grammar-extra-05",
+      "text": "We returned to Paris, where we first met.",
+      "meaning": "我们回到了初次见面的巴黎。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "We returned to Paris,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "where we first met.",
+          "note": "where 引出非限制性定语从句，补充说明我们在巴黎初次见面。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-extra-06",
+      "text": "I emailed Sam, who leads testing.",
+      "meaning": "我给萨姆发了邮件，他负责测试。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "I emailed Sam,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "who leads testing.",
+          "note": "who 引出补充说明的定语从句。逗号隔开补充信息，关系词不能省略，也不能用 that。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    },
+    {
+      "id": "grammar-extra-07",
+      "text": "We use Git, which tracks changes.",
+      "meaning": "我们使用Git，它能跟踪改动。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "We use Git,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "which tracks changes.",
+          "note": "which 引出补充说明的定语从句。逗号隔开补充信息，关系词不能省略，也不能用 that。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "which"
+      ]
+    },
+    {
+      "id": "grammar-extra-08",
+      "text": "The build failed, which delayed the release.",
+      "meaning": "构建失败了，这推迟了发布。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "The build failed,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "which delayed the release.",
+          "note": "which 引出补充说明的定语从句。逗号隔开补充信息，关系词不能省略，也不能用 that。这里的关系词作主语。which 指代前面整件事。"
+        }
+      ],
+      "recallBlanks": [
+        "which"
+      ]
+    },
+    {
+      "id": "grammar-extra-09",
+      "text": "We contacted Maya, whose team manages the network.",
+      "meaning": "我们联系了玛雅，她的团队管理网络。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "We contacted Maya,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "whose team manages the network.",
+          "note": "whose 引出补充说明的定语从句。逗号隔开补充信息，关系词不能省略，也不能用 that。whose 表示所属关系。"
+        }
+      ],
+      "recallBlanks": [
+        "whose"
+      ]
+    },
+    {
+      "id": "grammar-extra-10",
+      "text": "We restored the database, which had stopped responding overnight.",
+      "meaning": "我们恢复了数据库，它夜间曾停止响应。",
+      "contextTag": "非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "We restored the database,",
+          "note": "主句。"
+        },
+        {
+          "phrase": "which had stopped responding overnight.",
+          "note": "which 引出补充说明的定语从句。逗号隔开补充信息，关系词不能省略，也不能用 that。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "which"
+      ]
+    }
+  ]
+}

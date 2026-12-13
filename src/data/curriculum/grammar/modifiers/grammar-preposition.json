@@ -1,0 +1,240 @@
+{
+  "id": "grammar-preposition",
+  "categoryId": "modifiers",
+  "title": "介词短语修饰",
+  "category": "修饰方法",
+  "scene": "both",
+  "description": "介词短语放在名词后，限定其位置、特征或所属关系。",
+  "items": [
+    {
+      "id": "grammar-preposition-01",
+      "text": "The book on the desk is mine.",
+      "meaning": "桌上的书是我的。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The book",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "on the desk",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "is mine.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "on"
+      ]
+    },
+    {
+      "id": "grammar-preposition-02",
+      "text": "The girl in red is Anna.",
+      "meaning": "穿红衣的女孩是安娜。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The girl",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "in red",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "is Anna.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "in"
+      ]
+    },
+    {
+      "id": "grammar-preposition-03",
+      "text": "The man with glasses is my uncle.",
+      "meaning": "戴眼镜的男人是我叔叔。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The man",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "with glasses",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "is my uncle.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "with"
+      ]
+    },
+    {
+      "id": "grammar-preposition-04",
+      "text": "The shop across the street sells fruit.",
+      "meaning": "街对面的商店卖水果。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The shop",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "across the street",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "sells fruit.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "across"
+      ]
+    },
+    {
+      "id": "grammar-preposition-05",
+      "text": "The key under the blue box opens this door.",
+      "meaning": "蓝盒子下面的钥匙能打开这扇门。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The key",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "under the blue box",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "opens this door.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "under"
+      ]
+    },
+    {
+      "id": "grammar-preposition-06",
+      "text": "The file in this folder is empty.",
+      "meaning": "这个文件夹里的文件是空的。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The file",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "in this folder",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "is empty.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "in"
+      ]
+    },
+    {
+      "id": "grammar-preposition-07",
+      "text": "The link to the report is broken.",
+      "meaning": "报告链接失效了。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The link",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "to the report",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "is broken.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "to"
+      ]
+    },
+    {
+      "id": "grammar-preposition-08",
+      "text": "The message from the server looks strange.",
+      "meaning": "服务器发来的消息看起来很奇怪。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The message",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "from the server",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "looks strange.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "from"
+      ]
+    },
+    {
+      "id": "grammar-preposition-09",
+      "text": "The button at the bottom of the page saves changes.",
+      "meaning": "页面底部的按钮用于保存更改。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The button",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "at the bottom of the page",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "saves changes.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "at"
+      ]
+    },
+    {
+      "id": "grammar-preposition-10",
+      "text": "The difference between these two versions is hard to spot.",
+      "meaning": "这两个版本的差异很难发现。",
+      "contextTag": "介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The difference",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "between these two versions",
+          "note": "介词短语。介词短语放在名词后，限定其位置、特征或所属关系。"
+        },
+        {
+          "phrase": "is hard to spot.",
+          "note": "谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "between"
+      ]
+    }
+  ]
+}

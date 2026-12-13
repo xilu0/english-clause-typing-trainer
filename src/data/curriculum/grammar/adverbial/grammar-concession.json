@@ -1,0 +1,206 @@
+{
+  "id": "grammar-concession",
+  "categoryId": "adverbial",
+  "title": "让步状语从句",
+  "category": "状语从句",
+  "scene": "both",
+  "description": "从句说明未能改变主句结果的情况，although 不与 but 连用。",
+  "items": [
+    {
+      "id": "grammar-concession-01",
+      "text": "I went although it rained.",
+      "meaning": "虽然下雨我还是去了。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "I went",
+          "note": "主句。"
+        },
+        {
+          "phrase": "although it rained.",
+          "note": "although 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "although"
+      ]
+    },
+    {
+      "id": "grammar-concession-02",
+      "text": "She smiled though she was tired.",
+      "meaning": "她虽然累但还是笑了。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "She smiled",
+          "note": "主句。"
+        },
+        {
+          "phrase": "though she was tired.",
+          "note": "though 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "though"
+      ]
+    },
+    {
+      "id": "grammar-concession-03",
+      "text": "We walked even though it was cold.",
+      "meaning": "尽管很冷我们还是步行了。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "We walked",
+          "note": "主句。"
+        },
+        {
+          "phrase": "even though it was cold.",
+          "note": "even though 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "even",
+        "though"
+      ]
+    },
+    {
+      "id": "grammar-concession-04",
+      "text": "I will go even if it rains.",
+      "meaning": "即使下雨我也会去。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "I will go",
+          "note": "主句。"
+        },
+        {
+          "phrase": "even if it rains.",
+          "note": "even if 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "even",
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-concession-05",
+      "text": "He kept trying although he had failed twice.",
+      "meaning": "虽然失败了两次他仍继续尝试。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "He kept trying",
+          "note": "主句。"
+        },
+        {
+          "phrase": "although he had failed twice.",
+          "note": "although 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "although"
+      ]
+    },
+    {
+      "id": "grammar-concession-06",
+      "text": "It works although it looks strange.",
+      "meaning": "尽管看起来奇怪但它能用。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "It works",
+          "note": "主句。"
+        },
+        {
+          "phrase": "although it looks strange.",
+          "note": "although 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "although"
+      ]
+    },
+    {
+      "id": "grammar-concession-07",
+      "text": "The build passed though one test was skipped.",
+      "meaning": "虽然跳过了一项测试但构建通过了。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "The build passed",
+          "note": "主句。"
+        },
+        {
+          "phrase": "though one test was skipped.",
+          "note": "though 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "though"
+      ]
+    },
+    {
+      "id": "grammar-concession-08",
+      "text": "We will retry even if the network is slow.",
+      "meaning": "即使网络很慢我们也会重试。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "We will retry",
+          "note": "主句。"
+        },
+        {
+          "phrase": "even if the network is slow.",
+          "note": "even if 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "even",
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-concession-09",
+      "text": "The service stayed online even though two servers failed.",
+      "meaning": "尽管两台服务器故障，服务仍在线。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "The service stayed online",
+          "note": "主句。"
+        },
+        {
+          "phrase": "even though two servers failed.",
+          "note": "even though 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "even",
+        "though"
+      ]
+    },
+    {
+      "id": "grammar-concession-10",
+      "text": "We will review the change no matter how small it is.",
+      "meaning": "无论改动多小我们都会审查。",
+      "contextTag": "让步状语从句",
+      "chunks": [
+        {
+          "phrase": "We will review the change",
+          "note": "主句。"
+        },
+        {
+          "phrase": "no matter how small it is.",
+          "note": "no matter how 引出让步状语从句。从句说明未能改变主句结果的情况，although 不与 but 连用。"
+        }
+      ],
+      "recallBlanks": [
+        "no",
+        "matter",
+        "how"
+      ]
+    }
+  ]
+}

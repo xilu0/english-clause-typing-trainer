@@ -1,0 +1,240 @@
+{
+  "id": "grammar-noun",
+  "categoryId": "modifiers",
+  "title": "名词作定语",
+  "category": "修饰方法",
+  "scene": "both",
+  "description": "前面的名词说明后面名词的用途或类别。",
+  "items": [
+    {
+      "id": "grammar-noun-01",
+      "text": "I lost my bus ticket.",
+      "meaning": "我丢了公交车票。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "I lost my",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "bus",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "ticket.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "bus"
+      ]
+    },
+    {
+      "id": "grammar-noun-02",
+      "text": "Open the kitchen door.",
+      "meaning": "打开厨房门。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "Open the",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "kitchen",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "door.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "grammar-noun-03",
+      "text": "She likes apple juice.",
+      "meaning": "她喜欢苹果汁。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "She likes",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "apple",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "juice.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "apple"
+      ]
+    },
+    {
+      "id": "grammar-noun-04",
+      "text": "We need a coffee table.",
+      "meaning": "我们需要一张茶几。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "We need a",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "coffee",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "table.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "coffee"
+      ]
+    },
+    {
+      "id": "grammar-noun-05",
+      "text": "Meet me at the train station.",
+      "meaning": "在火车站和我见面。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "Meet me at the",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "train",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "station.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "train"
+      ]
+    },
+    {
+      "id": "grammar-noun-06",
+      "text": "Check the error log.",
+      "meaning": "检查错误日志。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "Check the",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "error",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "log.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "error"
+      ]
+    },
+    {
+      "id": "grammar-noun-07",
+      "text": "Restart the web server.",
+      "meaning": "重启网页服务器。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "Restart the",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "web",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "server.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "web"
+      ]
+    },
+    {
+      "id": "grammar-noun-08",
+      "text": "Read the release notes.",
+      "meaning": "阅读发布说明。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "Read the",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "release",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "notes.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "release"
+      ]
+    },
+    {
+      "id": "grammar-noun-09",
+      "text": "We updated the database schema.",
+      "meaning": "我们更新了数据库结构。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "We updated the",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "database",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "schema.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "database"
+      ]
+    },
+    {
+      "id": "grammar-noun-10",
+      "text": "Please review the customer support policy.",
+      "meaning": "请审查客户支持政策。",
+      "contextTag": "名词作定语",
+      "chunks": [
+        {
+          "phrase": "Please review the",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "customer support",
+          "note": "名词作定语。前面的名词说明后面名词的用途或类别。"
+        },
+        {
+          "phrase": "policy.",
+          "note": "中心名词。"
+        }
+      ],
+      "recallBlanks": [
+        "customer"
+      ]
+    }
+  ]
+}

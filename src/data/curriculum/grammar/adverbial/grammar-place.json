@@ -1,0 +1,200 @@
+{
+  "id": "grammar-place",
+  "categoryId": "adverbial",
+  "title": "地点状语从句",
+  "category": "状语从句",
+  "scene": "both",
+  "description": "从句直接说明动作发生的地点，前面没有地点先行词。",
+  "items": [
+    {
+      "id": "grammar-place-01",
+      "text": "Sit where you like.",
+      "meaning": "坐在你喜欢的地方。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Sit",
+          "note": "主句。"
+        },
+        {
+          "phrase": "where you like.",
+          "note": "where 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-place-02",
+      "text": "Stay where you are.",
+      "meaning": "待在原地。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Stay",
+          "note": "主句。"
+        },
+        {
+          "phrase": "where you are.",
+          "note": "where 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-place-03",
+      "text": "Go wherever you want.",
+      "meaning": "想去哪就去哪。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Go",
+          "note": "主句。"
+        },
+        {
+          "phrase": "wherever you want.",
+          "note": "wherever 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "wherever"
+      ]
+    },
+    {
+      "id": "grammar-place-04",
+      "text": "Put it where I can see it.",
+      "meaning": "把它放在我能看到的地方。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Put it",
+          "note": "主句。"
+        },
+        {
+          "phrase": "where I can see it.",
+          "note": "where 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-place-05",
+      "text": "Flowers grow where the sun shines.",
+      "meaning": "阳光照到的地方会长花。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Flowers grow",
+          "note": "主句。"
+        },
+        {
+          "phrase": "where the sun shines.",
+          "note": "where 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-place-06",
+      "text": "Add comments where they help.",
+      "meaning": "在注释有帮助的地方添加注释。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Add comments",
+          "note": "主句。"
+        },
+        {
+          "phrase": "where they help.",
+          "note": "where 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-place-07",
+      "text": "Log errors where they occur.",
+      "meaning": "在错误发生处记录错误。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Log errors",
+          "note": "主句。"
+        },
+        {
+          "phrase": "where they occur.",
+          "note": "where 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-place-08",
+      "text": "Use caching wherever it saves time.",
+      "meaning": "在能节省时间的地方使用缓存。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Use caching",
+          "note": "主句。"
+        },
+        {
+          "phrase": "wherever it saves time.",
+          "note": "wherever 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "wherever"
+      ]
+    },
+    {
+      "id": "grammar-place-09",
+      "text": "Place the button where users can easily find it.",
+      "meaning": "把按钮放在用户容易找到的地方。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Place the button",
+          "note": "主句。"
+        },
+        {
+          "phrase": "where users can easily find it.",
+          "note": "where 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-place-10",
+      "text": "Store the files where the team can access them.",
+      "meaning": "把文件存放在团队能访问的地方。",
+      "contextTag": "地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Store the files",
+          "note": "主句。"
+        },
+        {
+          "phrase": "where the team can access them.",
+          "note": "where 引出地点状语从句。从句直接说明动作发生的地点，前面没有地点先行词。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    }
+  ]
+}

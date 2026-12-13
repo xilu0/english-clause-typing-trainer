@@ -1,0 +1,200 @@
+{
+  "id": "grammar-restrictive",
+  "categoryId": "relative",
+  "title": "限制性定语从句",
+  "category": "定语从句",
+  "scene": "both",
+  "description": "从句限定前面的名词，作宾语的关系代词可以省略。",
+  "items": [
+    {
+      "id": "grammar-restrictive-01",
+      "text": "I like people who listen.",
+      "meaning": "我喜欢愿意倾听的人。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "I like people",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "who listen.",
+          "note": "who 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    },
+    {
+      "id": "grammar-restrictive-02",
+      "text": "Find the key that fits.",
+      "meaning": "找到合适的钥匙。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "Find the key",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "that fits.",
+          "note": "that 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-restrictive-03",
+      "text": "I know the girl who won.",
+      "meaning": "我认识获胜的女孩。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "I know the girl",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "who won.",
+          "note": "who 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    },
+    {
+      "id": "grammar-restrictive-04",
+      "text": "Show me the book that you bought.",
+      "meaning": "给我看看你买的书。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "Show me the book",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "that you bought.",
+          "note": "that 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。这里的关系词作宾语。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-restrictive-05",
+      "text": "We helped a boy whose bike was broken.",
+      "meaning": "我们帮助了一个自行车坏了的男孩。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "We helped a boy",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "whose bike was broken.",
+          "note": "whose 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。whose 表示所属关系。"
+        }
+      ],
+      "recallBlanks": [
+        "whose"
+      ]
+    },
+    {
+      "id": "grammar-restrictive-06",
+      "text": "Run the tests that failed.",
+      "meaning": "运行失败的测试。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "Run the tests",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "that failed.",
+          "note": "that 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-restrictive-07",
+      "text": "Open the file which contains the logs.",
+      "meaning": "打开包含日志的文件。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "Open the file",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "which contains the logs.",
+          "note": "which 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "which"
+      ]
+    },
+    {
+      "id": "grammar-restrictive-08",
+      "text": "Find the user whose account is locked.",
+      "meaning": "找到账户被锁定的用户。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "Find the user",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "whose account is locked.",
+          "note": "whose 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。whose 表示所属关系。"
+        }
+      ],
+      "recallBlanks": [
+        "whose"
+      ]
+    },
+    {
+      "id": "grammar-restrictive-09",
+      "text": "Review the changes that we made last night.",
+      "meaning": "审查我们昨晚做的改动。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "Review the changes",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "that we made last night.",
+          "note": "that 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。这里的关系词作宾语。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-restrictive-10",
+      "text": "We need someone who can explain the new design.",
+      "meaning": "我们需要能解释新设计的人。",
+      "contextTag": "限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "We need someone",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "who can explain the new design.",
+          "note": "who 引出限制性定语从句。从句限定前面的名词，作宾语的关系代词可以省略。这里的关系词作主语。"
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    }
+  ]
+}

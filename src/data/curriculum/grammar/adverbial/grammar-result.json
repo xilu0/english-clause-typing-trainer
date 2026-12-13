@@ -1,0 +1,210 @@
+{
+  "id": "grammar-result",
+  "categoryId": "adverbial",
+  "title": "结果状语从句",
+  "category": "状语从句",
+  "scene": "both",
+  "description": "so 修饰形容词或副词，such 修饰名词短语，that 引出结果。",
+  "items": [
+    {
+      "id": "grammar-result-01",
+      "text": "I was so tired that I fell asleep.",
+      "meaning": "我累得睡着了。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "I was so tired",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that I fell asleep.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-result-02",
+      "text": "It was so cold that we left.",
+      "meaning": "天太冷了，我们就走了。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "It was so cold",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that we left.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-result-03",
+      "text": "He ran so fast that I lost sight of him.",
+      "meaning": "他跑得太快，我看不见他了。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "He ran so fast",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that I lost sight of him.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-result-04",
+      "text": "It was such a hot day that we stayed inside.",
+      "meaning": "天太热了，我们一直待在室内。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "It was such a hot day",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that we stayed inside.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "such",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-result-05",
+      "text": "She spoke so quietly that nobody heard her.",
+      "meaning": "她说话声太轻，没人听见。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "She spoke so quietly",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that nobody heard her.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-result-06",
+      "text": "The file was so large that the upload failed.",
+      "meaning": "文件太大导致上传失败。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "The file was so large",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that the upload failed.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-result-07",
+      "text": "The code was so clear that everyone understood it.",
+      "meaning": "代码清晰得大家都看懂了。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "The code was so clear",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that everyone understood it.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-result-08",
+      "text": "It was such a small change that we missed it.",
+      "meaning": "改动太小，我们没注意到。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "It was such a small change",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that we missed it.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "such",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-result-09",
+      "text": "There were so many requests that the server stopped responding.",
+      "meaning": "请求太多导致服务器停止响应。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "There were so many requests",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that the server stopped responding.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-result-10",
+      "text": "The query ran so slowly that the client closed the connection.",
+      "meaning": "查询太慢导致客户端关闭了连接。",
+      "contextTag": "结果状语从句",
+      "chunks": [
+        {
+          "phrase": "The query ran so slowly",
+          "note": "主句中的程度。"
+        },
+        {
+          "phrase": "that the client closed the connection.",
+          "note": "that 引出结果状语从句。so 修饰形容词或副词，such 修饰名词短语，that 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    }
+  ]
+}

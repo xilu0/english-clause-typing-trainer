@@ -1,0 +1,240 @@
+{
+  "id": "grammar-present-participle",
+  "categoryId": "modifiers",
+  "title": "现在分词修饰",
+  "category": "修饰方法",
+  "scene": "both",
+  "description": "现在分词短语作后置定语，前面的名词是动作的发出者。",
+  "items": [
+    {
+      "id": "grammar-present-participle-01",
+      "text": "The boy running outside is Tom.",
+      "meaning": "在外面跑步的男孩是汤姆。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The boy",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "running outside",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 running 不作主句谓语。"
+        },
+        {
+          "phrase": "is Tom.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "running"
+      ]
+    },
+    {
+      "id": "grammar-present-participle-02",
+      "text": "The dog sleeping here is mine.",
+      "meaning": "睡在这里的狗是我的。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The dog",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "sleeping here",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 sleeping 不作主句谓语。"
+        },
+        {
+          "phrase": "is mine.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "sleeping"
+      ]
+    },
+    {
+      "id": "grammar-present-participle-03",
+      "text": "The woman singing upstairs is my aunt.",
+      "meaning": "在楼上唱歌的女士是我姑姑。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The woman",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "singing upstairs",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 singing 不作主句谓语。"
+        },
+        {
+          "phrase": "is my aunt.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "singing"
+      ]
+    },
+    {
+      "id": "grammar-present-participle-04",
+      "text": "People waiting outside look cold.",
+      "meaning": "在外面等候的人看起来很冷。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "People",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "waiting outside",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 waiting 不作主句谓语。"
+        },
+        {
+          "phrase": "look cold.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "waiting"
+      ]
+    },
+    {
+      "id": "grammar-present-participle-05",
+      "text": "The train leaving at noon goes to London.",
+      "meaning": "中午出发的火车开往伦敦。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The train",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "leaving at noon",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 leaving 不作主句谓语。"
+        },
+        {
+          "phrase": "goes to London.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "leaving"
+      ]
+    },
+    {
+      "id": "grammar-present-participle-06",
+      "text": "The task running now is slow.",
+      "meaning": "正在运行的任务很慢。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The task",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "running now",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 running 不作主句谓语。"
+        },
+        {
+          "phrase": "is slow.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "running"
+      ]
+    },
+    {
+      "id": "grammar-present-participle-07",
+      "text": "The engineer leading the team is away.",
+      "meaning": "带队的工程师不在。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The engineer",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "leading the team",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 leading 不作主句谓语。"
+        },
+        {
+          "phrase": "is away.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "leading"
+      ]
+    },
+    {
+      "id": "grammar-present-participle-08",
+      "text": "Users visiting this page need help.",
+      "meaning": "访问这个页面的用户需要帮助。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "Users",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "visiting this page",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 visiting 不作主句谓语。"
+        },
+        {
+          "phrase": "need help.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "visiting"
+      ]
+    },
+    {
+      "id": "grammar-present-participle-09",
+      "text": "The process using the most memory has stopped.",
+      "meaning": "占用内存最多的进程已经停止。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The process",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "using the most memory",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 using 不作主句谓语。"
+        },
+        {
+          "phrase": "has stopped.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "using"
+      ]
+    },
+    {
+      "id": "grammar-present-participle-10",
+      "text": "The team working on the new feature needs more time.",
+      "meaning": "开发新功能的团队需要更多时间。",
+      "contextTag": "现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The team",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "working on the new feature",
+          "note": "现在分词短语。现在分词短语作后置定语，前面的名词是动作的发出者。这里的 working 不作主句谓语。"
+        },
+        {
+          "phrase": "needs more time.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "working"
+      ]
+    }
+  ]
+}

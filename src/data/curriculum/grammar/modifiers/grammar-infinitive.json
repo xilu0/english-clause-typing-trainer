@@ -1,0 +1,210 @@
+{
+  "id": "grammar-infinitive",
+  "categoryId": "modifiers",
+  "title": "不定式修饰",
+  "category": "修饰方法",
+  "scene": "both",
+  "description": "to 加动词原形放在名词后，说明要做的事或用途。",
+  "items": [
+    {
+      "id": "grammar-infinitive-01",
+      "text": "I need water to drink.",
+      "meaning": "我需要喝的水。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "I need water",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to drink.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "drink"
+      ]
+    },
+    {
+      "id": "grammar-infinitive-02",
+      "text": "We need a place to stay.",
+      "meaning": "我们需要落脚的地方。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "We need a place",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to stay.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "stay"
+      ]
+    },
+    {
+      "id": "grammar-infinitive-03",
+      "text": "She has work to do.",
+      "meaning": "她有工作要做。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "She has work",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to do.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "do"
+      ]
+    },
+    {
+      "id": "grammar-infinitive-04",
+      "text": "I found a chair to sit on.",
+      "meaning": "我找到了一把可以坐的椅子。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "I found a chair",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to sit on.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。sit on a chair 中的 on 要保留。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "sit"
+      ]
+    },
+    {
+      "id": "grammar-infinitive-05",
+      "text": "He was the first person to arrive.",
+      "meaning": "他是第一个到的人。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "He was the first person",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to arrive.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "arrive"
+      ]
+    },
+    {
+      "id": "grammar-infinitive-06",
+      "text": "Pick a file to upload.",
+      "meaning": "选一个要上传的文件。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "Pick a file",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to upload.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "upload"
+      ]
+    },
+    {
+      "id": "grammar-infinitive-07",
+      "text": "We have tests to run.",
+      "meaning": "我们有测试要运行。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "We have tests",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to run.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "run"
+      ]
+    },
+    {
+      "id": "grammar-infinitive-08",
+      "text": "Find a tool to compare files.",
+      "meaning": "找一个比较文件的工具。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "Find a tool",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to compare files.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "compare"
+      ]
+    },
+    {
+      "id": "grammar-infinitive-09",
+      "text": "We need a better way to handle errors.",
+      "meaning": "我们需要更好的方法来处理错误。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "We need a better way",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to handle errors.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "handle"
+      ]
+    },
+    {
+      "id": "grammar-infinitive-10",
+      "text": "She was the last engineer to review the change.",
+      "meaning": "她是最后一个审查这次改动的工程师。",
+      "contextTag": "不定式修饰",
+      "chunks": [
+        {
+          "phrase": "She was the last engineer",
+          "note": "末尾的名词或代词是被修饰的对象。"
+        },
+        {
+          "phrase": "to review the change.",
+          "note": "不定式短语。to 加动词原形放在名词后，说明要做的事或用途。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "review"
+      ]
+    }
+  ]
+}

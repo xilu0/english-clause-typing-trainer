@@ -1,0 +1,206 @@
+{
+  "id": "grammar-manner",
+  "categoryId": "adverbial",
+  "title": "方式状语从句",
+  "category": "状语从句",
+  "scene": "both",
+  "description": "从句说明动作如何进行，as if 表示好像。",
+  "items": [
+    {
+      "id": "grammar-manner-01",
+      "text": "Do as I say.",
+      "meaning": "照我说的做。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "Do",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as I say.",
+          "note": "as 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "as"
+      ]
+    },
+    {
+      "id": "grammar-manner-02",
+      "text": "Cook it as I showed you.",
+      "meaning": "照我教你的方法做这道菜。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "Cook it",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as I showed you.",
+          "note": "as 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "as"
+      ]
+    },
+    {
+      "id": "grammar-manner-03",
+      "text": "She smiled as if she knew.",
+      "meaning": "她笑了，好像她知道似的。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "She smiled",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as if she knew.",
+          "note": "as if 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "as",
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-manner-04",
+      "text": "He talks as though he owns the place.",
+      "meaning": "他说起话来好像这里归他所有。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "He talks",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as though he owns the place.",
+          "note": "as though 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "as",
+        "though"
+      ]
+    },
+    {
+      "id": "grammar-manner-05",
+      "text": "Fold the paper exactly as I folded mine.",
+      "meaning": "完全照我折纸的方式折这张纸。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "Fold the paper",
+          "note": "主句。"
+        },
+        {
+          "phrase": "exactly as I folded mine.",
+          "note": "exactly as 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "exactly",
+        "as"
+      ]
+    },
+    {
+      "id": "grammar-manner-06",
+      "text": "Run it as we discussed.",
+      "meaning": "按我们讨论的方式运行它。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "Run it",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as we discussed.",
+          "note": "as 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "as"
+      ]
+    },
+    {
+      "id": "grammar-manner-07",
+      "text": "Name the files as the guide suggests.",
+      "meaning": "按指南建议的方式命名文件。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "Name the files",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as the guide suggests.",
+          "note": "as 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "as"
+      ]
+    },
+    {
+      "id": "grammar-manner-08",
+      "text": "The app behaves as if it were offline.",
+      "meaning": "应用表现得好像离线了。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "The app behaves",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as if it were offline.",
+          "note": "as if 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "as",
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-manner-09",
+      "text": "Configure the service exactly as the documentation describes.",
+      "meaning": "严格按文档描述的方式配置服务。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "Configure the service",
+          "note": "主句。"
+        },
+        {
+          "phrase": "exactly as the documentation describes.",
+          "note": "exactly as 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "exactly",
+        "as"
+      ]
+    },
+    {
+      "id": "grammar-manner-10",
+      "text": "The client behaves as though the request had never failed.",
+      "meaning": "客户端表现得仿佛请求从未失败过。",
+      "contextTag": "方式状语从句",
+      "chunks": [
+        {
+          "phrase": "The client behaves",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as though the request had never failed.",
+          "note": "as though 引出方式状语从句。从句说明动作如何进行，as if 表示好像。"
+        }
+      ],
+      "recallBlanks": [
+        "as",
+        "though"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "grammar-time",
+  "categoryId": "adverbial",
+  "title": "时间状语从句",
+  "category": "状语从句",
+  "scene": "both",
+  "description": "从句说明动作发生的时间，表示将来时常用一般现在时。",
+  "items": [
+    {
+      "id": "grammar-time-01",
+      "text": "Call me when you arrive.",
+      "meaning": "到了给我打电话。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "Call me",
+          "note": "主句。"
+        },
+        {
+          "phrase": "when you arrive.",
+          "note": "when 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "when"
+      ]
+    },
+    {
+      "id": "grammar-time-02",
+      "text": "Wash your hands before you eat.",
+      "meaning": "吃饭前洗手。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "Wash your hands",
+          "note": "主句。"
+        },
+        {
+          "phrase": "before you eat.",
+          "note": "before 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "before"
+      ]
+    },
+    {
+      "id": "grammar-time-03",
+      "text": "Rest after you finish.",
+      "meaning": "做完后休息。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "Rest",
+          "note": "主句。"
+        },
+        {
+          "phrase": "after you finish.",
+          "note": "after 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "after"
+      ]
+    },
+    {
+      "id": "grammar-time-04",
+      "text": "I read while she cooked.",
+      "meaning": "她做饭时我在看书。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "I read",
+          "note": "主句。"
+        },
+        {
+          "phrase": "while she cooked.",
+          "note": "while 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "while"
+      ]
+    },
+    {
+      "id": "grammar-time-05",
+      "text": "We will wait until the rain stops.",
+      "meaning": "我们会等到雨停。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "We will wait",
+          "note": "主句。"
+        },
+        {
+          "phrase": "until the rain stops.",
+          "note": "until 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "until"
+      ]
+    },
+    {
+      "id": "grammar-time-06",
+      "text": "Save before you exit.",
+      "meaning": "退出前保存。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "Save",
+          "note": "主句。"
+        },
+        {
+          "phrase": "before you exit.",
+          "note": "before 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "before"
+      ]
+    },
+    {
+      "id": "grammar-time-07",
+      "text": "Run tests after you make changes.",
+      "meaning": "修改后运行测试。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "Run tests",
+          "note": "主句。"
+        },
+        {
+          "phrase": "after you make changes.",
+          "note": "after 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "after"
+      ]
+    },
+    {
+      "id": "grammar-time-08",
+      "text": "I will reply once the build finishes.",
+      "meaning": "构建一完成我就回复。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "I will reply",
+          "note": "主句。"
+        },
+        {
+          "phrase": "once the build finishes.",
+          "note": "once 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "once"
+      ]
+    },
+    {
+      "id": "grammar-time-09",
+      "text": "Notify the team as soon as the service recovers.",
+      "meaning": "服务一恢复就通知团队。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "Notify the team",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as soon as the service recovers.",
+          "note": "as soon as 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "as",
+        "soon"
+      ]
+    },
+    {
+      "id": "grammar-time-10",
+      "text": "We have tracked errors since the new version went live.",
+      "meaning": "新版本上线以来我们一直在跟踪错误。",
+      "contextTag": "时间状语从句",
+      "chunks": [
+        {
+          "phrase": "We have tracked errors",
+          "note": "主句。"
+        },
+        {
+          "phrase": "since the new version went live.",
+          "note": "since 引出时间状语从句。从句说明动作发生的时间，表示将来时常用一般现在时。"
+        }
+      ],
+      "recallBlanks": [
+        "since"
+      ]
+    }
+  ]
+}

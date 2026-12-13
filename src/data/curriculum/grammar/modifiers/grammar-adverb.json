@@ -1,0 +1,200 @@
+{
+  "id": "grammar-adverb",
+  "categoryId": "modifiers",
+  "title": "副词修饰",
+  "category": "修饰方法",
+  "scene": "both",
+  "description": "副词修饰前面的动作，说明方式或程度。",
+  "items": [
+    {
+      "id": "grammar-adverb-01",
+      "text": "Walk slowly.",
+      "meaning": "慢慢走。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "Walk",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "slowly.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "slowly"
+      ]
+    },
+    {
+      "id": "grammar-adverb-02",
+      "text": "Listen carefully.",
+      "meaning": "仔细听。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "Listen",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "carefully.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "carefully"
+      ]
+    },
+    {
+      "id": "grammar-adverb-03",
+      "text": "She smiled warmly.",
+      "meaning": "她温暖地笑了。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "She smiled",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "warmly.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "warmly"
+      ]
+    },
+    {
+      "id": "grammar-adverb-04",
+      "text": "He speaks English fluently.",
+      "meaning": "他英语说得很流利。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "He speaks English",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "fluently.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "fluently"
+      ]
+    },
+    {
+      "id": "grammar-adverb-05",
+      "text": "Please close the door very quietly.",
+      "meaning": "请很轻很轻地关门。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "Please close the door",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "very quietly.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "quietly"
+      ]
+    },
+    {
+      "id": "grammar-adverb-06",
+      "text": "It runs smoothly.",
+      "meaning": "它运行流畅。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "It runs",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "smoothly.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "smoothly"
+      ]
+    },
+    {
+      "id": "grammar-adverb-07",
+      "text": "The build finished successfully.",
+      "meaning": "构建顺利完成。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "The build finished",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "successfully.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "successfully"
+      ]
+    },
+    {
+      "id": "grammar-adverb-08",
+      "text": "The service recovered surprisingly quickly.",
+      "meaning": "服务恢复得出奇地快。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "The service recovered",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "surprisingly quickly.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "quickly"
+      ]
+    },
+    {
+      "id": "grammar-adverb-09",
+      "text": "Our new tests run much faster.",
+      "meaning": "我们的新测试运行快多了。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "Our new tests run",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "much faster.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "faster"
+      ]
+    },
+    {
+      "id": "grammar-adverb-10",
+      "text": "The server handles these requests more efficiently.",
+      "meaning": "服务器能更高效地处理这些请求。",
+      "contextTag": "副词修饰",
+      "chunks": [
+        {
+          "phrase": "The server handles these requests",
+          "note": "动作或含动作的部分。"
+        },
+        {
+          "phrase": "more efficiently.",
+          "note": "副词。副词修饰前面的动作，说明方式或程度。"
+        }
+      ],
+      "recallBlanks": [
+        "efficiently"
+      ]
+    }
+  ]
+}

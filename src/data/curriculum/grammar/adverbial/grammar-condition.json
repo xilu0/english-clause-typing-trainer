@@ -1,0 +1,201 @@
+{
+  "id": "grammar-condition",
+  "categoryId": "adverbial",
+  "title": "条件状语从句",
+  "category": "状语从句",
+  "scene": "both",
+  "description": "从句给出条件，unless 表示除非。",
+  "items": [
+    {
+      "id": "grammar-condition-01",
+      "text": "Call if you need help.",
+      "meaning": "需要帮助就打电话。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "Call",
+          "note": "主句。"
+        },
+        {
+          "phrase": "if you need help.",
+          "note": "if 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-condition-02",
+      "text": "I will go if you go.",
+      "meaning": "你去我就去。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "I will go",
+          "note": "主句。"
+        },
+        {
+          "phrase": "if you go.",
+          "note": "if 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-condition-03",
+      "text": "Stay home if you feel sick.",
+      "meaning": "如果不舒服就待在家里。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "Stay home",
+          "note": "主句。"
+        },
+        {
+          "phrase": "if you feel sick.",
+          "note": "if 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-condition-04",
+      "text": "We will walk unless it rains.",
+      "meaning": "除非下雨，否则我们会步行。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "We will walk",
+          "note": "主句。"
+        },
+        {
+          "phrase": "unless it rains.",
+          "note": "unless 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "unless"
+      ]
+    },
+    {
+      "id": "grammar-condition-05",
+      "text": "I would travel if I had more time.",
+      "meaning": "如果有更多时间我就会去旅行。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "I would travel",
+          "note": "主句。"
+        },
+        {
+          "phrase": "if I had more time.",
+          "note": "if 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-condition-06",
+      "text": "Retry if the request fails.",
+      "meaning": "如果请求失败就重试。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "Retry",
+          "note": "主句。"
+        },
+        {
+          "phrase": "if the request fails.",
+          "note": "if 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-condition-07",
+      "text": "Do not deploy unless the tests pass.",
+      "meaning": "除非测试通过，否则不要部署。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "Do not deploy",
+          "note": "主句。"
+        },
+        {
+          "phrase": "unless the tests pass.",
+          "note": "unless 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "unless"
+      ]
+    },
+    {
+      "id": "grammar-condition-08",
+      "text": "We can proceed as long as everyone agrees.",
+      "meaning": "只要大家同意我们就能继续。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "We can proceed",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as long as everyone agrees.",
+          "note": "as long as 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "as",
+        "long"
+      ]
+    },
+    {
+      "id": "grammar-condition-09",
+      "text": "I would simplify this function if I had more time.",
+      "meaning": "如果有更多时间我会简化这个函数。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "I would simplify this function",
+          "note": "主句。"
+        },
+        {
+          "phrase": "if I had more time.",
+          "note": "if 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-condition-10",
+      "text": "We would have noticed if the alert had fired.",
+      "meaning": "如果当时触发了警报我们就会注意到。",
+      "contextTag": "条件状语从句",
+      "chunks": [
+        {
+          "phrase": "We would have noticed",
+          "note": "主句。"
+        },
+        {
+          "phrase": "if the alert had fired.",
+          "note": "if 引出条件状语从句。从句给出条件，unless 表示除非。"
+        }
+      ],
+      "recallBlanks": [
+        "if"
+      ]
+    }
+  ]
+}

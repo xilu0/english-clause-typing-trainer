@@ -1,0 +1,200 @@
+{
+  "id": "grammar-content",
+  "categoryId": "nominal",
+  "title": "同位语从句",
+  "category": "名词性从句",
+  "scene": "both",
+  "description": "从句解释抽象名词的内容，that 在从句中不作成分。",
+  "items": [
+    {
+      "id": "grammar-content-01",
+      "text": "I heard the news that she won.",
+      "meaning": "我听说了她获胜的消息。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "I heard the news",
+          "note": "含抽象名词的部分。"
+        },
+        {
+          "phrase": "that she won.",
+          "note": "that 引出同位语从句。从句解释抽象名词的内容，that 在从句中不作成分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-content-02",
+      "text": "He made a promise that he would stay.",
+      "meaning": "他承诺会留下。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "He made a promise",
+          "note": "含抽象名词的部分。"
+        },
+        {
+          "phrase": "that he would stay.",
+          "note": "that 引出同位语从句。从句解释抽象名词的内容，that 在从句中不作成分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-content-03",
+      "text": "I like the idea that anyone can learn.",
+      "meaning": "我喜欢人人都能学习这个想法。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "I like the idea",
+          "note": "含抽象名词的部分。"
+        },
+        {
+          "phrase": "that anyone can learn.",
+          "note": "that 引出同位语从句。从句解释抽象名词的内容，that 在从句中不作成分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-content-04",
+      "text": "We faced the fact that we were lost.",
+      "meaning": "我们面对了迷路的事实。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "We faced the fact",
+          "note": "含抽象名词的部分。"
+        },
+        {
+          "phrase": "that we were lost.",
+          "note": "that 引出同位语从句。从句解释抽象名词的内容，that 在从句中不作成分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-content-05",
+      "text": "She raised the question whether we should wait.",
+      "meaning": "她提出了我们是否应该等待的问题。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "She raised the question",
+          "note": "含抽象名词的部分。"
+        },
+        {
+          "phrase": "whether we should wait.",
+          "note": "whether 引出同位语从句，说明问题的内容，表示“是否”。"
+        }
+      ],
+      "recallBlanks": [
+        "whether"
+      ]
+    },
+    {
+      "id": "grammar-content-06",
+      "text": "We got confirmation that the build passed.",
+      "meaning": "我们收到构建通过的确认。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "We got confirmation",
+          "note": "主句中 confirmation 表示确认消息。"
+        },
+        {
+          "phrase": "that the build passed.",
+          "note": "that 引出同位语从句。从句解释抽象名词的内容，that 在从句中不作成分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-content-07",
+      "text": "There is evidence that the disk failed.",
+      "meaning": "有证据表明磁盘出了故障。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "There is evidence",
+          "note": "含抽象名词的部分。"
+        },
+        {
+          "phrase": "that the disk failed.",
+          "note": "that 引出同位语从句。从句解释抽象名词的内容，that 在从句中不作成分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-content-08",
+      "text": "We rejected the claim that the data was wrong.",
+      "meaning": "我们驳斥了数据有误的说法。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "We rejected the claim",
+          "note": "含抽象名词的部分。"
+        },
+        {
+          "phrase": "that the data was wrong.",
+          "note": "that 引出同位语从句。从句解释抽象名词的内容，that 在从句中不作成分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-content-09",
+      "text": "They challenged the assumption that all requests arrive in order.",
+      "meaning": "他们质疑了所有请求按顺序到达的假设。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "They challenged the assumption",
+          "note": "含抽象名词的部分。"
+        },
+        {
+          "phrase": "that all requests arrive in order.",
+          "note": "that 引出同位语从句。从句解释抽象名词的内容，that 在从句中不作成分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-content-10",
+      "text": "We received a warning that the backup might take several hours.",
+      "meaning": "我们收到警告说备份可能需要几个小时。",
+      "contextTag": "同位语从句",
+      "chunks": [
+        {
+          "phrase": "We received a warning",
+          "note": "含抽象名词的部分。"
+        },
+        {
+          "phrase": "that the backup might take several hours.",
+          "note": "that 引出同位语从句。从句解释抽象名词的内容，that 在从句中不作成分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "grammar-relative-adverbs",
+  "categoryId": "relative",
+  "title": "关系副词引导的定语从句",
+  "category": "定语从句",
+  "scene": "both",
+  "description": "where、when、why 在从句中分别表示地点、时间、原因。",
+  "items": [
+    {
+      "id": "grammar-relative-adverbs-01",
+      "text": "This is the park where we play.",
+      "meaning": "这是我们玩耍的公园。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "This is the park",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "where we play.",
+          "note": "where 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-relative-adverbs-02",
+      "text": "I remember the day when we met.",
+      "meaning": "我记得我们相遇的那天。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "I remember the day",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "when we met.",
+          "note": "when 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "when"
+      ]
+    },
+    {
+      "id": "grammar-relative-adverbs-03",
+      "text": "Tell me the reason why you left.",
+      "meaning": "告诉我你离开的原因。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "Tell me the reason",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "why you left.",
+          "note": "why 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "why"
+      ]
+    },
+    {
+      "id": "grammar-relative-adverbs-04",
+      "text": "We found the cafe where she works.",
+      "meaning": "我们找到了她工作的咖啡馆。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "We found the cafe",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "where she works.",
+          "note": "where 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-relative-adverbs-05",
+      "text": "I miss the days when we walked to school.",
+      "meaning": "我怀念我们走路上学的日子。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "I miss the days",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "when we walked to school.",
+          "note": "when 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "when"
+      ]
+    },
+    {
+      "id": "grammar-relative-adverbs-06",
+      "text": "Open the folder where logs are stored.",
+      "meaning": "打开存放日志的文件夹。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "Open the folder",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "where logs are stored.",
+          "note": "where 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-relative-adverbs-07",
+      "text": "Record the time when the job starts.",
+      "meaning": "记录任务开始的时间。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "Record the time",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "when the job starts.",
+          "note": "when 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "when"
+      ]
+    },
+    {
+      "id": "grammar-relative-adverbs-08",
+      "text": "Explain the reason why the test failed.",
+      "meaning": "解释测试失败的原因。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "Explain the reason",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "why the test failed.",
+          "note": "why 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "why"
+      ]
+    },
+    {
+      "id": "grammar-relative-adverbs-09",
+      "text": "Find the line where the program reads the file.",
+      "meaning": "找到程序读取文件的那一行。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "Find the line",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "where the program reads the file.",
+          "note": "where 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-relative-adverbs-10",
+      "text": "We identified the moment when the service stopped accepting requests.",
+      "meaning": "我们确定了服务停止接受请求的时刻。",
+      "contextTag": "关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "We identified the moment",
+          "note": "含先行词的部分。"
+        },
+        {
+          "phrase": "when the service stopped accepting requests.",
+          "note": "when 引出关系副词引导的定语从句。where、when、why 在从句中分别表示地点、时间、原因。"
+        }
+      ],
+      "recallBlanks": [
+        "when"
+      ]
+    }
+  ]
+}

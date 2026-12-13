@@ -1,0 +1,200 @@
+{
+  "id": "grammar-comparison",
+  "categoryId": "adverbial",
+  "title": "比较状语从句",
+  "category": "状语从句",
+  "scene": "both",
+  "description": "than 或第二个 as 引出比较对象，助动词可替代重复的谓语。",
+  "items": [
+    {
+      "id": "grammar-comparison-01",
+      "text": "She runs faster than I do.",
+      "meaning": "她跑得比我快。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "She runs faster",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "than I do.",
+          "note": "than 引出比较状语从句。than 或第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "than"
+      ]
+    },
+    {
+      "id": "grammar-comparison-02",
+      "text": "I eat less than he does.",
+      "meaning": "我吃得比他少。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "I eat less",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "than he does.",
+          "note": "than 引出比较状语从句。than 或第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "than"
+      ]
+    },
+    {
+      "id": "grammar-comparison-03",
+      "text": "It costs more than I expected.",
+      "meaning": "它比我预想的贵。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "It costs more",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "than I expected.",
+          "note": "than 引出比较状语从句。than 或第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "than"
+      ]
+    },
+    {
+      "id": "grammar-comparison-04",
+      "text": "She sings as well as her sister does.",
+      "meaning": "她唱得和姐姐一样好。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "She sings as well",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "as her sister does.",
+          "note": "as 引出比较状语从句。than 或第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "as"
+      ]
+    },
+    {
+      "id": "grammar-comparison-05",
+      "text": "We arrived earlier than we had planned.",
+      "meaning": "我们比原计划到得早。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "We arrived earlier",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "than we had planned.",
+          "note": "than 引出比较状语从句。than 或第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "than"
+      ]
+    },
+    {
+      "id": "grammar-comparison-06",
+      "text": "It runs faster than it did.",
+      "meaning": "它运行得比以前快。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "It runs faster",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "than it did.",
+          "note": "than 引出比较状语从句。than 或第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "than"
+      ]
+    },
+    {
+      "id": "grammar-comparison-07",
+      "text": "This takes longer than we thought.",
+      "meaning": "这比我们想的更费时。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "This takes longer",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "than we thought.",
+          "note": "than 引出比较状语从句。than 或第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "than"
+      ]
+    },
+    {
+      "id": "grammar-comparison-08",
+      "text": "The fix works as well as we hoped.",
+      "meaning": "修复效果和我们希望的一样好。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "The fix works as well",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "as we hoped.",
+          "note": "第二个 as 引出比较状语从句。than 或第二个 第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "as"
+      ]
+    },
+    {
+      "id": "grammar-comparison-09",
+      "text": "The app uses less memory than the old version did.",
+      "meaning": "应用比旧版本占用更少内存。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "The app uses less memory",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "than the old version did.",
+          "note": "than 引出比较状语从句。than 或第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "than"
+      ]
+    },
+    {
+      "id": "grammar-comparison-10",
+      "text": "The server handled twice as many requests as it did yesterday.",
+      "meaning": "服务器处理的请求数是昨天的两倍。",
+      "contextTag": "比较状语从句",
+      "chunks": [
+        {
+          "phrase": "The server handled twice as many requests",
+          "note": "主句中的比较。"
+        },
+        {
+          "phrase": "as it did yesterday.",
+          "note": "as 引出比较状语从句。than 或第二个 as 引出比较对象，助动词可替代重复的谓语。"
+        }
+      ],
+      "recallBlanks": [
+        "as"
+      ]
+    }
+  ]
+}

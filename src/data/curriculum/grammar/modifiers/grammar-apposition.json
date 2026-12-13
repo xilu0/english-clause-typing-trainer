@@ -1,0 +1,240 @@
+{
+  "id": "grammar-apposition",
+  "categoryId": "modifiers",
+  "title": "同位语修饰",
+  "category": "修饰方法",
+  "scene": "both",
+  "description": "两个名词短语指同一对象，逗号之间的部分补充说明身份。",
+  "items": [
+    {
+      "id": "grammar-apposition-01",
+      "text": "Tom, my brother, is here.",
+      "meaning": "汤姆是我哥哥，他来了。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Tom,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "my brother,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "is here.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "brother"
+      ]
+    },
+    {
+      "id": "grammar-apposition-02",
+      "text": "Anna, my friend, called.",
+      "meaning": "安娜是我的朋友，她打来了电话。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Anna,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "my friend,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "called.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "friend"
+      ]
+    },
+    {
+      "id": "grammar-apposition-03",
+      "text": "Max, our dog, loves snow.",
+      "meaning": "马克斯是我们的狗，它喜欢雪。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Max,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "our dog,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "loves snow.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "dog"
+      ]
+    },
+    {
+      "id": "grammar-apposition-04",
+      "text": "Paris, the capital of France, is beautiful.",
+      "meaning": "法国首都巴黎很美。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Paris,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "the capital of France,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "is beautiful.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "france"
+      ]
+    },
+    {
+      "id": "grammar-apposition-05",
+      "text": "May, my favorite month, is almost over.",
+      "meaning": "我最喜欢的月份五月快结束了。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "May,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "my favorite month,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "is almost over.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "month"
+      ]
+    },
+    {
+      "id": "grammar-apposition-06",
+      "text": "Sam, our manager, agreed.",
+      "meaning": "我们的经理萨姆同意了。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Sam,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "our manager,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "agreed.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "manager"
+      ]
+    },
+    {
+      "id": "grammar-apposition-07",
+      "text": "Git, a version control system, tracks changes.",
+      "meaning": "Git是一种版本控制系统，可以跟踪改动。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Git,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "a version control system,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "tracks changes.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "system"
+      ]
+    },
+    {
+      "id": "grammar-apposition-08",
+      "text": "Python, a programming language, is easy to learn.",
+      "meaning": "Python是一门容易学习的编程语言。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Python,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "a programming language,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "is easy to learn.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "language"
+      ]
+    },
+    {
+      "id": "grammar-apposition-09",
+      "text": "Maya, the leader of our design team, reviewed the page.",
+      "meaning": "我们设计团队的负责人玛雅审查了页面。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Maya,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "the leader of our design team,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "reviewed the page.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "team"
+      ]
+    },
+    {
+      "id": "grammar-apposition-10",
+      "text": "Our next task, a full database migration, will take several days.",
+      "meaning": "我们的下一个任务是完整迁移数据库，需要几天时间。",
+      "contextTag": "同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Our next task,",
+          "note": "主语。逗号后的同位语与它指同一个人或事物。"
+        },
+        {
+          "phrase": "a full database migration,",
+          "note": "同位语。两个名词短语指同一对象，逗号之间的部分补充说明身份。"
+        },
+        {
+          "phrase": "will take several days.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "migration"
+      ]
+    }
+  ]
+}

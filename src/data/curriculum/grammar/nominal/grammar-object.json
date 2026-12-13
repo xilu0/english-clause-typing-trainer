@@ -1,0 +1,200 @@
+{
+  "id": "grammar-object",
+  "categoryId": "nominal",
+  "title": "宾语从句",
+  "category": "名词性从句",
+  "scene": "both",
+  "description": "从句作动词的宾语，疑问词后不倒装。",
+  "items": [
+    {
+      "id": "grammar-object-01",
+      "text": "I know that you care.",
+      "meaning": "我知道你在乎。",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "I know",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "that you care.",
+          "note": "that 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-object-02",
+      "text": "She asked what I wanted.",
+      "meaning": "她问我想要什么。",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "She asked",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "what I wanted.",
+          "note": "what 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "what"
+      ]
+    },
+    {
+      "id": "grammar-object-03",
+      "text": "Tell me where you live.",
+      "meaning": "告诉我你住在哪里。",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "Tell me",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "where you live.",
+          "note": "where 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-object-04",
+      "text": "I wonder if he remembers.",
+      "meaning": "我想知道他是否记得。",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "I wonder",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "if he remembers.",
+          "note": "if 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "if"
+      ]
+    },
+    {
+      "id": "grammar-object-05",
+      "text": "We forgot when the train leaves.",
+      "meaning": "我们忘了火车几点开。",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "We forgot",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "when the train leaves.",
+          "note": "when 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "when"
+      ]
+    },
+    {
+      "id": "grammar-object-06",
+      "text": "Please check whether it works.",
+      "meaning": "请检查它是否有效。",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "Please check",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "whether it works.",
+          "note": "whether 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "whether"
+      ]
+    },
+    {
+      "id": "grammar-object-07",
+      "text": "We know why the build failed.",
+      "meaning": "我们知道构建为什么失败。",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "We know",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "why the build failed.",
+          "note": "why 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "why"
+      ]
+    },
+    {
+      "id": "grammar-object-08",
+      "text": "Can you explain how this function works?",
+      "meaning": "你能解释这个函数如何工作吗？？",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "Can you explain",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "how this function works?",
+          "note": "how 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "how"
+      ]
+    },
+    {
+      "id": "grammar-object-09",
+      "text": "Nobody knows who changed the default settings.",
+      "meaning": "没人知道谁改了默认设置。",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "Nobody knows",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "who changed the default settings.",
+          "note": "who 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    },
+    {
+      "id": "grammar-object-10",
+      "text": "The logs show that the client closed the connection.",
+      "meaning": "日志显示客户端关闭了连接。",
+      "contextTag": "宾语从句",
+      "chunks": [
+        {
+          "phrase": "The logs show",
+          "note": "主句主语和谓语。"
+        },
+        {
+          "phrase": "that the client closed the connection.",
+          "note": "that 引出宾语从句。从句作动词的宾语，疑问词后不倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "grammar-predicative",
+  "categoryId": "nominal",
+  "title": "表语从句",
+  "category": "名词性从句",
+  "scene": "both",
+  "description": "从句放在系动词后，说明主语的内容。",
+  "items": [
+    {
+      "id": "grammar-predicative-01",
+      "text": "This is what I want.",
+      "meaning": "这就是我想要的东西。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "This is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "what I want.",
+          "note": "what 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "what"
+      ]
+    },
+    {
+      "id": "grammar-predicative-02",
+      "text": "That is why I left.",
+      "meaning": "那就是我离开的原因。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "That is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "why I left.",
+          "note": "why 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "why"
+      ]
+    },
+    {
+      "id": "grammar-predicative-03",
+      "text": "Home is where I relax.",
+      "meaning": "家是我放松的地方。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "Home is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "where I relax.",
+          "note": "where 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-predicative-04",
+      "text": "The truth is that I forgot.",
+      "meaning": "事实是我忘了。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "The truth is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "that I forgot.",
+          "note": "that 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-predicative-05",
+      "text": "The question is whether we have time.",
+      "meaning": "问题是我们是否有时间。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "The question is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "whether we have time.",
+          "note": "whether 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "whether"
+      ]
+    },
+    {
+      "id": "grammar-predicative-06",
+      "text": "This is how we test.",
+      "meaning": "这就是我们测试的方法。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "This is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "how we test.",
+          "note": "how 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "how"
+      ]
+    },
+    {
+      "id": "grammar-predicative-07",
+      "text": "The problem is that the disk is full.",
+      "meaning": "问题是磁盘已满。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "The problem is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "that the disk is full.",
+          "note": "that 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-predicative-08",
+      "text": "That is where the data goes.",
+      "meaning": "那就是数据的去向。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "That is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "where the data goes.",
+          "note": "where 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-predicative-09",
+      "text": "The real issue is whether the service can recover.",
+      "meaning": "真正的问题是服务能否恢复。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "The real issue is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "whether the service can recover.",
+          "note": "whether 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "whether"
+      ]
+    },
+    {
+      "id": "grammar-predicative-10",
+      "text": "The next question is who will review the final changes.",
+      "meaning": "下一个问题是谁来审查最后的改动。",
+      "contextTag": "表语从句",
+      "chunks": [
+        {
+          "phrase": "The next question is",
+          "note": "主语和系动词。"
+        },
+        {
+          "phrase": "who will review the final changes.",
+          "note": "who 引出表语从句。从句放在系动词后，说明主语的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    }
+  ]
+}

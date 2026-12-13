@@ -1,7 +1,17 @@
 {
   "version": "1.0.0",
   "categories": [
-    { "id": "grammar", "title": "语法" },
+    {
+      "id": "grammar",
+      "title": "语法",
+      "children": [
+        { "id": "basics", "title": "基础语法" },
+        { "id": "nominal", "title": "名词性从句" },
+        { "id": "relative", "title": "定语从句" },
+        { "id": "adverbial", "title": "状语从句" },
+        { "id": "modifiers", "title": "修饰方法" }
+      ]
+    },
     { "id": "job-description", "title": "JD（岗位描述）" },
     { "id": "resume", "title": "简历" },
     { "id": "interview", "title": "面试" },
@@ -30,8 +40,32 @@
     "job-description/jd-production.json",
     "job-description/jd-infra.json",
     "job-description/jd-aws.json",
-    "grammar/sentence-patterns-c1.json",
-    "grammar/grammar-concepts.json",
+    "grammar/basics/sentence-patterns-c1.json",
+    "grammar/basics/grammar-concepts.json",
+    "grammar/nominal/grammar-subject.json",
+    "grammar/nominal/grammar-object.json",
+    "grammar/nominal/grammar-predicative.json",
+    "grammar/nominal/grammar-content.json",
+    "grammar/relative/grammar-restrictive.json",
+    "grammar/relative/grammar-extra.json",
+    "grammar/relative/grammar-relative-adverbs.json",
+    "grammar/adverbial/grammar-time.json",
+    "grammar/adverbial/grammar-place.json",
+    "grammar/adverbial/grammar-reason.json",
+    "grammar/adverbial/grammar-condition.json",
+    "grammar/adverbial/grammar-purpose.json",
+    "grammar/adverbial/grammar-result.json",
+    "grammar/adverbial/grammar-concession.json",
+    "grammar/adverbial/grammar-comparison.json",
+    "grammar/adverbial/grammar-manner.json",
+    "grammar/modifiers/grammar-adjective.json",
+    "grammar/modifiers/grammar-adverb.json",
+    "grammar/modifiers/grammar-noun.json",
+    "grammar/modifiers/grammar-preposition.json",
+    "grammar/modifiers/grammar-infinitive.json",
+    "grammar/modifiers/grammar-present-participle.json",
+    "grammar/modifiers/grammar-past-participle.json",
+    "grammar/modifiers/grammar-apposition.json",
     "interview/interview-self-intro.json",
     "interview/interview-self-intro-case-2.json"
   ]

@@ -1,0 +1,200 @@
+{
+  "id": "grammar-reason",
+  "categoryId": "adverbial",
+  "title": "原因状语从句",
+  "category": "状语从句",
+  "scene": "both",
+  "description": "从句回答为什么，because 引出直接原因。",
+  "items": [
+    {
+      "id": "grammar-reason-01",
+      "text": "I ate because I was hungry.",
+      "meaning": "我因为饿了就吃了东西。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "I ate",
+          "note": "主句。"
+        },
+        {
+          "phrase": "because I was hungry.",
+          "note": "because 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    },
+    {
+      "id": "grammar-reason-02",
+      "text": "She ran because she was late.",
+      "meaning": "她因为迟到了就跑了起来。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "She ran",
+          "note": "主句。"
+        },
+        {
+          "phrase": "because she was late.",
+          "note": "because 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    },
+    {
+      "id": "grammar-reason-03",
+      "text": "We stayed home because it rained.",
+      "meaning": "因为下雨我们待在家里。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "We stayed home",
+          "note": "主句。"
+        },
+        {
+          "phrase": "because it rained.",
+          "note": "because 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    },
+    {
+      "id": "grammar-reason-04",
+      "text": "Take a break since you are tired.",
+      "meaning": "既然累了就休息一下。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "Take a break",
+          "note": "主句。"
+        },
+        {
+          "phrase": "since you are tired.",
+          "note": "since 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "since"
+      ]
+    },
+    {
+      "id": "grammar-reason-05",
+      "text": "We walked as the bus was full.",
+      "meaning": "因为公交车满了我们就步行。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "We walked",
+          "note": "主句。"
+        },
+        {
+          "phrase": "as the bus was full.",
+          "note": "as 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "as"
+      ]
+    },
+    {
+      "id": "grammar-reason-06",
+      "text": "It failed because the file was missing.",
+      "meaning": "因为文件缺失所以失败了。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "It failed",
+          "note": "主句。"
+        },
+        {
+          "phrase": "because the file was missing.",
+          "note": "because 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    },
+    {
+      "id": "grammar-reason-07",
+      "text": "We stopped because the disk was full.",
+      "meaning": "我们因磁盘已满而停下。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "We stopped",
+          "note": "主句。"
+        },
+        {
+          "phrase": "because the disk was full.",
+          "note": "because 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    },
+    {
+      "id": "grammar-reason-08",
+      "text": "Use this version since it is stable.",
+      "meaning": "既然这个版本稳定就用它。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "Use this version",
+          "note": "主句。"
+        },
+        {
+          "phrase": "since it is stable.",
+          "note": "since 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "since"
+      ]
+    },
+    {
+      "id": "grammar-reason-09",
+      "text": "We delayed the release because two tests were still failing.",
+      "meaning": "我们推迟了发布，因为还有两个测试未通过。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "We delayed the release",
+          "note": "主句。"
+        },
+        {
+          "phrase": "because two tests were still failing.",
+          "note": "because 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    },
+    {
+      "id": "grammar-reason-10",
+      "text": "The request timed out because the server was too busy.",
+      "meaning": "请求超时了，因为服务器太忙。",
+      "contextTag": "原因状语从句",
+      "chunks": [
+        {
+          "phrase": "The request timed out",
+          "note": "主句。"
+        },
+        {
+          "phrase": "because the server was too busy.",
+          "note": "because 引出原因状语从句。从句回答为什么，because 引出直接原因。"
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "grammar-purpose",
+  "categoryId": "adverbial",
+  "title": "目的状语从句",
+  "category": "状语从句",
+  "scene": "both",
+  "description": "从句说明目的，常用情态动词表示希望达成的目标。",
+  "items": [
+    {
+      "id": "grammar-purpose-01",
+      "text": "Speak up so I can hear.",
+      "meaning": "大声点让我能听见。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "Speak up",
+          "note": "主句。"
+        },
+        {
+          "phrase": "so I can hear.",
+          "note": "so 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "so"
+      ]
+    },
+    {
+      "id": "grammar-purpose-02",
+      "text": "Move over so I can sit.",
+      "meaning": "挪一下让我能坐下。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "Move over",
+          "note": "主句。"
+        },
+        {
+          "phrase": "so I can sit.",
+          "note": "so 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "so"
+      ]
+    },
+    {
+      "id": "grammar-purpose-03",
+      "text": "I save money so that I can travel.",
+      "meaning": "我存钱是为了旅行。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "I save money",
+          "note": "主句。"
+        },
+        {
+          "phrase": "so that I can travel.",
+          "note": "so that 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-purpose-04",
+      "text": "She whispered so that nobody would wake up.",
+      "meaning": "她小声说话以免吵醒别人。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "She whispered",
+          "note": "主句。"
+        },
+        {
+          "phrase": "so that nobody would wake up.",
+          "note": "so that 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-purpose-05",
+      "text": "We left early so that we could catch the train.",
+      "meaning": "我们早早出发以便赶上火车。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "We left early",
+          "note": "主句。"
+        },
+        {
+          "phrase": "so that we could catch the train.",
+          "note": "so that 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-purpose-06",
+      "text": "Add labels so users can search.",
+      "meaning": "添加标签方便用户搜索。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "Add labels",
+          "note": "主句。"
+        },
+        {
+          "phrase": "so users can search.",
+          "note": "so 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "so"
+      ]
+    },
+    {
+      "id": "grammar-purpose-07",
+      "text": "Write tests so that we can catch bugs.",
+      "meaning": "写测试以便发现缺陷。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "Write tests",
+          "note": "主句。"
+        },
+        {
+          "phrase": "so that we can catch bugs.",
+          "note": "so that 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-purpose-08",
+      "text": "I saved a copy so that we could compare versions.",
+      "meaning": "我保存了副本以便比较版本。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "I saved a copy",
+          "note": "主句。"
+        },
+        {
+          "phrase": "so that we could compare versions.",
+          "note": "so that 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-purpose-09",
+      "text": "We split the file so that reviewers could read it easily.",
+      "meaning": "我们拆分了文件以方便审查者阅读。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "We split the file",
+          "note": "主句。"
+        },
+        {
+          "phrase": "so that reviewers could read it easily.",
+          "note": "so that 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-purpose-10",
+      "text": "We documented each step in order that others could repeat the process.",
+      "meaning": "我们记录每一步以便其他人重复这个过程。",
+      "contextTag": "目的状语从句",
+      "chunks": [
+        {
+          "phrase": "We documented each step",
+          "note": "主句。"
+        },
+        {
+          "phrase": "in order that others could repeat the process.",
+          "note": "in order that 引出目的状语从句。从句说明目的，常用情态动词表示希望达成的目标。"
+        }
+      ],
+      "recallBlanks": [
+        "in",
+        "order",
+        "that"
+      ]
+    }
+  ]
+}

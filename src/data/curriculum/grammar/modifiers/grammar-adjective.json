@@ -1,0 +1,240 @@
+{
+  "id": "grammar-adjective",
+  "categoryId": "modifiers",
+  "title": "形容词修饰",
+  "category": "修饰方法",
+  "scene": "both",
+  "description": "形容词放在名词前，说明特征或状态。",
+  "items": [
+    {
+      "id": "grammar-adjective-01",
+      "text": "I need a clean cup.",
+      "meaning": "我需要一个干净的杯子。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "I need a",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "clean",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "cup.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "clean"
+      ]
+    },
+    {
+      "id": "grammar-adjective-02",
+      "text": "She has a red bag.",
+      "meaning": "她有一个红色的包。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "She has a",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "red",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "bag.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "red"
+      ]
+    },
+    {
+      "id": "grammar-adjective-03",
+      "text": "We bought fresh fruit.",
+      "meaning": "我们买了新鲜水果。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "We bought",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "fresh",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "fruit.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "grammar-adjective-04",
+      "text": "He wore a dark blue shirt.",
+      "meaning": "他穿了一件深蓝色衬衫。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "He wore a",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "dark blue",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "shirt.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "dark"
+      ]
+    },
+    {
+      "id": "grammar-adjective-05",
+      "text": "They live in a small white house.",
+      "meaning": "他们住在一栋白色小房子里。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "They live in a",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "small white",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "house.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "small"
+      ]
+    },
+    {
+      "id": "grammar-adjective-06",
+      "text": "Open a new tab.",
+      "meaning": "打开一个新标签页。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "Open a",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "new",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "tab.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "new"
+      ]
+    },
+    {
+      "id": "grammar-adjective-07",
+      "text": "Remove the empty folder.",
+      "meaning": "删除空文件夹。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "Remove the",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "empty",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "folder.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "empty"
+      ]
+    },
+    {
+      "id": "grammar-adjective-08",
+      "text": "We need a more reliable service.",
+      "meaning": "我们需要更可靠的服务。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "We need a",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "more reliable",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "service.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "more"
+      ]
+    },
+    {
+      "id": "grammar-adjective-09",
+      "text": "Choose the simplest possible solution.",
+      "meaning": "选择尽可能简单的解决方案。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "Choose the",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "simplest possible",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "solution.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "simplest"
+      ]
+    },
+    {
+      "id": "grammar-adjective-10",
+      "text": "We built a small but powerful tool.",
+      "meaning": "我们构建了一个小巧但强大的工具。",
+      "contextTag": "形容词修饰",
+      "chunks": [
+        {
+          "phrase": "We built a",
+          "note": "引出名词短语，中心名词在修饰语后。"
+        },
+        {
+          "phrase": "small but powerful",
+          "note": "形容词。形容词放在名词前，说明特征或状态。"
+        },
+        {
+          "phrase": "tool.",
+          "note": "被修饰的名词。"
+        }
+      ],
+      "recallBlanks": [
+        "small"
+      ]
+    }
+  ]
+}

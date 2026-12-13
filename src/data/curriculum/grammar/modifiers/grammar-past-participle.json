@@ -1,0 +1,240 @@
+{
+  "id": "grammar-past-participle",
+  "categoryId": "modifiers",
+  "title": "过去分词修饰",
+  "category": "修饰方法",
+  "scene": "both",
+  "description": "过去分词短语作后置定语，前面的名词是动作的承受者。",
+  "items": [
+    {
+      "id": "grammar-past-participle-01",
+      "text": "The cake made yesterday is gone.",
+      "meaning": "昨天做的蛋糕已经没了。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The cake",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "made yesterday",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 made 不作主句谓语。"
+        },
+        {
+          "phrase": "is gone.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "made"
+      ]
+    },
+    {
+      "id": "grammar-past-participle-02",
+      "text": "The door painted red is open.",
+      "meaning": "被漆成红色的门开着。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The door",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "painted red",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 painted 不作主句谓语。"
+        },
+        {
+          "phrase": "is open.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "painted"
+      ]
+    },
+    {
+      "id": "grammar-past-participle-03",
+      "text": "The letter sent last week arrived.",
+      "meaning": "上周寄出的信到了。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The letter",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "sent last week",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 sent 不作主句谓语。"
+        },
+        {
+          "phrase": "arrived.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "sent"
+      ]
+    },
+    {
+      "id": "grammar-past-participle-04",
+      "text": "The bike stolen yesterday was found.",
+      "meaning": "昨天被偷的自行车找到了。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The bike",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "stolen yesterday",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 stolen 不作主句谓语。"
+        },
+        {
+          "phrase": "was found.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "stolen"
+      ]
+    },
+    {
+      "id": "grammar-past-participle-05",
+      "text": "The photos taken during our trip look great.",
+      "meaning": "我们旅行时拍的照片很好看。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The photos",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "taken during our trip",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 taken 不作主句谓语。"
+        },
+        {
+          "phrase": "look great.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "taken"
+      ]
+    },
+    {
+      "id": "grammar-past-participle-06",
+      "text": "The file saved earlier is missing.",
+      "meaning": "之前保存的文件不见了。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The file",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "saved earlier",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 saved 不作主句谓语。"
+        },
+        {
+          "phrase": "is missing.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "saved"
+      ]
+    },
+    {
+      "id": "grammar-past-participle-07",
+      "text": "The service deployed yesterday is running normally.",
+      "meaning": "昨天部署的服务运行正常。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The service",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "deployed yesterday",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 deployed 不作主句谓语。"
+        },
+        {
+          "phrase": "is running normally.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "deployed"
+      ]
+    },
+    {
+      "id": "grammar-past-participle-08",
+      "text": "The tests written by Sam all passed.",
+      "meaning": "萨姆写的测试都通过了。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The tests",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "written by Sam",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 written 不作主句谓语。"
+        },
+        {
+          "phrase": "all passed.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "written"
+      ]
+    },
+    {
+      "id": "grammar-past-participle-09",
+      "text": "The data collected during the trial needs further analysis.",
+      "meaning": "试用期间收集的数据需要进一步分析。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The data",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "collected during the trial",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 collected 不作主句谓语。"
+        },
+        {
+          "phrase": "needs further analysis.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "collected"
+      ]
+    },
+    {
+      "id": "grammar-past-participle-10",
+      "text": "The changes requested by the design team are ready for review.",
+      "meaning": "设计团队要求的改动已可供审查。",
+      "contextTag": "过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The changes",
+          "note": "主语。去掉后面的补充信息，仍能找到主句谓语。"
+        },
+        {
+          "phrase": "requested by the design team",
+          "note": "过去分词短语。过去分词短语作后置定语，前面的名词是动作的承受者。这里的 requested 不作主句谓语。"
+        },
+        {
+          "phrase": "are ready for review.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "requested"
+      ]
+    }
+  ]
+}

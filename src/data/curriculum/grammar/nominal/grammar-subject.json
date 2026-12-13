@@ -1,0 +1,200 @@
+{
+  "id": "grammar-subject",
+  "categoryId": "nominal",
+  "title": "主语从句",
+  "category": "名词性从句",
+  "scene": "both",
+  "description": "整个从句作主语，内部用陈述语序。",
+  "items": [
+    {
+      "id": "grammar-subject-01",
+      "text": "What I need is rest.",
+      "meaning": "我需要的是休息。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "What I need",
+          "note": "What 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "is rest.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "what"
+      ]
+    },
+    {
+      "id": "grammar-subject-02",
+      "text": "What she said was true.",
+      "meaning": "她说的是真的。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "What she said",
+          "note": "What 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "was true.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "what"
+      ]
+    },
+    {
+      "id": "grammar-subject-03",
+      "text": "Who wins matters.",
+      "meaning": "谁赢很重要。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "Who wins",
+          "note": "Who 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "matters.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    },
+    {
+      "id": "grammar-subject-04",
+      "text": "Whether he comes is unclear.",
+      "meaning": "他是否来还不清楚。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "Whether he comes",
+          "note": "Whether 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "is unclear.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "whether"
+      ]
+    },
+    {
+      "id": "grammar-subject-05",
+      "text": "Where we stay depends on our budget.",
+      "meaning": "我们住哪里取决于预算。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "Where we stay",
+          "note": "Where 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "depends on our budget.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-subject-06",
+      "text": "What matters is accuracy.",
+      "meaning": "重要的是准确性。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "What matters",
+          "note": "What 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "is accuracy.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "what"
+      ]
+    },
+    {
+      "id": "grammar-subject-07",
+      "text": "How it works is a mystery.",
+      "meaning": "它如何工作是个谜。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "How it works",
+          "note": "How 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "is a mystery.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "how"
+      ]
+    },
+    {
+      "id": "grammar-subject-08",
+      "text": "Why the server stopped remains unclear.",
+      "meaning": "服务器为何停止运行仍不清楚。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "Why the server stopped",
+          "note": "Why 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "remains unclear.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "why"
+      ]
+    },
+    {
+      "id": "grammar-subject-09",
+      "text": "That the patch worked surprised the whole team.",
+      "meaning": "补丁生效让整个团队感到意外。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "That the patch worked",
+          "note": "That 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "surprised the whole team.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-subject-10",
+      "text": "Whether we can release today depends on the final test.",
+      "meaning": "今天能否发布取决于最后的测试。",
+      "contextTag": "主语从句",
+      "chunks": [
+        {
+          "phrase": "Whether we can release today",
+          "note": "Whether 引出主语从句。整个从句作主语，内部用陈述语序。"
+        },
+        {
+          "phrase": "depends on the final test.",
+          "note": "主句谓语部分。"
+        }
+      ],
+      "recallBlanks": [
+        "whether"
+      ]
+    }
+  ]
+}
