@@ -1,6 +1,18 @@
 <!doctype html>
 <html lang="zh-CN">
   <head>
+    <script>
+      if ('%MODE%' === 'production' && !['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+        window.dataLayer = window.dataLayer || []
+        window.gtag = function () { window.dataLayer.push(arguments) }
+        window.gtag('js', new Date())
+
+        const tag = document.createElement('script')
+        tag.async = true
+        tag.src = 'https://www.googletagmanager.com/gtm.js?id=G-BJGL33W2NF'
+        document.head.appendChild(tag)
+      }
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f4f5f2" />
