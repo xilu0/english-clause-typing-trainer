@@ -22,6 +22,7 @@ import {
   PanelLeft,
   RotateCcw,
   Settings2,
+  Share2,
   SlidersHorizontal,
   Sparkles,
   Upload,
@@ -52,11 +53,13 @@ import {
 } from './model'
 import { Keyboard } from './components/Keyboard'
 import { ModuleBrowser } from './components/ModuleBrowser'
+import { SharePanel } from './components/SharePanel'
 import { ttsService } from './services/tts'
 import { typingSound } from './services/typing-sound'
 import './style.css'
 
 const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
+type Modal = 'settings' | 'modules' | 'share'
 const modules = curriculum.modules
 const items = modules.flatMap((m) => m.items)
 const storageKey = 'clause-studio.v1'
@@ -137,7 +140,7 @@ function App() {
   const ref = useRef(s)
   const [grammarVisited, setGrammarVisited] = useState(false)
   const [page, setPage] = useState<'practice' | 'grammar' | 'stats'>('practice')
-  const [modal, setModal] = useState<'settings' | 'modules' | null>(null)
+  const [modal, setModal] = useState<Modal | null>(null)
   const [notice, setNotice] = useState(loaded.notice)
   const [storageFailed, setStorageFailed] = useState(false)
   const [bad, setBad] = useState(false)
@@ -413,7 +416,7 @@ function App() {
     window.addEventListener('keydown', shortcuts)
     return () => window.removeEventListener('keydown', shortcuts)
   })
-  function openModal(m: 'settings' | 'modules') {
+  function openModal(m: Modal) {
     pause()
     setModal(m)
   }
@@ -534,10 +537,11 @@ function App() {
             </button>
           </nav>
           <div className="header-actions">
-            <button
-              className="settings-btn"
-              onClick={() => openModal('settings')}
-            >
+            <button aria-haspopup="dialog" onClick={() => openModal('share')}>
+              <Share2 size={16} aria-hidden="true" />
+              分享
+            </button>
+            <button onClick={() => openModal('settings')}>
               <Settings2 size={16} />
               设置
             </button>
@@ -549,7 +553,7 @@ function App() {
               aria-label="GitHub 项目（在新标签页打开）"
             >
               <Github size={16} aria-hidden="true" />
-              GitHub
+              <span>GitHub</span>
             </a>
           </div>
         </div>
@@ -948,6 +952,11 @@ function App() {
           </Suspense>
         )}
       </main>
+      {modal === 'share' && (
+        <Dialog title="分享句练" close={() => setModal(null)}>
+          <SharePanel />
+        </Dialog>
+      )}
       {modal === 'modules' && (
         <Dialog title="学习模块" close={() => setModal(null)}>
           {moduleBrowser}
