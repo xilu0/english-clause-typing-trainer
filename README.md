@@ -4,7 +4,7 @@
 
 [简体中文](README.zh-CN.md)
 
-Practice English phrases by typing from a Chinese prompt. The app runs locally and stores progress in your browser.
+Use Chinese prompts to practice English chunks and grammar in full sentences. Chunks are groups of words you learn together, such as *break down*. As you type a sentence or recall missing words, the app highlights any differences from the example. The app runs locally and stores progress in your browser.
 
 ## Why practice English by typing?
 
