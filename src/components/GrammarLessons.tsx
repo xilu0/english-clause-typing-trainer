@@ -1,9 +1,9 @@
 import { useRef, useState } from 'react'
-import { Search } from 'lucide-react'
+import { ChevronDown, Search } from 'lucide-react'
 import grammar from '../data/grammar.json'
+import { searchGrammar } from '../grammar'
 
-const { lessons } = grammar
-const levels = [...new Set(lessons.map((lesson) => lesson.level))].sort()
+const { categories, lessons } = grammar
 type Lesson = (typeof lessons)[number]
 
 function LessonCheck({ check }: { check: Lesson['check'] }) {
@@ -23,7 +23,10 @@ function LessonCheck({ check }: { check: Lesson['check'] }) {
         }}
       >
         <fieldset disabled={submitted}>
-          <legend lang="en">{check.question}</legend>
+          <legend>
+            {check.questionZh}
+            {check.question && <small lang="en">{check.question}</small>}
+          </legend>
           {check.options.map((option, index) => (
             <label className="grammar-option" key={option} lang="en">
               <input
@@ -41,11 +44,8 @@ function LessonCheck({ check }: { check: Lesson['check'] }) {
           {submitted && (
             <div className="grammar-feedback" data-correct={correct}>
               <strong>{correct ? '回答正确' : '回答有误'}</strong>
-              <p lang="en">{check.feedback}</p>
-              <details>
-                <summary>查看中文解析</summary>
-                <p>{check.feedbackZh}</p>
-              </details>
+              <p>{check.feedbackZh}</p>
+              {check.feedback && <p lang="en">{check.feedback}</p>}
             </div>
           )}
         </div>
@@ -69,102 +69,165 @@ function LessonCheck({ check }: { check: Lesson['check'] }) {
 }
 
 function LessonContent({ lesson }: { lesson: Lesson }) {
-  const { example } = lesson
   return (
     <article className="panel grammar-content" aria-labelledby="grammar-lesson-title">
-      <p className="grammar-level">{lesson.level}</p>
-      <h2 id="grammar-lesson-title" lang="en">{lesson.title}</h2>
-      <p className="grammar-title-zh">{lesson.titleZh}</p>
-      <p lang="en">{lesson.explanation}</p>
-      <section className="grammar-example" aria-labelledby="grammar-example-title">
-        <h3 id="grammar-example-title">词条示例</h3>
-        <p className="grammar-entry" lang="en">{example.entry}</p>
-        <p className="grammar-sentence" lang="en">{example.sentence}</p>
-        <p lang="en">{example.guide}</p>
-      </section>
-      <details className="grammar-chinese">
-        <summary>查看中文解释和例句翻译</summary>
-        <p>{lesson.explanationZh}</p>
-        <p>{example.translation}</p>
-        <p>{example.guideZh}</p>
-      </details>
+      <h2 id="grammar-lesson-title" tabIndex={-1}>{lesson.titleZh}</h2>
+      <p className="grammar-subtitle" lang="en">{lesson.title}</p>
+      <p>{lesson.explanationZh}</p>
+      {lesson.explanation && (
+        <details>
+          <summary>查看英文解释</summary>
+          <p lang="en">{lesson.explanation}</p>
+        </details>
+      )}
+      {lesson.patterns.map((pattern, index) => (
+        <section className="grammar-pattern" key={pattern.name}>
+          <h3><span aria-hidden="true">{index + 1}</span>{pattern.name}</h3>
+          <p className="grammar-formula">{pattern.formula}</p>
+          <p>{pattern.note}</p>
+          {pattern.examples.map(({ sentence, translation, emphasis }) => {
+            const start = sentence.indexOf(emphasis)
+            return (
+              <div className="grammar-example" key={sentence}>
+                <p lang="en">
+                  {sentence.slice(0, start)}
+                  <strong>{emphasis}</strong>
+                  {sentence.slice(start + emphasis.length)}
+                </p>
+                <p>{translation}</p>
+              </div>
+            )
+          })}
+          {'entry' in pattern && (
+            <details>
+              <summary>查看词典用法</summary>
+              <p lang="en">{pattern.entry}</p>
+              <p lang="en">{pattern.guide}</p>
+            </details>
+          )}
+        </section>
+      ))}
+      {lesson.comparison && (
+        <table className="grammar-comparison">
+          <caption>用法对比</caption>
+          <thead>
+            <tr><th>关注点</th><th>句型</th><th>示例</th></tr>
+          </thead>
+          <tbody>
+            {lesson.comparison.map((row) => (
+              <tr key={row.focus}>
+                <th scope="row">{row.focus}</th>
+                <td>{row.pattern}</td>
+                <td lang="en">{row.example}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
       <LessonCheck check={lesson.check} />
     </article>
   )
 }
 
-export function GrammarLessons({ active }: { active: boolean }) {
-  const [level, setLevel] = useState('A1')
+export default function GrammarLessons({ active }: { active: boolean }) {
+  const [expanded, setExpanded] = useState<string | null>(categories[0].id)
   const [query, setQuery] = useState('')
-  const [selectedId, setSelectedId] = useState<string | null>(null)
+  const [selectedId, setSelectedId] = useState(lessons[0].id)
+  const [searchSelection, setSearchSelection] = useState<string | null>(null)
+  const [menuOpen, setMenuOpen] = useState(false)
   if (!active) return null
 
-  const search = query.trim().toLowerCase()
-  const visible = search
-    ? lessons.filter((lesson) =>
-        [lesson.title, lesson.titleZh, ...lesson.labels].some((term) =>
-          term.toLowerCase().includes(search),
-        ),
-      )
-    : lessons.filter((lesson) => lesson.level === level)
-  const current = visible.find((lesson) => lesson.id === selectedId) ?? visible[0]
+  const searching = Boolean(query.trim())
+  const visible = searchGrammar(lessons, query)
+  const currentId = searching ? searchSelection : selectedId
+  const current = visible.find((lesson) => lesson.id === currentId) ?? visible[0]
+
+  function select(lesson: Lesson) {
+    setSelectedId(lesson.id)
+    setSearchSelection(lesson.id)
+    setExpanded(lesson.categoryId)
+    setMenuOpen(false)
+    requestAnimationFrame(() => {
+      const heading = document.getElementById('grammar-lesson-title')
+      heading?.focus({ preventScroll: true })
+      heading?.scrollIntoView({ block: 'start' })
+    })
+  }
+
+  function lessonList(items: Lesson[]) {
+    return (
+      <ul className="grammar-lessons">
+        {items.map((lesson) => (
+          <li key={lesson.id}>
+            <button
+              type="button"
+              aria-current={lesson.id === current?.id ? 'true' : undefined}
+              onClick={() => select(lesson)}
+            >
+              {lesson.titleZh}
+              {searching && <small lang="en">{lesson.title}</small>}
+            </button>
+          </li>
+        ))}
+      </ul>
+    )
+  }
 
   return (
     <div className="grammar-layout">
-      <section className="panel grammar-browser" aria-labelledby="grammar-browser-title">
-        <h2 id="grammar-browser-title">选择课程</h2>
-        <p>不同词典使用的标签和缩写可能不同。</p>
-        <label className="grammar-search">
-          搜索所有级别
-          <span>
-            <Search size={16} aria-hidden="true" />
-            <input
-              type="search"
-              placeholder="例如 det. 或 倒装"
-              value={query}
-              onChange={(event) => {
-                setQuery(event.target.value)
-                setSelectedId(null)
-              }}
-            />
-          </span>
-        </label>
-        <div className="grammar-levels" role="group" aria-label="课程级别">
-          {levels.map((option) => (
-            <button
-              key={option}
-              type="button"
-              aria-pressed={!search && level === option}
-              onClick={() => {
-                if (search || option !== level) setSelectedId(null)
-                setQuery('')
-                setLevel(option)
-              }}
-            >
-              {option}
-            </button>
-          ))}
+      <section className="panel grammar-browser" aria-label="概念目录">
+        <h2>概念目录</h2>
+        <button
+          type="button"
+          className="grammar-menu-toggle"
+          aria-controls="grammar-menu"
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          概念目录
+          <ChevronDown size={18} />
+        </button>
+        <div id="grammar-menu" className={menuOpen ? 'open' : ''}>
+          <label className="grammar-search">
+            搜索概念或句型
+            <span>
+              <Search size={16} aria-hidden="true" />
+              <input
+                type="search"
+                placeholder="例如 so…that、倒装、adj."
+                value={query}
+                onChange={(event) => {
+                  setQuery(event.target.value)
+                  setSearchSelection(null)
+                }}
+              />
+            </span>
+          </label>
+          <p className="grammar-results" role="status">
+            {searching && (visible.length ? `找到 ${visible.length} 个概念` : '未找到概念，请试试其他词。')}
+          </p>
+          <div className="grammar-groups">
+            {searching ? lessonList(visible) : categories.map((category) => {
+              const items = lessons.filter((lesson) => lesson.categoryId === category.id)
+              const open = expanded === category.id
+              return (
+                <div key={category.id}>
+                  <button
+                    type="button"
+                    className="grammar-group"
+                    aria-expanded={open}
+                    onClick={() => setExpanded(open ? null : category.id)}
+                  >
+                    {category.titleZh}
+                    <small>{items.length}</small>
+                    <ChevronDown size={16} />
+                  </button>
+                  {open && lessonList(items)}
+                </div>
+              )
+            })}
+          </div>
         </div>
-        <p className="grammar-results" role="status">
-          {search && (visible.length ? `找到 ${visible.length} 课` : '未找到课程。请试试其他词。')}
-        </p>
-        <ul className="grammar-lessons">
-          {visible.map((lesson) => (
-            <li key={lesson.id}>
-              <button
-                type="button"
-                aria-current={lesson.id === current?.id ? 'true' : undefined}
-                onClick={() => setSelectedId(lesson.id)}
-              >
-                <span className="grammar-level">{lesson.level}</span>
-                <span>
-                  <strong lang="en">{lesson.title}</strong>
-                  <small>{lesson.titleZh}</small>
-                </span>
-              </button>
-            </li>
-          ))}
-        </ul>
       </section>
       {current && <LessonContent key={current.id} lesson={current} />}
     </div>

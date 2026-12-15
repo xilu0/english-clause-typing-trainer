@@ -1,292 +1,2522 @@
 {
+  "categories": [
+    {
+      "id": "words",
+      "titleZh": "词性"
+    },
+    {
+      "id": "patterns",
+      "titleZh": "句型"
+    },
+    {
+      "id": "clauses",
+      "titleZh": "从句"
+    },
+    {
+      "id": "modifiers",
+      "titleZh": "修饰方法"
+    },
+    {
+      "id": "usage",
+      "titleZh": "词义与用法"
+    }
+  ],
   "lessons": [
     {
       "id": "nouns-and-verbs",
-      "level": "A1",
-      "title": "Nouns and verbs",
-      "titleZh": "名词和动词",
-      "labels": ["noun", "n.", "verb", "v."],
+      "title": "Nouns",
+      "titleZh": "名词",
+      "labels": [
+        "noun",
+        "n."
+      ],
       "explanation": "A noun names a person, place, thing, or idea. A verb tells what happens or what something is like. One word can have both uses.",
       "explanationZh": "名词给人、地方、事物或想法命名。动词表示动作或状态。同一个词可以有两种用法。",
-      "example": {
-        "entry": "plant (n.) — a living thing that grows",
-        "sentence": "This plant needs water.",
-        "guide": "The label n. means noun. Plant names a thing here.",
-        "translation": "这株植物需要水。",
-        "guideZh": "n. 是 noun（名词）的缩写。这里的 plant 指一株植物。"
-      },
       "check": {
         "entry": "plant (v.) — to put a seed in the ground",
         "question": "What does the label v. tell you here?",
-        "options": ["Plant names a place.", "Plant describes an action.", "Plant tells you how often something happens."],
+        "options": [
+          "Plant names a place.",
+          "Plant describes an action.",
+          "Plant tells you how often something happens."
+        ],
         "answer": 1,
         "feedback": "The label v. means verb. Plant is an action here. It means to put a seed in the ground.",
-        "feedbackZh": "v. 是 verb（动词）的缩写。这里的 plant 表示一个动作，也就是把种子种进土里。"
+        "feedbackZh": "v. 是 verb（动词）的缩写。这里的 plant 表示一个动作，也就是把种子种进土里。",
+        "questionZh": "词条中的 v. 说明 plant 在这里有什么作用？"
+      },
+      "categoryId": "words",
+      "patterns": [
+        {
+          "name": "名词作主语",
+          "formula": "限定词 + 名词 + 谓语",
+          "note": "n. 是 noun（名词）的缩写。这里的 plant 指一株植物。",
+          "examples": [
+            {
+              "sentence": "This plant needs water.",
+              "translation": "这株植物需要水。",
+              "emphasis": "plant"
+            }
+          ],
+          "entry": "plant (n.) — a living thing that grows",
+          "guide": "The label n. means noun. Plant names a thing here."
+        },
+        {
+          "name": "名词作宾语",
+          "formula": "主语 + 及物动词 + 名词短语",
+          "note": "动词后面的名词短语可以说明动作涉及的对象。这里的 plant 是 buy 的宾语。",
+          "examples": [
+            {
+              "sentence": "I bought a plant.",
+              "translation": "我买了一株植物。",
+              "emphasis": "plant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "categoryId": "words",
+      "titleZh": "动词",
+      "title": "Verbs",
+      "labels": [
+        "verb",
+        "v.",
+        "系动词"
+      ],
+      "explanationZh": "动词表示动作或状态。找出主语后，问一问「它做了什么」或「它是什么状态」。",
+      "patterns": [
+        {
+          "name": "动作动词",
+          "formula": "主语 + 动词 + 宾语",
+          "note": "plant 作动词时表示种植。trees 说明种的是什么。",
+          "examples": [
+            {
+              "sentence": "We plant trees every spring.",
+              "translation": "我们每年春天种树。",
+              "emphasis": "plant"
+            }
+          ]
+        },
+        {
+          "name": "系动词",
+          "formula": "主语 + 系动词 + 表语",
+          "note": "be、seem、look 等可以连接主语和描述它的词。这里 tired 描述的是主语。",
+          "examples": [
+            {
+              "sentence": "You look tired.",
+              "translation": "你看起来很累。",
+              "emphasis": "look"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "She ___ to school every day.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "walk",
+          "walks",
+          "walking"
+        ],
+        "answer": 1,
+        "feedbackZh": "这是一般现在时，主语 she 是第三人称单数，所以用 walks。"
       }
     },
     {
       "id": "adjectives-and-adverbs",
-      "level": "A1",
-      "title": "Adjectives and adverbs",
-      "titleZh": "形容词和副词",
-      "labels": ["adjective", "adj.", "adverb", "adv."],
+      "title": "Adjectives",
+      "titleZh": "形容词",
+      "labels": [
+        "adjective",
+        "adj."
+      ],
       "explanation": "An adjective can describe a noun. An adverb can tell how an action happens.",
       "explanationZh": "形容词可以描述名词。副词可以说明一个动作是怎样发生的。",
-      "example": {
-        "entry": "quiet (adj.) — making little or no noise",
-        "sentence": "We found a quiet room.",
-        "guide": "The label adj. means adjective. Quiet describes the room.",
-        "translation": "我们找到了一间安静的房间。",
-        "guideZh": "adj. 是 adjective（形容词）的缩写。quiet 描述的是房间。"
-      },
       "check": {
         "entry": "quietly (adv.) — with very little noise",
         "question": "Which sentence uses quietly as shown in the entry?",
-        "options": ["It is a quietly room.", "The room is very quietly.", "Please close the door quietly."],
+        "options": [
+          "It is a quietly room.",
+          "The room is very quietly.",
+          "Please close the door quietly."
+        ],
         "answer": 2,
         "feedback": "In “close the door quietly,” the adverb tells you how to close the door.",
-        "feedbackZh": "在 close the door quietly 中，副词 quietly 告诉你怎样关门。"
+        "feedbackZh": "在 close the door quietly 中，副词 quietly 告诉你怎样关门。",
+        "questionZh": "哪一句中 quietly 的用法符合词条？"
+      },
+      "categoryId": "words",
+      "patterns": [
+        {
+          "name": "名词前的形容词",
+          "formula": "形容词 + 名词",
+          "note": "adj. 是 adjective（形容词）的缩写。quiet 描述的是房间。",
+          "examples": [
+            {
+              "sentence": "We found a quiet room.",
+              "translation": "我们找到了一间安静的房间。",
+              "emphasis": "quiet"
+            }
+          ],
+          "entry": "quiet (adj.) — making little or no noise",
+          "guide": "The label adj. means adjective. Quiet describes the room."
+        },
+        {
+          "name": "系动词后的形容词",
+          "formula": "主语 + be / seem + 形容词",
+          "note": "形容词也可以在谓语部分描述主语。quiet 描述房间的状态。",
+          "examples": [
+            {
+              "sentence": "The room is quiet.",
+              "translation": "房间很安静。",
+              "emphasis": "quiet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adverbs",
+      "categoryId": "words",
+      "titleZh": "副词",
+      "title": "Adverbs",
+      "labels": [
+        "adv.",
+        "adverb",
+        "频率副词"
+      ],
+      "explanationZh": "副词可以说明动作的方式、时间或频率，也可以表示程度。先找出它修饰的词。",
+      "patterns": [
+        {
+          "name": "方式副词",
+          "formula": "动词 + 宾语 + 副词",
+          "note": "quietly 说明关门的方式。动词带宾语时，方式副词通常放在宾语之后。",
+          "examples": [
+            {
+              "sentence": "Please close the door quietly.",
+              "translation": "请轻轻关门。",
+              "emphasis": "quietly"
+            }
+          ]
+        },
+        {
+          "name": "频率副词",
+          "formula": "主语 + often / usually + 实义动词",
+          "note": "频率副词常放在实义动词前、be 动词后。",
+          "examples": [
+            {
+              "sentence": "We often walk to school.",
+              "translation": "我们经常步行去学校。",
+              "emphasis": "often"
+            },
+            {
+              "sentence": "She is usually early.",
+              "translation": "她通常会早到。",
+              "emphasis": "usually"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "She answered the question ___.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "careful",
+          "carefully"
+        ],
+        "answer": 1,
+        "feedbackZh": "这里要说明回答的方式，用副词 carefully。"
       }
     },
     {
       "id": "determiners",
-      "level": "A2",
-      "title": "Determiners and articles",
-      "titleZh": "限定词和冠词",
-      "labels": ["determiner", "det.", "article", "definite article", "indefinite article"],
+      "title": "Determiners",
+      "titleZh": "限定词",
+      "labels": [
+        "determiner",
+        "det."
+      ],
       "explanation": "A determiner helps tell which thing, whose thing, or how many. It comes before a noun or before an adjective that describes the noun. The words a, an, and the are articles, a type of determiner. A and an are indefinite articles. The is the definite article and points to something the reader can identify.",
       "explanationZh": "限定词帮助说明是哪一个、是谁的，或有多少。它放在名词前，也可以放在修饰该名词的形容词前。冠词是一类限定词。a 和 an 是不定冠词，the 是定冠词，指读者可以确定的人或事物。",
-      "example": {
-        "entry": "this (det.) — points to one thing near you",
-        "sentence": "This blue bag is mine.",
-        "guide": "The label det. means determiner. This points to a particular bag. It comes before blue bag.",
-        "translation": "这个蓝色的包是我的。",
-        "guideZh": "det. 是 determiner（限定词）的缩写。this 放在 blue bag 前，指明是这个包。"
-      },
       "check": {
         "entry": "the (definite article) — points to something the reader can identify",
         "question": "Which word is the article in “The small box is open”?",
-        "options": ["The", "small", "box"],
+        "options": [
+          "The",
+          "small",
+          "box"
+        ],
         "answer": 0,
         "feedback": "The is an article. It tells the reader which box to think of.",
-        "feedbackZh": "The 是冠词，表示读者可以根据上下文知道说的是哪个盒子。"
-      }
+        "feedbackZh": "The 是冠词，表示读者可以根据上下文知道说的是哪个盒子。",
+        "questionZh": "The small box is open 中哪个词是冠词？"
+      },
+      "categoryId": "words",
+      "patterns": [
+        {
+          "name": "指示限定词",
+          "formula": "this / that + 单数可数名词",
+          "note": "det. 是 determiner（限定词）的缩写。this 放在 blue bag 前，指明是这个包。",
+          "examples": [
+            {
+              "sentence": "This blue bag is mine.",
+              "translation": "这个蓝色的包是我的。",
+              "emphasis": "This"
+            }
+          ],
+          "entry": "this (det.) — points to one thing near you",
+          "guide": "The label det. means determiner. This points to a particular bag. It comes before blue bag."
+        },
+        {
+          "name": "复数形式",
+          "formula": "these / those + 复数名词",
+          "note": "指近处的多个事物用 these，指远处的多个事物用 those。",
+          "examples": [
+            {
+              "sentence": "Those books are mine.",
+              "translation": "那些书是我的。",
+              "emphasis": "Those"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "synonyms-and-antonyms",
-      "level": "A2",
-      "title": "Synonyms and antonyms",
-      "titleZh": "同义词和反义词",
-      "labels": ["synonym", "syn.", "antonym", "ant.", "opposite", "opp."],
-      "explanation": "A synonym has the same or a similar meaning. An antonym has an opposite meaning. These links apply to a particular meaning of a word.",
-      "explanationZh": "同义词的意思相同或相近，反义词的意思相反。词典里的这些关系针对一个词的某个义项。",
-      "example": {
-        "entry": "begin (verb) — to do the first part of something · synonym: start",
-        "sentence": "We can begin the lesson now.",
-        "guide": "Start is close in meaning to begin here. You can also say “We can start the lesson now.”",
-        "translation": "我们现在可以开始上课。",
-        "guideZh": "这里 start 和 begin 的意思相近，所以也可以说 We can start the lesson now。"
-      },
+      "id": "articles",
+      "categoryId": "words",
+      "titleZh": "冠词",
+      "title": "Articles",
+      "labels": [
+        "article",
+        "definite article",
+        "indefinite article",
+        "a / an",
+        "the"
+      ],
+      "explanationZh": "冠词是一种限定词。选择冠词时，先判断对方能否确定你指的是哪一个。",
+      "patterns": [
+        {
+          "name": "首次提到一个事物",
+          "formula": "a / an + 单数可数名词",
+          "note": "看紧接着的单词的发音。元音音素前用 an，辅音音素前用 a。",
+          "examples": [
+            {
+              "sentence": "I bought an apple and a pear.",
+              "translation": "我买了一个苹果和一个梨。",
+              "emphasis": "an apple and a pear"
+            }
+          ]
+        },
+        {
+          "name": "特指",
+          "formula": "the + 名词",
+          "note": "上文已经提到苹果，读者知道指哪一个，所以用 the。",
+          "examples": [
+            {
+              "sentence": "The apple was sweet.",
+              "translation": "那个苹果很甜。",
+              "emphasis": "The"
+            }
+          ]
+        },
+        {
+          "name": "泛指一类事物",
+          "formula": "复数名词或不可数名词前不用冠词",
+          "note": "泛指所有苹果时，可以直接用复数 apples。",
+          "examples": [
+            {
+              "sentence": "Apples grow on trees.",
+              "translation": "苹果长在树上。",
+              "emphasis": "Apples"
+            }
+          ]
+        }
+      ],
       "check": {
-        "entry": "light (adj.) — easy to carry · opposite: heavy",
-        "question": "When is heavy the opposite of light?",
-        "options": ["When light means pale in color.", "When light means easy to carry.", "When light means full of sunlight."],
+        "entry": "She waited for ___ hour.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "a",
+          "an"
+        ],
         "answer": 1,
-        "feedback": "Heavy is the opposite in this entry because the meaning is about weight.",
-        "feedbackZh": "这个义项说的是重量，所以 heavy 是这里 light 的反义词。"
+        "feedbackZh": "hour 开头的 h 不发音，第一个音是元音，所以用 an。"
       }
     },
     {
       "id": "countable-and-uncountable",
-      "level": "B1",
       "title": "Countable and uncountable nouns",
       "titleZh": "可数名词和不可数名词",
-      "labels": ["countable", "uncountable", "[C]", "[U]", "count noun", "noncount noun"],
+      "labels": [
+        "countable",
+        "uncountable",
+        "[C]",
+        "[U]",
+        "count noun",
+        "noncount noun"
+      ],
       "explanation": "A countable noun can take a number directly. An uncountable noun usually needs a unit if you want to count it. Some nouns are countable in one meaning and uncountable in another.",
       "explanationZh": "可数名词可以直接跟在数字后面。数不可数名词所指的东西时，通常要加一个单位。同一个名词的不同义项可能有不同的可数性。",
-      "example": {
-        "entry": "advice (noun [U]) — ideas about what someone could do",
-        "sentence": "She gave me two pieces of advice.",
-        "guide": "[U] means uncountable. Count pieces when you want to say how many separate suggestions you got.",
-        "translation": "她给了我两条建议。",
-        "guideZh": "[U] 表示不可数。要说明有几条建议，可以用 piece 作为计数单位。"
-      },
       "check": {
         "entry": "receipt (noun [C]) — a record that shows you paid",
         "question": "Which phrase fits the label [C]?",
-        "options": ["much receipts", "two receipt", "two receipts"],
+        "options": [
+          "much receipts",
+          "two receipt",
+          "two receipts"
+        ],
         "answer": 2,
         "feedback": "[C] means countable. Use receipts, the plural form, after two.",
-        "feedbackZh": "[C] 表示可数。two 后要用复数 receipts。"
-      }
+        "feedbackZh": "[C] 表示可数。two 后要用复数 receipts。",
+        "questionZh": "哪个短语符合词典里的 [C] 标记？"
+      },
+      "categoryId": "words",
+      "patterns": [
+        {
+          "name": "不可数名词",
+          "formula": "数字 + 单位名词 + of + 不可数名词",
+          "note": "[U] 表示不可数。要说明有几条建议，可以用 piece 作为计数单位。",
+          "examples": [
+            {
+              "sentence": "She gave me two pieces of advice.",
+              "translation": "她给了我两条建议。",
+              "emphasis": "two pieces of advice"
+            }
+          ],
+          "entry": "advice (noun [U]) — ideas about what someone could do",
+          "guide": "[U] means uncountable. Count pieces when you want to say how many separate suggestions you got."
+        },
+        {
+          "name": "可数名词",
+          "formula": "数字 + 可数名词",
+          "note": "[C] 表示可数。表示多个时用复数。coffee 表示饮料时通常不可数，点单时也可以按杯数。",
+          "examples": [
+            {
+              "sentence": "We ordered two coffees.",
+              "translation": "我们点了两杯咖啡。",
+              "emphasis": "two coffees"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "transitive-and-intransitive",
-      "level": "B1",
       "title": "Transitive and intransitive verbs",
       "titleZh": "及物动词和不及物动词",
-      "labels": ["transitive", "intransitive", "[T]", "[I]", "direct object"],
+      "labels": [
+        "transitive",
+        "intransitive",
+        "[T]",
+        "[I]",
+        "direct object"
+      ],
       "explanation": "A transitive use has a direct object. The object tells what or whom the action affects. An intransitive use has no direct object. A dictionary can mark both uses for one verb.",
       "explanationZh": "动词作及物用法时有直接宾语，说明动作涉及谁或什么。不及物用法没有直接宾语。词典可以给一个动词标出两种用法。",
-      "example": {
-        "entry": "repair (verb [T]) — to make something work again",
-        "sentence": "I repaired the bike.",
-        "guide": "[T] means transitive. The bike is the direct object of repaired.",
-        "translation": "我修好了自行车。",
-        "guideZh": "[T] 表示及物。the bike 是 repaired 的直接宾语。"
-      },
       "check": {
         "entry": "arrive (verb [I]) — to reach a place",
         "question": "Which sentence fits this use of arrive?",
-        "options": ["We arrived at the station.", "We arrived the station.", "We arrived the train."],
+        "options": [
+          "We arrived at the station.",
+          "We arrived the station.",
+          "We arrived the train."
+        ],
         "answer": 0,
         "feedback": "[I] means intransitive. The station follows the preposition at. Arrived has no direct object here.",
-        "feedbackZh": "[I] 表示不及物。the station 跟在介词 at 后面，这里的 arrived 没有直接宾语。"
-      }
+        "feedbackZh": "[I] 表示不及物。the station 跟在介词 at 后面，这里的 arrived 没有直接宾语。",
+        "questionZh": "哪一句符合 arrive 的这个用法？"
+      },
+      "categoryId": "words",
+      "patterns": [
+        {
+          "name": "及物用法",
+          "formula": "动词 + 直接宾语",
+          "note": "[T] 表示及物。the bike 是 repaired 的直接宾语。",
+          "examples": [
+            {
+              "sentence": "I repaired the bike.",
+              "translation": "我修好了自行车。",
+              "emphasis": "repaired the bike"
+            }
+          ],
+          "entry": "repair (verb [T]) — to make something work again",
+          "guide": "[T] means transitive. The bike is the direct object of repaired."
+        },
+        {
+          "name": "不及物用法",
+          "formula": "动词 + 介词短语",
+          "note": "[I] 表示不及物。arrive 后接地点名词时，常用 at 或 in 引出地点。",
+          "examples": [
+            {
+              "sentence": "We arrived at the station.",
+              "translation": "我们到了车站。",
+              "emphasis": "arrived"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "auxiliary-verbs",
-      "level": "B2",
       "title": "Auxiliary verbs",
       "titleZh": "助动词",
-      "labels": ["auxiliary verb", "aux.", "helping verb", "modal verb"],
+      "labels": [
+        "auxiliary verb",
+        "aux.",
+        "helping verb",
+        "modal verb"
+      ],
       "explanation": "An auxiliary verb helps the main verb form a question, a negative, or a verb form such as have finished. Be, do, and have can also be main verbs. Modal verbs such as can and must can show ability or necessity.",
       "explanationZh": "助动词帮助主要动词构成疑问句、否定句，或 have finished 这样的动词形式。be、do 和 have 也可以作主要动词。can 和 must 等情态动词可以表示能力或必要性。",
-      "example": {
-        "entry": "do (auxiliary verb) — helps form questions in the present or past simple",
-        "sentence": "Did you save the file?",
-        "guide": "Did marks the past and helps form the question. Save is the main verb and stays in its base form.",
-        "translation": "你保存文件了吗？",
-        "guideZh": "did 表示过去，并帮助构成疑问句。主要动词 save 保持原形。"
-      },
       "check": {
         "entry": "have (auxiliary verb) — combines with a form such as sent or finished",
         "question": "Which sentence uses have as an auxiliary verb?",
-        "options": ["We have a new ticket.", "We have sent the ticket.", "They have lunch at noon."],
+        "options": [
+          "We have a new ticket.",
+          "We have sent the ticket.",
+          "They have lunch at noon."
+        ],
         "answer": 1,
         "feedback": "Have works with sent here. In the other sentences, have is the main verb.",
-        "feedbackZh": "这里 have 和 sent 一起构成现在完成时。在另外两个句子里，have 是主要动词。"
-      }
+        "feedbackZh": "这里 have 和 sent 一起构成现在完成时。在另外两个句子里，have 是主要动词。",
+        "questionZh": "哪一句中的 have 是助动词？"
+      },
+      "categoryId": "words",
+      "patterns": [
+        {
+          "name": "一般疑问句",
+          "formula": "Do / Does / Did + 主语 + 动词原形？",
+          "note": "did 表示过去，并帮助构成疑问句。主要动词 save 保持原形。",
+          "examples": [
+            {
+              "sentence": "Did you save the file?",
+              "translation": "你保存文件了吗？",
+              "emphasis": "Did"
+            }
+          ],
+          "entry": "do (auxiliary verb) — helps form questions in the present or past simple",
+          "guide": "Did marks the past and helps form the question. Save is the main verb and stays in its base form."
+        },
+        {
+          "name": "完成时",
+          "formula": "have / has + 过去分词",
+          "note": "have 负责表达完成时，sent 表示具体动作。",
+          "examples": [
+            {
+              "sentence": "We have sent the ticket.",
+              "translation": "我们已经把票发出去了。",
+              "emphasis": "have sent"
+            }
+          ]
+        },
+        {
+          "name": "情态动词",
+          "formula": "can / must + 动词原形",
+          "note": "can 表示能力，must 可以表示必须做某事。后面的动词不加 to。",
+          "examples": [
+            {
+              "sentence": "She can swim.",
+              "translation": "她会游泳。",
+              "emphasis": "can swim"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "particles-and-prepositions",
-      "level": "B2",
-      "title": "Particles and prepositions",
-      "titleZh": "小品词（助词）和介词",
-      "labels": ["particle", "adverb particle", "preposition", "prep.", "phrasal verb", "multi-word verb"],
+      "title": "Particles",
+      "titleZh": "小品词（助词）",
+      "labels": [
+        "particle",
+        "adverb particle",
+        "phrasal verb",
+        "multi-word verb"
+      ],
       "explanation": "A particle is a short word that can form a phrasal verb with a main verb, as in off in turn off. A preposition can introduce a phrase, as in at the screen. Some phrasal verbs let the object go before the particle. The dictionary entry can show where an object goes.",
       "explanationZh": "小品词也常译为助词。它可以和主要动词组成短语动词，例如 turn off 里的 off。介词可以引出短语，例如 at the screen。某些短语动词的宾语可以放在小品词前。词条可以提示宾语的位置。",
-      "example": {
-        "entry": "turn something off (phrasal verb) — to stop a device from working",
-        "sentence": "Please turn it off.",
-        "guide": "Off is the particle. Something shows the object position. Use turn it off when the object is it.",
-        "translation": "请把它关掉。",
-        "guideZh": "off 是小品词。something 标出宾语位置。宾语是 it 时，要说 turn it off。"
-      },
       "check": {
         "entry": "rely on someone (verb pattern) — to depend on a person",
         "question": "Where does the object them go?",
-        "options": ["Before on, as in rely them on.", "Before rely, as in them rely on.", "After on, as in rely on them."],
+        "options": [
+          "Before on, as in rely them on.",
+          "Before rely, as in them rely on.",
+          "After on, as in rely on them."
+        ],
         "answer": 2,
         "feedback": "On is a preposition here. Its object them follows it, as someone does in the entry.",
-        "feedbackZh": "这里 on 是介词。它的宾语 them 放在 on 后面，位置和词条里的 someone 一样。"
+        "feedbackZh": "这里 on 是介词。它的宾语 them 放在 on 后面，位置和词条里的 someone 一样。",
+        "questionZh": "代词 them 应该放在哪里？"
+      },
+      "categoryId": "words",
+      "patterns": [
+        {
+          "name": "可分短语动词",
+          "formula": "动词 + 代词 + 小品词",
+          "note": "off 是小品词。something 标出宾语位置。宾语是 it 时，要说 turn it off。",
+          "examples": [
+            {
+              "sentence": "Please turn it off.",
+              "translation": "请把它关掉。",
+              "emphasis": "turn it off"
+            }
+          ],
+          "entry": "turn something off (phrasal verb) — to stop a device from working",
+          "guide": "Off is the particle. Something shows the object position. Use turn it off when the object is it."
+        },
+        {
+          "name": "名词宾语的位置",
+          "formula": "turn off + 名词 / turn + 名词 + off",
+          "note": "名词宾语有两个位置。换成 it 时，只能放在 turn 和 off 之间。",
+          "examples": [
+            {
+              "sentence": "Turn off the light.",
+              "translation": "关灯。",
+              "emphasis": "Turn off the light"
+            },
+            {
+              "sentence": "Turn the light off.",
+              "translation": "把灯关掉。",
+              "emphasis": "Turn the light off"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "categoryId": "words",
+      "titleZh": "介词",
+      "title": "Prepositions",
+      "labels": [
+        "prep.",
+        "preposition",
+        "介词宾语"
+      ],
+      "explanationZh": "介词说明位置、时间或其他关系。介词和它的宾语一起构成介词短语。",
+      "patterns": [
+        {
+          "name": "引出名词或代词",
+          "formula": "介词 + 名词或代词宾格",
+          "note": "at 引出看的对象。换成代词时用宾格，例如 look at him。",
+          "examples": [
+            {
+              "sentence": "Look at the screen.",
+              "translation": "看屏幕。",
+              "emphasis": "at the screen"
+            }
+          ]
+        },
+        {
+          "name": "引出动作",
+          "formula": "介词 + 动词-ing",
+          "note": "介词后用动词表示动作时，通常用 -ing 形式。",
+          "examples": [
+            {
+              "sentence": "Save the file before leaving.",
+              "translation": "离开前保存文件。",
+              "emphasis": "before leaving"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "You can count ___ us.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "at",
+          "in",
+          "on"
+        ],
+        "answer": 2,
+        "feedbackZh": "count on 表示依靠。on 是介词，us 要放在 on 之后。"
       }
     },
     {
       "id": "negative-and-restrictive-inversion",
-      "level": "C1",
-      "title": "Inversion after negative or limiting phrases",
-      "titleZh": "否定或限制性短语引起的倒装",
-      "labels": ["inversion", "negative inversion", "subject–auxiliary inversion", "only after", "never"],
+      "title": "Negative inversion",
+      "titleZh": "否定倒装",
+      "labels": [
+        "inversion",
+        "negative inversion",
+        "subject–auxiliary inversion",
+        "never",
+        "rarely",
+        "not only ... but also",
+        "no sooner ... than",
+        "hardly ... when"
+      ],
       "explanation": "Starting a statement with never or a phrase like only after the meeting can change the word order. The auxiliary goes before the subject in the main clause. Use do, does, or did when the main verb needs an auxiliary.",
       "explanationZh": "陈述句以 never 或 only after the meeting 这样的短语开头时，词序可能会变化。主句的助动词放在主语前。如果原来没有助动词，就根据主语和时态用 do、does 或 did。",
-      "example": {
-        "entry": "never (adverb) — at no time · at the start of a clause: inversion",
-        "sentence": "Never have I seen such a clear report.",
-        "guide": "After initial never, have goes before I. The usual order in “I have never seen that” is I have.",
-        "translation": "我从未见过这么清楚的报告。",
-        "guideZh": "never 放在句首时，have 放到 I 前面。普通语序的 I have never seen that 则是 I 在前。"
-      },
       "check": {
         "entry": "only after (phrase) — used when something happens later and no sooner · inversion when placed first",
         "question": "Which sentence follows the pattern shown in the entry?",
-        "options": ["Only after lunch did I read the note.", "Only after lunch I read the note.", "Only after lunch did I readed the note."],
+        "options": [
+          "Only after lunch did I read the note.",
+          "Only after lunch I read the note.",
+          "Only after lunch did I readed the note."
+        ],
         "answer": 0,
         "feedback": "Did goes before the subject I. The main verb read keeps its base form.",
-        "feedbackZh": "did 放在主语 I 前面。主要动词 read 用原形。"
-      }
+        "feedbackZh": "did 放在主语 I 前面。主要动词 read 用原形。",
+        "questionZh": "哪一句符合 only after 放在句首时的语序？"
+      },
+      "categoryId": "patterns",
+      "patterns": [
+        {
+          "name": "never / rarely",
+          "formula": "Never / Rarely + 助动词 + 主语 + 主要动词",
+          "note": "never 放在句首时，have 放到 I 前面。普通语序的 I have never seen that 则是 I 在前。",
+          "examples": [
+            {
+              "sentence": "Never have I seen such a clear report.",
+              "translation": "我从未见过这么清楚的报告。",
+              "emphasis": "Never have I seen"
+            }
+          ],
+          "entry": "never (adverb) — at no time · at the start of a clause: inversion",
+          "guide": "After initial never, have goes before I. The usual order in “I have never seen that” is I have."
+        },
+        {
+          "name": "not only … but also …",
+          "formula": "Not only + did + 主语 + 动词原形 …, but + 主语 + also …",
+          "note": "用 did 表示过去时，fix 恢复原形。but 后面用正常语序。",
+          "examples": [
+            {
+              "sentence": "Not only did she fix the bug, but she also added a test.",
+              "translation": "她不仅修复了错误，还加了一个测试。",
+              "emphasis": "Not only did she fix"
+            }
+          ]
+        },
+        {
+          "name": "no sooner … than / hardly … when",
+          "formula": "No sooner / Hardly + had + 主语 + 过去分词 + than / when + 从句",
+          "note": "两个动作紧接着发生。no sooner 搭配 than，hardly 搭配 when。",
+          "examples": [
+            {
+              "sentence": "No sooner had we left the house than it started to rain.",
+              "translation": "我们刚出门就下雨了。",
+              "emphasis": "No sooner had we left"
+            },
+            {
+              "sentence": "Hardly had I sat down when the phone rang.",
+              "translation": "我刚坐下电话就响了。",
+              "emphasis": "Hardly had I sat down"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "formal-and-informal",
-      "level": "C1",
-      "title": "Formal and informal usage labels",
-      "titleZh": "正式和非正式用法标签",
-      "labels": ["usage label", "register", "formal", "informal"],
-      "explanation": "A usage label helps you choose a word for a situation. Formal words suit contexts such as official notices. Informal words suit contexts such as relaxed conversations and casual messages. A label may apply to just one meaning.",
-      "explanationZh": "用法标签帮助你根据场合选词。正式用语适合公告等场合，非正式用语适合轻松交谈和随意的消息。标签可能只适用于某个义项。",
-      "example": {
-        "entry": "commence (verb, formal) — to begin",
-        "sentence": "The hearing will commence at nine.",
-        "guide": "The formal label fits the official setting. Begin is also common in everyday speech.",
-        "translation": "听证会将于九点开始。",
-        "guideZh": "正式标签符合听证会这个场合。begin 也常用于日常交流。"
-      },
+      "id": "only-inversion",
+      "categoryId": "patterns",
+      "titleZh": "限制性短语倒装",
+      "title": "Inversion after limiting phrases",
+      "labels": [
+        "only after",
+        "only when",
+        "not until",
+        "限制倒装"
+      ],
+      "explanationZh": "把「只有……才」或「直到……才」的条件放到句首时，主句要倒装。only 仅修饰主语时不用倒装，如 Only Tom came.",
+      "patterns": [
+        {
+          "name": "only after / only when",
+          "formula": "Only + 时间状语 + 助动词或情态动词 + 主语 + 主要动词",
+          "note": "先写完时间状语。when 从句保持正常语序，主句把 can 提到 we 之前。",
+          "examples": [
+            {
+              "sentence": "Only when the rain stops can we walk home.",
+              "translation": "只有雨停了，我们才能走回家。",
+              "emphasis": "can we walk"
+            },
+            {
+              "sentence": "Only after checking the logs did we find the cause.",
+              "translation": "查过日志后，我们才找到原因。",
+              "emphasis": "did we find"
+            }
+          ]
+        },
+        {
+          "name": "not until",
+          "formula": "Not until + 时间从句 + did + 主语 + 动词原形",
+          "note": "强调动作直到某个时间才发生。倒装的是 realize 所在的主句。",
+          "examples": [
+            {
+              "sentence": "Not until I got on the bus did I realize I had left my keys behind.",
+              "translation": "直到上了公交车，我才发现自己忘了带钥匙。",
+              "emphasis": "did I realize"
+            }
+          ]
+        }
+      ],
       "check": {
-        "entry": "hang out (phrasal verb, informal) — to spend time somewhere or with someone",
-        "question": "Which situation best fits the label informal?",
-        "options": ["Writing a court order.", "Texting a friend about the weekend.", "Writing the terms of a contract."],
+        "entry": "Only after lunch ___ the note.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "I read",
+          "did I read",
+          "did I readed"
+        ],
         "answer": 1,
-        "feedback": "Informal language fits a casual text to a friend. Hang out is a natural choice there.",
-        "feedbackZh": "非正式用语适合给朋友发随意的消息。在这种场合用 hang out 很自然。"
+        "feedbackZh": "only after lunch 放在句首，主句用 did I read。"
       }
     },
     {
       "id": "conditional-inversion",
-      "level": "C2",
       "title": "Conditional inversion",
       "titleZh": "条件句倒装",
-      "labels": ["conditional inversion", "if-clause", "had", "were", "should"],
+      "labels": [
+        "conditional inversion",
+        "if-clause",
+        "had",
+        "were",
+        "should"
+      ],
       "explanation": "Some formal condition clauses start with had, were, or should before the subject and leave out if. Had can introduce an imagined past. Were to can introduce an imagined situation. Should can introduce a possible future event.",
       "explanationZh": "有些正式条件句省略 if，并把 had、were 或 should 放在主语前。had 可以引出对过去的假设，were to 可以引出假想情况，should 可以引出未来可能发生的情况。",
-      "example": {
-        "entry": "should (modal verb, formal) · should + subject + base verb — introduces a possible condition",
-        "sentence": "Should the link fail, ask for a new one.",
-        "guide": "Should the link fail means “If the link fails.” Should goes before the subject the link.",
-        "translation": "如果链接失效，请索取一个新链接。",
-        "guideZh": "Should the link fail 意思是 If the link fails。should 放在主语 the link 前。"
-      },
       "check": {
         "entry": "had + subject + past participle (formal condition) — imagines a different past",
         "question": "Which clause matches “If we had saved the draft”?",
-        "options": ["Should we save the draft", "Were we to save the draft", "Had we saved the draft"],
+        "options": [
+          "Should we save the draft",
+          "Were we to save the draft",
+          "Had we saved the draft"
+        ],
         "answer": 2,
         "feedback": "Had we saved keeps the past condition. Had moves before we and if drops out.",
-        "feedbackZh": "Had we saved 保留了对过去的假设。had 移到 we 前，if 被省略。"
+        "feedbackZh": "Had we saved 保留了对过去的假设。had 移到 we 前，if 被省略。",
+        "questionZh": "哪一句和 If we had saved the draft 意思相同？"
+      },
+      "categoryId": "patterns",
+      "patterns": [
+        {
+          "name": "should 表示可能的情况",
+          "formula": "Should + 主语 + 动词原形",
+          "note": "Should the link fail 意思是 If the link fails。should 放在主语 the link 前。",
+          "examples": [
+            {
+              "sentence": "Should the link fail, ask for a new one.",
+              "translation": "如果链接失效，请索取一个新链接。",
+              "emphasis": "Should the link fail"
+            }
+          ],
+          "entry": "should (modal verb, formal) · should + subject + base verb — introduces a possible condition",
+          "guide": "Should the link fail means “If the link fails.” Should goes before the subject the link."
+        },
+        {
+          "name": "had 表示过去的假设",
+          "formula": "Had + 主语 + 过去分词",
+          "note": "省略 If we had 中的 if，把 had 提到主语前。主句常用 would have 加过去分词。",
+          "examples": [
+            {
+              "sentence": "Had I known the address, I would have called a taxi.",
+              "translation": "我要是知道地址，就会叫辆出租车了。",
+              "emphasis": "Had I known the address"
+            }
+          ]
+        },
+        {
+          "name": "were 表示假想情况",
+          "formula": "Were + 主语 + to + 动词原形",
+          "note": "相当于 If we were to change，设想未来的一种变化。",
+          "examples": [
+            {
+              "sentence": "Were we to change suppliers, we would need more time.",
+              "translation": "假如我们要换供应商，就需要更多时间。",
+              "emphasis": "Were we to change suppliers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleft",
+      "categoryId": "patterns",
+      "titleZh": "强调句",
+      "title": "Cleft sentences",
+      "labels": [
+        "it is ... that",
+        "it was ... that",
+        "what ... is",
+        "分裂句"
+      ],
+      "explanationZh": "强调句把一条信息拆成两部分，让读者注意其中最重要的部分。",
+      "patterns": [
+        {
+          "name": "It is / was … that …",
+          "formula": "It + be + 强调部分 + that / who + 其余部分",
+          "note": "把要强调的人、事物或时间放在 be 后。强调人也可以用 who。去掉强调框架后，原句仍然成立。",
+          "examples": [
+            {
+              "sentence": "It was the last update that caused the problem.",
+              "translation": "正是上次更新引发了问题。",
+              "emphasis": "the last update"
+            },
+            {
+              "sentence": "It was only yesterday that I got your message.",
+              "translation": "我直到昨天才收到你的消息。",
+              "emphasis": "only yesterday"
+            }
+          ]
+        },
+        {
+          "name": "What … is …",
+          "formula": "What 从句 + be + 强调部分",
+          "note": "先用 what 从句提出话题，再把重点放在 be 后。",
+          "examples": [
+            {
+              "sentence": "What we really need is a clearer error message.",
+              "translation": "我们真正需要的是更清楚的错误提示。",
+              "emphasis": "a clearer error message"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "It was yesterday ___ she called.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "what",
+          "that",
+          "who"
+        ],
+        "answer": 1,
+        "feedbackZh": "强调的是时间 yesterday，用 that 引出剩余部分。"
       }
     },
     {
+      "id": "emphatic-do",
+      "categoryId": "patterns",
+      "titleZh": "助动词强调",
+      "title": "Emphatic do",
+      "labels": [
+        "do",
+        "does",
+        "did",
+        "强调谓语"
+      ],
+      "explanationZh": "在肯定句里重读 do、does 或 did，可以强调某件事确实发生了，常用来回应质疑。",
+      "patterns": [
+        {
+          "name": "强调现在",
+          "formula": "主语 + do / does + 动词原形",
+          "note": "主语是第三人称单数时用 does，其他人称用 do。",
+          "examples": [
+            {
+              "sentence": "She does like tea.",
+              "translation": "她确实喜欢茶。",
+              "emphasis": "does like"
+            }
+          ]
+        },
+        {
+          "name": "强调过去",
+          "formula": "主语 + did + 动词原形",
+          "note": "did 表示过去，后面的 run 用原形。",
+          "examples": [
+            {
+              "sentence": "I did run the tests, but only on my laptop.",
+              "translation": "我的确跑过测试，但只在自己的笔记本上跑过。",
+              "emphasis": "did run"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "She does ___ the answer.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "knows",
+          "knew",
+          "know"
+        ],
+        "answer": 2,
+        "feedbackZh": "does 已经表示第三人称单数，后面用原形 know。"
+      }
+    },
+    {
+      "id": "guide-subject",
+      "categoryId": "clauses",
+      "titleZh": "主语从句",
+      "title": "Subject clauses",
+      "labels": [
+        "名词性从句",
+        "what",
+        "whether",
+        "that"
+      ],
+      "explanationZh": "把整个从句看成一个名词，问「什么是这样的」或「什么发生了」。从句本身就是主句的主语。",
+      "patterns": [
+        {
+          "name": "what 引出内容",
+          "formula": "What + 主语 + 动词 + 主句谓语",
+          "note": "what 在从句里作 need 的宾语。整个 What I need 作 is 的主语。",
+          "examples": [
+            {
+              "sentence": "What I need is rest.",
+              "translation": "我需要的是休息。",
+              "emphasis": "What I need"
+            }
+          ]
+        },
+        {
+          "name": "whether 表示是否",
+          "formula": "Whether + 主语 + 谓语 + 主句谓语",
+          "note": "句首用 whether 引出两种可能。从句中 he 放在 comes 前。",
+          "examples": [
+            {
+              "sentence": "Whether he comes is unclear.",
+              "translation": "他是否会来还不清楚。",
+              "emphasis": "Whether he comes"
+            }
+          ]
+        },
+        {
+          "name": "that 引出事实",
+          "formula": "That + 完整陈述句 + 主句谓语",
+          "note": "that 只起连接作用。从句已有主语和宾语等必要成分。",
+          "examples": [
+            {
+              "sentence": "That the patch worked surprised the whole team.",
+              "translation": "补丁生效这件事让全队都很惊讶。",
+              "emphasis": "That the patch worked"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "___ I need is a break.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "That",
+          "What",
+          "Whether"
+        ],
+        "answer": 1,
+        "feedbackZh": "need 缺少宾语。what 既引出从句，又表示「我需要的东西」。"
+      }
+    },
+    {
+      "id": "guide-object",
+      "categoryId": "clauses",
+      "titleZh": "宾语从句",
+      "title": "Object clauses",
+      "labels": [
+        "名词性从句",
+        "间接疑问句",
+        "whether",
+        "if",
+        "that"
+      ],
+      "explanationZh": "把从句放在 know、ask、wonder 等动词后，说明知道、询问或想弄清的内容。",
+      "patterns": [
+        {
+          "name": "陈述事实",
+          "formula": "动词 + (that) + 陈述句",
+          "note": "that 引出知道的内容。在 know、think 等动词后，口语中常省略 that。",
+          "examples": [
+            {
+              "sentence": "I know that you care.",
+              "translation": "我知道你在乎。",
+              "emphasis": "that you care"
+            }
+          ]
+        },
+        {
+          "name": "转述特殊疑问句",
+          "formula": "动词 + 疑问词 + 主语 + 谓语",
+          "note": "疑问词作状语或宾语时，后面按陈述语序排列。不要把 do 提到主语前。",
+          "examples": [
+            {
+              "sentence": "Tell me where you live.",
+              "translation": "告诉我你住在哪里。",
+              "emphasis": "where you live"
+            },
+            {
+              "sentence": "Can you explain how this function works?",
+              "translation": "你能解释一下这个函数是怎么工作的吗？",
+              "emphasis": "how this function works"
+            }
+          ]
+        },
+        {
+          "name": "询问是否",
+          "formula": "动词 + whether / if + 陈述句",
+          "note": "把一般疑问句放进另一个句子时，用 whether 或 if 表示「是否」。",
+          "examples": [
+            {
+              "sentence": "I wonder if he remembers.",
+              "translation": "我想知道他是否还记得。",
+              "emphasis": "if he remembers"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Do you know ___?",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "where does she live",
+          "where she lives",
+          "where she live"
+        ],
+        "answer": 1,
+        "feedbackZh": "外层是疑问句，里面的宾语从句仍用陈述语序。"
+      }
+    },
+    {
+      "id": "guide-predicative",
+      "categoryId": "clauses",
+      "titleZh": "表语从句",
+      "title": "Predicative clauses",
+      "labels": [
+        "名词性从句",
+        "表语",
+        "what",
+        "why",
+        "whether",
+        "that"
+      ],
+      "explanationZh": "表语从句通常跟在 be 后面，说明主语具体是什么，或者解释原因、方式等。",
+      "patterns": [
+        {
+          "name": "说明事实或疑问",
+          "formula": "主语 + be + that / whether + 完整陈述句",
+          "note": "that 给出确定的内容，whether 提出还未确定的问题。",
+          "examples": [
+            {
+              "sentence": "The truth is that I forgot.",
+              "translation": "事实是我忘了。",
+              "emphasis": "that I forgot"
+            },
+            {
+              "sentence": "The question is whether we have time.",
+              "translation": "问题是我们有没有时间。",
+              "emphasis": "whether we have time"
+            }
+          ]
+        },
+        {
+          "name": "说明内容、原因或方式",
+          "formula": "主语 + be + what / why / how + 从句其余部分",
+          "note": "what 表示具体内容，why 表示原因，how 表示方式。",
+          "examples": [
+            {
+              "sentence": "This is what I want.",
+              "translation": "这就是我想要的。",
+              "emphasis": "what I want"
+            },
+            {
+              "sentence": "That is why I left.",
+              "translation": "那就是我离开的原因。",
+              "emphasis": "why I left"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "The question is ___ we have time or not.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "that",
+          "what",
+          "whether"
+        ],
+        "answer": 2,
+        "feedbackZh": "whether … or not 用来说明是否有时间。"
+      }
+    },
+    {
+      "id": "guide-content",
+      "categoryId": "clauses",
+      "titleZh": "同位语从句",
+      "title": "Appositive clauses",
+      "labels": [
+        "名词性从句",
+        "content clause",
+        "that",
+        "whether"
+      ],
+      "explanationZh": "同位语从句紧跟在 news、fact、idea 等抽象名词后，解释这个名词的具体内容。",
+      "patterns": [
+        {
+          "name": "陈述内容",
+          "formula": "抽象名词 + that + 完整陈述句",
+          "note": "that 在从句里不作成分。对比 the news that I heard，heard 缺宾语，那里是定语从句。",
+          "examples": [
+            {
+              "sentence": "I heard the news that she won.",
+              "translation": "我听说了她获胜的消息。",
+              "emphasis": "that she won"
+            }
+          ]
+        },
+        {
+          "name": "提出问题",
+          "formula": "question + whether + 主语 + 谓语",
+          "note": "当名词表示一个有待回答的问题时，whether 引出问题的具体内容。",
+          "examples": [
+            {
+              "sentence": "She raised the question whether we should wait.",
+              "translation": "她提出了我们是否应该等一等的问题。",
+              "emphasis": "whether we should wait"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "We heard the news ___ she had won.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "that",
+          "which",
+          "what"
+        ],
+        "answer": 0,
+        "feedbackZh": "she had won 本身意思完整。that 后面说的就是消息的内容。"
+      }
+    },
+    {
+      "id": "guide-restrictive",
+      "categoryId": "clauses",
+      "titleZh": "限制性定语从句",
+      "title": "Restrictive relative clauses",
+      "labels": [
+        "定语从句",
+        "关系代词",
+        "who",
+        "which",
+        "that",
+        "whose"
+      ],
+      "explanationZh": "限制性定语从句紧跟名词，说明具体指哪一个人或事物。名词和从句之间不用逗号。",
+      "patterns": [
+        {
+          "name": "关系代词作主语",
+          "formula": "名词 + who / which / that + 谓语",
+          "note": "指人可用 who，指物可用 which，that 两者都可以。关系代词作主语时不能省略。",
+          "examples": [
+            {
+              "sentence": "I like people who listen.",
+              "translation": "我喜欢愿意倾听的人。",
+              "emphasis": "who listen"
+            },
+            {
+              "sentence": "Run the tests that failed.",
+              "translation": "运行那些失败的测试。",
+              "emphasis": "that failed"
+            }
+          ]
+        },
+        {
+          "name": "关系代词作宾语",
+          "formula": "名词 + (that / which / who) + 主语 + 谓语",
+          "note": "bought 的宾语是前面的 book。这里可以省略 that，成为 the book you bought。",
+          "examples": [
+            {
+              "sentence": "Show me the book that you bought.",
+              "translation": "给我看看你买的那本书。",
+              "emphasis": "that you bought"
+            }
+          ]
+        },
+        {
+          "name": "表示所属",
+          "formula": "名词 + whose + 名词 + 谓语",
+          "note": "whose 相当于「……的」，把人和属于他的事物联系起来。",
+          "examples": [
+            {
+              "sentence": "We helped a boy whose bike was broken.",
+              "translation": "我们帮助了一个自行车坏了的男孩。",
+              "emphasis": "whose bike was broken"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Find the key ___ fits this lock.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "who",
+          "that",
+          "whose"
+        ],
+        "answer": 1,
+        "feedbackZh": "key 指物，关系代词在从句中作主语，用 that 或 which，不能省略。"
+      }
+    },
+    {
+      "id": "guide-extra",
+      "categoryId": "clauses",
+      "titleZh": "非限制性定语从句",
+      "title": "Non-restrictive relative clauses",
+      "labels": [
+        "补充说明",
+        "nonrestrictive",
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "explanationZh": "读者已经知道说的是谁或什么。从句用逗号隔开，补充额外信息。关系词不能省略，也不用 that。",
+      "patterns": [
+        {
+          "name": "补充名词信息",
+          "formula": "名词, + who / which / whose + 从句其余部分",
+          "note": "who 指人，which 指物，whose 表示所属。插在句中时，前后都要加逗号。",
+          "examples": [
+            {
+              "sentence": "I called Anna, who lives nearby.",
+              "translation": "我给安娜打了电话，她就住在附近。",
+              "emphasis": "who lives nearby"
+            },
+            {
+              "sentence": "Sam, whose son is six, lives here.",
+              "translation": "萨姆住在这里，他儿子六岁。",
+              "emphasis": "whose son is six"
+            }
+          ]
+        },
+        {
+          "name": "补充整件事的影响",
+          "formula": "完整句子, + which + 谓语",
+          "note": "which 可以指代逗号前的整件事。导致发布推迟的是构建失败这件事。",
+          "examples": [
+            {
+              "sentence": "The build failed, which delayed the release.",
+              "translation": "构建失败了，这导致发布推迟。",
+              "emphasis": "which delayed the release"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "I called Anna, ___ lives nearby.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "that",
+          "who",
+          "which"
+        ],
+        "answer": 1,
+        "feedbackZh": "Anna 指人，逗号后补充信息，用 who 作从句主语。"
+      }
+    },
+    {
+      "id": "guide-relative-adverbs",
+      "categoryId": "clauses",
+      "titleZh": "关系副词引导的定语从句",
+      "title": "Relative adverbs",
+      "labels": [
+        "定语从句",
+        "where",
+        "when",
+        "why"
+      ],
+      "explanationZh": "关系副词连接名词和定语从句，在从句中表示地点、时间或原因。选择时要看从句里缺少什么。",
+      "patterns": [
+        {
+          "name": "where 表示地点",
+          "formula": "地点名词 + where + 主语 + 谓语",
+          "note": "如果缺的是地点状语，用 where。若动词缺宾语，如 the park we visited，就不用 where。",
+          "examples": [
+            {
+              "sentence": "This is the park where we play.",
+              "translation": "这就是我们玩耍的公园。",
+              "emphasis": "where we play"
+            }
+          ]
+        },
+        {
+          "name": "when 表示时间",
+          "formula": "时间名词 + when + 主语 + 谓语",
+          "note": "when 指前面的 day，相当于 on that day 在从句中表达的时间。",
+          "examples": [
+            {
+              "sentence": "I remember the day when we met.",
+              "translation": "我记得我们初次见面的那天。",
+              "emphasis": "when we met"
+            }
+          ]
+        },
+        {
+          "name": "why 表示原因",
+          "formula": "the reason + why + 主语 + 谓语",
+          "note": "why 引出要说明原因的事情，常和 reason 连用。",
+          "examples": [
+            {
+              "sentence": "Tell me the reason why you left.",
+              "translation": "告诉我你离开的原因。",
+              "emphasis": "why you left"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "This is the park ___ we play.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "which",
+          "where",
+          "when"
+        ],
+        "answer": 1,
+        "feedbackZh": "we play 缺少的是地点状语。where 相当于 in which。"
+      }
+    },
+    {
+      "id": "guide-time",
+      "categoryId": "clauses",
+      "titleZh": "时间状语从句",
+      "title": "Adverbial clauses of time",
+      "labels": [
+        "when",
+        "while",
+        "before",
+        "after",
+        "until",
+        "once",
+        "as soon as",
+        "since"
+      ],
+      "explanationZh": "时间状语从句回答「什么时候」。先确定两个动作的先后顺序，再选择连接词。",
+      "patterns": [
+        {
+          "name": "when / once / as soon as",
+          "formula": "主句 + 时间连词 + 主语 + 谓语",
+          "note": "when 表示「当……时」，once 强调「一旦」，as soon as 强调「一……就」。表示将来时，从句常用一般现在时。",
+          "examples": [
+            {
+              "sentence": "Call me when you arrive.",
+              "translation": "到了给我打电话。",
+              "emphasis": "when you arrive"
+            },
+            {
+              "sentence": "Notify the team as soon as the service recovers.",
+              "translation": "服务一恢复就通知团队。",
+              "emphasis": "as soon as the service recovers"
+            }
+          ]
+        },
+        {
+          "name": "before / after / while",
+          "formula": "主句 + before / after / while + 从句",
+          "note": "before 表示主句动作在前，after 表示在后。while 强调两个动作在一段时间里同时发生。",
+          "examples": [
+            {
+              "sentence": "Wash your hands before you eat.",
+              "translation": "吃饭前洗手。",
+              "emphasis": "before you eat"
+            },
+            {
+              "sentence": "I read while she cooked.",
+              "translation": "她做饭时我在看书。",
+              "emphasis": "while she cooked"
+            }
+          ]
+        },
+        {
+          "name": "until / since",
+          "formula": "主句 + until / since + 从句",
+          "note": "until 引出结束时间，since 引出开始时间。动作从过去持续到现在时，主句常用现在完成时。",
+          "examples": [
+            {
+              "sentence": "We will wait until the rain stops.",
+              "translation": "我们会等到雨停。",
+              "emphasis": "until the rain stops"
+            },
+            {
+              "sentence": "We have tracked errors since the new version went live.",
+              "translation": "从新版本上线以来，我们一直在跟踪错误。",
+              "emphasis": "since the new version went live"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "I will call you when I ___.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "will arrive",
+          "arrive",
+          "arrived"
+        ],
+        "answer": 1,
+        "feedbackZh": "主句用将来时。when 引导时间状语从句，用一般现在时表示将来。"
+      }
+    },
+    {
+      "id": "guide-place",
+      "categoryId": "clauses",
+      "titleZh": "地点状语从句",
+      "title": "Adverbial clauses of place",
+      "labels": [
+        "where",
+        "wherever"
+      ],
+      "explanationZh": "地点状语从句直接说明动作发生在哪里。若 where 前有被修饰的地点名词，如 the park where we play，则是定语从句。",
+      "patterns": [
+        {
+          "name": "where 指具体位置",
+          "formula": "主句 + where + 主语 + 谓语",
+          "note": "where 后的内容给出选位置的条件。这里要求放在我看得见的地方。",
+          "examples": [
+            {
+              "sentence": "Put it where I can see it.",
+              "translation": "把它放在我能看见的地方。",
+              "emphasis": "where I can see it"
+            }
+          ]
+        },
+        {
+          "name": "wherever 不限地点",
+          "formula": "主句 + wherever + 主语 + 谓语",
+          "note": "表示任何符合条件的地方，不限一个位置。",
+          "examples": [
+            {
+              "sentence": "Go wherever you want.",
+              "translation": "想去哪儿就去哪儿。",
+              "emphasis": "wherever you want"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Put the box ___ I can see it.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "when",
+          "where",
+          "why"
+        ],
+        "answer": 1,
+        "feedbackZh": "要说明箱子放在哪里，所以用 where。"
+      }
+    },
+    {
+      "id": "guide-reason",
+      "categoryId": "clauses",
+      "titleZh": "原因状语从句",
+      "title": "Adverbial clauses of reason",
+      "labels": [
+        "because",
+        "as",
+        "since"
+      ],
+      "explanationZh": "原因状语从句回答「为什么」。主句说发生的事，从句说原因。",
+      "patterns": [
+        {
+          "name": "because 直接解释原因",
+          "formula": "结果 + because + 原因从句",
+          "note": "强调具体原因时常用 because。把 because 从句放在句首时，主句前通常不再加 so。",
+          "examples": [
+            {
+              "sentence": "We stayed home because it rained.",
+              "translation": "因为下雨，我们待在家里。",
+              "emphasis": "because it rained"
+            }
+          ]
+        },
+        {
+          "name": "since / as 交代背景",
+          "formula": "Since / As + 原因从句, + 主句",
+          "note": "原因已经明显或双方都知道时，可以用 since 或 as，重点放在主句的建议或结果上。",
+          "examples": [
+            {
+              "sentence": "Since you are tired, take a break.",
+              "translation": "既然你累了，就休息一下。",
+              "emphasis": "Since you are tired"
+            },
+            {
+              "sentence": "We walked as the bus was full.",
+              "translation": "因为公交车满了，我们就步行了。",
+              "emphasis": "as the bus was full"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "We stopped ___ the disk was full.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "because of",
+          "because"
+        ],
+        "answer": 1,
+        "feedbackZh": "the disk was full 是完整的句子。because of 后面通常接名词短语。"
+      }
+    },
+    {
+      "id": "guide-purpose",
+      "categoryId": "clauses",
+      "titleZh": "目的状语从句",
+      "title": "Adverbial clauses of purpose",
+      "labels": [
+        "so that",
+        "in order that"
+      ],
+      "explanationZh": "目的状语从句说明做一件事想达到什么目标。目标不一定已经实现。",
+      "patterns": [
+        {
+          "name": "so that 表示目的",
+          "formula": "主句 + so (that) + 主语 + can / could / will / would + 动词原形",
+          "note": "一般现在时常配 can，过去时常配 could。口语里可以省略 that。",
+          "examples": [
+            {
+              "sentence": "Speak up so I can hear.",
+              "translation": "大声点，好让我听见。",
+              "emphasis": "so I can hear"
+            },
+            {
+              "sentence": "We left early so that we could catch the train.",
+              "translation": "我们早早出发，以便赶上火车。",
+              "emphasis": "so that we could catch the train"
+            }
+          ]
+        },
+        {
+          "name": "in order that 表示目的",
+          "formula": "主句 + in order that + 主语 + 情态动词 + 动词原形",
+          "note": "这种说法较正式。后面有独立的主语，适合说明希望别人能做到的事。",
+          "examples": [
+            {
+              "sentence": "We documented each step in order that others could repeat the process.",
+              "translation": "我们记录了每一步，以便其他人能重复这个过程。",
+              "emphasis": "in order that others could repeat the process"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "We left early ___ we could catch the train.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "such that",
+          "so that",
+          "in order to"
+        ],
+        "answer": 1,
+        "feedbackZh": "we could catch the train 是完整从句，用 so that 引出目的。in order to 后面接动词原形。"
+      }
+    },
+    {
+      "id": "guide-result",
+      "categoryId": "clauses",
+      "titleZh": "结果状语从句",
+      "title": "Adverbial clauses of result",
+      "labels": [
+        "so ... that",
+        "such ... that",
+        "so many ... that",
+        "so few ... that",
+        "so much ... that",
+        "so little ... that"
+      ],
+      "explanationZh": "结果状语从句说明某种情况产生了什么结果，常译为「如此……以至于……」。先看程度词修饰什么，再选择 so 或 such。",
+      "patterns": [
+        {
+          "name": "so … that …",
+          "formula": "so + 形容词或副词 + that + 结果从句",
+          "note": "so 强调程度。tired 描述人的状态，fast 说明跑的速度。that 后面说明实际发生的结果。",
+          "examples": [
+            {
+              "sentence": "I was so tired that I fell asleep.",
+              "translation": "我累得睡着了。",
+              "emphasis": "so tired that"
+            },
+            {
+              "sentence": "He ran so fast that I lost sight of him.",
+              "translation": "他跑得太快了，我都看不见他了。",
+              "emphasis": "so fast that"
+            }
+          ]
+        },
+        {
+          "name": "such … that …",
+          "formula": "such + a / an + 形容词 + 单数可数名词 + that + 结果从句",
+          "note": "such 修饰整个名词短语，放在冠词前。遇到复数名词或不可数名词时，去掉 a 或 an。",
+          "examples": [
+            {
+              "sentence": "It was such a hot day that we stayed inside.",
+              "translation": "天气太热了，我们一直待在室内。",
+              "emphasis": "such a hot day that"
+            },
+            {
+              "sentence": "It was such bad weather that we stayed inside.",
+              "translation": "天气太糟了，我们只好待在室内。",
+              "emphasis": "such bad weather that"
+            }
+          ]
+        },
+        {
+          "name": "so many / much / few / little … that …",
+          "formula": "so + 数量词 + 名词 + that + 结果从句",
+          "note": "强调数量时用 so。many 和 few 接可数名词复数，much 和 little 接不可数名词。",
+          "examples": [
+            {
+              "sentence": "There were so many requests that the server stopped responding.",
+              "translation": "请求太多了，服务器停止了响应。",
+              "emphasis": "so many requests that"
+            },
+            {
+              "sentence": "We had so little time that we skipped lunch.",
+              "translation": "时间太少了，我们连午饭都没吃。",
+              "emphasis": "so little time that"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "It was ___ a small change that we missed it.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "so",
+          "such",
+          "so much"
+        ],
+        "answer": 1,
+        "feedbackZh": "a small change 是名词短语，用 such。改成 The change was so small that we missed it 时，so 直接修饰 small。"
+      },
+      "comparison": [
+        {
+          "focus": "程度",
+          "pattern": "so + 形容词或副词",
+          "example": "so hot that"
+        },
+        {
+          "focus": "事物的特征",
+          "pattern": "such + 名词短语",
+          "example": "such a hot day that"
+        },
+        {
+          "focus": "数量",
+          "pattern": "so + 数量词 + 名词",
+          "example": "so many requests that"
+        }
+      ]
+    },
+    {
+      "id": "guide-condition",
+      "categoryId": "clauses",
+      "titleZh": "条件状语从句",
+      "title": "Adverbial clauses of condition",
+      "labels": [
+        "if",
+        "unless",
+        "as long as",
+        "虚拟语气"
+      ],
+      "explanationZh": "条件状语从句说明在什么条件下主句才成立。分清实际可能发生的事和想象中的事。",
+      "patterns": [
+        {
+          "name": "if / unless / as long as",
+          "formula": "主句 + 条件连词 + 一般现在时从句",
+          "note": "if 表示「如果」，unless 表示「除非」，as long as 表示「只要」。主句可以用将来时或祈使句。",
+          "examples": [
+            {
+              "sentence": "Call if you need help.",
+              "translation": "需要帮助就打电话。",
+              "emphasis": "if you need help"
+            },
+            {
+              "sentence": "We will walk unless it rains.",
+              "translation": "除非下雨，否则我们就步行。",
+              "emphasis": "unless it rains"
+            },
+            {
+              "sentence": "We can proceed as long as everyone agrees.",
+              "translation": "只要大家都同意，我们就可以继续。",
+              "emphasis": "as long as everyone agrees"
+            }
+          ]
+        },
+        {
+          "name": "假设现在的情况",
+          "formula": "If + 主语 + 过去式, + 主语 + would + 动词原形",
+          "note": "过去式在这里表示与现实有距离。说话人暗示自己现在没有那么多时间。",
+          "examples": [
+            {
+              "sentence": "I would travel if I had more time.",
+              "translation": "如果我有更多时间，我就会去旅行。",
+              "emphasis": "if I had more time"
+            }
+          ]
+        },
+        {
+          "name": "假设过去的情况",
+          "formula": "If + 主语 + had + 过去分词, + 主语 + would have + 过去分词",
+          "note": "回想过去，设想条件不同会产生什么结果。条件从句也可以放在主句之后。",
+          "examples": [
+            {
+              "sentence": "We would have noticed if the alert had fired.",
+              "translation": "要是警报当时触发了，我们就会注意到。",
+              "emphasis": "if the alert had fired"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "We will walk unless it ___.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "will rain",
+          "rains",
+          "rain"
+        ],
+        "answer": 1,
+        "feedbackZh": "unless 相当于 if … not。表示将来的真实条件时，从句用一般现在时。"
+      }
+    },
+    {
+      "id": "guide-concession",
+      "categoryId": "clauses",
+      "titleZh": "让步状语从句",
+      "title": "Adverbial clauses of concession",
+      "labels": [
+        "although",
+        "though",
+        "even though",
+        "even if",
+        "no matter how"
+      ],
+      "explanationZh": "让步状语从句先承认一种情况，再说明它没有改变主句的结果。中文常说「虽然……但是……」。",
+      "patterns": [
+        {
+          "name": "although / though / even though",
+          "formula": "Although + 事实, + 主句",
+          "note": "although 和 though 引出事实。even though 语气更强，强调结果出乎意料。",
+          "examples": [
+            {
+              "sentence": "We walked even though it was cold.",
+              "translation": "尽管天气很冷，我们还是步行了。",
+              "emphasis": "even though it was cold"
+            }
+          ]
+        },
+        {
+          "name": "even if",
+          "formula": "主句 + even if + 假设条件",
+          "note": "even if 引出假设，强调即使条件成立，决定也不会改变。",
+          "examples": [
+            {
+              "sentence": "I will go even if it rains.",
+              "translation": "即使下雨我也会去。",
+              "emphasis": "even if it rains"
+            }
+          ]
+        },
+        {
+          "name": "no matter how",
+          "formula": "主句 + no matter how + 形容词或副词 + 主语 + 谓语",
+          "note": "表示无论程度如何，主句都成立。把 small 放在 how 后面。",
+          "examples": [
+            {
+              "sentence": "We will review the change no matter how small it is.",
+              "translation": "无论改动多小，我们都会审核。",
+              "emphasis": "no matter how small it is"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Although it was cold, ___ walked home.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "but we",
+          "we"
+        ],
+        "answer": 1,
+        "feedbackZh": "although 已经连接两个分句，主句前不用再加 but。"
+      }
+    },
+    {
+      "id": "guide-manner",
+      "categoryId": "clauses",
+      "titleZh": "方式状语从句",
+      "title": "Adverbial clauses of manner",
+      "labels": [
+        "as",
+        "as if",
+        "as though"
+      ],
+      "explanationZh": "方式状语从句说明动作怎样进行，或某种表现看起来像什么。",
+      "patterns": [
+        {
+          "name": "as 表示按照",
+          "formula": "主句 + (exactly) as + 主语 + 谓语",
+          "note": "从句提供可照着做的示范。加上 exactly 强调方式完全相同。",
+          "examples": [
+            {
+              "sentence": "Cook it as I showed you.",
+              "translation": "照我教你的方法做这道菜。",
+              "emphasis": "as I showed you"
+            }
+          ]
+        },
+        {
+          "name": "as if / as though 表示好像",
+          "formula": "主句 + as if / as though + 从句",
+          "note": "从句描述一种印象。如果认为情况与事实不符，可以用过去式，be 常用 were。",
+          "examples": [
+            {
+              "sentence": "He talks as though he owns the place.",
+              "translation": "他说起话来好像这里归他管一样。",
+              "emphasis": "as though he owns the place"
+            },
+            {
+              "sentence": "The app behaves as if it were offline.",
+              "translation": "这个应用表现得好像离线了一样。",
+              "emphasis": "as if it were offline"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Fold the paper exactly ___ I showed you.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "like to",
+          "as",
+          "what"
+        ],
+        "answer": 1,
+        "feedbackZh": "exactly as 表示完全按照示范的方式。"
+      }
+    },
+    {
+      "id": "guide-comparison",
+      "categoryId": "clauses",
+      "titleZh": "比较状语从句",
+      "title": "Adverbial clauses of comparison",
+      "labels": [
+        "than",
+        "as ... as",
+        "倍数"
+      ],
+      "explanationZh": "比较状语从句说明和谁比较、差多少，或是否达到同样程度。助动词可以代替重复的谓语。",
+      "patterns": [
+        {
+          "name": "比较级 + than",
+          "formula": "主语 + 谓语 + 比较级 + than + 比较从句",
+          "note": "than 引出比较对象。这里 I do 表示 I run，省去重复的动作。",
+          "examples": [
+            {
+              "sentence": "She runs faster than I do.",
+              "translation": "她比我跑得快。",
+              "emphasis": "faster than I do"
+            }
+          ]
+        },
+        {
+          "name": "as … as 表示同等程度",
+          "formula": "as + 形容词或副词原级 + as + 比较从句",
+          "note": "两个 as 之间用原级。第二个 as 引出作为标准的人或事。",
+          "examples": [
+            {
+              "sentence": "She sings as well as her sister does.",
+              "translation": "她唱得和她姐姐一样好。",
+              "emphasis": "as well as her sister does"
+            }
+          ]
+        },
+        {
+          "name": "倍数 + as many … as",
+          "formula": "倍数 + as many + 复数名词 + as + 比较从句",
+          "note": "比较可数事物的数量时用 many，不可数的量用 much。twice 表示两倍。",
+          "examples": [
+            {
+              "sentence": "The server handled twice as many requests as it did yesterday.",
+              "translation": "服务器处理的请求数是昨天的两倍。",
+              "emphasis": "twice as many requests as it did yesterday"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "She runs faster than I ___.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "am",
+          "do",
+          "does"
+        ],
+        "answer": 1,
+        "feedbackZh": "do 代替 run，和主语 I 一致。"
+      }
+    },
+    {
+      "id": "guide-adjective",
+      "categoryId": "modifiers",
+      "titleZh": "形容词修饰",
+      "title": "Adjective modifiers",
+      "labels": [
+        "形容词作定语",
+        "前置定语"
+      ],
+      "explanationZh": "形容词放在名词前，说明特征。读较长的名词短语时，可以先找最后的中心名词，再看前面的描述。",
+      "patterns": [
+        {
+          "name": "一个特征",
+          "formula": "限定词 + 形容词 + 名词",
+          "note": "clean 说明需要什么样的杯子。冠词放在形容词前。",
+          "examples": [
+            {
+              "sentence": "I need a clean cup.",
+              "translation": "我需要一个干净的杯子。",
+              "emphasis": "clean"
+            }
+          ]
+        },
+        {
+          "name": "多个特征",
+          "formula": "限定词 + 大小 + 颜色 + 名词",
+          "note": "多个形容词修饰同一个名词时，大小通常放在颜色前。这里 small 和 white 都描述 house。",
+          "examples": [
+            {
+              "sentence": "They live in a small white house.",
+              "translation": "他们住在一栋白色的小房子里。",
+              "emphasis": "small white"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "We need a ___ service.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "reliably",
+          "reliable"
+        ],
+        "answer": 1,
+        "feedbackZh": "service 是名词，用形容词 reliable 修饰。"
+      }
+    },
+    {
+      "id": "guide-adverb",
+      "categoryId": "modifiers",
+      "titleZh": "副词修饰",
+      "title": "Adverb modifiers",
+      "labels": [
+        "副词作状语",
+        "程度副词",
+        "方式副词"
+      ],
+      "explanationZh": "副词可以修饰动词、形容词或另一个副词。找出被修饰的词，就能看懂它说明的是方式还是程度。",
+      "patterns": [
+        {
+          "name": "修饰动作",
+          "formula": "动词 + (宾语) + 方式副词",
+          "note": "如果动词有宾语，方式副词一般放在整个宾语后面。",
+          "examples": [
+            {
+              "sentence": "He speaks English fluently.",
+              "translation": "他英语说得很流利。",
+              "emphasis": "fluently"
+            }
+          ]
+        },
+        {
+          "name": "修饰程度",
+          "formula": "程度副词 + 形容词或副词",
+          "note": "very 修饰 quietly，说明有多轻。very quietly 整体修饰 close。",
+          "examples": [
+            {
+              "sentence": "Please close the door very quietly.",
+              "translation": "请非常轻地关门。",
+              "emphasis": "very quietly"
+            },
+            {
+              "sentence": "The room is very quiet.",
+              "translation": "房间很安静。",
+              "emphasis": "very quiet"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "The service recovered surprisingly ___.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "quick",
+          "quickly"
+        ],
+        "answer": 1,
+        "feedbackZh": "quickly 修饰 recovered，surprisingly 再修饰 quickly。"
+      }
+    },
+    {
+      "id": "guide-noun",
+      "categoryId": "modifiers",
+      "titleZh": "名词作定语",
+      "title": "Noun modifiers",
+      "labels": [
+        "名词修饰",
+        "名词短语"
+      ],
+      "explanationZh": "两个名词放在一起时，后一个是中心名词，前一个常说明用途、材料或类别。",
+      "patterns": [
+        {
+          "name": "两个名词",
+          "formula": "修饰名词 + 中心名词",
+          "note": "bus ticket 是一种票。名词作定语时通常用单数，数量变化主要体现在中心名词上。",
+          "examples": [
+            {
+              "sentence": "I lost my bus ticket.",
+              "translation": "我的公交车票丢了。",
+              "emphasis": "bus"
+            }
+          ]
+        },
+        {
+          "name": "多个名词",
+          "formula": "名词短语 + 中心名词",
+          "note": "先找 policy，再看它涉及什么。customer support 合起来限定 policy。",
+          "examples": [
+            {
+              "sentence": "Please review the customer support policy.",
+              "translation": "请查看客户支持政策。",
+              "emphasis": "customer support"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "bus + ticket",
+        "questionZh": "哪个短语表示「三张公交车票」？",
+        "options": [
+          "three buses ticket",
+          "three bus tickets",
+          "three bus ticket"
+        ],
+        "answer": 1,
+        "feedbackZh": "中心名词是 ticket，表示三张时把 ticket 变成 tickets。"
+      }
+    },
+    {
+      "id": "guide-preposition",
+      "categoryId": "modifiers",
+      "titleZh": "介词短语修饰",
+      "title": "Prepositional phrases as modifiers",
+      "labels": [
+        "介词短语作定语",
+        "后置定语",
+        "with",
+        "from"
+      ],
+      "explanationZh": "介词短语放在名词后面，帮助读者判断指的是哪一个人或事物。",
+      "patterns": [
+        {
+          "name": "说明位置",
+          "formula": "名词 + on / in / under + 地点",
+          "note": "on the desk 说明是哪本书。跳过修饰部分，主干是 The book is mine。",
+          "examples": [
+            {
+              "sentence": "The book on the desk is mine.",
+              "translation": "桌上的书是我的。",
+              "emphasis": "on the desk"
+            }
+          ]
+        },
+        {
+          "name": "说明特征或来源",
+          "formula": "名词 + with / from + 名词短语",
+          "note": "with 引出识别特征，from 引出来源。",
+          "examples": [
+            {
+              "sentence": "The man with glasses is my uncle.",
+              "translation": "戴眼镜的男人是我叔叔。",
+              "emphasis": "with glasses"
+            },
+            {
+              "sentence": "The message from the server looks strange.",
+              "translation": "来自服务器的消息看起来很奇怪。",
+              "emphasis": "from the server"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "The man ___ glasses is my uncle.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "with",
+          "of",
+          "by"
+        ],
+        "answer": 0,
+        "feedbackZh": "with glasses 表示戴眼镜，修饰前面的 man。"
+      }
+    },
+    {
+      "id": "guide-infinitive",
+      "categoryId": "modifiers",
+      "titleZh": "不定式修饰",
+      "title": "Infinitives as modifiers",
+      "labels": [
+        "动词不定式",
+        "to do",
+        "后置定语"
+      ],
+      "explanationZh": "不定式放在名词后，说明要做的事、用途或先后顺序。先判断名词在动作里扮演什么角色。",
+      "patterns": [
+        {
+          "name": "名词是动作的对象",
+          "formula": "名词 + to + 动词原形 + (介词)",
+          "note": "把名词放回动词后检查。work 可以直接跟在 do 后面，chair 则需要介词 on。",
+          "examples": [
+            {
+              "sentence": "She has work to do.",
+              "translation": "她有工作要做。",
+              "emphasis": "to do"
+            },
+            {
+              "sentence": "I found a chair to sit on.",
+              "translation": "我找到了一把可以坐的椅子。",
+              "emphasis": "to sit on"
+            }
+          ]
+        },
+        {
+          "name": "名词是动作的执行者",
+          "formula": "the first / last + 名词 + to + 动词原形",
+          "note": "表示第一个或最后一个做某事的人。这里 person 是 arrive 的执行者。",
+          "examples": [
+            {
+              "sentence": "He was the first person to arrive.",
+              "translation": "他是第一个到的人。",
+              "emphasis": "to arrive"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "I need a chair to sit ___.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "on",
+          "to",
+          "of"
+        ],
+        "answer": 0,
+        "feedbackZh": "坐在椅子上用 sit on a chair。chair 放到前面后，仍要保留 on。"
+      }
+    },
+    {
+      "id": "guide-present-participle",
+      "categoryId": "modifiers",
+      "titleZh": "现在分词修饰",
+      "title": "Present participles as modifiers",
+      "labels": [
+        "现在分词作定语",
+        "doing",
+        "后置定语"
+      ],
+      "explanationZh": "现在分词短语可以放在名词后面。名词通常是动作的执行者。先找主句的谓语，避免把分词当成谓语。",
+      "patterns": [
+        {
+          "name": "表示正在进行的动作",
+          "formula": "名词 + 动词-ing + 其他成分",
+          "note": "running outside 相当于 who is running outside。主句说的是 The boy is Tom。",
+          "examples": [
+            {
+              "sentence": "The boy running outside is Tom.",
+              "translation": "在外面跑的男孩是汤姆。",
+              "emphasis": "running outside"
+            }
+          ]
+        },
+        {
+          "name": "表示特征或安排",
+          "formula": "名词 + 动词-ing + 其他成分",
+          "note": "现在分词也可以表示安排好的动作。leaving at noon 用来区分是哪一班车。",
+          "examples": [
+            {
+              "sentence": "The train leaving at noon goes to London.",
+              "translation": "中午出发的那班火车开往伦敦。",
+              "emphasis": "leaving at noon"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "The people ___ outside look cold.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "wait",
+          "waiting",
+          "waited"
+        ],
+        "answer": 1,
+        "feedbackZh": "people 执行等待这个动作。waiting outside 修饰 people，look 是主句谓语。"
+      }
+    },
+    {
+      "id": "guide-past-participle",
+      "categoryId": "modifiers",
+      "titleZh": "过去分词修饰",
+      "title": "Past participles as modifiers",
+      "labels": [
+        "过去分词作定语",
+        "done",
+        "后置定语"
+      ],
+      "explanationZh": "过去分词短语放在名词后，常表示被动关系。可以试着还原成「关系代词 + be + 过去分词」。",
+      "patterns": [
+        {
+          "name": "说明受到的动作",
+          "formula": "名词 + 过去分词 + 时间或地点",
+          "note": "sent last week 相当于 that was sent last week。letter 是被寄出的对象。",
+          "examples": [
+            {
+              "sentence": "The letter sent last week arrived.",
+              "translation": "上周寄出的信到了。",
+              "emphasis": "sent last week"
+            }
+          ]
+        },
+        {
+          "name": "说明动作的执行者",
+          "formula": "名词 + 过去分词 + by + 执行者",
+          "note": "用 by 说明是谁做的。对比 the engineer writing tests，工程师主动编写测试。",
+          "examples": [
+            {
+              "sentence": "The tests written by Sam all passed.",
+              "translation": "萨姆写的测试全部通过了。",
+              "emphasis": "written by Sam"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "The tests ___ by Sam all passed.",
+        "questionZh": "空格里应该填什么？",
+        "options": [
+          "writing",
+          "wrote",
+          "written"
+        ],
+        "answer": 2,
+        "feedbackZh": "测试是被 Sam 编写的，用过去分词 written。主句谓语是 passed。"
+      }
+    },
+    {
+      "id": "guide-apposition",
+      "categoryId": "modifiers",
+      "titleZh": "同位语修饰",
+      "title": "Appositive phrases",
+      "labels": [
+        "同位语短语",
+        "appositive"
+      ],
+      "explanationZh": "两个名词短语指同一个对象时，后一个可以解释前一个的身份。补充说明通常用逗号隔开。",
+      "patterns": [
+        {
+          "name": "补充人物身份",
+          "formula": "人名, + 身份名词短语, + 谓语",
+          "note": "my brother 补充说明 Tom 的身份。因为主句还没结束，短语后也要加逗号。",
+          "examples": [
+            {
+              "sentence": "Tom, my brother, is here.",
+              "translation": "汤姆是我哥哥，他在这里。",
+              "emphasis": "my brother"
+            }
+          ]
+        },
+        {
+          "name": "解释事物类别",
+          "formula": "名称, + 类别名词短语, + 谓语",
+          "note": "a version control system 和 Git 指同一事物。这里补充的是名词短语，和解释 news 等内容的同位语从句不同。",
+          "examples": [
+            {
+              "sentence": "Git, a version control system, tracks changes.",
+              "translation": "Git 是一种版本控制系统，可以跟踪变更。",
+              "emphasis": "a version control system"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Sam, our manager, agreed.",
+        "questionZh": "our manager 指谁？",
+        "options": [
+          "Sam and another manager",
+          "Sam himself"
+        ],
+        "answer": 1,
+        "feedbackZh": "our manager 和 Sam 指同一个人。去掉同位语后，主句仍是 Sam agreed。"
+      }
+    },
+    {
+      "id": "synonyms-and-antonyms",
+      "title": "Synonyms and antonyms",
+      "titleZh": "同义词和反义词",
+      "labels": [
+        "synonym",
+        "syn.",
+        "antonym",
+        "ant.",
+        "opposite",
+        "opp."
+      ],
+      "explanation": "A synonym has the same or a similar meaning. An antonym has an opposite meaning. These links apply to a particular meaning of a word.",
+      "explanationZh": "同义词的意思相同或相近，反义词的意思相反。词典里的这些关系针对一个词的某个义项。",
+      "check": {
+        "entry": "light (adj.) — easy to carry · opposite: heavy",
+        "question": "When is heavy the opposite of light?",
+        "options": [
+          "When light means pale in color.",
+          "When light means easy to carry.",
+          "When light means full of sunlight."
+        ],
+        "answer": 1,
+        "feedback": "Heavy is the opposite in this entry because the meaning is about weight.",
+        "feedbackZh": "这个义项说的是重量，所以 heavy 是这里 light 的反义词。",
+        "questionZh": "light 表示哪个意思时，heavy 是它的反义词？"
+      },
+      "categoryId": "usage",
+      "patterns": [
+        {
+          "name": "同义词",
+          "formula": "begin / start + 名词",
+          "note": "这里 start 和 begin 的意思相近，所以也可以说 We can start the lesson now。",
+          "examples": [
+            {
+              "sentence": "We can begin the lesson now.",
+              "translation": "我们现在可以开始上课。",
+              "emphasis": "begin"
+            }
+          ],
+          "entry": "begin (verb) — to do the first part of something · synonym: start",
+          "guide": "Start is close in meaning to begin here. You can also say “We can start the lesson now.”"
+        },
+        {
+          "name": "反义词",
+          "formula": "light ↔ heavy",
+          "note": "先确认具体词义。light 表示重量轻时与 heavy 相反，表示颜色浅时则与 dark 相反。",
+          "examples": [
+            {
+              "sentence": "This bag is light, but that one is heavy.",
+              "translation": "这个包很轻，那个包却很重。",
+              "emphasis": "light"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formal-and-informal",
+      "title": "Formal and informal usage labels",
+      "titleZh": "正式和非正式用法标签",
+      "labels": [
+        "usage label",
+        "register",
+        "formal",
+        "informal"
+      ],
+      "explanation": "A usage label helps you choose a word for a situation. Formal words suit contexts such as official notices. Informal words suit contexts such as relaxed conversations and casual messages. A label may apply to just one meaning.",
+      "explanationZh": "用法标签帮助你根据场合选词。正式用语适合公告等场合，非正式用语适合轻松交谈和随意的消息。标签可能只适用于某个义项。",
+      "check": {
+        "entry": "hang out (phrasal verb, informal) — to spend time somewhere or with someone",
+        "question": "Which situation best fits the label informal?",
+        "options": [
+          "Writing a court order.",
+          "Texting a friend about the weekend.",
+          "Writing the terms of a contract."
+        ],
+        "answer": 1,
+        "feedback": "Informal language fits a casual text to a friend. Hang out is a natural choice there.",
+        "feedbackZh": "非正式用语适合给朋友发随意的消息。在这种场合用 hang out 很自然。",
+        "questionZh": "什么场合适合使用标为 informal 的表达？"
+      },
+      "categoryId": "usage",
+      "patterns": [
+        {
+          "name": "正式场合",
+          "formula": "commence + at + 时间",
+          "note": "正式标签符合听证会这个场合。begin 也常用于日常交流。",
+          "examples": [
+            {
+              "sentence": "The hearing will commence at nine.",
+              "translation": "听证会将于九点开始。",
+              "emphasis": "commence"
+            }
+          ],
+          "entry": "commence (verb, formal) — to begin",
+          "guide": "The formal label fits the official setting. Begin is also common in everyday speech."
+        },
+        {
+          "name": "日常交流",
+          "formula": "hang out with + 人",
+          "note": "和朋友聊天时，hang out 表示一起消磨时间。正式通知里通常会写明活动内容。",
+          "examples": [
+            {
+              "sentence": "I often hang out with Sam.",
+              "translation": "我经常和萨姆一起玩。",
+              "emphasis": "hang out"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "dated-offensive-and-figurative",
-      "level": "C2",
       "title": "Dated, offensive, and figurative labels",
       "titleZh": "过时、冒犯和比喻用法标签",
-      "labels": ["usage label", "dated", "offensive", "figurative", "literal"],
+      "labels": [
+        "usage label",
+        "dated",
+        "offensive",
+        "figurative",
+        "literal"
+      ],
       "explanation": "Dated means a word or meaning sounds out of date. Offensive warns that a use can insult people. Figurative marks an image or comparison that gives a word a different meaning. Check which meaning the label appears beside.",
       "explanationZh": "dated 表示某个词或义项听起来过时。offensive 提醒你这种用法可能冒犯他人。figurative 表示这个义项借助形象或比喻来表达。看清标签标在哪个义项旁边。",
-      "example": {
-        "entry": "spark (noun, figurative) — a small event that starts a larger change",
-        "sentence": "That short email was the spark for a long debate.",
-        "guide": "Spark borrows the image of a fire starting. Here it describes what started the debate.",
-        "translation": "那封简短的邮件引发了一场长时间的争论。",
-        "guideZh": "spark 借用了火花引燃的形象。这里它指引发争论的事情。"
-      },
       "check": {
         "entry": "wire (verb, dated) — to send a message by telegram",
         "question": "What does the label dated tell you about this meaning of wire?",
-        "options": ["It may insult people.", "It sounds out of date.", "It uses the image of a wire to explain another idea."],
+        "options": [
+          "It may insult people.",
+          "It sounds out of date.",
+          "It uses the image of a wire to explain another idea."
+        ],
         "answer": 1,
         "feedback": "Dated tells you this use sounds out of date. Offensive is about the effect on people. Figurative is about meaning.",
-        "feedbackZh": "dated 表示这个义项听起来过时。offensive 提醒你这种用法可能冒犯他人。figurative 标记比喻义。"
-      }
+        "feedbackZh": "dated 表示这个义项听起来过时。offensive 提醒你这种用法可能冒犯他人。figurative 标记比喻义。",
+        "questionZh": "wire 的这个义项标有 dated，说明什么？"
+      },
+      "categoryId": "usage",
+      "patterns": [
+        {
+          "name": "比喻义",
+          "formula": "the spark for + 事件",
+          "note": "spark 借用了火花引燃的形象。这里它指引发争论的事情。",
+          "examples": [
+            {
+              "sentence": "That short email was the spark for a long debate.",
+              "translation": "那封简短的邮件引发了一场长时间的争论。",
+              "emphasis": "spark"
+            }
+          ],
+          "entry": "spark (noun, figurative) — a small event that starts a larger change",
+          "guide": "Spark borrows the image of a fire starting. Here it describes what started the debate."
+        },
+        {
+          "name": "过时用法与冒犯性用法",
+          "formula": "dated / offensive",
+          "note": "dated 提醒你这个说法已经少见。offensive 提醒你这个说法可能伤人，日常使用时应选择中性表达。",
+          "examples": [
+            {
+              "sentence": "She wired the news to her family.",
+              "translation": "她把消息用电报发给家人。",
+              "emphasis": "wired"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

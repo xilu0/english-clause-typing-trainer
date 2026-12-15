@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   AudioLines,
@@ -51,12 +51,12 @@ import {
   type State,
 } from './model'
 import { Keyboard } from './components/Keyboard'
-import { GrammarLessons } from './components/GrammarLessons'
 import { ModuleBrowser } from './components/ModuleBrowser'
 import { ttsService } from './services/tts'
 import { typingSound } from './services/typing-sound'
 import './style.css'
 
+const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
 const modules = curriculum.modules
 const items = modules.flatMap((m) => m.items)
 const storageKey = 'clause-studio.v1'
@@ -135,6 +135,7 @@ function App() {
   const [loaded] = useState(load)
   const [s, setState] = useState(loaded.state)
   const ref = useRef(s)
+  const [grammarVisited, setGrammarVisited] = useState(false)
   const [page, setPage] = useState<'practice' | 'grammar' | 'stats'>('practice')
   const [modal, setModal] = useState<'settings' | 'modules' | null>(null)
   const [notice, setNotice] = useState(loaded.notice)
@@ -513,6 +514,7 @@ function App() {
               onClick={() => {
                 pause()
                 ttsService.stop()
+                setGrammarVisited(true)
                 setPage('grammar')
               }}
             >
@@ -940,7 +942,11 @@ function App() {
             </div>
           </section>
         ) : null}
-        <GrammarLessons active={page === 'grammar'} />
+        {grammarVisited && (
+          <Suspense fallback={<p role="status">正在加载语法概念…</p>}>
+            <GrammarLessons active={page === 'grammar'} />
+          </Suspense>
+        )}
       </main>
       {modal === 'modules' && (
         <Dialog title="学习模块" close={() => setModal(null)}>

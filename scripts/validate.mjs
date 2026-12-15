@@ -56,16 +56,27 @@ for (const [index, module] of data.modules.entries()) {
 }
 const grammar = read('grammar.json')
 checkSchema(grammar, 'grammar.schema.json')
-const levelCounts = new Map()
+const categoryIds = new Set()
+for (const category of grammar.categories) {
+  if (categoryIds.has(category.id)) throw Error('Duplicate grammar category: ' + category.id)
+  categoryIds.add(category.id)
+}
 for (const lesson of grammar.lessons) {
   checkId(lesson.id)
-  levelCounts.set(lesson.level, (levelCounts.get(lesson.level) ?? 0) + 1)
+  if (!categoryIds.has(lesson.categoryId))
+    throw Error('Unknown grammar category for ' + lesson.id)
+  for (const pattern of lesson.patterns) {
+    for (const example of pattern.examples) {
+      if (!example.sentence.includes(example.emphasis))
+        throw Error('Invalid example emphasis: ' + lesson.id)
+    }
+  }
   if (lesson.check.answer >= lesson.check.options.length)
     throw Error('Invalid grammar answer: ' + lesson.id)
 }
-for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
-  if (levelCounts.get(level) !== 2)
-    throw Error('Expected two grammar lessons at level ' + level)
+for (const id of categoryIds) {
+  if (!grammar.lessons.some((lesson) => lesson.categoryId === id))
+    throw Error('Empty grammar category: ' + id)
 }
 console.log(
   'Validated ' +

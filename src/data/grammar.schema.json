@@ -1,9 +1,22 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
-  "required": ["lessons"],
+  "required": ["categories", "lessons"],
   "additionalProperties": false,
   "properties": {
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "titleZh"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/definitions/id" },
+          "titleZh": { "$ref": "#/definitions/text" }
+        }
+      }
+    },
     "lessons": {
       "type": "array",
       "items": { "$ref": "#/definitions/lesson" }
@@ -11,13 +24,14 @@
   },
   "definitions": {
     "text": { "type": "string", "pattern": "\\S" },
+    "id": { "type": "string", "pattern": "^[a-z]+(?:-[a-z]+)*$" },
     "lesson": {
       "type": "object",
-      "required": ["id", "level", "title", "titleZh", "labels", "explanation", "explanationZh", "example", "check"],
+      "required": ["id", "categoryId", "title", "titleZh", "labels", "explanationZh", "patterns", "check"],
       "additionalProperties": false,
       "properties": {
-        "id": { "type": "string", "pattern": "^[a-z]+(?:-[a-z]+)*$" },
-        "level": { "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] },
+        "id": { "$ref": "#/definitions/id" },
+        "categoryId": { "$ref": "#/definitions/id" },
         "title": { "$ref": "#/definitions/text" },
         "titleZh": { "$ref": "#/definitions/text" },
         "labels": {
@@ -28,28 +42,62 @@
         },
         "explanation": { "$ref": "#/definitions/text" },
         "explanationZh": { "$ref": "#/definitions/text" },
-        "example": { "$ref": "#/definitions/example" },
+        "patterns": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/pattern" }
+        },
+        "comparison": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["focus", "pattern", "example"],
+            "additionalProperties": false,
+            "properties": {
+              "focus": { "$ref": "#/definitions/text" },
+              "pattern": { "$ref": "#/definitions/text" },
+              "example": { "$ref": "#/definitions/text" }
+            }
+          }
+        },
         "check": { "$ref": "#/definitions/check" }
+      }
+    },
+    "pattern": {
+      "type": "object",
+      "required": ["name", "formula", "note", "examples"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "$ref": "#/definitions/text" },
+        "formula": { "$ref": "#/definitions/text" },
+        "note": { "$ref": "#/definitions/text" },
+        "entry": { "$ref": "#/definitions/text" },
+        "guide": { "$ref": "#/definitions/text" },
+        "examples": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/example" }
+        }
       }
     },
     "example": {
       "type": "object",
-      "required": ["entry", "sentence", "guide", "translation", "guideZh"],
+      "required": ["sentence", "translation", "emphasis"],
       "additionalProperties": false,
       "properties": {
-        "entry": { "$ref": "#/definitions/text" },
+        "emphasis": { "$ref": "#/definitions/text" },
         "sentence": { "$ref": "#/definitions/text" },
-        "guide": { "$ref": "#/definitions/text" },
-        "translation": { "$ref": "#/definitions/text" },
-        "guideZh": { "$ref": "#/definitions/text" }
+        "translation": { "$ref": "#/definitions/text" }
       }
     },
     "check": {
       "type": "object",
-      "required": ["entry", "question", "options", "answer", "feedback", "feedbackZh"],
+      "required": ["entry", "questionZh", "options", "answer", "feedbackZh"],
       "additionalProperties": false,
       "properties": {
         "entry": { "$ref": "#/definitions/text" },
+        "questionZh": { "$ref": "#/definitions/text" },
         "question": { "$ref": "#/definitions/text" },
         "options": {
           "type": "array",

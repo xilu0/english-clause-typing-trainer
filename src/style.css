@@ -1059,13 +1059,23 @@ input[type='checkbox'] {
   min-width: 0;
   padding: clamp(1rem, 2.5vw, 1.75rem);
 }
-.grammar-browser > p,
-.grammar-title-zh,
-.grammar-level {
+.grammar-browser {
+  position: sticky;
+  top: 1rem;
+}
+.grammar-menu-toggle {
+  display: none;
+}
+.grammar-results,
+.grammar-subtitle,
+.grammar-lessons small,
+.grammar-group small,
+.grammar-example p + p,
+.grammar-check legend small {
   color: var(--muted);
 }
-.grammar-browser > p {
-  margin-top: 0.35rem;
+.grammar-results:not(:empty) {
+  margin-top: 0.65rem;
   font-size: 0.83rem;
 }
 .grammar-search {
@@ -1098,84 +1108,136 @@ input[type='checkbox'] {
   outline: 2px solid var(--orange);
   outline-offset: 2px;
 }
-.grammar-levels {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 0.3rem;
-  margin-block: 0.85rem;
+.grammar-groups {
+  margin-top: 0.8rem;
+  max-height: max(10rem, calc(100dvh - 15rem));
+  overflow-y: auto;
+  padding: 5px;
+  margin-inline: -5px;
 }
-.grammar-levels button {
-  min-height: 34px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  font-family: var(--mono);
-  font-size: 0.78rem;
+.grammar-group,
+.grammar-menu-toggle {
+  width: 100%;
+  justify-content: space-between;
+  font-weight: 650;
 }
-.grammar-levels [aria-pressed='true'],
-.grammar-lessons [aria-current='true'] {
+.grammar-group {
+  padding-block: 0.7rem;
+  border-top: 1px solid var(--line);
+}
+.grammar-group small {
+  margin-left: auto;
+  font-weight: 400;
+}
+.grammar-browser [aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+.grammar-lessons {
+  margin-bottom: 0.5rem;
+}
+.grammar-group + .grammar-lessons {
+  max-height: max(9rem, calc(100dvh - 32rem));
+  overflow-y: auto;
+  padding: 5px;
+  margin-inline: -5px;
+}
+.grammar-lessons button {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 0.91rem;
+  text-align: left;
+}
+.grammar-lessons button:hover {
+  background: #f6f7f3;
+}
+.grammar-lessons button[aria-current='true'] {
   border-color: #dc9d87;
   background: #fff3ed;
   color: #93381e;
+  font-weight: 650;
 }
-.grammar-results:empty {
-  margin: 0;
-}
-.grammar-lessons {
-  display: grid;
-  gap: 0.45rem;
-}
-.grammar-lessons button {
-  width: 100%;
-  justify-content: flex-start;
-  align-items: baseline;
-  padding: 0.65rem;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  text-align: left;
-}
-.grammar-level {
-  font: 650 0.8rem var(--mono);
-}
-.grammar-lessons strong,
-.grammar-lessons small {
+.grammar-lessons small,
+.grammar-check legend small {
   display: block;
-}
-.grammar-lessons strong {
-  font-size: 0.87rem;
-  line-height: 1.35;
-}
-.grammar-lessons small {
-  color: var(--muted);
+  font-weight: 400;
   margin-top: 0.2rem;
 }
+.grammar-content {
+  overflow-wrap: anywhere;
+  line-height: 1.75;
+}
 .grammar-content h2 {
-  margin-top: 0.35rem;
+  scroll-margin-top: 3rem;
   font-size: clamp(1.35rem, 3vw, 2rem);
-  line-height: 1.2;
+  line-height: 1.3;
 }
-.grammar-title-zh {
-  margin-block: 0.4rem 1rem;
+.grammar-subtitle {
+  margin-block: 0.25rem 1rem;
 }
-.grammar-example,
+.grammar-pattern,
 .grammar-check {
   display: grid;
-  gap: 0.65rem;
-  margin-top: 1.15rem;
-}
-.grammar-example {
-  padding: 1rem;
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  background: #f6f7f3;
+  gap: 0.7rem;
+  margin-top: 1.3rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.3rem;
 }
 .grammar-content h3,
+.grammar-comparison caption,
 .grammar-entry,
 .grammar-check legend {
   font-weight: 650;
 }
-.grammar-sentence {
-  padding-inline-start: 0.65rem;
+.grammar-pattern h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 1.1rem;
+}
+.grammar-pattern h3 span {
+  flex: none;
+  width: 1.6rem;
+  line-height: 1.6rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #93381e;
+  background: #fff0e9;
+  border-radius: 50%;
+}
+.grammar-formula {
+  padding: 0.6rem 0.9rem;
+  background: #f2f4ef;
+  border-radius: 7px;
+  font-weight: 600;
+}
+.grammar-example {
+  padding-inline-start: 0.85rem;
   border-inline-start: 2px solid #bf6b50;
+}
+.grammar-example p + p {
+  font-size: 0.91rem;
+}
+.grammar-comparison {
+  width: 100%;
+  margin-top: 1.4rem;
+  font-size: 0.9rem;
+  text-align: left;
+}
+.grammar-comparison caption {
+  text-align: left;
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+.grammar-comparison thead {
+  background: #f2f4ef;
+}
+.grammar-comparison :is(th, td) {
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
 }
 .grammar-content details {
   font-size: 0.9rem;
@@ -1188,13 +1250,6 @@ input[type='checkbox'] {
   color: #8e3922;
   cursor: pointer;
   padding-block: 0.35rem;
-}
-.grammar-chinese {
-  margin-top: 0.7rem;
-}
-.grammar-check {
-  border-top: 1px solid var(--line);
-  padding-top: 1.15rem;
 }
 .grammar-check form,
 .grammar-check fieldset {
@@ -1238,6 +1293,22 @@ input[type='checkbox'] {
   font-weight: 650;
 }
 @media (max-width: 740px) {
+  .grammar-browser {
+    position: static;
+  }
+  .grammar-menu-toggle {
+    display: flex;
+  }
+  .grammar-browser h2,
+  #grammar-menu:not(.open) {
+    display: none;
+  }
+  .grammar-group + .grammar-lessons {
+    max-height: none;
+  }
+  .grammar-groups {
+    max-height: 50dvh;
+  }
   .grammar-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.85rem;
