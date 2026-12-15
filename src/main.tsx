@@ -15,6 +15,7 @@ import {
   Gauge,
   Github,
   Headphones,
+  Info,
   Keyboard as Keys,
   Layers3,
   ListFilter,
@@ -58,6 +59,7 @@ import { ttsService } from './services/tts'
 import { typingSound } from './services/typing-sound'
 import './style.css'
 
+const About = lazy(() => import('./components/About'))
 const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
 type Modal = 'settings' | 'modules' | 'share'
 const modules = curriculum.modules
@@ -139,7 +141,7 @@ function App() {
   const [s, setState] = useState(loaded.state)
   const ref = useRef(s)
   const [grammarVisited, setGrammarVisited] = useState(false)
-  const [page, setPage] = useState<'practice' | 'grammar' | 'stats'>('practice')
+  const [page, setPage] = useState<'practice' | 'grammar' | 'stats' | 'about'>('practice')
   const [modal, setModal] = useState<Modal | null>(null)
   const [notice, setNotice] = useState(loaded.notice)
   const [storageFailed, setStorageFailed] = useState(false)
@@ -476,10 +478,16 @@ function App() {
     />
   )
   let offset = 0
+  const pageLabels = {
+    practice: 'PRACTICE WORKSPACE',
+    stats: 'LEARNING PROGRESS',
+    about: 'ABOUT CLAUSE STUDIO',
+  }
   const pageTitles = {
     practice: '语块练习台',
     grammar: '语法概念',
     stats: '学习统计',
+    about: '关于句练',
   }
   return (
     <>
@@ -535,6 +543,18 @@ function App() {
               <ChartNoAxesColumnIncreasing />
               学习统计
             </button>
+            <button
+              className={page === 'about' ? 'active' : ''}
+              aria-current={page === 'about' ? 'page' : undefined}
+              onClick={() => {
+                pause()
+                ttsService.stop()
+                setPage('about')
+              }}
+            >
+              <Info />
+              关于句练
+            </button>
           </nav>
           <div className="header-actions">
             <button aria-haspopup="dialog" onClick={() => openModal('share')}>
@@ -564,7 +584,7 @@ function App() {
             {page !== 'grammar' && (
               <div className="eyebrow">
                 <i />
-                {page === 'practice' ? 'PRACTICE WORKSPACE' : 'LEARNING PROGRESS'}
+                {pageLabels[page]}
               </div>
             )}
             <h1>{pageTitles[page]}</h1>
@@ -946,6 +966,16 @@ function App() {
             </div>
           </section>
         ) : null}
+        {page === 'about' && (
+          <Suspense fallback={<p role="status">正在加载关于句练…</p>}>
+            <About
+              onPractice={() => {
+                setPage('practice')
+                window.scrollTo(0, 0)
+              }}
+            />
+          </Suspense>
+        )}
         {grammarVisited && (
           <Suspense fallback={<p role="status">正在加载语法概念…</p>}>
             <GrammarLessons active={page === 'grammar'} />

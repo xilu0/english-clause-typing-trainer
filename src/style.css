@@ -120,6 +120,7 @@ nav {
   align-self: stretch;
 }
 nav button {
+  white-space: nowrap;
   font-size: 0.9rem;
   font-weight: 550;
   position: relative;
@@ -988,9 +989,10 @@ input[type='checkbox'] {
     height: 37px;
   }
 }
-@media (max-width: 1020px) {
-  .header-inner {
-    gap: 1.4rem;
+@media (max-width: 1100px) {
+  .header-inner,
+  nav {
+    gap: 1rem;
   }
 }
 @media (max-width: 940px) {
@@ -1009,6 +1011,11 @@ input[type='checkbox'] {
     min-width: 460px;
   }
   .brand-en {
+    display: none;
+  }
+}
+@media (max-width: 840px) {
+  nav svg {
     display: none;
   }
 }
@@ -1055,9 +1062,6 @@ input[type='checkbox'] {
   }
   nav button {
     font-size: 0.8rem;
-  }
-  nav svg {
-    display: none;
   }
   .brand {
     font-size: 1.12rem;
@@ -1389,7 +1393,7 @@ input[type='checkbox'] {
     gap: 0.85rem;
   }
 }
-@media (max-width: 600px) {
+@media (max-width: 640px) {
   .header-inner {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -1413,5 +1417,161 @@ input[type='checkbox'] {
   }
   .github-link {
     min-height: 35px;
+  }
+}
+.about {
+  padding-bottom: 3rem;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+.about p {
+  color: #50564e;
+}
+.about-intro,
+.about-studies {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+.about-intro {
+  align-items: center;
+  padding: clamp(1.2rem, 3vw, 2.4rem);
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+.about-intro h2 {
+  display: block;
+  font-size: clamp(1.55rem, 2.6vw, 2.1rem);
+  line-height: 1.45;
+  letter-spacing: -0.025em;
+}
+.about-intro h2 span {
+  color: #c44520;
+}
+.about-intro p {
+  margin-top: 0.8rem;
+}
+.about-example {
+  padding: clamp(1rem, 2vw, 1.6rem);
+  background: #f8f9f6;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+.about-example .segmented {
+  width: fit-content;
+}
+.about-example .segmented button {
+  font-size: 0.85rem;
+  color: #52594d;
+}
+.about-example .segmented .on,
+.about-reveal,
+.about-study a {
+  color: #a63b1b;
+}
+.about-example .about-sentence {
+  font: 600 clamp(1rem, 1.8vw, 1.42rem)/1.9 var(--mono);
+  color: var(--ink);
+  margin: 0.35rem 0 1rem;
+}
+.about-reveal {
+  margin-top: 0.4rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.about > h2 {
+  margin: 1.8rem 0 0.2rem;
+  font-size: 1.3rem;
+}
+.about-studies {
+  margin: 1rem 0;
+}
+.about-study {
+  display: flex;
+  flex-direction: column;
+}
+.about-study,
+.about-next {
+  padding: clamp(1.1rem, 2.4vw, 1.8rem);
+}
+.about-topic,
+.about-study summary,
+.about-study a {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.about-topic {
+  color: #a63b1b;
+}
+.about-study h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0.35rem 0;
+}
+.about-tip {
+  margin: 1rem 0;
+  padding: 0.7rem 0.9rem;
+  background: #f4f7f2;
+  border-radius: 7px;
+}
+.about-tip strong {
+  color: #366046;
+  margin-right: 0.55rem;
+}
+.about-study details {
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+}
+.about-study summary {
+  padding-top: 0.9rem;
+  cursor: pointer;
+  justify-content: space-between;
+}
+.about-study summary::-webkit-details-marker {
+  display: none;
+}
+.about-study details[open] summary svg {
+  transform: rotate(180deg);
+}
+.about-study blockquote {
+  border-left: 2px solid #e6b99d;
+  margin: 0.6rem 0;
+  padding-left: 0.9rem;
+  line-height: 1.55;
+}
+.about-study a {
+  width: fit-content;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.about-next {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.about-next p {
+  margin-top: 0.35rem;
+  max-width: 49rem;
+}
+.about-next button {
+  flex-shrink: 0;
+  background: #bf421f;
+}
+@media (max-width: 740px) {
+  .about-intro,
+  .about-studies {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .about-next {
+    flex-direction: column;
+    align-items: start;
+    gap: 1rem;
+  }
+  .about-example .segmented button {
+    padding-inline: 0.45rem;
+    min-height: 36px;
   }
 }
