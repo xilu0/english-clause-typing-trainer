@@ -35,6 +35,9 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["id", "title", "categoryId", "category", "scene", "description", "items"],
+      "if": { "properties": { "categoryId": { "const": "lyrics" } } },
+      "then": { "properties": { "items": { "type": "array", "minItems": 1 } } },
+      "else": { "properties": { "items": { "type": "array", "minItems": 8, "maxItems": 25 } } },
       "properties": {
         "id": { "$ref": "#/definitions/string" },
         "title": { "$ref": "#/definitions/string" },
@@ -49,8 +52,6 @@
         },
         "items": {
           "type": "array",
-          "minItems": 8,
-          "maxItems": 25,
           "items": { "$ref": "#/definitions/item" }
         }
       }

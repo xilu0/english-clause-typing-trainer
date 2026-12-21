@@ -6,6 +6,11 @@ export interface Item {
   chunks: { phrase: string; note: string }[]
   recallBlanks: string[]
 }
+export interface Song {
+  id: string
+  title: string
+  lyrics: string
+}
 export interface Count {
   attempts: number
   errors: number
@@ -41,6 +46,7 @@ export interface Draft extends Count {
 }
 export interface State {
   version: 1
+  songs?: Song[]
   settings: Settings
   draft: Draft
   completed: Record<string, Count>
@@ -94,6 +100,40 @@ export const initial = (id: string): State => ({
 export const wordsOf = (text: string) => [
   ...text.matchAll(/[a-z]+(?:'[a-z]+)*/gi),
 ]
+export function songItems(song: Song): Item[] {
+  if (
+    typeof song?.id !== 'string' ||
+    !/^song-[a-z0-9-]+$/.test(song.id) ||
+    typeof song.title !== 'string' ||
+    !song.title.trim() ||
+    typeof song.lyrics !== 'string'
+  ) throw Error('请填写歌名和歌词。')
+  const items: Item[] = []
+  for (const [index, line] of song.lyrics.split(/\r?\n/).entries()) {
+    if (!line.trim()) continue
+    const [english, ...translation] = line.split('|')
+    const text = english.trim()
+      .replace(/\s+/g, ' ')
+      .replace(/[‘’]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, '-')
+      .replace(/…/g, '...')
+    const words = wordsOf(text).map(([word]) => word.toLowerCase())
+    if (!words.length || !/^[ -~]+$/.test(text))
+      throw Error('第 ' + (index + 1) + ' 行需要英文歌词。中文提示请放在 | 后面。')
+    const number = items.length + 1
+    items.push({
+      id: song.id + '-' + number,
+      text,
+      meaning: translation.join('|').trim() || '第 ' + number + ' 行',
+      contextTag: '我的歌词',
+      chunks: text.split(/(?<=[,;.!?]) /).map((phrase) => ({ phrase, note: '' })),
+      recallBlanks: [words.reduce((longest, word) => longest.length > word.length ? longest : word)],
+    })
+  }
+  if (!items.length) throw Error('请粘贴英文歌词，每行一句。')
+  return items
+}
 export const accuracy = (c: Count) =>
   c.attempts ? Math.round(100 * (1 - c.errors / c.attempts)) : 100
 const minuteMs = 60_000
@@ -280,6 +320,14 @@ function validPractice(v: unknown) {
 const invalidBackup = '备份格式无效，或题库版本不匹配。'
 export function parseBackup(raw: string, items: Item[]): State {
   const s = JSON.parse(raw)
+  if (s?.songs !== undefined) {
+    if (!Array.isArray(s.songs)) throw Error(invalidBackup)
+    const songs: Song[] = s.songs
+    const lyrics = songs.flatMap(songItems)
+    if (new Set(songs.map((song) => song.id)).size !== songs.length)
+      throw Error(invalidBackup)
+    items = [...items, ...lyrics]
+  }
   const ids = new Set(items.map((i) => i.id))
   const d = s?.draft,
     p = s?.settings

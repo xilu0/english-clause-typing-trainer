@@ -1,0 +1,32 @@
+{
+  "id": "take-me-to-your-heart",
+  "categoryId": "lyrics",
+  "title": "Take Me to Your Heart",
+  "category": "Michael Learns to Rock · 副歌节选",
+  "scene": "daily",
+  "description": "先跟打两句副歌，再切换到回忆模式，练习区分两个句尾的名词。",
+  "items": [
+    {
+      "id": "take-me-to-your-heart-chorus-01",
+      "text": "Take me to your heart",
+      "meaning": "让我走进你的心里。",
+      "contextTag": "副歌节选",
+      "chunks": [
+        { "phrase": "Take me", "note": "把 take someone to your heart 连起来理解，意思是从心里接纳、喜爱某人。" },
+        { "phrase": "to your heart", "note": "" }
+      ],
+      "recallBlanks": ["heart"]
+    },
+    {
+      "id": "take-me-to-your-heart-chorus-02",
+      "text": "Take me to your soul",
+      "meaning": "让我走进你的灵魂深处。",
+      "contextTag": "副歌节选",
+      "chunks": [
+        { "phrase": "Take me", "note": "这句沿用上一句的结构，把 heart 换成 soul（灵魂），表达更深的亲密感。" },
+        { "phrase": "to your soul", "note": "" }
+      ],
+      "recallBlanks": ["soul"]
+    }
+  ]
+}

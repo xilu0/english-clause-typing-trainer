@@ -468,6 +468,7 @@ kbd {
   border-bottom: 1px solid var(--line);
 }
 .lesson-name {
+  overflow-wrap: anywhere;
   font-weight: 650;
   font-size: 0.88rem;
   display: flex;
@@ -935,6 +936,25 @@ dialog::backdrop {
 }
 .dialog-inner .module-browser {
   margin-top: 0.75rem;
+}
+.song-form :is(input, textarea) {
+  display: block;
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  font-size: 1rem;
+}
+.song-form p {
+  margin: 0.75rem 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.song-form [role='alert'] {
+  color: #bc332b;
+}
+.song-form button {
+  width: 100%;
 }
 .dialog-inner label {
   display: flex;

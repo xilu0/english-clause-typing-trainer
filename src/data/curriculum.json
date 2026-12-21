@@ -16,6 +16,13 @@
     { "id": "resume", "title": "简历" },
     { "id": "interview", "title": "面试" },
     {
+      "id": "english",
+      "title": "英语",
+      "children": [
+        { "id": "lyrics", "title": "歌词" }
+      ]
+    },
+    {
       "id": "technology",
       "title": "技术",
       "children": [
@@ -67,6 +74,7 @@
     "grammar/modifiers/grammar-past-participle.json",
     "grammar/modifiers/grammar-apposition.json",
     "interview/interview-self-intro.json",
-    "interview/interview-self-intro-case-2.json"
+    "interview/interview-self-intro-case-2.json",
+    "english/lyrics/take-me-to-your-heart.json"
   ]
 }

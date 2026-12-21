@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useId, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   AudioLines,
@@ -20,6 +20,7 @@ import {
   Layers3,
   ListFilter,
   Monitor,
+  Music2,
   PanelLeft,
   RotateCcw,
   Settings2,
@@ -30,7 +31,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react'
-import curriculum from './data/curriculum'
+import curriculum, { songModule } from './data/curriculum'
 import {
   accuracy,
   blanks,
@@ -50,6 +51,7 @@ import {
   type FocusClock,
   type PracticeMetrics,
   type Settings,
+  type Song,
   type State,
 } from './model'
 import { Keyboard } from './components/Keyboard'
@@ -59,11 +61,11 @@ import { ttsService } from './services/tts'
 import { typingSound } from './services/typing-sound'
 import './style.css'
 
+const SongForm = lazy(() => import('./components/SongForm'))
 const About = lazy(() => import('./components/About'))
 const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
-type Modal = 'settings' | 'modules' | 'share'
-const modules = curriculum.modules
-const items = modules.flatMap((m) => m.items)
+type Modal = 'settings' | 'modules' | 'share' | 'song'
+const builtInItems = curriculum.modules.flatMap((m) => m.items)
 const storageKey = 'clause-studio.v1'
 const autoAdvanceDelayMs = 1200
 const englishLetter = /^[a-z]$/i
@@ -91,12 +93,12 @@ function load() {
   try {
     const saved = localStorage.getItem(storageKey)
     return {
-      state: saved ? parseBackup(saved, items) : initial(items[0].id),
+      state: saved ? parseBackup(saved, builtInItems) : initial(builtInItems[0].id),
       notice: '',
     }
   } catch {
     return {
-      state: initial(items[0].id),
+      state: initial(builtInItems[0].id),
       notice: '无法读取本地进度，已打开新练习。',
     }
   }
@@ -139,6 +141,11 @@ function Dialog({
 function App() {
   const [loaded] = useState(load)
   const [s, setState] = useState(loaded.state)
+  const modules = useMemo(() => [
+    ...curriculum.modules,
+    ...(s.songs ?? []).map(songModule),
+  ], [s.songs])
+  const items = useMemo(() => modules.flatMap((m) => m.items), [modules])
   const ref = useRef(s)
   const [grammarVisited, setGrammarVisited] = useState(false)
   const [page, setPage] = useState<'practice' | 'grammar' | 'stats' | 'about'>('practice')
@@ -285,8 +292,8 @@ function App() {
     }
     save({ ...state, settings: { ...state.settings, [key]: value } })
   }
-  function start(id: string, review: string[] = []) {
-    const state = settleFocus(ref.current, Math.floor(performance.now()), true)
+  function start(id: string, review: string[] = [], current = ref.current) {
+    const state = settleFocus(current, Math.floor(performance.now()), true)
     clock.current = null
     setBad(false)
     ttsService.stop()
@@ -438,8 +445,8 @@ function App() {
   async function importBackup(file?: File) {
     if (!file) return
     try {
-      const restored = parseBackup(await file.text(), items)
-      if (!window.confirm('使用备份替换当前设备的学习进度和设置？')) return
+      const restored = parseBackup(await file.text(), builtInItems)
+      if (!window.confirm('使用备份替换当前设备的学习进度、设置和自己添加的歌曲？')) return
       clock.current = null
       window.clearTimeout(focusTimer.current)
       focusClock.current = null
@@ -469,8 +476,17 @@ function App() {
     }
     start((module.items.find((item) => !s.completed[item.id]) ?? module.items[0]).id)
   }
+  function addSong(song: Song) {
+    const songs = ref.current.songs ?? []
+    if (songs.some((existing) => existing.title === song.title))
+      throw Error('已添加过这首歌。请用不同的歌名区分版本。')
+    const module = songModule(song)
+    start(module.items[0].id, [], { ...ref.current, songs: [...songs, song] })
+  }
   const moduleBrowser = (
     <ModuleBrowser
+      modules={modules}
+      onAddSong={() => openModal('song')}
       currentCategoryId={mod.categoryId}
       selectedModuleId={s.review.length ? undefined : mod.id}
       completed={s.completed}
@@ -670,7 +686,7 @@ function App() {
                       练习 {pad(idx + 1)} <em>/ {pad(sequence.length)}</em>
                     </span>
                     <span className="scene">
-                      <Monitor size={12} />
+                      {mod.categoryId === 'lyrics' ? <Music2 size={12} /> : <Monitor size={12} />}
                       {item.contextTag}
                     </span>
                   </div>
@@ -990,6 +1006,13 @@ function App() {
       {modal === 'modules' && (
         <Dialog title="学习模块" close={() => setModal(null)}>
           {moduleBrowser}
+        </Dialog>
+      )}
+      {modal === 'song' && (
+        <Dialog title="添加歌曲" close={() => setModal(null)}>
+          <Suspense fallback={<p role="status">正在加载…</p>}>
+            <SongForm onAdd={addSong} />
+          </Suspense>
         </Dialog>
       )}
       {modal === 'settings' && (

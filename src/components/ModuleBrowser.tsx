@@ -1,5 +1,5 @@
-import { useEffect, useId, useState } from 'react'
-import { ChevronRight, Layers3, Repeat2, Workflow } from 'lucide-react'
+import { useEffect, useId, useMemo, useState } from 'react'
+import { ChevronRight, Layers3, Music2, Plus, Repeat2, Workflow } from 'lucide-react'
 import curriculum from '../data/curriculum'
 import type { State } from '../model'
 
@@ -11,22 +11,21 @@ type Category = {
 }
 
 const moduleIcons = [Layers3, Workflow, Repeat2]
-const moduleCards = curriculum.modules.map((module, index) => ({
-  module,
-  iconIndex: index % moduleIcons.length,
-}))
 
 type CategoryGroup = {
   id: string
   title: string
-  modules: typeof moduleCards
+  modules: { module: Module; iconIndex: number }[]
   subcategories: CategoryGroup[]
   count: number
 }
 
-function buildCategory({ id, title, children = [] }: Category): CategoryGroup {
-  const modules = moduleCards.filter(({ module }) => module.categoryId === id)
-  const subcategories = children.map(buildCategory)
+function buildCategory(
+  { id, title, children = [] }: Category,
+  cards: CategoryGroup['modules'],
+): CategoryGroup {
+  const modules = cards.filter(({ module }) => module.categoryId === id)
+  const subcategories = children.map((child) => buildCategory(child, cards))
   return {
     id,
     title,
@@ -35,8 +34,6 @@ function buildCategory({ id, title, children = [] }: Category): CategoryGroup {
     count: modules.length + subcategories.reduce((sum, category) => sum + category.count, 0),
   }
 }
-
-const categories = curriculum.categories.map(buildCategory)
 
 function categoryPath(groups: CategoryGroup[], id: string): string[] {
   for (const group of groups) {
@@ -48,17 +45,25 @@ function categoryPath(groups: CategoryGroup[], id: string): string[] {
 }
 
 export function ModuleBrowser({
+  modules,
+  onAddSong,
   currentCategoryId,
   selectedModuleId,
   completed,
   onSelect,
 }: {
+  modules: Module[]
+  onAddSong: () => void
   currentCategoryId: string
   selectedModuleId?: string
   completed: State['completed']
   onSelect: (module: Module) => void
 }) {
   const browserId = useId()
+  const categories = useMemo(() => {
+    const cards = modules.map((module, index) => ({ module, iconIndex: index % moduleIcons.length }))
+    return curriculum.categories.map((category) => buildCategory(category, cards))
+  }, [modules])
   const [expanded, setExpanded] = useState(
     () => new Set(categoryPath(categories, currentCategoryId)),
   )
@@ -68,7 +73,7 @@ export function ModuleBrowser({
     setExpanded((current) => (
       path.every((id) => current.has(id)) ? current : new Set([...current, ...path])
     ))
-  }, [currentCategoryId])
+  }, [currentCategoryId, categories])
 
   function toggle(id: string) {
     setExpanded((current) => {
@@ -103,7 +108,7 @@ export function ModuleBrowser({
                   <ul className="module-list">
                     {modules.map(({ module, iconIndex }) => {
                       const complete = module.items.filter((item) => completed[item.id]).length
-                      const Icon = moduleIcons[iconIndex]
+                      const Icon = module.categoryId === 'lyrics' ? Music2 : moduleIcons[iconIndex]
                       return (
                         <li key={module.id}>
                           <button
@@ -130,6 +135,11 @@ export function ModuleBrowser({
                   </ul>
                 )}
                 {subcategories.length > 0 && renderCategories(subcategories)}
+                {id === 'lyrics' && (
+                  <button className="module-category-toggle" type="button" onClick={onAddSong}>
+                    <Plus size={15} aria-hidden="true" /> 添加歌曲
+                  </button>
+                )}
                 {count === 0 && (
                   <p className="module-category-empty">暂无练习</p>
                 )}
