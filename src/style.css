@@ -1009,7 +1009,7 @@ input[type='checkbox'] {
     height: 37px;
   }
 }
-@media (max-width: 1100px) {
+@media (max-width: 1190px) {
   .header-inner,
   nav {
     gap: 1rem;
@@ -1030,11 +1030,13 @@ input[type='checkbox'] {
   .keybed {
     min-width: 460px;
   }
+}
+@media (max-width: 1040px) {
   .brand-en {
     display: none;
   }
 }
-@media (max-width: 840px) {
+@media (max-width: 880px) {
   nav svg {
     display: none;
   }
@@ -1413,6 +1415,14 @@ input[type='checkbox'] {
     gap: 0.85rem;
   }
 }
+@media (min-width: 641px) and (max-width: 780px) {
+  .header-inner nav {
+    gap: 0.5rem;
+  }
+  .github-link span {
+    display: none;
+  }
+}
 @media (max-width: 640px) {
   .header-inner {
     display: grid;
@@ -1733,4 +1743,109 @@ input[type='checkbox'] {
   margin: 0.2rem;
   background: #f4f5f1;
   border-radius: 6px;
+}
+
+.phrases {
+  margin-bottom: 1.5rem;
+}
+.phrase-scenes {
+  display: grid;
+  gap: 0.2rem;
+}
+.phrase-scenes [aria-pressed='true'] {
+  color: #a64123;
+  background: #fff3eb;
+}
+.phrase-scenes [aria-pressed='true'] svg {
+  color: var(--orange);
+}
+.phrases .overall {
+  margin-bottom: 0;
+}
+.phrases .overall small,
+.phrase-status {
+  color: var(--muted);
+}
+.phrase-status {
+  margin-left: auto;
+}
+.phrase-status[data-status='review'] {
+  color: #a64123;
+}
+.phrase-status[data-status='mastered'] {
+  color: #387653;
+}
+.phrases mark {
+  background: #ffebdb;
+  color: #9e4228;
+  padding-block: 0.08em;
+  font-weight: 650;
+}
+.phrase-definition {
+  margin-top: 1rem;
+  font-weight: 650;
+}
+.phrase-tip {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+.phrase-tip svg {
+  flex-shrink: 0;
+  color: #b96029;
+}
+.phrases .exercise-tools {
+  flex-wrap: wrap;
+}
+.phrases .exercise > .primary {
+  margin-top: 1rem;
+}
+.phrases .primary kbd {
+  color: inherit;
+  background: transparent;
+  border-color: #fff8;
+}
+@media (max-width: 740px) {
+  .phrases aside {
+    display: block;
+    padding: 0.6rem;
+  }
+  .phrases .side-heading {
+    display: none;
+  }
+  .phrase-scenes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .phrase-scenes button {
+    min-height: 2rem;
+    font-size: 0.78rem;
+  }
+  .phrases .overall {
+    margin-top: 0.4rem;
+    padding-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .phrases .overall .bar {
+    display: none;
+  }
+  .phrases .overall small {
+    font-size: 0.7rem;
+  }
+  .phrases .exercise-meta {
+    gap: 0.45rem;
+  }
+}
+@media (max-width: 400px) {
+  .phrase-scenes button {
+    grid-template-columns: 1fr auto;
+    padding-inline: 0.25rem;
+  }
+  .phrase-scenes button svg {
+    display: none;
+  }
 }

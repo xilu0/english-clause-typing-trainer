@@ -44,6 +44,21 @@ Choose 跟打 to copy a sentence, or 回忆 to recall missing words. Changing mo
 
 Accuracy counts all character attempts. Correcting a mistake keeps the original error count. WPM uses correct characters in the current answer and five characters per word. Time starts with the first character and pauses when the typing field loses focus. Module accuracy combines attempts from completed sentences. Review uses the five weakest words and five weakest keys, ranked by error rate.
 
+### Common phrases
+
+Open **常用短语** and choose all phrases, work and DevOps, daily conversation, or review. In **语境跟打**, type the whole sentence. In **挖空回忆**, type only the missing phrase.
+
+| Shortcut | Action in phrase practice |
+| --- | --- |
+| Tab | Toggle the memory tip or show and hide word initials |
+| F2 | Show or hide the full answer in recall mode |
+| Esc | Start a new attempt |
+| Enter | Continue after an exact match |
+
+A typo or a full answer reveal adds the phrase to **待复习**. A fresh attempt without either marks it **已掌握**. Initials are allowed. The error count keeps all typing mistakes. Phrase progress stays in this browser, separate from cloud sync and JSON backups.
+
+To add a phrase, edit [phrases.json](src/data/phrases.json). The phrase text is its storage key. Use it exactly once in the example, with matching capitalization. Run `npm run validate` to check the data.
+
 ### Smart practice and focus
 
 Choose 智能练习 for a round of 5, 10, or 20 sentences. Each appearance counts as one sentence. The default is 10. 自由练习 continues without a summary. Changing the round size starts a new round. Press Alt + F to toggle 专注. You can still collapse the keyboard.

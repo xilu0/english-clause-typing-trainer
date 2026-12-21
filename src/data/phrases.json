@@ -1,0 +1,242 @@
+[
+  {
+    "phrase": "figure out",
+    "meaning": "弄明白，想出办法",
+    "tip": "把零散的线索拼起来，直到想出答案。",
+    "category": "devops",
+    "example": "We need to figure out why the build failed.",
+    "exampleZh": "我们得弄明白这次构建为什么失败了。"
+  },
+  {
+    "phrase": "look into",
+    "meaning": "调查，深入了解",
+    "tip": "想象往问题里面看，找出背后的原因。",
+    "category": "devops",
+    "example": "Can you look into the sudden spike in traffic?",
+    "exampleZh": "你能查一下流量突然飙升的原因吗？"
+  },
+  {
+    "phrase": "rule out",
+    "meaning": "排除某种可能性",
+    "tip": "把不可能的原因从清单上划掉。",
+    "category": "devops",
+    "example": "We can rule out a network issue now.",
+    "exampleZh": "现在我们可以排除网络问题了。"
+  },
+  {
+    "phrase": "follow up on",
+    "meaning": "跟进，追问进展",
+    "tip": "事情还没结束，跟上去再问一次。",
+    "category": "work",
+    "example": "I wanted to follow up on my request for access.",
+    "exampleZh": "我想跟进一下之前的权限申请。"
+  },
+  {
+    "phrase": "bring up",
+    "meaning": "提起，提出",
+    "tip": "想象把话题拿到桌面上，大家一起讨论。",
+    "category": "work",
+    "example": "I'll bring up the budget at our next meeting.",
+    "exampleZh": "下次开会时我会提一下预算的事。"
+  },
+  {
+    "phrase": "roll back",
+    "meaning": "回滚，恢复到之前的版本",
+    "tip": "想象沿着版本时间线往回滚。",
+    "category": "devops",
+    "example": "Let's roll back the latest release.",
+    "exampleZh": "我们把最新发布的版本回滚吧。"
+  },
+  {
+    "phrase": "roll out",
+    "meaning": "逐步推出，上线",
+    "tip": "像展开地毯一样，让新功能逐步覆盖更多用户。",
+    "category": "devops",
+    "example": "We'll roll out the new feature in stages.",
+    "exampleZh": "我们会分阶段上线这项新功能。"
+  },
+  {
+    "phrase": "walk through",
+    "meaning": "逐步讲解，带着过一遍",
+    "tip": "像沿着路线走一遍那样，逐步说明每个环节。",
+    "category": "work",
+    "example": "Could you walk through the plan one more time?",
+    "exampleZh": "你能再把这个计划一步步讲一遍吗？"
+  },
+  {
+    "phrase": "keep track of",
+    "meaning": "持续跟踪，记录",
+    "tip": "想象一路沿着脚印走，随时知道进展到了哪里。",
+    "category": "work",
+    "example": "We use a shared board to keep track of tasks.",
+    "exampleZh": "我们用共享看板跟踪任务进度。"
+  },
+  {
+    "phrase": "set up",
+    "meaning": "搭建，配置好",
+    "tip": "像搭帐篷一样，把各个部分装好就能用了。",
+    "category": "devops",
+    "example": "I'll set up a test environment this afternoon.",
+    "exampleZh": "我今天下午会搭建一个测试环境。"
+  },
+  {
+    "phrase": "track down",
+    "meaning": "追查到，找到",
+    "tip": "顺着线索一直追，直到锁定目标。",
+    "category": "devops",
+    "example": "These logs helped us track down the bug.",
+    "exampleZh": "这些日志帮我们找到了那个程序错误。"
+  },
+  {
+    "phrase": "on the same page",
+    "meaning": "理解一致，达成共识",
+    "tip": "想象大家都翻到同一页，看到的内容一样。",
+    "category": "work",
+    "example": "Let's make sure we're on the same page before we start.",
+    "exampleZh": "开始之前，我们先确认一下大家的理解是否一致。"
+  },
+  {
+    "phrase": "back up",
+    "meaning": "备份",
+    "tip": "多留一份副本，出问题时就有后备。",
+    "category": "devops",
+    "example": "Please back up the database before the upgrade.",
+    "exampleZh": "请在升级前备份数据库。"
+  },
+  {
+    "phrase": "get back to",
+    "meaning": "稍后回复，回头联系",
+    "tip": "先去确认信息，再回到对方这里给答复。",
+    "category": "work",
+    "example": "I'll get back to you by Friday.",
+    "exampleZh": "我最迟周五给你答复。"
+  },
+  {
+    "phrase": "wrap up",
+    "meaning": "收尾，结束",
+    "tip": "像给礼物包上最后一层纸一样，把事情做完。",
+    "category": "work",
+    "example": "Let's wrap up the meeting a few minutes early.",
+    "exampleZh": "我们提前几分钟结束会议吧。"
+  },
+  {
+    "phrase": "run out of",
+    "meaning": "用完，耗尽",
+    "tip": "想象最后一滴水也流出去了，一点都没剩。",
+    "category": "daily",
+    "example": "We've run out of milk again.",
+    "exampleZh": "家里的牛奶又喝完了。"
+  },
+  {
+    "phrase": "pick up",
+    "meaning": "顺路买，顺便取",
+    "tip": "想象路过商店时顺手拿上要买的东西。",
+    "category": "daily",
+    "example": "Can you pick up some bread on your way home?",
+    "exampleZh": "你回家路上能顺便买点面包吗？"
+  },
+  {
+    "phrase": "look forward to",
+    "meaning": "期待，盼望",
+    "tip": "目光投向未来，后面接名词或动词的 -ing 形式。",
+    "category": "daily",
+    "example": "I always look forward to seeing you.",
+    "exampleZh": "我总是很期待见到你。"
+  },
+  {
+    "phrase": "get along with",
+    "meaning": "和某人相处融洽",
+    "tip": "想象两个人并肩走，一路聊得很愉快。",
+    "category": "daily",
+    "example": "Do you get along with your roommates?",
+    "exampleZh": "你和室友相处得好吗？"
+  },
+  {
+    "phrase": "in a hurry",
+    "meaning": "赶时间，很匆忙",
+    "tip": "想象自己已经快迟到了，正急着出门。",
+    "category": "daily",
+    "example": "Sorry, I'm in a hurry right now.",
+    "exampleZh": "抱歉，我现在赶时间。"
+  },
+  {
+    "phrase": "hang out",
+    "meaning": "一起消磨时间，出去玩",
+    "tip": "和朋友待在一起，不用安排具体活动。",
+    "category": "daily",
+    "example": "Do you want to hang out after class?",
+    "exampleZh": "下课后想一起出去玩吗？"
+  },
+  {
+    "phrase": "put off",
+    "meaning": "推迟，拖延",
+    "tip": "想象把今天要做的事推到日历的下一页。",
+    "category": "daily",
+    "example": "I keep trying to put off going to the dentist.",
+    "exampleZh": "我总想把看牙的事往后拖。"
+  },
+  {
+    "phrase": "take care of",
+    "meaning": "照顾，照料",
+    "tip": "把关心落实到喂食、陪伴这些具体行动上。",
+    "category": "daily",
+    "example": "Could you take care of my cat this weekend?",
+    "exampleZh": "这个周末你能帮我照顾一下猫吗？"
+  },
+  {
+    "phrase": "by the way",
+    "meaning": "顺便说一下",
+    "tip": "聊天时顺路拐个弯，提起另一件事。",
+    "category": "daily",
+    "example": "How was your trip, by the way?",
+    "exampleZh": "对了，你这次旅行怎么样？"
+  },
+  {
+    "phrase": "come over",
+    "meaning": "来家里，过来做客",
+    "tip": "想象朋友从他那边来到你这边。",
+    "category": "daily",
+    "example": "Would you like to come over for dinner?",
+    "exampleZh": "你愿意来我家吃晚饭吗？"
+  },
+  {
+    "phrase": "catch up with",
+    "meaning": "和某人叙旧，聊聊近况",
+    "tip": "把没见面这段时间落下的消息都补回来。",
+    "category": "daily",
+    "example": "It was great to catch up with old friends.",
+    "exampleZh": "跟老朋友们聊聊近况真开心。"
+  },
+  {
+    "phrase": "get used to",
+    "meaning": "逐渐习惯",
+    "tip": "从不适应到觉得平常，强调这个变化过程。",
+    "category": "daily",
+    "example": "It took me a while to get used to the noise.",
+    "exampleZh": "我过了一阵子才习惯这里的噪声。"
+  },
+  {
+    "phrase": "on my way",
+    "meaning": "在路上，正在赶来",
+    "tip": "想象自己已经出门，正朝目的地走。",
+    "category": "daily",
+    "example": "I'm on my way to the station now.",
+    "exampleZh": "我现在正在去车站的路上。"
+  },
+  {
+    "phrase": "look for",
+    "meaning": "寻找",
+    "tip": "带着一个明确的目标四处看。",
+    "category": "daily",
+    "example": "Can you help me look for my keys?",
+    "exampleZh": "你能帮我找一下钥匙吗？"
+  },
+  {
+    "phrase": "take it easy",
+    "meaning": "放松一下，别太累",
+    "tip": "想象把紧绷的肩膀放松，慢下来休息一下。",
+    "category": "daily",
+    "example": "I'm going to take it easy this weekend.",
+    "exampleZh": "这个周末我打算好好放松一下。"
+  }
+]

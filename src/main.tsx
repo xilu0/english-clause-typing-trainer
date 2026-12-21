@@ -20,6 +20,7 @@ import {
   Keyboard as Keys,
   Layers3,
   ListFilter,
+  MessagesSquare,
   Monitor,
   Music2,
   PanelLeft,
@@ -67,6 +68,8 @@ const SharePanel = lazy(async () => ({ default: (await import('./components/Shar
 const SongForm = lazy(() => import('./components/SongForm'))
 const About = lazy(() => import('./components/About'))
 const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
+const PhrasePractice = lazy(() => import('./components/PhrasePractice'))
+type Page = 'practice' | 'phrases' | 'grammar' | 'stats' | 'about'
 type Modal = 'settings' | 'modules' | 'share' | 'song'
 const builtInItems = curriculum.modules.flatMap((m) => m.items)
 const storageKey = 'clause-studio.v1'
@@ -151,7 +154,22 @@ function App() {
   const items = useMemo(() => modules.flatMap((m) => m.items), [modules])
   const ref = useRef(s)
   const [grammarVisited, setGrammarVisited] = useState(false)
-  const [page, setPage] = useState<'practice' | 'grammar' | 'stats' | 'about'>('practice')
+  const [page, setPage] = useState<Page>(() => {
+    try {
+      if (sessionStorage.getItem('clause-studio.phrases') === 'active') return 'phrases'
+    } catch {
+      // Practice also works when browser storage is unavailable.
+    }
+    return 'practice'
+  })
+  useEffect(() => {
+    try {
+      if (page === 'phrases') sessionStorage.setItem('clause-studio.phrases', 'active')
+      else sessionStorage.removeItem('clause-studio.phrases')
+    } catch {
+      // The tab will open the default page after a reload.
+    }
+  }, [page])
   const [modal, setModal] = useState<Modal | null>(null)
   const [notice, setNotice] = useState(loaded.notice)
   const [storageFailed, setStorageFailed] = useState(false)
@@ -581,11 +599,13 @@ function App() {
   let offset = 0
   const pageLabels = {
     practice: 'PRACTICE WORKSPACE',
+    phrases: 'PHRASAL VERBS & CHUNKS',
     stats: 'LEARNING PROGRESS',
     about: 'ABOUT CLAUSE STUDIO',
   }
   const pageTitles = {
     practice: '语块练习台',
+    phrases: '常用短语练习',
     grammar: '语法概念',
     stats: '学习统计',
     about: '关于句练',
@@ -619,6 +639,19 @@ function App() {
             >
               <Keys />
               练习台
+            </button>
+            <button
+              className={page === 'phrases' ? 'active' : ''}
+              aria-current={page === 'phrases' ? 'page' : undefined}
+              onClick={() => {
+                pause()
+                ttsService.stop()
+                setPage('phrases')
+                if (page === 'phrases') focus()
+              }}
+            >
+              <MessagesSquare />
+              常用短语
             </button>
             <button
               className={page === 'grammar' ? 'active' : ''}
@@ -1038,6 +1071,11 @@ function App() {
               </>}
             </div>
           </div>
+        ) : page === 'phrases' ? (
+          <Suspense fallback={<p role="status">正在加载常用短语…</p>}>
+            <PhrasePractice field={field} storageKey={storageKey + ':phrases'} settings={cfg}
+              paused={!!modal} toggleKeyboard={() => setting('keyboard', !cfg.keyboard)} />
+          </Suspense>
         ) : page === 'stats' ? (
           <section className="stats-grid">
             <div className="panel stats practice-stats">
