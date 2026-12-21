@@ -13,6 +13,7 @@ import {
   Download,
   Eye,
   Gauge,
+  Focus,
   Github,
   Headphones,
   Info,
@@ -54,13 +55,15 @@ import {
   type Song,
   type State,
 } from './model'
+import { currentLevel, createRound, dueIds, levels, type Level, type Round } from './learning'
+import { LearningStats, RoundSummary } from './components/Learning'
 import { Keyboard } from './components/Keyboard'
 import { ModuleBrowser } from './components/ModuleBrowser'
-import { SharePanel } from './components/SharePanel'
 import { ttsService } from './services/tts'
 import { typingSound } from './services/typing-sound'
 import './style.css'
 
+const SharePanel = lazy(async () => ({ default: (await import('./components/SharePanel')).SharePanel }))
 const SongForm = lazy(() => import('./components/SongForm'))
 const About = lazy(() => import('./components/About'))
 const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
@@ -162,13 +165,19 @@ function App() {
   const [, refresh] = useState(0)
   const item = items.find((i) => i.id === s.draft.id)!
   const mod = modules.find((m) => m.items.some((i) => i.id === item.id))!
-  const sequence = s.review.length ? s.review : mod.items.map((i) => i.id)
-  const idx = sequence.indexOf(item.id)
+  const round = s.learning.round
+  const level = currentLevel(s)
+  const due = dueIds(s.learning.memory)
+  const sequence = round?.steps.map(step => step.id) ?? (s.review.length ? s.review : mod.items.map(i => i.id))
+  const idx = round?.index ?? sequence.indexOf(item.id)
+  const last = idx === sequence.length - 1
+  const label = round?.steps[idx].transfer ? '迁移练习'
+    : round?.review ? '间隔复习' : round ? '本轮' : '练习'
   const d = s.draft,
     cfg = s.settings
   const sessionMetrics = sessionStarted.current ? s.practice.latest : null
   const total = Object.keys(s.completed).length
-  const masked = cfg.mode === 'recall' ? blanks(item) : []
+  const masked = blanks(item, level)
   const hidden = (pos: number) =>
     masked.some(
       (m) =>
@@ -177,7 +186,7 @@ function App() {
         !d.revealed.includes(m.index) &&
         pos >= d.attemptedTo,
     )
-  const activeBlank = masked.find(
+  const activeBlank = !d.done && masked.find(
     (m) =>
       m.index + m[0].length > d.typed.length && !d.revealed.includes(m.index),
   )
@@ -239,6 +248,7 @@ function App() {
     }, 250)
     function visibility() {
       if (document.hidden) pause()
+      else refresh(v => v + 1)
     }
     window.addEventListener('pagehide', pause)
     window.addEventListener('blur', pause)
@@ -254,7 +264,7 @@ function App() {
   useEffect(() => {
     if (page === 'practice' && !modal)
       field.current?.focus({ preventScroll: true })
-  }, [page, modal, item.id])
+  }, [page, modal, item.id, idx, round?.finished])
   useEffect(() => {
     if (notice) {
       const t = setTimeout(() => setNotice(''), 5500)
@@ -279,30 +289,87 @@ function App() {
   }, [page, modal, cfg.typingSound, d.done])
   function setting<K extends keyof Settings>(key: K, value: Settings[K]) {
     const state = snapshot()
-    if (key === 'mode' && value !== state.settings.mode) {
-      clock.current = null
-      setBad(false)
-      ttsService.stop()
-      save({
-        ...state,
-        draft: freshDraft(state.draft.id),
-        settings: { ...state.settings, [key]: value },
-      })
+    const settings = { ...state.settings, [key]: value }
+    if (key === 'mode' || key === 'roundSize') {
+      if (settings.mode === 'smart') {
+        beginRound(item.id, undefined, settings)
+      } else {
+        start(item.id, state.review, { ...state, settings })
+      }
       return
     }
-    save({ ...state, settings: { ...state.settings, [key]: value } })
+    save({ ...state, settings })
   }
-  function start(id: string, review: string[] = [], current = ref.current) {
+  function start(id: string, review: string[] = [], current = ref.current, active?: Round) {
     const state = settleFocus(current, Math.floor(performance.now()), true)
     clock.current = null
     setBad(false)
     ttsService.stop()
-    save({ ...state, draft: freshDraft(id), review })
+    const learning = { ...state.learning, round: active }
+    const mode = active ? 'smart' : state.settings.mode === 'smart' ? 'guided' : state.settings.mode
+    save({ ...state, draft: freshDraft(id), review, learning, settings: { ...state.settings, mode } })
     setPage('practice')
     setModal(null)
     focus()
   }
+  function beginRound(first: string, review?: string[], settings = cfg, transfer = false) {
+    pause()
+    const state = { ...ref.current, settings }
+    const ids = modules.find(m => m.items.some(i => i.id === first))!.items.map(i => i.id)
+    const nextRound = createRound(state, ids, first, review)
+    if (transfer) nextRound.steps[0] = { id: first, level: 3, transfer: true }
+    if (round?.finished && round.completed === round.steps.length) {
+      state.learning = { ...state.learning, continued: state.learning.continued + 1 }
+    }
+    if (round?.finished && settings.breakMinutes &&
+      state.practice.totals.focusMs - state.learning.breakMs >= settings.breakMinutes * 60000) {
+      state.learning = { ...state.learning, breakMs: state.practice.totals.focusMs }
+    }
+    start(nextRound.steps[0].id, [], state, nextRound)
+  }
+  function reportAttention(attention: boolean) {
+    if (!round?.finished || round.attention !== undefined) return
+    const learning = s.learning
+    save({ ...s, learning: {
+      ...learning, round: { ...round, attention },
+      reports: learning.reports + 1,
+      focused: learning.focused + Number(attention),
+    } })
+  }
+  function resume() {
+    if (round?.review && due.length) beginRound(due[0], due)
+    else beginRound(round?.nextId ?? item.id)
+  }
+  function transfer(id: string) {
+    beginRound(id, [id], cfg, true)
+  }
+  function reset() {
+    if (!round || !d.done) start(item.id, s.review, ref.current, round)
+  }
+  function changeLevel(value: Level) {
+    if (value === level) return
+    if (!round) {
+      if (value === 1) setting('mode', 'guided')
+      else start(item.id, s.review, { ...ref.current, settings: { ...cfg, recallLevel: value } })
+    } else if (!d.done) {
+      const steps = round.steps.map((step, i) => i === idx ? { ...step, level: value } : step)
+      start(item.id, [], ref.current, { ...round, steps })
+    }
+  }
   function next() {
+    if (round) {
+      if (round.finished) return resume()
+      if (!last) {
+        start(sequence[idx + 1], [], ref.current, { ...round, index: idx + 1 })
+      } else if (!cfg.roundSize && !round.review) {
+        resume()
+      } else {
+        pause()
+        const state = ref.current
+        save({ ...state, learning: { ...state.learning, round: { ...round, finished: true } } })
+      }
+      return
+    }
     if (s.review.length && idx === sequence.length - 1) {
       start(item.id)
       setPage('stats')
@@ -312,7 +379,7 @@ function App() {
     start(sequence[(idx + 1) % sequence.length], s.review)
   }
   useEffect(() => {
-    if (!d.done || !cfg.autoAdvance || page !== 'practice' || modal) return
+    if (round?.finished || !d.done || !cfg.autoAdvance || page !== 'practice' || modal) return
     let timer: number
     function advanceWhenReady() {
       if (ref.current.draft !== d || document.hidden || !document.hasFocus()) return
@@ -337,11 +404,15 @@ function App() {
       window.removeEventListener('blur', schedule)
       document.removeEventListener('visibilitychange', schedule)
     }
-  }, [d, cfg.autoAdvance, page, modal, s.review])
+  }, [d, cfg.autoAdvance, page, modal, s.review, round?.finished])
   const speak = () => {
     if (!ttsService.available()) {
       setNotice('当前浏览器无法朗读。')
       return
+    }
+    if (level > 1 && !d.done) {
+      const state = ref.current
+      save({ ...state, draft: { ...state.draft, audio: true } })
     }
     ttsService.speak(item.text, cfg.accent, cfg.rate)
   }
@@ -408,6 +479,18 @@ function App() {
     function shortcuts(e: KeyboardEvent) {
       if (page !== 'practice' || modal || e.isComposing) return
       const modKey = e.metaKey || e.ctrlKey
+      if (e.altKey && e.code === 'KeyF') {
+        e.preventDefault()
+        setting('focusView', !cfg.focusView)
+        return
+      }
+      if (round?.finished) {
+        if (modKey && e.key === 'Enter') {
+          e.preventDefault()
+          resume()
+        }
+        return
+      }
       if (
         (modKey && e.key === ';') ||
         (e.target === field.current && e.key === 'Tab' && !e.shiftKey)
@@ -419,7 +502,7 @@ function App() {
         next()
       } else if (e.key === 'Escape') {
         e.preventDefault()
-        start(item.id, s.review)
+        reset()
       }
     }
     window.addEventListener('keydown', shortcuts)
@@ -463,7 +546,7 @@ function App() {
       if (upload.current) upload.current.value = ''
     }
   }
-  const queue = reviewQueue(s, items)
+  const queue = page === 'stats' ? reviewQueue(s, items) : []
   function beginReview() {
     if (queue.length) start(queue[0], queue)
   }
@@ -474,7 +557,9 @@ function App() {
       focus()
       return
     }
-    start((module.items.find((item) => !s.completed[item.id]) ?? module.items[0]).id)
+    const id = (module.items.find(i => !s.completed[i.id]) ?? module.items[0]).id
+    if (round) beginRound(id)
+    else start(id)
   }
   function addSong(song: Song) {
     const songs = ref.current.songs ?? []
@@ -594,7 +679,7 @@ function App() {
           </div>
         </div>
       </header>
-      <main>
+      <main className={page === 'practice' && cfg.focusView ? 'focused' : ''}>
         <div className={'page-title' + (page === 'practice' ? ' practice-title' : '')}>
           <div>
             {page !== 'grammar' && (
@@ -626,6 +711,9 @@ function App() {
                 <small>{pad(modules.length)}</small>
               </div>
               {moduleBrowser}
+              {due.length > 0 && <button className="review-link" onClick={() => beginRound(due[0], due)}>
+                <Clock3 size={16} /> 待复习 {due.length} 句 <ChevronRight size={15} />
+              </button>}
               <div className="overall">
                 <div className="section-line">
                   <h3>总体进度</h3>
@@ -657,39 +745,80 @@ function App() {
               >
                 <PanelLeft size={16} /> {mod.title} · 切换模块
               </button>
+              {round?.finished ? (
+                <RoundSummary state={s} resume={resume} transfer={transfer} report={reportAttention}
+                  retry={() => beginRound(item.id, [...new Set(round.retry)])}
+                  finish={() => {
+                    start(round.nextId)
+                    setPage('stats')
+                  }} />
+              ) : <>
               <section className="panel arena">
                 <div className="arena-top">
                   <span className="lesson-name">
                     <i />
                     {s.review.length ? '专项复习' : mod.title}
                   </span>
-                  <div className="segmented">
-                    {(['guided', 'recall'] as const).map((mode, k) => (
-                      <button
-                        key={mode}
-                        aria-pressed={cfg.mode === mode}
-                        className={cfg.mode === mode ? 'on' : ''}
-                        onClick={() => {
-                          if (cfg.mode !== mode) setting('mode', mode)
-                          focus()
-                        }}
-                      >
-                        {k ? <Sparkles size={14} /> : <Keys size={14} />}{' '}
-                        {k ? '回忆' : '跟打'}
-                      </button>
-                    ))}
+                  <div className="mode-tools">
+                    <button className="text-btn focus-toggle" aria-pressed={cfg.focusView}
+                      title="切换专注模式 (Alt + F)"
+                      onClick={() => {
+                        setting('focusView', !cfg.focusView)
+                        focus()
+                      }}>
+                      <Focus size={16} />{cfg.focusView ? '退出专注' : '专注'}
+                    </button>
+                    <div className="segmented">
+                      {(['guided', 'recall', 'smart'] as const).map((mode, k) => (
+                        <button
+                          key={mode}
+                          aria-pressed={cfg.mode === mode}
+                          className={cfg.mode === mode ? 'on' : ''}
+                          onClick={() => {
+                            if (cfg.mode !== mode) setting('mode', mode)
+                            focus()
+                          }}
+                        >
+                          {k === 2 ? <Sparkles size={14} /> : k === 1 ? <Eye size={14} /> : <Keys size={14} />}{' '}
+                          {['跟打', '回忆', '智能练习'][k]}
+                        </button>
+                      ))}
+                    </div>
                   </div>
                 </div>
+                {round && <div className="bar round-progress">
+                  <i style={{ width: (idx + Number(d.done)) / sequence.length * 100 + '%' }} />
+                </div>}
                 <div className="exercise">
                   <div className="exercise-meta">
                     <span className="counter">
-                      练习 {pad(idx + 1)} <em>/ {pad(sequence.length)}</em>
+                      {label} {pad(idx + 1)} <em>/ {pad(sequence.length)}</em>
                     </span>
                     <span className="scene">
                       {mod.categoryId === 'lyrics' ? <Music2 size={12} /> : <Monitor size={12} />}
                       {item.contextTag}
                     </span>
+                    {round && !round.review && <select aria-label="每轮题数（更改后重新开始）"
+                      title="更改后重新开始本轮" value={cfg.roundSize}
+                      onChange={e => {
+                        setting('roundSize', Number(e.target.value) as Settings['roundSize'])
+                        focus()
+                      }}>
+                      <option value={5}>快速 · 5 句</option>
+                      <option value={10}>标准 · 10 句</option>
+                      <option value={20}>深度 · 20 句</option>
+                      <option value={0}>自由练习</option>
+                    </select>}
+                    {(round || level > 1) && <select aria-label="本句难度" value={level}
+                      disabled={!!round && d.done}
+                      onChange={e => {
+                        changeLevel(Number(e.target.value) as Level)
+                        focus()
+                      }}>
+                      {levels.map((name, i) => <option key={name} value={i + 1}>L{i + 1} {name}</option>)}
+                    </select>}
                   </div>
+                  {level === 4 && <p className="reference-tip">按参考句核对，其他译法也可能正确。</p>}
                   <h2 className="meaning">{item.meaning}</h2>
                   <div className={'typing ' + (d.done ? 'done' : '')}>
                     <input
@@ -765,15 +894,15 @@ function App() {
                       语块{' '}
                       <span className={'switch ' + (cfg.chunks ? 'yes' : '')} />
                     </button>
-                    {cfg.mode === 'recall' && (
+                    {level > 1 && (
                       <button
                         disabled={!activeBlank}
                         onClick={() => {
                           if (activeBlank)
                             save({
-                              ...s,
+                              ...ref.current,
                               draft: {
-                                ...d,
+                                ...ref.current.draft,
                                 revealed: [...d.revealed, activeBlank.index],
                               },
                             })
@@ -785,7 +914,7 @@ function App() {
                       </button>
                     )}
                   </div>
-                  {cfg.chunks && (cfg.mode === 'guided' || d.done) && (
+                  {cfg.chunks && (level === 1 || d.done) && (
                     <p className="note">
                       {item.chunks
                         .map((c) => c.note)
@@ -799,7 +928,9 @@ function App() {
                     {d.done ? (
                       <>
                         <CircleCheck size={16} />
-                        {cfg.autoAdvance ? '已完成 · 即将自动继续' : '本句已完成'}
+                        {level > 1 ? (d.revealed.length || d.audio || d.wrongRecall
+                          ? '已完成 · 明天再练' : '独立回忆成功') :
+                          cfg.autoAdvance ? '已完成 · 即将自动继续' : '本句已完成'}
                       </>
                     ) : (
                       <>
@@ -812,13 +943,14 @@ function App() {
                     <button
                       className="reset"
                       title="重置当前句 (Esc)"
-                      onClick={() => start(item.id, s.review)}
+                      disabled={!!round && d.done}
+                      onClick={reset}
                     >
                       <RotateCcw size={15} />
                       重置
                     </button>
                     <button className="primary" onClick={next}>
-                      {s.review.length && idx === sequence.length - 1
+                      {round && last && (cfg.roundSize || round.review) ? '本轮小结' : s.review.length && last
                         ? '结束复习'
                         : '下一句'}
                       <ChevronRight size={16} />
@@ -826,7 +958,7 @@ function App() {
                   </div>
                 </div>
               </section>
-              {mod.speakingCues && !s.review.length && (
+              {mod.speakingCues && !s.review.length && !round && (
                 <details className="panel speaking-practice" key={mod.id}>
                   <summary>口语练习 · 从一句到三分钟</summary>
                   <p>{mod.description}</p>
@@ -903,6 +1035,7 @@ function App() {
                   <kbd>Ctrl / ⌘ + Enter</kbd> 下一句
                 </span>
               </div>
+              </>}
             </div>
           </div>
         ) : page === 'stats' ? (
@@ -917,6 +1050,7 @@ function App() {
                 <PracticeMeasures metrics={s.practice.totals} />
               </section>
             </div>
+            <LearningStats state={s} due={due} review={() => beginRound(due[0], due)} transfer={transfer} />
             <div className="panel stats">
               <h2>
                 <BookOpen size={19} /> 模块掌握度
@@ -1000,7 +1134,9 @@ function App() {
       </main>
       {modal === 'share' && (
         <Dialog title="分享句练" close={() => setModal(null)}>
-          <SharePanel />
+          <Suspense fallback={<p role="status">正在加载分享面板…</p>}>
+            <SharePanel />
+          </Suspense>
         </Dialog>
       )}
       {modal === 'modules' && (
@@ -1021,6 +1157,13 @@ function App() {
             <Keys size={15} />
             输入
           </h3>
+          <label>
+            智能练习轮末休息提醒
+            <select value={cfg.breakMinutes} onChange={e => setting('breakMinutes', Number(e.target.value) as Settings['breakMinutes'])}>
+              <option value={0}>关闭</option>
+              {[10, 20, 30].map(n => <option key={n} value={n}>{n} 分钟</option>)}
+            </select>
+          </label>
           <label>
             错误处理
             <select

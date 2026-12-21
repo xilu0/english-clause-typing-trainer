@@ -127,6 +127,10 @@ export default function About({ onPractice }: { onPractice: () => void }) {
         </div>
         <button className="primary" onClick={onPractice}>回到练习台 <ArrowRight size={17} /></button>
       </section>
+      <p className="reference-tip">
+        <a href="https://github.com/xilu0/english-clause-typing-trainer">Original Clause Studio by xilu0</a>
+        {' · 智能练习修改版'}
+      </p>
     </article>
   )
 }

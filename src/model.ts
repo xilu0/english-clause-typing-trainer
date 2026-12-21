@@ -1,3 +1,5 @@
+import { currentLevel, newLearning, recordCompletion, trackAttempt, type Learning, type Level } from './learning.ts'
+
 export interface Item {
   id: string
   text: string
@@ -24,7 +26,11 @@ interface TrackedProgress {
   totals: PracticeMetrics
 }
 export interface Settings {
-  mode: 'guided' | 'recall'
+  mode: 'guided' | 'recall' | 'smart'
+  roundSize: 0 | 5 | 10 | 20
+  focusView: boolean
+  breakMinutes: 0 | 10 | 20 | 30
+  recallLevel: Exclude<Level, 1>
   strict: boolean
   chunks: boolean
   keyboard: boolean
@@ -43,6 +49,8 @@ export interface Draft extends Count {
   attemptedTo: number
   reachedChunks: number
   done: boolean
+  audio?: boolean
+  wrongRecall?: boolean
 }
 export interface State {
   version: 1
@@ -53,6 +61,7 @@ export interface State {
   words: Record<string, Count>
   keys: Record<string, Count>
   review: string[]
+  learning: Learning
   practice: TrackedProgress
 }
 export const emptyPracticeMetrics = (): PracticeMetrics => ({
@@ -84,8 +93,13 @@ export const initial = (id: string): State => ({
   keys: {},
   review: [],
   practice: emptyPractice(),
+  learning: newLearning(),
   settings: {
     mode: 'guided',
+    roundSize: 10,
+    focusView: false,
+    breakMinutes: 20,
+    recallLevel: 2,
     strict: false,
     chunks: true,
     keyboard: true,
@@ -221,6 +235,7 @@ export function input(
   item: Item,
   char: string,
   startSession = false,
+  now = Date.now(),
 ): State {
   const old = state.draft
   if (old.done || char.length !== 1) return state
@@ -229,8 +244,13 @@ export function input(
   const error = Number(expected !== char)
   const typed = error && state.settings.strict ? old.typed : old.typed + char
   const reachedChunks = Math.max(old.reachedChunks, chunksReached(item, typed.length))
+  const level = currentLevel(state)
+  const wrongRecall = error && level > 1 && blanks(item, level).some(
+    m => pos >= m.index && pos < m.index + m[0].length,
+  )
   const draft = {
     ...old,
+    ...(wrongRecall && { wrongRecall: true }),
     typed,
     attempts: old.attempts + 1,
     errors: old.errors + error,
@@ -238,12 +258,14 @@ export function input(
     reachedChunks,
     done: typed.length === item.text.length,
   }
+  const learning = trackAttempt(state, now, startSession)
   const word = wordsOf(item.text).find(
     (m) => pos >= m.index && pos < m.index + m[0].length,
   )
   return {
     ...state,
     draft,
+    learning: draft.done ? recordCompletion({ ...state, learning }, draft, now) : learning,
     practice: addPractice(
       state.practice,
       { attempts: 1, errors: error, chunks: reachedChunks - old.reachedChunks },
@@ -288,10 +310,27 @@ export function reviewQueue(s: State, items: Item[]) {
     .sort((a, b) => b.score - a.score)
     .map((i) => i.id)
 }
-export function blanks(item: Item) {
-  return wordsOf(item.text).filter((m) =>
+export function blanks(item: Item, level: Level = 2) {
+  const words = wordsOf(item.text)
+  if (level === 1) return []
+  if (level === 4) return words
+  const targets = words.filter((m) =>
     item.recallBlanks.some((w) => w.toLowerCase() === m[0].toLowerCase()),
   )
+  if (level === 2 || !targets.length) return targets
+  // Expand a target into a whole chunk. For one-word chunks, use
+  // another phrase so L3 always asks for more words when possible.
+  let start = 0
+  const chunks = item.chunks.map(({ phrase }) => {
+    const end = start + phrase.length
+    const chunk = words.filter(m => m.index >= start && m.index < end)
+    start = end + 1
+    return chunk
+  })
+  const expands = (chunk: typeof words) => chunk.some(m => !targets.includes(m))
+  const extra = chunks.find(chunk => chunk.some(m => targets.includes(m)) && expands(chunk))
+    ?? chunks.find(expands)
+  return words.filter(m => targets.includes(m) || extra?.includes(m))
 }
 const nat = (v: unknown): v is number =>
   typeof v === 'number' && Number.isSafeInteger(v) && v >= 0
@@ -351,7 +390,7 @@ export function parseBackup(raw: string, items: Item[]): State {
     !object(p) ||
     !mapsValid ||
     typeof p.mode !== 'string' ||
-    !['guided', 'recall'].includes(p.mode) ||
+    !['guided', 'recall', 'smart'].includes(p.mode) ||
     typeof p.cue !== 'string' ||
     !['off', 'word', 'chunk'].includes(p.cue) ||
     typeof p.accent !== 'string' ||
@@ -375,9 +414,7 @@ export function parseBackup(raw: string, items: Item[]): State {
     d.done !== (d.typed.length === item.text.length) ||
     (d.done && !Object.hasOwn(s.completed, item.id)) ||
     !Array.isArray(d.revealed) ||
-    !d.revealed.every((pos: unknown) =>
-      blanks(item).some((m) => m.index === pos),
-    ) ||
+    ['audio', 'wrongRecall'].some(k => k in d && typeof d[k] !== 'boolean') ||
     !Array.isArray(s.review) ||
     !s.review.every((id: string) => ids.has(id)) ||
     new Set(s.review).size !== s.review.length ||
@@ -396,7 +433,52 @@ export function parseBackup(raw: string, items: Item[]): State {
   ) {
     throw Error(invalidBackup)
   }
-  s.settings.autoAdvance ??= false
-  s.settings.typingSound ??= true
+  if (!Object.hasOwn(s, 'learning')) {
+    s.learning = newLearning(s.practice.totals.focusMs)
+    if (p.mode === 'recall' && d.errors) d.wrongRecall = true
+  }
+  s.settings = { ...initial(item.id).settings, ...p }
+  if (!validLearning(s, ids) || !d.revealed.every((pos: unknown) =>
+    blanks(item, currentLevel(s)).some(m => m.index === pos),
+  )) throw Error(invalidBackup)
   return s as State
+}
+
+function validLearning(s: State, ids: Set<string>) {
+  const { settings, learning } = s
+  const total = s.practice.totals.focusMs
+  if (!learning || !object(learning.memory) || !Array.isArray(learning.history) ||
+    !nat(learning.startMs) || learning.startMs > total ||
+    !nat(learning.breakMs) || learning.breakMs > total ||
+    ![0, 5, 10, 20].includes(settings.roundSize) ||
+    ![0, 10, 20, 30].includes(settings.breakMinutes) ||
+    ![2, 3, 4].includes(settings.recallLevel) ||
+    typeof settings.focusView !== 'boolean') return false
+  const level = (n: number) => [1, 2, 3, 4].includes(n)
+  const date = (n: number) => nat(n) && n < 8640000000000000
+  if (!Array.isArray(learning.days) || !learning.days.every(date) ||
+    ![learning.started, learning.finished, learning.continued, learning.reports, learning.focused].every(nat) ||
+    learning.started < learning.finished || learning.finished < learning.continued ||
+    learning.finished < learning.reports || learning.reports < learning.focused) return false
+  if (!Object.entries(learning.memory).every(([id, m]) =>
+    ids.has(id) && m && level(m.level) && [-1, 0, 1].includes(m.streak) &&
+    nat(m.stage) && m.stage <= 4 && date(m.lastPracticedAt) && date(m.nextReviewAt) &&
+    nat(m.successfulRecalls) && nat(m.failedRecalls) && nat(m.hintsUsed),
+  ) || !learning.history.every(e => e && ids.has(e.id) && date(e.at) &&
+    Number.isSafeInteger(e.gap) && [e.hint, e.audio, e.wrong].every(v => typeof v === 'boolean'),
+  )) return false
+  const r = learning.round
+  if (r === undefined) return settings.mode !== 'smart'
+  return settings.mode === 'smart' && !s.review.length && !!r &&
+    Array.isArray(r.steps) && r.steps.length > 0 && r.steps.length <= 20 &&
+    r.steps.every(step => step && ids.has(step.id) && level(step.level) &&
+      (step.transfer === undefined || typeof step.transfer === 'boolean')) &&
+    nat(r.index) && r.steps[r.index]?.id === s.draft.id &&
+    nat(r.startMs) && r.startMs <= total && ids.has(r.nextId) &&
+    typeof r.started === 'boolean' && (r.attention === undefined || typeof r.attention === 'boolean') &&
+    typeof r.review === 'boolean' && typeof r.finished === 'boolean' &&
+    (!r.finished || r.index === r.steps.length - 1) &&
+    nat(r.completed) && r.completed <= r.index + Number(s.draft.done) &&
+    nat(r.correct) && Array.isArray(r.retry) && r.retry.every(id => ids.has(id)) &&
+    r.correct + r.retry.length <= r.completed
 }

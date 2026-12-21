@@ -1595,3 +1595,142 @@ input[type='checkbox'] {
     min-height: 36px;
   }
 }
+
+.mode-tools,
+.round-actions,
+.rest {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.mode-tools,
+.arena-top,
+.arena-bottom,
+.exercise-meta,
+.round-actions,
+.learning-stats .section-line {
+  flex-wrap: wrap;
+}
+.mode-tools {
+  margin-left: auto;
+  gap: 0.75rem;
+}
+.mode-tools button {
+  white-space: nowrap;
+}
+.exercise-meta select {
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: #50594c;
+  background: #f4f5f1;
+  padding: 0.32rem 0.5rem;
+  border-radius: 6px;
+}
+.exercise-meta select:first-of-type {
+  margin-left: auto;
+}
+.round-progress {
+  height: 3px;
+  border-radius: 0;
+}
+.focused .workspace {
+  max-width: 860px;
+  margin: 0 auto;
+  grid-template-columns: minmax(0, 1fr);
+}
+.focused :is(aside, .metrics, .shortcuts, .speaking-practice),
+.focused .practice-measures li:last-child {
+  display: none;
+}
+.focused .focus-toggle {
+  color: #a64123;
+}
+.focused .exercise {
+  padding-block: clamp(2rem, 6vh, 5rem);
+}
+.reference-tip,
+.learning-stats p,
+.round-summary p {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 0.6rem;
+  line-height: 1.6;
+}
+.round-summary {
+  padding: clamp(1.4rem, 5vw, 4rem);
+}
+.round-summary h2 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1.55rem;
+}
+.round-actions {
+  margin-top: 1.6rem;
+  font-size: 0.9rem;
+}
+.round-summary .rest {
+  padding: 0.7rem;
+  background: #f0f6ee;
+  color: #387653;
+  border-radius: 8px;
+}
+.learning-stats {
+  grid-column: 1 / -1;
+}
+.learning-stats .section-line {
+  justify-content: space-between;
+}
+.learning-stats dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+.learning-stats dt {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.learning-stats dd {
+  font: 600 1.28rem var(--mono);
+  margin-top: 0.4rem;
+}
+.learning-stats dl div:first-child dd {
+  color: #a64123;
+}
+.learning-stats .text-btn {
+  margin-top: 1rem;
+  color: #387653;
+}
+@media (max-width: 540px) {
+  .mode-tools {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.4rem;
+  }
+  .mode-tools .segmented button {
+    padding-inline: 0.48rem;
+  }
+  .mode-tools .segmented svg {
+    display: none;
+  }
+  .exercise-meta select:first-of-type {
+    margin-left: 0;
+  }
+  .exercise-meta {
+    gap: 0.45rem;
+  }
+}
+.attention,
+.learning-stats details {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.learning-stats summary {
+  cursor: pointer;
+}
+.attention button {
+  padding: 0.3rem 0.6rem;
+  margin: 0.2rem;
+  background: #f4f5f1;
+  border-radius: 6px;
+}
