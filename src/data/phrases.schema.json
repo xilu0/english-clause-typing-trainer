@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["phrase", "meaning", "tip", "category", "example", "exampleZh"],
+    "properties": {
+      "phrase": { "type": "string", "pattern": "^[a-zA-Z'-]+( [a-zA-Z'-]+)+$" },
+      "meaning": { "$ref": "#/definitions/text" },
+      "tip": { "$ref": "#/definitions/text" },
+      "category": { "enum": ["work", "devops", "daily"] },
+      "example": { "type": "string", "pattern": "^[ -~]+$" },
+      "exampleZh": { "$ref": "#/definitions/text" }
+    }
+  },
+  "definitions": {
+    "text": { "type": "string", "pattern": "\\S" }
+  }
+}

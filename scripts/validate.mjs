@@ -78,12 +78,22 @@ for (const id of categoryIds) {
   if (!grammar.lessons.some((lesson) => lesson.categoryId === id))
     throw Error('Empty grammar category: ' + id)
 }
+const phrases = read('phrases.json')
+checkSchema(phrases, 'phrases.schema.json')
+const phraseKeys = new Set()
+for (const { phrase, example } of phrases) {
+  if (phraseKeys.has(phrase.toLowerCase())) throw Error('Duplicate phrase: ' + phrase)
+  phraseKeys.add(phrase.toLowerCase())
+  const matches = [...example.matchAll(new RegExp('(?<![a-z])' + phrase + '(?![a-z])', 'gi'))]
+  if (matches.length !== 1 || matches[0][0] !== phrase || example.indexOf(phrase) !== matches[0].index)
+    throw Error('Expected one exact phrase in example: ' + phrase)
+}
 console.log(
   'Validated ' +
     data.modules.length +
     ' modules and ' +
     data.modules.flatMap((m) => m.items).length +
-    ' exercises, and ' +
+    ' exercises, ' +
     grammar.lessons.length +
-    ' grammar lessons.',
+    ' grammar lessons, and ' + phrases.length + ' phrases.',
 )
