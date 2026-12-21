@@ -57,6 +57,8 @@ import {
 } from './model'
 import { currentLevel, createRound, dueIds, levels, type Level, type Round } from './learning'
 import { LearningStats, RoundSummary } from './components/Learning'
+import { AccountButton, AccountPanel, useAccount, type Account } from './components/Account'
+import { ProgressStore, applyResults } from './services/progress'
 import { Keyboard } from './components/Keyboard'
 import { ModuleBrowser } from './components/ModuleBrowser'
 import { ttsService } from './services/tts'
@@ -67,9 +69,8 @@ const SharePanel = lazy(async () => ({ default: (await import('./components/Shar
 const SongForm = lazy(() => import('./components/SongForm'))
 const About = lazy(() => import('./components/About'))
 const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
-type Modal = 'settings' | 'modules' | 'share' | 'song'
+type Modal = 'account' | 'settings' | 'modules' | 'share' | 'song'
 const builtInItems = curriculum.modules.flatMap((m) => m.items)
-const storageKey = 'clause-studio.v1'
 const autoAdvanceDelayMs = 1200
 const englishLetter = /^[a-z]$/i
 const pad = (n: number) => String(n).padStart(2, '0')
@@ -92,19 +93,9 @@ function PracticeMeasures({
     </ul>
   )
 }
-function load() {
-  try {
-    const saved = localStorage.getItem(storageKey)
-    return {
-      state: saved ? parseBackup(saved, builtInItems) : initial(builtInItems[0].id),
-      notice: '',
-    }
-  } catch {
-    return {
-      state: initial(builtInItems[0].id),
-      notice: '无法读取本地进度，已打开新练习。',
-    }
-  }
+const browserStorage = {
+  getItem: (key: string) => localStorage.getItem(key),
+  setItem: (key: string, value: string) => localStorage.setItem(key, value),
 }
 function Dialog({
   title,
@@ -142,19 +133,25 @@ function Dialog({
   )
 }
 function App() {
-  const [loaded] = useState(load)
-  const [s, setState] = useState(loaded.state)
+  const account = useAccount()
+  return <Workspace key={account.key} account={account} />
+}
+
+function Workspace({ account }: { account: Account }) {
+  const [store] = useState(() => new ProgressStore(
+    builtInItems, browserStorage, account.key,
+    account.user && account.cloud?.progress(account.user.id),
+  ))
+  const s = store.current
   const modules = useMemo(() => [
     ...curriculum.modules,
     ...(s.songs ?? []).map(songModule),
   ], [s.songs])
   const items = useMemo(() => modules.flatMap((m) => m.items), [modules])
-  const ref = useRef(s)
   const [grammarVisited, setGrammarVisited] = useState(false)
   const [page, setPage] = useState<'practice' | 'grammar' | 'stats' | 'about'>('practice')
-  const [modal, setModal] = useState<Modal | null>(null)
-  const [notice, setNotice] = useState(loaded.notice)
-  const [storageFailed, setStorageFailed] = useState(false)
+  const [modal, setModal] = useState<Modal | null>(store.firstLogin && store.guest ? 'account' : null)
+  const [notice, setNotice] = useState(store.notice)
   const [bad, setBad] = useState(false)
   const field = useRef<HTMLInputElement>(null)
   const upload = useRef<HTMLInputElement>(null)
@@ -195,18 +192,37 @@ function App() {
     (clock.current === null
       ? 0
       : Math.max(0, Math.floor(performance.now() - clock.current)))
-  function save(next: State) {
-    ref.current = next
-    setState(next)
-    try {
-      localStorage.setItem(storageKey, JSON.stringify(next))
-      setStorageFailed(false)
-    } catch {
-      setStorageFailed(true)
+  useEffect(() => {
+    store.notify = () => refresh(v => v + 1)
+    const sync = () => void store.sync()
+    const retry = () => {
+      if (store.dirty || store.status === 'failed') sync()
     }
+    const onVisible = () => {
+      if (!document.hidden || store.dirty) sync()
+    }
+    if (account.user) {
+      sync()
+      window.addEventListener('online', sync)
+      document.addEventListener('visibilitychange', onVisible)
+    }
+    const timer = account.user ? window.setInterval(retry, 30000) : undefined
+    return () => {
+      window.clearInterval(timer)
+      window.removeEventListener('online', sync)
+      document.removeEventListener('visibilitychange', onVisible)
+      store.stop()
+      ttsService.stop()
+    }
+  }, [store])
+  useEffect(() => {
+    if (account.error) setNotice(account.error)
+  }, [account.error])
+  function save(next: State) {
+    store.save(next)
   }
   function snapshot(now = performance.now()) {
-    const state = ref.current
+    const state = store.current
     if (clock.current === null) return state
     const elapsed =
       state.draft.elapsed + Math.max(0, Math.floor(now - clock.current))
@@ -229,10 +245,10 @@ function App() {
     window.clearTimeout(focusTimer.current)
     const focus = focusClock.current
     if (focus === null) return
-    const due = focusCheckpointAt(focus, ref.current.practice.latest?.focusMs ?? 0)
+    const due = focusCheckpointAt(focus, store.current.practice.latest?.focusMs ?? 0)
     focusTimer.current = window.setTimeout(() => {
-      const state = settleFocus(ref.current, Math.floor(performance.now()))
-      if (state !== ref.current) save(state)
+      const state = settleFocus(store.current, Math.floor(performance.now()))
+      if (state !== store.current) save(state)
       scheduleFocusCheckpoint()
     }, Math.max(0, due - Math.floor(performance.now())))
   }
@@ -240,7 +256,7 @@ function App() {
     const now = performance.now()
     const state = settleFocus(snapshot(now), Math.floor(now), true)
     clock.current = null
-    if (state !== ref.current) save(state)
+    if (state !== store.current) save(state)
   }
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -300,7 +316,7 @@ function App() {
     }
     save({ ...state, settings })
   }
-  function start(id: string, review: string[] = [], current = ref.current, active?: Round) {
+  function start(id: string, review: string[] = [], current = store.current, active?: Round) {
     const state = settleFocus(current, Math.floor(performance.now()), true)
     clock.current = null
     setBad(false)
@@ -314,7 +330,7 @@ function App() {
   }
   function beginRound(first: string, review?: string[], settings = cfg, transfer = false) {
     pause()
-    const state = { ...ref.current, settings }
+    const state = { ...store.current, settings }
     const ids = modules.find(m => m.items.some(i => i.id === first))!.items.map(i => i.id)
     const nextRound = createRound(state, ids, first, review)
     if (transfer) nextRound.steps[0] = { id: first, level: 3, transfer: true }
@@ -344,28 +360,28 @@ function App() {
     beginRound(id, [id], cfg, true)
   }
   function reset() {
-    if (!round || !d.done) start(item.id, s.review, ref.current, round)
+    if (!round || !d.done) start(item.id, s.review, store.current, round)
   }
   function changeLevel(value: Level) {
     if (value === level) return
     if (!round) {
       if (value === 1) setting('mode', 'guided')
-      else start(item.id, s.review, { ...ref.current, settings: { ...cfg, recallLevel: value } })
+      else start(item.id, s.review, { ...store.current, settings: { ...cfg, recallLevel: value } })
     } else if (!d.done) {
       const steps = round.steps.map((step, i) => i === idx ? { ...step, level: value } : step)
-      start(item.id, [], ref.current, { ...round, steps })
+      start(item.id, [], store.current, { ...round, steps })
     }
   }
   function next() {
     if (round) {
       if (round.finished) return resume()
       if (!last) {
-        start(sequence[idx + 1], [], ref.current, { ...round, index: idx + 1 })
+        start(sequence[idx + 1], [], store.current, { ...round, index: idx + 1 })
       } else if (!cfg.roundSize && !round.review) {
         resume()
       } else {
         pause()
-        const state = ref.current
+        const state = store.current
         save({ ...state, learning: { ...state.learning, round: { ...round, finished: true } } })
       }
       return
@@ -382,7 +398,7 @@ function App() {
     if (round?.finished || !d.done || !cfg.autoAdvance || page !== 'practice' || modal) return
     let timer: number
     function advanceWhenReady() {
-      if (ref.current.draft !== d || document.hidden || !document.hasFocus()) return
+      if (store.current.draft !== d || document.hidden || !document.hasFocus()) return
       if (ttsService.isSpeaking()) {
         timer = window.setTimeout(advanceWhenReady, 150)
         return
@@ -411,16 +427,16 @@ function App() {
       return
     }
     if (level > 1 && !d.done) {
-      const state = ref.current
+      const state = store.current
       save({ ...state, draft: { ...state.draft, audio: true } })
     }
     ttsService.speak(item.text, cfg.accent, cfg.rate)
   }
   function type(char: string) {
-    if (ref.current.draft.done || !/^[ -~]$/.test(char)) return
+    if (store.current.draft.done || !/^[ -~]$/.test(char)) return
     const now = performance.now()
-    if (ref.current.settings.typingSound && englishLetter.test(char))
-      typingSound.play(() => ref.current.settings.typingSound)
+    if (store.current.settings.typingSound && englishLetter.test(char))
+      typingSound.play(() => store.current.settings.typingSound)
     const timestamp = Math.floor(now)
     if (clock.current === null) clock.current = now
     const state = settleFocus(snapshot(now), timestamp)
@@ -456,11 +472,11 @@ function App() {
     scheduleFocusCheckpoint()
   }
   function backspace() {
-    const { draft } = ref.current
+    const { draft } = store.current
     if (draft.done || (!bad && !draft.typed)) return
     const now = performance.now()
     const timestamp = Math.floor(now)
-    let state = bad ? ref.current : snapshot(now)
+    let state = bad ? store.current : snapshot(now)
     if (sessionStarted.current) {
       state = settleFocus(state, timestamp)
       focusClock.current = { savedThrough: timestamp, lastInput: timestamp }
@@ -471,7 +487,7 @@ function App() {
         draft: { ...state.draft, typed: state.draft.typed.slice(0, -1) },
       }
     }
-    if (state !== ref.current) save(state)
+    if (state !== store.current) save(state)
     scheduleFocusCheckpoint()
     setBad(false)
   }
@@ -512,16 +528,19 @@ function App() {
     pause()
     setModal(m)
   }
-  function exportBackup() {
+  function exportBackup(cloud = false) {
     pause()
+    const data = cloud && store.conflict
+      ? applyResults(initial(builtInItems[0].id), store.conflict.data, store.ids)
+      : store.current
     const url = URL.createObjectURL(
-      new Blob([JSON.stringify(ref.current, null, 2)], {
+      new Blob([JSON.stringify(data, null, 2)], {
         type: 'application/json',
       }),
     )
     const a = document.createElement('a')
     a.href = url
-    a.download = 'clause-studio-backup.json'
+    a.download = cloud ? 'clause-studio-cloud.json' : 'clause-studio-backup.json'
     a.click()
     setTimeout(() => URL.revokeObjectURL(url), 1000)
   }
@@ -529,7 +548,9 @@ function App() {
     if (!file) return
     try {
       const restored = parseBackup(await file.text(), builtInItems)
-      if (!window.confirm('使用备份替换当前设备的学习进度、设置和自己添加的歌曲？')) return
+      if (!window.confirm(account.user
+        ? '用备份替换本机账号数据？内置练习记录也会同步到云端。'
+        : '使用备份替换当前设备的学习进度、设置和自己添加的歌曲？')) return
       clock.current = null
       window.clearTimeout(focusTimer.current)
       focusClock.current = null
@@ -562,11 +583,11 @@ function App() {
     else start(id)
   }
   function addSong(song: Song) {
-    const songs = ref.current.songs ?? []
+    const songs = store.current.songs ?? []
     if (songs.some((existing) => existing.title === song.title))
       throw Error('已添加过这首歌。请用不同的歌名区分版本。')
     const module = songModule(song)
-    start(module.items[0].id, [], { ...ref.current, songs: [...songs, song] })
+    start(module.items[0].id, [], { ...store.current, songs: [...songs, song] })
   }
   const moduleBrowser = (
     <ModuleBrowser
@@ -690,10 +711,7 @@ function App() {
             )}
             <h1>{pageTitles[page]}</h1>
           </div>
-          <span className="local">
-            <i className={storageFailed ? 'warn' : ''} />
-            {storageFailed ? '本地保存失败' : '本地学习空间'}
-          </span>
+          <AccountButton account={account} store={store} open={() => openModal('account')} />
           {page === 'practice' && (
             <div className="practice-summary">
               <PracticeMeasures metrics={sessionMetrics ?? noPractice} current />
@@ -734,7 +752,7 @@ function App() {
                 }}
               >
                 <RotateCcw size={16} />
-                易错专项复习
+                易错专项复习{account.user && '（本机）'}
                 <ChevronRight size={15} />
               </button>
             </aside>
@@ -900,9 +918,9 @@ function App() {
                         onClick={() => {
                           if (activeBlank)
                             save({
-                              ...ref.current,
+                              ...store.current,
                               draft: {
-                                ...ref.current.draft,
+                                ...store.current.draft,
                                 revealed: [...d.revealed, activeBlank.index],
                               },
                             })
@@ -1046,11 +1064,11 @@ function App() {
                 <PracticeMeasures metrics={s.practice.latest ?? noPractice} />
               </section>
               <section>
-                <h2>累计练习</h2>
+                <h2>累计练习{account.user && '（本机）'}</h2>
                 <PracticeMeasures metrics={s.practice.totals} />
               </section>
             </div>
-            <LearningStats state={s} due={due} review={() => beginRound(due[0], due)} transfer={transfer} />
+            <LearningStats signedIn={!!account.user} state={s} due={due} review={() => beginRound(due[0], due)} transfer={transfer} />
             <div className="panel stats">
               <h2>
                 <BookOpen size={19} /> 模块掌握度
@@ -1086,7 +1104,7 @@ function App() {
             </div>
             <div className="panel stats">
               <h2>
-                <ListFilter size={19} /> 易错专项复习
+                <ListFilter size={19} /> 易错专项复习{account.user && '（本机）'}
               </h2>
               {(['words', 'keys'] as const).map((k, i) => (
                 <div className="stat-row" key={k}>
@@ -1132,6 +1150,11 @@ function App() {
           </Suspense>
         )}
       </main>
+      {modal === 'account' && (
+        <Dialog title="账号与同步" close={() => setModal(null)}>
+          <AccountPanel account={account} store={store} backup={exportBackup} />
+        </Dialog>
+      )}
       {modal === 'share' && (
         <Dialog title="分享句练" close={() => setModal(null)}>
           <Suspense fallback={<p role="status">正在加载分享面板…</p>}>
@@ -1246,7 +1269,7 @@ function App() {
             本地备份
           </h3>
           <div className="backup">
-            <button onClick={exportBackup}>
+            <button onClick={() => exportBackup()}>
               <Download size={15} />
               导出 JSON
             </button>

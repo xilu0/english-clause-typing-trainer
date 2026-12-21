@@ -1734,3 +1734,38 @@ input[type='checkbox'] {
   background: #f4f5f1;
   border-radius: 6px;
 }
+
+.account-button {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 0.45rem 0.65rem;
+  white-space: nowrap;
+}
+.account-panel {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1rem;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.account-panel p {
+  color: var(--muted);
+}
+.account-panel [role='alert'],
+.account-panel .warning,
+.account-button.warning {
+  color: #b03a19;
+}
+.account-choice {
+  padding: 0.85rem;
+  border-radius: 9px;
+  background: #f5f6f3;
+  display: grid;
+  gap: 0.6rem;
+}
+.account-panel .section-line {
+  border-top: 1px solid var(--line);
+  padding-top: 0.85rem;
+}

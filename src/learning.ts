@@ -190,7 +190,7 @@ export function createRound(state: State, ids: string[], first: string, review?:
   }
 }
 
-export function learningStats(state: State) {
+export function learningStats(state: State, signedIn = false) {
   const { history, startMs } = state.learning
   const rate = (events: Recall[], match = independent) =>
     events.length ? Math.round(events.filter(match).length * 100 / events.length) + '%' : '—'
@@ -201,8 +201,11 @@ export function learningStats(state: State) {
     ['7 天回忆率', rate(history.filter(e => e.gap === 7))],
     ['独立回忆率', rate(history)],
     ['提示使用率', rate(history, e => e.hint)],
-    ['每分钟独立回忆', minutes ? (history.filter(independent).length / minutes).toFixed(2) : '—'],
-    ['每分钟跨日回忆成功', minutes ? (delayed / minutes).toFixed(2) : '—'],
+    // Signed-in history spans devices, but the focus clock is local.
+    ...(signedIn ? [] : [
+      ['每分钟独立回忆', minutes ? (history.filter(independent).length / minutes).toFixed(2) : '—'],
+      ['每分钟跨日回忆成功', minutes ? (delayed / minutes).toFixed(2) : '—'],
+    ]),
   ]
 }
 

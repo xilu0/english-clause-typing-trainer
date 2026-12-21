@@ -3,7 +3,8 @@ import { CalendarDays, ChevronRight, Coffee, Repeat2 } from 'lucide-react'
 import { engagement, learningStats, transferTarget } from '../learning'
 import type { State } from '../model'
 
-export function LearningStats({ state, due, review, transfer }: {
+export function LearningStats({ state, due, review, transfer, signedIn }: {
+  signedIn: boolean
   state: State
   due: string[]
   review: () => void
@@ -23,12 +24,12 @@ export function LearningStats({ state, due, review, transfer }: {
         </button>
       </div>
       <dl>
-        {learningStats(state).map(([label, value]) => (
+        {learningStats(state, signedIn).map(([label, value]) => (
           <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
         ))}
       </dl>
       <p>共 {state.learning.history.length} 次回忆。隐藏词首次输入正确，且未使用提示或重读，计为独立回忆。</p>
-      <p>次日和 7 天按距上次完成该句的自然日计算。每分钟按累计专注时间计算。暂无数据时显示 —。</p>
+      <p>次日和 7 天按距上次完成该句的自然日计算。{signedIn ? '练习习惯与专注自评仅统计本机数据。' : '每分钟按累计专注时间计算。'}暂无数据时显示 —。</p>
       <details>
         <summary>练习习惯与专注自评</summary>
         <dl>

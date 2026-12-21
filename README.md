@@ -4,7 +4,7 @@
 
 [简体中文](README.zh-CN.md)
 
-Use Chinese prompts to practice English chunks and grammar in full sentences. Chunks are groups of words you learn together, such as *break down*. As you type a sentence or recall missing words, the app highlights any differences from the example. The app runs locally and stores progress in your browser.
+Use Chinese prompts to practice English chunks and grammar in full sentences. Chunks are groups of words you learn together, such as *break down*. As you type a sentence or recall missing words, the app highlights any differences from the example. Guests save progress in their browser. GitHub sign-in can also sync results across devices.
 
 ## Why practice English by typing?
 
@@ -31,6 +31,12 @@ npm run dev
 
 Open the local URL printed by Vite. Use the same browser and URL to resume your session. Open 设置 to change speech, input rules, or export a backup. Speech uses English voices available in your browser.
 
+## Optional GitHub sign-in
+
+Follow the [Supabase setup guide](docs/supabase.md) to enable **GitHub 登录**. Without configuration the app stays in guest mode. Sign in and choose whether to copy your guest results. Click the sync status to sync now, resolve a conflict, export a backup, or sign out.
+
+The app syncs completed built-in exercises, accuracy, review schedules and recall history. Drafts, songs, preferences, focus time and typing error statistics stay on the device. Guest and account data use separate local saves. Signing out keeps the account cache on this device.
+
 ## Practice
 
 Choose 跟打 to copy a sentence, or 回忆 to recall missing words. Changing mode restarts the sentence. Click 提示 to reveal a missing word. The keyboard follows the next visible character. Use 学习统计 to review errors across lessons.
@@ -53,7 +59,7 @@ Smart practice starts with due sentences from the current module. New sentences 
 - Type the hidden words correctly on the first try for independent recall. Using 提示 or replaying the sentence before completion counts as help. Visible typos still affect typing accuracy.
 - Two consecutive independent recalls at one level increase the difficulty. Two unsuccessful recalls reduce it. You can retry missed sentences from the summary. Four paired examples also offer 迁移练习 in a new context.
 - Reviews use local calendar days. Successful recalls schedule reviews after 1, 3, 7, then 14 days. Early repeats cannot advance the schedule. Guided typing and unsuccessful recalls schedule a review tomorrow.
-- Open 学习统计 to review due sentences across modules. The next-day and seven-day rates use the time since the previous completion. Old backups start with empty memory records. All results stay in this browser unless you export a backup.
+- Open 学习统计 to review due sentences across modules. The next-day and seven-day rates use the time since the previous completion. Old backups start with empty memory records.
 
 Press Ctrl/Cmd + Enter to continue from the summary. A break reminder appears at a round boundary after 20 active minutes. Change the interval or turn reminders off in 设置. Every third completed round offers an optional attention check.
 
