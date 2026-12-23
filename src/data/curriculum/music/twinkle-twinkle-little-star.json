@@ -1,0 +1,580 @@
+{
+  "id": "twinkle-twinkle-little-star",
+  "categoryId": "music",
+  "title": "Twinkle, Twinkle, Little Star",
+  "category": "Jane Taylor · 全曲",
+  "scene": "daily",
+  "description": "按顺序练习五段歌词。每段末尾重唱开头两行。",
+  "items": [
+    {
+      "id": "twinkle-twinkle-little-star-1-1",
+      "text": "Twinkle, twinkle, little star,",
+      "meaning": "小星星，一闪一闪，",
+      "contextTag": "第 1 段",
+      "chunks": [
+        {
+          "phrase": "Twinkle, twinkle,",
+          "note": "twinkle 表示星光忽明忽暗。"
+        },
+        {
+          "phrase": "little star,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "star"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-1-2",
+      "text": "How I wonder what you are!",
+      "meaning": "我真想知道你是什么！",
+      "contextTag": "第 1 段",
+      "chunks": [
+        {
+          "phrase": "How I wonder",
+          "note": "wonder 后面接疑问词引导的从句，里面用陈述语序。"
+        },
+        {
+          "phrase": "what you are!",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "wonder"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-1-3",
+      "text": "Up above the world so high,",
+      "meaning": "高高挂在天空上，",
+      "contextTag": "第 1 段",
+      "chunks": [
+        {
+          "phrase": "Up above",
+          "note": "up above 表示在高处。"
+        },
+        {
+          "phrase": "the world so high,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "above"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-1-4",
+      "text": "Like a diamond in the sky.",
+      "meaning": "就像天空中的一颗钻石。",
+      "contextTag": "第 1 段",
+      "chunks": [
+        {
+          "phrase": "Like a diamond",
+          "note": "like 后面接名词，表示像某物一样。"
+        },
+        {
+          "phrase": "in the sky.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "diamond"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-1-5",
+      "text": "Twinkle, twinkle, little star,",
+      "meaning": "小星星，一闪一闪，",
+      "contextTag": "第 1 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "Twinkle, twinkle,",
+          "note": "twinkle 表示星光忽明忽暗。"
+        },
+        {
+          "phrase": "little star,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "star"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-1-6",
+      "text": "How I wonder what you are!",
+      "meaning": "我真想知道你是什么！",
+      "contextTag": "第 1 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "How I wonder",
+          "note": "wonder 后面接疑问词引导的从句，里面用陈述语序。"
+        },
+        {
+          "phrase": "what you are!",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "wonder"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-2-1",
+      "text": "When the blazing sun is gone,",
+      "meaning": "当炽热的太阳落山，",
+      "contextTag": "第 2 段",
+      "chunks": [
+        {
+          "phrase": "When the blazing sun",
+          "note": "blazing 形容阳光强烈、灼热。"
+        },
+        {
+          "phrase": "is gone,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "blazing"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-2-2",
+      "text": "When he nothing shines upon,",
+      "meaning": "当它不再照亮大地，",
+      "contextTag": "第 2 段",
+      "chunks": [
+        {
+          "phrase": "When he",
+          "note": "诗句把 nothing 提到动词前。日常英语可以说 when he shines on nothing。"
+        },
+        {
+          "phrase": "nothing shines upon,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "shines"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-2-3",
+      "text": "Then you show your little light,",
+      "meaning": "你就亮起微弱的光，",
+      "contextTag": "第 2 段",
+      "chunks": [
+        {
+          "phrase": "Then you show",
+          "note": "then 呼应前两行的 when，表示到了那时。"
+        },
+        {
+          "phrase": "your little light,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "light"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-2-4",
+      "text": "Twinkle, twinkle, all the night.",
+      "meaning": "一闪一闪，整夜不停。",
+      "contextTag": "第 2 段",
+      "chunks": [
+        {
+          "phrase": "Twinkle, twinkle,",
+          "note": "all the night 表示一整夜，日常英语常说 all night。"
+        },
+        {
+          "phrase": "all the night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "night"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-2-5",
+      "text": "Twinkle, twinkle, little star,",
+      "meaning": "小星星，一闪一闪，",
+      "contextTag": "第 2 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "Twinkle, twinkle,",
+          "note": "twinkle 表示星光忽明忽暗。"
+        },
+        {
+          "phrase": "little star,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "star"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-2-6",
+      "text": "How I wonder what you are!",
+      "meaning": "我真想知道你是什么！",
+      "contextTag": "第 2 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "How I wonder",
+          "note": "wonder 后面接疑问词引导的从句，里面用陈述语序。"
+        },
+        {
+          "phrase": "what you are!",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "wonder"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-3-1",
+      "text": "Then the traveller in the dark,",
+      "meaning": "这时，黑暗中赶路的人，",
+      "contextTag": "第 3 段",
+      "chunks": [
+        {
+          "phrase": "Then the traveller",
+          "note": "traveller 是英式拼写，美式拼写是 traveler。"
+        },
+        {
+          "phrase": "in the dark,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "traveller"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-3-2",
+      "text": "Thanks you for your tiny spark,",
+      "meaning": "感谢你那一点微光，",
+      "contextTag": "第 3 段",
+      "chunks": [
+        {
+          "phrase": "Thanks you",
+          "note": "thank someone for something 表示因某事感谢某人。主语是上一行的旅人。"
+        },
+        {
+          "phrase": "for your tiny spark,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "spark"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-3-3",
+      "text": "He could not see which way to go,",
+      "meaning": "他就看不清该往哪儿走，",
+      "contextTag": "第 3 段",
+      "chunks": [
+        {
+          "phrase": "He could not see",
+          "note": "which way to go 表示该走哪条路，条件在下一行。"
+        },
+        {
+          "phrase": "which way to go,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "way"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-3-4",
+      "text": "If you did not twinkle so.",
+      "meaning": "如果你不这样闪耀。",
+      "contextTag": "第 3 段",
+      "chunks": [
+        {
+          "phrase": "If you did not",
+          "note": "这里用 if 加过去式，假设星星不再闪耀。"
+        },
+        {
+          "phrase": "twinkle so.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "twinkle"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-3-5",
+      "text": "Twinkle, twinkle, little star,",
+      "meaning": "小星星，一闪一闪，",
+      "contextTag": "第 3 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "Twinkle, twinkle,",
+          "note": "twinkle 表示星光忽明忽暗。"
+        },
+        {
+          "phrase": "little star,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "star"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-3-6",
+      "text": "How I wonder what you are!",
+      "meaning": "我真想知道你是什么！",
+      "contextTag": "第 3 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "How I wonder",
+          "note": "wonder 后面接疑问词引导的从句，里面用陈述语序。"
+        },
+        {
+          "phrase": "what you are!",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "wonder"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-4-1",
+      "text": "In the dark blue sky you keep,",
+      "meaning": "你守在深蓝的夜空里，",
+      "contextTag": "第 4 段",
+      "chunks": [
+        {
+          "phrase": "In the dark blue sky",
+          "note": "这里的 keep 表示停留。"
+        },
+        {
+          "phrase": "you keep,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "sky"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-4-2",
+      "text": "And often through my curtains peep,",
+      "meaning": "常常透过窗帘偷偷看我，",
+      "contextTag": "第 4 段",
+      "chunks": [
+        {
+          "phrase": "And often",
+          "note": "日常英语常说 peep through my curtains，表示透过窗帘偷看。"
+        },
+        {
+          "phrase": "through my curtains peep,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "curtains"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-4-3",
+      "text": "For you never shut your eye,",
+      "meaning": "因为你从不闭眼，",
+      "contextTag": "第 4 段",
+      "chunks": [
+        {
+          "phrase": "For you never",
+          "note": "这里的 for 引出原因，相当于 because。"
+        },
+        {
+          "phrase": "shut your eye,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "shut"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-4-4",
+      "text": "Till the sun is in the sky.",
+      "meaning": "直到太阳升上天空。",
+      "contextTag": "第 4 段",
+      "chunks": [
+        {
+          "phrase": "Till the sun",
+          "note": "till 表示直到某个时刻，和上一行的 never 连起来理解。"
+        },
+        {
+          "phrase": "is in the sky.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "till"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-4-5",
+      "text": "Twinkle, twinkle, little star,",
+      "meaning": "小星星，一闪一闪，",
+      "contextTag": "第 4 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "Twinkle, twinkle,",
+          "note": "twinkle 表示星光忽明忽暗。"
+        },
+        {
+          "phrase": "little star,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "star"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-4-6",
+      "text": "How I wonder what you are!",
+      "meaning": "我真想知道你是什么！",
+      "contextTag": "第 4 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "How I wonder",
+          "note": "wonder 后面接疑问词引导的从句，里面用陈述语序。"
+        },
+        {
+          "phrase": "what you are!",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "wonder"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-5-1",
+      "text": "As your bright and tiny spark,",
+      "meaning": "因为你那明亮而微小的星光，",
+      "contextTag": "第 5 段",
+      "chunks": [
+        {
+          "phrase": "As your bright",
+          "note": "bright 和 tiny 一起修饰 spark。"
+        },
+        {
+          "phrase": "and tiny spark,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "bright"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-5-2",
+      "text": "Lights the traveller in the dark,",
+      "meaning": "照亮了黑暗中的旅人，",
+      "contextTag": "第 5 段",
+      "chunks": [
+        {
+          "phrase": "Lights the traveller",
+          "note": "这里的 lights 是动词，主语是上一行的 spark。"
+        },
+        {
+          "phrase": "in the dark,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "lights"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-5-3",
+      "text": "Though I know not what you are,",
+      "meaning": "虽然我不知道你是什么，",
+      "contextTag": "第 5 段",
+      "chunks": [
+        {
+          "phrase": "Though I know not",
+          "note": "though 表示虽然。I know not 是 I do not know 的旧式说法。"
+        },
+        {
+          "phrase": "what you are,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "though"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-5-4",
+      "text": "Twinkle, twinkle, little star.",
+      "meaning": "小星星，继续闪耀吧。",
+      "contextTag": "第 5 段",
+      "chunks": [
+        {
+          "phrase": "Twinkle, twinkle,",
+          "note": "动词原形放在句首，可以表达请求。"
+        },
+        {
+          "phrase": "little star.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "twinkle"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-5-5",
+      "text": "Twinkle, twinkle, little star,",
+      "meaning": "小星星，一闪一闪，",
+      "contextTag": "第 5 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "Twinkle, twinkle,",
+          "note": "twinkle 表示星光忽明忽暗。"
+        },
+        {
+          "phrase": "little star,",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "star"
+      ]
+    },
+    {
+      "id": "twinkle-twinkle-little-star-5-6",
+      "text": "How I wonder what you are!",
+      "meaning": "我真想知道你是什么！",
+      "contextTag": "第 5 段 · 叠句",
+      "chunks": [
+        {
+          "phrase": "How I wonder",
+          "note": "wonder 后面接疑问词引导的从句，里面用陈述语序。"
+        },
+        {
+          "phrase": "what you are!",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "wonder"
+      ]
+    }
+  ]
+}

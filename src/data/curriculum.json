@@ -15,13 +15,7 @@
     { "id": "job-description", "title": "JD（岗位描述）" },
     { "id": "resume", "title": "简历" },
     { "id": "interview", "title": "面试" },
-    {
-      "id": "english",
-      "title": "英语",
-      "children": [
-        { "id": "lyrics", "title": "歌词" }
-      ]
-    },
+    { "id": "music", "title": "音乐" },
     {
       "id": "technology",
       "title": "技术",
@@ -75,6 +69,7 @@
     "grammar/modifiers/grammar-apposition.json",
     "interview/interview-self-intro.json",
     "interview/interview-self-intro-case-2.json",
-    "english/lyrics/take-me-to-your-heart.json"
+    "music/twinkle-twinkle-little-star.json",
+    "music/take-me-to-your-heart.json"
   ]
 }

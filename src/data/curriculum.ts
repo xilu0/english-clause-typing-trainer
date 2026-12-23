@@ -22,7 +22,7 @@ const moduleFiles = import.meta.glob<Module>('./curriculum/**/*.json', {
 export function songModule(song: Song): Module {
   return {
     id: song.id,
-    categoryId: 'lyrics',
+    categoryId: 'music',
     title: song.title,
     category: '我的歌词',
     scene: 'daily',

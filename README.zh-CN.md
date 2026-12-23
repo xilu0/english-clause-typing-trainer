@@ -82,7 +82,9 @@ npm run dev
 
 ### 练习英文歌词
 
-在「英语 → 歌词」中可以练习 [Michael Learns to Rock《Take Me to Your Heart》](https://www.youtube.com/watch?v=TbLT12eg-lw) 的两句副歌。要练习整首歌，点击「添加歌曲」，输入歌名，粘贴英文歌词，每行一句。可以在 `|` 后加中文提示，例如 `A new day begins | 新的一天开始了。`
+展开「音乐」，点击歌名即可练习。《Twinkle, Twinkle, Little Star》收录了完整的五段歌词，含每段末尾的重复句，共 30 行。[Michael Learns to Rock《Take Me to Your Heart》](https://www.youtube.com/watch?v=TbLT12eg-lw) 收录了副歌节选。
+
+要添加自己的歌曲，点击「添加歌曲」，输入歌名，粘贴英文歌词，每行一句。可以在 `|` 后加中文提示，例如 `A new day begins | 新的一天开始了。`
 
 应用会跳过空行，按原顺序保留重复的歌词。添加的歌曲保存在当前浏览器中，也会随 JSON 备份一起导出。
 
@@ -95,7 +97,7 @@ npm run dev
 - 为每个模块和练习分配唯一且固定的 ID。学习进度依赖练习 ID。追加内容时保留已有 ID。替换练习时使用新 ID。
 - 在 `categories` 中定义学习模块的分类，为每个分类填写唯一的 ID 和标题。用 `children` 添加子分类。
 - 用 `categoryId` 指定分类。填写标题、卡片副标题（`category`）、描述和场景（`tech`、`daily` 或 `both`）。
-- 除歌词外，每个模块添加 8–25 条练习。歌词模块放在 `english/lyrics/` 下，每首歌一个文件，`categoryId` 设为 `lyrics`。每首歌至少包含一句，重复的歌词也要分别分配 ID。
+- 除歌词外，每个模块添加 8–25 条练习。歌词模块放在 `music/` 下，每首歌一个文件，`categoryId` 设为 `music`。每首歌至少包含一句，重复的歌词也要分别分配 ID。
 - 编写简短的英文目标句，使用可打印的 ASCII 标点和普通空格。为句子添加自然的中文释义和语境标签。
 - 按顺序把目标句拆成若干语块。用一个空格连接各语块的短语后，结果必须与目标句完全一致。标点也要保留在短语中。为主要教学点写中文注释，其余注释可以留空。
 - 为 `recallBlanks` 选择目标句里的完整单词。匹配时忽略大小写，并隐藏所有匹配位置。一次提示只显示一个位置的单词。

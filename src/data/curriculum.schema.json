@@ -35,7 +35,7 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["id", "title", "categoryId", "category", "scene", "description", "items"],
-      "if": { "properties": { "categoryId": { "const": "lyrics" } } },
+      "if": { "properties": { "categoryId": { "const": "music" } } },
       "then": { "properties": { "items": { "type": "array", "minItems": 1 } } },
       "else": { "properties": { "items": { "type": "array", "minItems": 8, "maxItems": 25 } } },
       "properties": {

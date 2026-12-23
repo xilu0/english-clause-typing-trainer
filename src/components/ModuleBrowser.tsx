@@ -108,7 +108,7 @@ export function ModuleBrowser({
                   <ul className="module-list">
                     {modules.map(({ module, iconIndex }) => {
                       const complete = module.items.filter((item) => completed[item.id]).length
-                      const Icon = module.categoryId === 'lyrics' ? Music2 : moduleIcons[iconIndex]
+                      const Icon = module.categoryId === 'music' ? Music2 : moduleIcons[iconIndex]
                       return (
                         <li key={module.id}>
                           <button
@@ -135,7 +135,7 @@ export function ModuleBrowser({
                   </ul>
                 )}
                 {subcategories.length > 0 && renderCategories(subcategories)}
-                {id === 'lyrics' && (
+                {id === 'music' && (
                   <button className="module-category-toggle" type="button" onClick={onAddSong}>
                     <Plus size={15} aria-hidden="true" /> 添加歌曲
                   </button>

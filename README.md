@@ -80,7 +80,9 @@ Press Ctrl/Cmd + Enter to continue from the summary. A break reminder appears at
 
 ### Practice song lyrics
 
-Open **英语 → 歌词** to try a short chorus excerpt from [Take Me to Your Heart by Michael Learns to Rock](https://www.youtube.com/watch?v=TbLT12eg-lw). To practice a full song, choose **添加歌曲**. Enter the title and paste one English line per exercise. Add an optional Chinese hint after `|`, as in `A new day begins | 新的一天开始了。`
+Open **音乐** and select a song title. **Twinkle, Twinkle, Little Star** includes all five verses and the repeated lines. [Take Me to Your Heart by Michael Learns to Rock](https://www.youtube.com/watch?v=TbLT12eg-lw) includes a short chorus excerpt.
+
+To add your own song, choose **添加歌曲**. Enter the title and paste one English line per exercise. Add an optional Chinese hint after `|`, as in `A new day begins | 新的一天开始了。`
 
 The app skips blank lines and keeps repeated lines in order. It saves your songs in this browser and includes them in JSON backups.
 
@@ -93,7 +95,7 @@ When adding a module, list its path relative to `src/data/curriculum/` in the `m
 - Give each module and item a unique, permanent ID. Progress uses item IDs. Keep existing IDs when appending new material. Give a replacement exercise a new ID.
 - Use `categories` to define the topics in the module picker. Give each topic a unique ID and title. Add subtopics under `children`.
 - Set `categoryId` to a topic ID. Set the title, card subtitle (`category`), description, and scene (`tech`, `daily`, or `both`).
-- Add 8–25 items per module, except for songs. For songs, use one file per song in `english/lyrics/` with `categoryId` set to `lyrics`. Include at least one line. Give each repeated line its own ID.
+- Add 8–25 items per module, except for songs. For songs, use one file per song in `music/` with `categoryId` set to `music`. Include at least one line. Give each repeated line its own ID.
 - Write a short English target using printable ASCII punctuation and ordinary spaces. Add a natural Chinese meaning and a context tag.
 - Split the target into ordered chunks. Joining the phrases with one space must reproduce the exact target. Include punctuation in the phrase. Write a Chinese note for the main teaching point. Other notes may be empty.
 - Choose whole target words for `recallBlanks`. Matching ignores case and masks all occurrences. A hint reveals one occurrence.

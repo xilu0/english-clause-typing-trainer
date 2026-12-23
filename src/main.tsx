@@ -846,7 +846,7 @@ function Workspace({ account }: { account: Account }) {
                       {label} {pad(idx + 1)} <em>/ {pad(sequence.length)}</em>
                     </span>
                     <span className="scene">
-                      {mod.categoryId === 'lyrics' ? <Music2 size={12} /> : <Monitor size={12} />}
+                      {mod.categoryId === 'music' ? <Music2 size={12} /> : <Monitor size={12} />}
                       {item.contextTag}
                     </span>
                     {round && !round.review && <select aria-label="每轮题数（更改后重新开始）"

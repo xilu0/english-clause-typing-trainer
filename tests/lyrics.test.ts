@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import curriculum from '../src/data/curriculum.json' with { type: 'json' }
+import star from '../src/data/curriculum/music/twinkle-twinkle-little-star.json' with { type: 'json' }
 import { blanks, initial, input, parseBackup, songItems } from '../src/model.ts'
 
 const song = {
@@ -7,6 +9,18 @@ const song = {
   title: 'A New Day',
   lyrics: 'A new day begins | 新的一天开始了。\r\n\r\nIt’s bright,  it’s clear!\nA new day begins',
 }
+
+test('Music lists the full song directly and keeps each refrain separate', () => {
+  assert.deepEqual(curriculum.categories.find(category => category.id === star.categoryId),
+    { id: 'music', title: '音乐' })
+  assert.ok(curriculum.modules.includes('music/' + star.id + '.json'))
+  assert.equal(star.items.length, 30)
+  const refrain = star.items.slice(0, 2).map(item => item.text)
+  for (let end = 6; end <= star.items.length; end += 6) {
+    assert.deepEqual(star.items.slice(end - 2, end).map(item => item.text), refrain)
+  }
+  assert.equal(new Set(star.items.map(item => item.id)).size, star.items.length)
+})
 
 test('lyrics keep repeated lines in order and create separate exercises', () => {
   const items = songItems(song)
