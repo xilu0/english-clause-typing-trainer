@@ -2,7 +2,7 @@
 
 [句练 · Clause Studio 原作者为 xilu0](https://github.com/xilu0/english-clause-typing-trainer) · 智能练习修改版
 
-[English](README.md)
+[English](README.md) · [在微信上一起学英语](#在微信上一起学英语)
 
 根据中文提示，在完整句子中练习英语语块和语法。跟打例句或回忆缺失的单词时，你可以随时看到输入内容与例句的差异。访客进度保存在浏览器中。启用 GitHub 登录后，可跨设备同步学习结果。
 
@@ -112,6 +112,15 @@ npm run build
 ```
 
 Vite 将静态文件输出到 `dist/`。运行 `npm run preview` 可以在本地预览构建结果。
+
+## 在微信上一起学英语
+
+我在视频号「**AI工程师学英语**」分享自己的英语学习过程。用微信扫码，或点击图片查看原图。
+
+| 关注视频号 | 加我微信 | 打赏作者 |
+| :---: | :---: | :---: |
+| [<img src="static/images/wechat-channel-qr.jpg" width="220" alt="AI工程师学英语的微信视频号二维码">](static/images/wechat-channel-qr.jpg) | [<img src="static/images/wechat-personal-qr.png" width="220" alt="AI工程师学英语的个人微信二维码">](static/images/wechat-personal-qr.png) | [<img src="static/images/wechat-pay-qr.png" width="220" alt="AI工程师学英语的微信收款码">](static/images/wechat-pay-qr.png) |
+| 看看我平时怎么练英语。 | 聊聊学习方法，或告诉我你想练什么。 | 如果句练对你有帮助，欢迎请我喝杯咖啡。 |
 
 ## 许可协议
 

@@ -62,6 +62,7 @@ import { AccountButton, AccountPanel, useAccount, type Account } from './compone
 import { ProgressStore, applyResults } from './services/progress'
 import { Keyboard } from './components/Keyboard'
 import { ModuleBrowser } from './components/ModuleBrowser'
+import { WeChatFooter, WeChatPanel, type WeChatCode } from './components/WeChat'
 import { ttsService } from './services/tts'
 import { typingSound } from './services/typing-sound'
 import './style.css'
@@ -72,7 +73,7 @@ const About = lazy(() => import('./components/About'))
 const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
 const PhrasePractice = lazy(() => import('./components/PhrasePractice'))
 type Page = 'practice' | 'phrases' | 'grammar' | 'stats' | 'about'
-type Modal = 'account' | 'settings' | 'modules' | 'share' | 'song'
+type Modal = 'account' | 'settings' | 'modules' | 'share' | 'song' | WeChatCode
 const builtInItems = curriculum.modules.flatMap((m) => m.items)
 const autoAdvanceDelayMs = 1200
 const englishLetter = /^[a-z]$/i
@@ -1187,7 +1188,15 @@ function Workspace({ account }: { account: Account }) {
             <GrammarLessons active={page === 'grammar'} />
           </Suspense>
         )}
+        {!(page === 'practice' && cfg.focusView) && (
+          <WeChatFooter expanded={page === 'about'} onOpen={openModal} />
+        )}
       </main>
+      {modal && typeof modal === 'object' && (
+        <Dialog title={modal.label} close={() => setModal(null)}>
+          <WeChatPanel code={modal} />
+        </Dialog>
+      )}
       {modal === 'account' && (
         <Dialog title="账号与同步" close={() => setModal(null)}>
           <AccountPanel account={account} store={store} backup={exportBackup} />

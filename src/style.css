@@ -865,6 +865,89 @@ dialog::backdrop {
 .dialog-inner {
   padding: 1.25rem;
 }
+.wechat-footer,
+.wechat-actions,
+.wechat-label,
+.wechat-panel a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wechat-footer {
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin-top: 1.5rem;
+  padding: 1rem 0 1.5rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+.wechat-actions {
+  flex-wrap: wrap;
+  gap: 0 clamp(0.75rem, 3vw, 1.5rem);
+}
+.wechat-actions button {
+  min-height: 44px;
+}
+.wechat-label,
+.wechat-panel a {
+  gap: 0.4rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.wechat-actions svg,
+.wechat-actions button:hover .wechat-label,
+.wechat-panel a {
+  color: #b54120;
+}
+.wechat-footer.expanded {
+  display: block;
+}
+.wechat-footer.expanded strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--ink);
+  font-size: 1.2rem;
+}
+.wechat-footer.expanded .wechat-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.wechat-actions .panel {
+  flex-direction: column;
+  justify-content: start;
+  gap: 1rem;
+  padding: 1.25rem;
+  line-height: 1.7;
+  text-wrap: balance;
+}
+.panel .wechat-label {
+  font-size: 1rem;
+}
+.wechat-actions img {
+  height: 16rem;
+  object-fit: contain;
+}
+.wechat-panel {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  text-wrap: balance;
+}
+.wechat-panel img {
+  margin: 0.5rem auto;
+  max-height: clamp(16rem, 90dvh - 15rem, 28rem);
+}
+.wechat-panel a {
+  margin-top: 0.25rem;
+  min-height: 40px;
+}
 .share-options {
   display: flex;
   justify-content: space-around;
@@ -1450,7 +1533,6 @@ input[type='checkbox'] {
   }
 }
 .about {
-  padding-bottom: 3rem;
   line-height: 1.8;
   font-size: 0.95rem;
 }
@@ -1592,7 +1674,8 @@ input[type='checkbox'] {
 }
 @media (max-width: 740px) {
   .about-intro,
-  .about-studies {
+  .about-studies,
+  .wechat-footer.expanded .wechat-actions {
     grid-template-columns: minmax(0, 1fr);
   }
   .about-next {

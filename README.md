@@ -2,7 +2,7 @@
 
 [Original Clause Studio by xilu0](https://github.com/xilu0/english-clause-typing-trainer) · Modified version with smart practice
 
-[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md) · [Connect on WeChat](#connect-on-wechat)
 
 Use Chinese prompts to practice English chunks and grammar in full sentences. Chunks are groups of words you learn together, such as *break down*. As you type a sentence or recall missing words, the app highlights any differences from the example. Guests save progress in their browser. GitHub sign-in can also sync results across devices.
 
@@ -110,6 +110,15 @@ npm run build
 ```
 
 Vite writes the static app to `dist/`. Use `npm run preview` to serve that build locally.
+
+## Connect on WeChat
+
+I share how I learn English on **AI工程师学英语**. Scan a code in WeChat, or select an image to open it at full size.
+
+| Follow my channel | Add me on WeChat | Send a tip |
+| :---: | :---: | :---: |
+| [<img src="static/images/wechat-channel-qr.jpg" width="220" alt="WeChat Channels QR code">](static/images/wechat-channel-qr.jpg) | [<img src="static/images/wechat-personal-qr.png" width="220" alt="Personal WeChat QR code">](static/images/wechat-personal-qr.png) | [<img src="static/images/wechat-pay-qr.png" width="220" alt="WeChat Pay QR code">](static/images/wechat-pay-qr.png) |
+| Watch my English practice videos. | Share your study tips or suggest a lesson. | If Clause Studio helps you, you can buy me a coffee. |
 
 ## License
 
