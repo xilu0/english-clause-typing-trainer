@@ -15,6 +15,7 @@
     { "id": "job-description", "title": "JD（岗位描述）" },
     { "id": "resume", "title": "简历" },
     { "id": "interview", "title": "面试" },
+    { "id": "workplace-subtext", "title": "职场潜台词" },
     { "id": "music", "title": "音乐" },
     {
       "id": "technology",
@@ -74,6 +75,7 @@
     "grammar/modifiers/grammar-apposition.json",
     "interview/interview-self-intro.json",
     "interview/interview-self-intro-case-2.json",
+    "workplace-subtext/tech-workplace-subtext-v01-v08.json",
     "music/twinkle-twinkle-little-star.json",
     "music/take-me-to-your-heart.json"
   ]

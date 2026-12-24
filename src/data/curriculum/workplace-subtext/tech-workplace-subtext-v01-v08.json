@@ -1,0 +1,342 @@
+{
+  "id": "tech-workplace-subtext-v01-v08",
+  "categoryId": "workplace-subtext",
+  "title": "科技职场微剧 · V01-V08",
+  "category": "职场潜台词",
+  "scene": "tech",
+  "description": "收录微信视频号「AI工程师学英语」已发布的 V01-V08 职场英语微剧原句。每期包含 1 句高频潜台词原话和 1 句高情商保命回法，先跟打再挖空回忆。",
+  "items": [
+    {
+      "id": "subtext-v01-line",
+      "text": "That's an interesting approach.",
+      "meaning": "这个方案挺“有意思”的。（潜台词：先别急着上线，风险还没打消）",
+      "contextTag": "V01 · 潜台词",
+      "chunks": [
+        {
+          "phrase": "That's an",
+          "note": "委婉开场，先不直接否定。"
+        },
+        {
+          "phrase": "interesting approach.",
+          "note": "interesting 在评审语境里常暗示“有风险、不太赞同”。"
+        }
+      ],
+      "recallBlanks": [
+        "interesting",
+        "approach"
+      ]
+    },
+    {
+      "id": "subtext-v01-reply",
+      "text": "Fair enough. How about a small pilot behind a feature flag this week?",
+      "meaning": "没问题，要不这周先挂特性开关做小范围灰度？（保命回法）",
+      "contextTag": "V01 · 高情商回法",
+      "chunks": [
+        {
+          "phrase": "Fair enough.",
+          "note": "先接住对方的顾虑，不硬刚。"
+        },
+        {
+          "phrase": "How about a small pilot",
+          "note": "提议小范围试点，降低决策阻力。"
+        },
+        {
+          "phrase": "behind a feature flag this week?",
+          "note": "feature flag 指特性开关/灰度开关。"
+        }
+      ],
+      "recallBlanks": [
+        "pilot",
+        "feature",
+        "flag"
+      ]
+    },
+    {
+      "id": "subtext-v02-line",
+      "text": "Let's take this offline after the meeting.",
+      "meaning": "这个我们散会后再“线下”聊。（潜台词：先打住，别在大会上继续争）",
+      "contextTag": "V02 · 潜台词",
+      "chunks": [
+        {
+          "phrase": "Let's take this offline",
+          "note": "take this offline 不是约线下见面，而是先暂停讨论、会后单聊。"
+        },
+        {
+          "phrase": "after the meeting.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "offline",
+        "meeting"
+      ]
+    },
+    {
+      "id": "subtext-v02-reply",
+      "text": "Sounds good. I'll send a quick thread after this.",
+      "meaning": "好的，会后我发个简短线程跟进。（保命回法）",
+      "contextTag": "V02 · 高情商回法",
+      "chunks": [
+        {
+          "phrase": "Sounds good.",
+          "note": "顺坡下驴，保持协作感。"
+        },
+        {
+          "phrase": "I'll send a quick thread",
+          "note": "把争论转成 Slack/邮件异步讨论，留痕推进。"
+        },
+        {
+          "phrase": "after this.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "thread",
+        "quick"
+      ]
+    },
+    {
+      "id": "subtext-v03-line",
+      "text": "I hear you. Let's revisit next sprint.",
+      "meaning": "我听到了，下个迭代再说吧。（潜台词：听到了，但我现在不采纳）",
+      "contextTag": "V03 · 潜台词",
+      "chunks": [
+        {
+          "phrase": "I hear you.",
+          "note": "只表示“收到你的意思”，不代表同意。"
+        },
+        {
+          "phrase": "Let's revisit next sprint.",
+          "note": "revisit next sprint 通常是礼貌延期。"
+        }
+      ],
+      "recallBlanks": [
+        "hear",
+        "revisit",
+        "sprint"
+      ]
+    },
+    {
+      "id": "subtext-v03-reply",
+      "text": "Deal. I'll note that risk today.",
+      "meaning": "没问题，我今天把风险记录下来。（保命回法）",
+      "contextTag": "V03 · 高情商回法",
+      "chunks": [
+        {
+          "phrase": "Deal.",
+          "note": "干脆接受排期决定，不纠缠。"
+        },
+        {
+          "phrase": "I'll note that risk today.",
+          "note": "书面记录风险，既专业又保护自己。"
+        }
+      ],
+      "recallBlanks": [
+        "note",
+        "risk"
+      ]
+    },
+    {
+      "id": "subtext-v04-line",
+      "text": "Thanks. I'll keep that in mind.",
+      "meaning": "谢谢，我会记在心里的。（潜台词：礼貌拒绝，大概率不会采纳）",
+      "contextTag": "V04 · 潜台词",
+      "chunks": [
+        {
+          "phrase": "Thanks.",
+          "note": "礼貌收尾。"
+        },
+        {
+          "phrase": "I'll keep that in mind.",
+          "note": "常见客套话，一般没有立刻排期。"
+        }
+      ],
+      "recallBlanks": [
+        "keep",
+        "mind"
+      ]
+    },
+    {
+      "id": "subtext-v04-reply",
+      "text": "Got it. When should I follow up?",
+      "meaning": "明白了，那我什么时候跟进？（保命回法）",
+      "contextTag": "V04 · 高情商回法",
+      "chunks": [
+        {
+          "phrase": "Got it.",
+          "note": "不死磕，直接确认下一步。"
+        },
+        {
+          "phrase": "When should I follow up?",
+          "note": "用时间问题把模糊答复落到具体排期。"
+        }
+      ],
+      "recallBlanks": [
+        "follow",
+        "up"
+      ]
+    },
+    {
+      "id": "subtext-v05-line",
+      "text": "That's a brave choice for production.",
+      "meaning": "上生产这么搞，真是勇敢的选择。（潜台词：风险太大，我不看好）",
+      "contextTag": "V05 · 潜台词",
+      "chunks": [
+        {
+          "phrase": "That's a brave choice",
+          "note": "brave choice 是典型英式反讽，暗示太冒险。"
+        },
+        {
+          "phrase": "for production.",
+          "note": "生产环境容错低，听到这句要立刻警觉。"
+        }
+      ],
+      "recallBlanks": [
+        "brave",
+        "choice",
+        "production"
+      ]
+    },
+    {
+      "id": "subtext-v05-reply",
+      "text": "Good catch. Let's stage it first.",
+      "meaning": "提醒得好，我们先上预发环境。（保命回法）",
+      "contextTag": "V05 · 高情商回法",
+      "chunks": [
+        {
+          "phrase": "Good catch.",
+          "note": "把反讽接成善意提醒，化解尴尬。"
+        },
+        {
+          "phrase": "Let's stage it first.",
+          "note": "stage 作动词表示先部署到预发/测试环境验证。"
+        }
+      ],
+      "recallBlanks": [
+        "catch",
+        "stage"
+      ]
+    },
+    {
+      "id": "subtext-v06-line",
+      "text": "Just curious, why skip the cache here?",
+      "meaning": "我就好奇，这里为什么跳过缓存？（潜台词：这里有坑，委婉提醒你）",
+      "contextTag": "V06 · 潜台词",
+      "chunks": [
+        {
+          "phrase": "Just curious,",
+          "note": "不是真八卦，通常是礼貌指出问题。"
+        },
+        {
+          "phrase": "why skip the cache here?",
+          "note": "直指关键技术设计决策。"
+        }
+      ],
+      "recallBlanks": [
+        "curious",
+        "cache"
+      ]
+    },
+    {
+      "id": "subtext-v06-reply",
+      "text": "Fair point. I'll add a fallback check.",
+      "meaning": "说得对，我补个降级兜底校验。（保命回法）",
+      "contextTag": "V06 · 高情商回法",
+      "chunks": [
+        {
+          "phrase": "Fair point.",
+          "note": "不防御，直接肯定对方的技术观察。"
+        },
+        {
+          "phrase": "I'll add a fallback check.",
+          "note": "fallback check 表示降级/兜底检查。"
+        }
+      ],
+      "recallBlanks": [
+        "fallback",
+        "check"
+      ]
+    },
+    {
+      "id": "subtext-v07-line",
+      "text": "Noted, thanks. Let's move on.",
+      "meaning": "收到了，谢谢。我们过下一项。（潜台词：知道了，但不想继续聊）",
+      "contextTag": "V07 · 潜台词",
+      "chunks": [
+        {
+          "phrase": "Noted, thanks.",
+          "note": "noted 只是“知道了”，不代表同意。"
+        },
+        {
+          "phrase": "Let's move on.",
+          "note": "礼貌封口，切到下一个议题。"
+        }
+      ],
+      "recallBlanks": [
+        "noted",
+        "move"
+      ]
+    },
+    {
+      "id": "subtext-v07-reply",
+      "text": "Got it. I'll log the decision.",
+      "meaning": "明白了，我把结论记下来。（保命回法）",
+      "contextTag": "V07 · 高情商回法",
+      "chunks": [
+        {
+          "phrase": "Got it.",
+          "note": "不纠缠，保持节奏。"
+        },
+        {
+          "phrase": "I'll log the decision.",
+          "note": "log the decision 表示落书面结论留痕。"
+        }
+      ],
+      "recallBlanks": [
+        "log",
+        "decision"
+      ]
+    },
+    {
+      "id": "subtext-v08-line",
+      "text": "Let's double-click on that rollout plan.",
+      "meaning": "我们来深挖一下这个上线计划。（潜台词：太虚了，把细节风险摊开）",
+      "contextTag": "V08 · 潜台词",
+      "chunks": [
+        {
+          "phrase": "Let's double-click on",
+          "note": "double-click 在职场里指“展开细讲、深挖细节”。"
+        },
+        {
+          "phrase": "that rollout plan.",
+          "note": "rollout plan 指上线/灰度发布计划。"
+        }
+      ],
+      "recallBlanks": [
+        "double",
+        "click",
+        "rollout"
+      ]
+    },
+    {
+      "id": "subtext-v08-reply",
+      "text": "Sure. I'll share metrics and risks.",
+      "meaning": "没问题，我把指标和风险列出来。（保命回法）",
+      "contextTag": "V08 · 高情商回法",
+      "chunks": [
+        {
+          "phrase": "Sure.",
+          "note": "正面承接，不慌。"
+        },
+        {
+          "phrase": "I'll share metrics and risks.",
+          "note": "直接亮出关键指标和风险点。"
+        }
+      ],
+      "recallBlanks": [
+        "metrics",
+        "risks"
+      ]
+    }
+  ]
+}
