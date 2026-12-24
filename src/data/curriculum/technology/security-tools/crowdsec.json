@@ -1,0 +1,389 @@
+{
+  "id": "crowdsec",
+  "categoryId": "security-tools",
+  "title": "CrowdSec · 威胁检测与防护",
+  "category": "安全工具",
+  "scene": "tech",
+  "description": "通过一次登录异常，熟悉日志解析、行为检测、封禁决策和社区威胁情报等表达。",
+  "items": [
+    {
+      "id": "crowdsec-01",
+      "text": "CrowdSec helps teams protect online services by identifying suspicious behavior across multiple requests.",
+      "meaning": "CrowdSec 通过分析多次请求来识别可疑行为，帮助团队保护在线服务。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "CrowdSec helps teams protect online services",
+          "note": ""
+        },
+        {
+          "phrase": "by identifying suspicious behavior",
+          "note": "suspicious behavior 指需要进一步核实的可疑行为。"
+        },
+        {
+          "phrase": "across multiple requests.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "CrowdSec",
+        "behavior",
+        "requests"
+      ]
+    },
+    {
+      "id": "crowdsec-02",
+      "text": "The CrowdSec Security Engine analyzes logs from sources such as web servers and authentication services.",
+      "meaning": "CrowdSec 安全引擎可以分析来自 Web 服务器和身份验证服务等多种来源的日志。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The CrowdSec Security Engine analyzes logs",
+          "note": ""
+        },
+        {
+          "phrase": "from sources such as web servers",
+          "note": "web server 指处理网页请求的服务器。"
+        },
+        {
+          "phrase": "and authentication services.",
+          "note": "authentication service 指验证用户身份的服务。"
+        }
+      ],
+      "recallBlanks": [
+        "Engine",
+        "logs",
+        "authentication"
+      ]
+    },
+    {
+      "id": "crowdsec-03",
+      "text": "A parser extracts useful fields from each log entry, including the source IP address.",
+      "meaning": "解析器从每条日志记录中提取有用的字段，包括源 IP 地址。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "A parser extracts useful fields",
+          "note": "parser 指从原始文本中提取信息的解析器。"
+        },
+        {
+          "phrase": "from each log entry,",
+          "note": ""
+        },
+        {
+          "phrase": "including the source IP address.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "parser",
+        "fields",
+        "address"
+      ]
+    },
+    {
+      "id": "crowdsec-04",
+      "text": "CrowdSec then uses scenarios to recognize patterns in the events it collects.",
+      "meaning": "随后，CrowdSec 使用场景规则识别所收集事件中的行为模式。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "CrowdSec then uses scenarios",
+          "note": "scenario 在 CrowdSec 中指描述可疑行为模式的检测规则。"
+        },
+        {
+          "phrase": "to recognize patterns",
+          "note": ""
+        },
+        {
+          "phrase": "in the events it collects.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "scenarios",
+        "patterns"
+      ]
+    },
+    {
+      "id": "crowdsec-05",
+      "text": "Consider a company that runs a customer portal where users sign in to view their invoices.",
+      "meaning": "假设一家公司运营着一个客户门户，用户可以登录该门户查看发票。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Consider a company that runs a customer portal",
+          "note": "customer portal 指客户登录后使用的自助服务网站。"
+        },
+        {
+          "phrase": "where users sign in",
+          "note": ""
+        },
+        {
+          "phrase": "to view their invoices.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "portal",
+        "invoices"
+      ]
+    },
+    {
+      "id": "crowdsec-06",
+      "text": "A single failed login attempt might simply mean that a customer mistyped a password.",
+      "meaning": "一次登录失败可能只是因为客户输错了密码。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "A single failed login attempt",
+          "note": "login attempt 指一次登录尝试。"
+        },
+        {
+          "phrase": "might simply mean",
+          "note": ""
+        },
+        {
+          "phrase": "that a customer mistyped a password.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "login",
+        "attempt"
+      ]
+    },
+    {
+      "id": "crowdsec-07",
+      "text": "Repeated failures from the same IP address within a short period may deserve a closer look.",
+      "meaning": "如果同一个 IP 地址在短时间内多次登录失败，就可能值得进一步调查。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Repeated failures from the same IP address",
+          "note": ""
+        },
+        {
+          "phrase": "within a short period",
+          "note": "within a short period 指在较短的时间内。"
+        },
+        {
+          "phrase": "may deserve a closer look.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "failures",
+        "address"
+      ]
+    },
+    {
+      "id": "crowdsec-08",
+      "text": "A scenario can group these events by source address and track how quickly they occur.",
+      "meaning": "场景规则可以按源地址对这些事件分组，并跟踪事件发生的频率。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "A scenario can group these events",
+          "note": ""
+        },
+        {
+          "phrase": "by source address",
+          "note": "group events by source address 指按来源地址对事件分组。"
+        },
+        {
+          "phrase": "and track how quickly they occur.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "group",
+        "source",
+        "events"
+      ]
+    },
+    {
+      "id": "crowdsec-09",
+      "text": "When the activity meets the conditions of the scenario, the Security Engine generates an alert.",
+      "meaning": "当这些活动符合场景规则的条件时，安全引擎就会生成告警。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "When the activity meets the conditions of the scenario,",
+          "note": ""
+        },
+        {
+          "phrase": "the Security Engine generates an alert.",
+          "note": "alert 指记录可疑活动的告警。"
+        }
+      ],
+      "recallBlanks": [
+        "conditions",
+        "alert"
+      ]
+    },
+    {
+      "id": "crowdsec-10",
+      "text": "A profile determines whether the alert should lead to a decision, such as a temporary ban.",
+      "meaning": "处置策略会根据告警判断是否需要采取措施，例如临时封禁某个 IP 地址。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "A profile determines",
+          "note": "profile 在这里指根据告警决定如何响应的处置策略。"
+        },
+        {
+          "phrase": "whether the alert should lead to a decision,",
+          "note": "decision 在这里指针对某个来源采取的处置决定。"
+        },
+        {
+          "phrase": "such as a temporary ban.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "profile",
+        "decision",
+        "ban"
+      ]
+    },
+    {
+      "id": "crowdsec-11",
+      "text": "The decision specifies the IP address to block and how long the ban should last.",
+      "meaning": "这项决定会指定要封禁的 IP 地址以及封禁的持续时间。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The decision specifies the IP address to block",
+          "note": ""
+        },
+        {
+          "phrase": "and how long the ban should last.",
+          "note": "how long the ban should last 指封禁应持续多长时间。"
+        }
+      ],
+      "recallBlanks": [
+        "block",
+        "ban"
+      ]
+    },
+    {
+      "id": "crowdsec-12",
+      "text": "A firewall remediation component, also called a firewall bouncer, retrieves the decision and updates the firewall rules.",
+      "meaning": "防火墙处置组件也叫 firewall bouncer，它会获取这项决定并更新防火墙规则。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "A firewall remediation component, also called a firewall bouncer,",
+          "note": "bouncer 是负责执行处置决定的组件。"
+        },
+        {
+          "phrase": "retrieves the decision",
+          "note": ""
+        },
+        {
+          "phrase": "and updates the firewall rules.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "remediation",
+        "bouncer",
+        "firewall"
+      ]
+    },
+    {
+      "id": "crowdsec-13",
+      "text": "This separation lets one Security Engine supply decisions to several components across the network.",
+      "meaning": "检测与执行分离后，一个安全引擎就能向网络中的多个组件提供处置决定。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "This separation lets one Security Engine",
+          "note": ""
+        },
+        {
+          "phrase": "supply decisions to several components",
+          "note": "supply decisions to 指向其他组件提供处置决定。"
+        },
+        {
+          "phrase": "across the network.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "decisions",
+        "components"
+      ]
+    },
+    {
+      "id": "crowdsec-14",
+      "text": "CrowdSec also offers a community blocklist based on reports from participating users.",
+      "meaning": "CrowdSec 还会根据参与用户提交的报告提供一份社区封禁列表。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "CrowdSec also offers a community blocklist",
+          "note": "community blocklist 指基于社区共享信息生成的封禁列表。"
+        },
+        {
+          "phrase": "based on reports from participating users.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "community",
+        "blocklist"
+      ]
+    },
+    {
+      "id": "crowdsec-15",
+      "text": "With this list, teams can block traffic from known malicious IP addresses before it reaches their applications.",
+      "meaning": "借助这份列表，团队可以在流量到达应用之前拦截来自已知恶意 IP 地址的流量。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "With this list, teams can block traffic",
+          "note": "block traffic 指拦截网络流量。"
+        },
+        {
+          "phrase": "from known malicious IP addresses",
+          "note": ""
+        },
+        {
+          "phrase": "before it reaches their applications.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "traffic",
+        "malicious",
+        "addresses"
+      ]
+    },
+    {
+      "id": "crowdsec-16",
+      "text": "To check the impact on customers, the team reviews recent bans alongside support tickets about login problems.",
+      "meaning": "为了了解客户受到的影响，团队会将近期封禁记录与登录问题相关的客服工单对照查看。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "To check the impact on customers,",
+          "note": ""
+        },
+        {
+          "phrase": "the team reviews recent bans",
+          "note": ""
+        },
+        {
+          "phrase": "alongside support tickets about login problems.",
+          "note": "support ticket 指用户向技术支持团队提交的工单。"
+        }
+      ],
+      "recallBlanks": [
+        "bans",
+        "tickets"
+      ]
+    }
+  ]
+}

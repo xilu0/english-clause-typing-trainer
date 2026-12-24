@@ -1,0 +1,391 @@
+{
+  "id": "falco",
+  "categoryId": "security-tools",
+  "title": "Falco · 运行时安全",
+  "category": "安全工具",
+  "scene": "tech",
+  "description": "从一次容器告警出发，熟悉系统调用、进程、Kubernetes 元数据和告警调查等表达。",
+  "items": [
+    {
+      "id": "falco-01",
+      "text": "Falco is an open source runtime security tool that monitors activity on hosts and inside containers.",
+      "meaning": "Falco 是一款开源运行时安全工具，可以监控主机和容器内的活动。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Falco is an open source runtime security tool",
+          "note": "runtime security 指运行时安全，关注系统运行期间的威胁。"
+        },
+        {
+          "phrase": "that monitors activity on hosts",
+          "note": ""
+        },
+        {
+          "phrase": "and inside containers.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "Falco",
+        "runtime",
+        "hosts"
+      ]
+    },
+    {
+      "id": "falco-02",
+      "text": "It helps operations teams notice unusual behavior while their applications are running in production.",
+      "meaning": "Falco 帮助运维团队在应用运行于生产环境时发现异常行为。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "It helps operations teams notice unusual behavior",
+          "note": ""
+        },
+        {
+          "phrase": "while their applications are running",
+          "note": ""
+        },
+        {
+          "phrase": "in production.",
+          "note": "in production 指在生产环境中。"
+        }
+      ],
+      "recallBlanks": [
+        "behavior",
+        "production"
+      ]
+    },
+    {
+      "id": "falco-03",
+      "text": "On Linux, Falco can observe system calls that programs make to the kernel.",
+      "meaning": "在 Linux 上，Falco 可以观察程序向内核发起的系统调用。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "On Linux, Falco can observe system calls",
+          "note": "system call 指程序向操作系统内核请求服务的方式。"
+        },
+        {
+          "phrase": "that programs make to the kernel.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "calls",
+        "kernel"
+      ]
+    },
+    {
+      "id": "falco-04",
+      "text": "For example, a process makes a system call when it opens a file or starts another program.",
+      "meaning": "例如，进程打开文件或启动另一个程序时，就会发起系统调用。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "For example, a process makes a system call",
+          "note": "process 指程序运行时的一个实例，也就是进程。"
+        },
+        {
+          "phrase": "when it opens a file",
+          "note": ""
+        },
+        {
+          "phrase": "or starts another program.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "process",
+        "file"
+      ]
+    },
+    {
+      "id": "falco-05",
+      "text": "Falco checks these events against a set of rules that describe activity worth investigating.",
+      "meaning": "Falco 会对照一组规则检查这些事件，规则描述了值得调查的活动。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Falco checks these events",
+          "note": ""
+        },
+        {
+          "phrase": "against a set of rules",
+          "note": "check events against rules 指逐条对照规则检查事件。"
+        },
+        {
+          "phrase": "that describe activity worth investigating.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "events",
+        "rules"
+      ]
+    },
+    {
+      "id": "falco-06",
+      "text": "When an event matches a rule, Falco generates an alert with details about what happened.",
+      "meaning": "当事件匹配某条规则时，Falco 会生成一条告警，说明具体发生了什么。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "When an event matches a rule,",
+          "note": ""
+        },
+        {
+          "phrase": "Falco generates an alert",
+          "note": "generate an alert 指生成一条告警。"
+        },
+        {
+          "phrase": "with details about what happened.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "matches",
+        "alert"
+      ]
+    },
+    {
+      "id": "falco-07",
+      "text": "Imagine a web service that runs in a Kubernetes cluster and normally handles only HTTP requests.",
+      "meaning": "假设有一个运行在 Kubernetes 集群中的 Web 服务，平时只处理 HTTP 请求。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Imagine a web service",
+          "note": ""
+        },
+        {
+          "phrase": "that runs in a Kubernetes cluster",
+          "note": "Kubernetes cluster 指一组由 Kubernetes 管理的节点。"
+        },
+        {
+          "phrase": "and normally handles only HTTP requests.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "cluster",
+        "requests"
+      ]
+    },
+    {
+      "id": "falco-08",
+      "text": "One afternoon, Falco detects an interactive shell inside one of the containers that serve web traffic.",
+      "meaning": "一天下午，Falco 在一个处理 Web 流量的容器中检测到了交互式 Shell。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "One afternoon, Falco detects an interactive shell",
+          "note": "interactive shell 指可以直接输入命令的交互式命令行环境。"
+        },
+        {
+          "phrase": "inside one of the containers",
+          "note": ""
+        },
+        {
+          "phrase": "that serve web traffic.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "interactive",
+        "shell"
+      ]
+    },
+    {
+      "id": "falco-09",
+      "text": "The alert includes the process name, the user who started it, and the container ID.",
+      "meaning": "告警中包含进程名称、启动该进程的用户以及容器 ID。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The alert includes the process name,",
+          "note": ""
+        },
+        {
+          "phrase": "the user who started it,",
+          "note": ""
+        },
+        {
+          "phrase": "and the container ID.",
+          "note": "container ID 是容器的唯一标识，便于定位具体容器。"
+        }
+      ],
+      "recallBlanks": [
+        "process",
+        "container"
+      ]
+    },
+    {
+      "id": "falco-10",
+      "text": "Falco can add Kubernetes metadata such as the pod name and namespace to the alert.",
+      "meaning": "Falco 可以在告警中添加 Kubernetes 元数据，例如 Pod 名称和命名空间。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Falco can add Kubernetes metadata",
+          "note": "metadata 指描述资源的元数据。"
+        },
+        {
+          "phrase": "such as the pod name and namespace",
+          "note": ""
+        },
+        {
+          "phrase": "to the alert.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "metadata",
+        "namespace"
+      ]
+    },
+    {
+      "id": "falco-11",
+      "text": "These details help the engineer on call identify the affected workload and find the team responsible for it.",
+      "meaning": "这些信息帮助值班工程师定位受影响的工作负载，并找到负责该工作负载的团队。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "These details help the engineer on call",
+          "note": "engineer on call 指当班负责响应告警的工程师。"
+        },
+        {
+          "phrase": "identify the affected workload",
+          "note": ""
+        },
+        {
+          "phrase": "and find the team responsible for it.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "affected",
+        "workload"
+      ]
+    },
+    {
+      "id": "falco-12",
+      "text": "An interactive shell can be useful for debugging, so the alert alone does not prove that an incident occurred.",
+      "meaning": "交互式 Shell 可以用于调试，因此仅凭这条告警无法断定发生了安全事件。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "An interactive shell can be useful for debugging,",
+          "note": "debugging 指定位和排查程序问题的过程。"
+        },
+        {
+          "phrase": "so the alert alone",
+          "note": ""
+        },
+        {
+          "phrase": "does not prove that an incident occurred.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "debugging",
+        "incident"
+      ]
+    },
+    {
+      "id": "falco-13",
+      "text": "The engineer checks the maintenance schedule and asks whether anyone was troubleshooting the service at that time.",
+      "meaning": "工程师查看了维护计划，并询问当时是否有人在排查服务故障。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The engineer checks the maintenance schedule",
+          "note": "maintenance schedule 指计划执行维护工作的时间安排。"
+        },
+        {
+          "phrase": "and asks whether anyone was troubleshooting the service",
+          "note": ""
+        },
+        {
+          "phrase": "at that time.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "maintenance",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "falco-14",
+      "text": "A teammate confirms that she opened the shell to investigate a failed health check.",
+      "meaning": "一位同事确认，她打开了这个 Shell，以调查一次健康检查失败的原因。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "A teammate confirms",
+          "note": ""
+        },
+        {
+          "phrase": "that she opened the shell",
+          "note": ""
+        },
+        {
+          "phrase": "to investigate a failed health check.",
+          "note": "health check 指检查服务运行状态的健康检查。"
+        }
+      ],
+      "recallBlanks": [
+        "investigate",
+        "health"
+      ]
+    },
+    {
+      "id": "falco-15",
+      "text": "The team forwards Falco alerts to a central logging system where engineers can review related events together.",
+      "meaning": "团队将 Falco 告警转发到集中式日志系统，方便工程师一起查看相关事件。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The team forwards Falco alerts",
+          "note": ""
+        },
+        {
+          "phrase": "to a central logging system",
+          "note": "central logging system 指集中收集和查询日志的系统。"
+        },
+        {
+          "phrase": "where engineers can review related events together.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "alerts",
+        "logging"
+      ]
+    },
+    {
+      "id": "falco-16",
+      "text": "During future investigations, engineers can compare the timing of each alert with deployment records and application logs.",
+      "meaning": "今后调查问题时，工程师可以将每条告警的时间与部署记录和应用日志进行比对。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "During future investigations,",
+          "note": ""
+        },
+        {
+          "phrase": "engineers can compare the timing of each alert",
+          "note": ""
+        },
+        {
+          "phrase": "with deployment records and application logs.",
+          "note": "deployment records 指记录发布时间和变更内容的部署记录。"
+        }
+      ],
+      "recallBlanks": [
+        "deployment",
+        "logs"
+      ]
+    }
+  ]
+}
