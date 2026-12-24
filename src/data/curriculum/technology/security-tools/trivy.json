@@ -1,0 +1,407 @@
+{
+  "id": "trivy",
+  "categoryId": "security-tools",
+  "title": "Trivy · 安全扫描",
+  "category": "安全工具",
+  "scene": "tech",
+  "description": "跟随一次容器镜像发布，熟悉漏洞扫描、配置检查和软件物料清单等常用表达。",
+  "items": [
+    {
+      "id": "trivy-01",
+      "text": "Trivy is an open source security scanner that helps teams find problems before they release software.",
+      "meaning": "Trivy 是一款开源安全扫描工具，帮助团队在发布软件前发现问题。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Trivy is an open source security scanner",
+          "note": ""
+        },
+        {
+          "phrase": "that helps teams find problems",
+          "note": ""
+        },
+        {
+          "phrase": "before they release software.",
+          "note": "release software 指发布软件。"
+        }
+      ],
+      "recallBlanks": [
+        "Trivy",
+        "scanner"
+      ]
+    },
+    {
+      "id": "trivy-02",
+      "text": "Trivy can scan container images for known vulnerabilities in operating system packages and application dependencies.",
+      "meaning": "Trivy 可以扫描容器镜像，查找操作系统软件包和应用程序依赖项中的已知漏洞。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Trivy can scan container images",
+          "note": "container image 指容器镜像。"
+        },
+        {
+          "phrase": "for known vulnerabilities",
+          "note": ""
+        },
+        {
+          "phrase": "in operating system packages",
+          "note": ""
+        },
+        {
+          "phrase": "and application dependencies.",
+          "note": "application dependencies 指应用程序依赖项。"
+        }
+      ],
+      "recallBlanks": [
+        "images",
+        "vulnerabilities",
+        "dependencies"
+      ]
+    },
+    {
+      "id": "trivy-03",
+      "text": "Consider a team that packages a Python application and its dependencies in a single container image.",
+      "meaning": "假设一个团队把 Python 应用及其依赖项打包到同一个容器镜像中。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Consider a team that packages a Python application",
+          "note": "package 在这里指把应用及其依赖项打包。"
+        },
+        {
+          "phrase": "and its dependencies",
+          "note": ""
+        },
+        {
+          "phrase": "in a single container image.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "packages",
+        "dependencies"
+      ]
+    },
+    {
+      "id": "trivy-04",
+      "text": "The team builds the image on top of a base image that already contains several system libraries.",
+      "meaning": "团队基于一个已包含多个系统库的基础镜像来构建新镜像。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The team builds the image",
+          "note": ""
+        },
+        {
+          "phrase": "on top of a base image",
+          "note": "base image 指构建新镜像时使用的基础镜像。"
+        },
+        {
+          "phrase": "that already contains several system libraries.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "base",
+        "libraries"
+      ]
+    },
+    {
+      "id": "trivy-05",
+      "text": "During a scan, Trivy identifies the installed packages and checks their versions against a vulnerability database.",
+      "meaning": "扫描时，Trivy 会识别已安装的软件包，并将其版本与漏洞数据库中的记录进行比对。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "During a scan,",
+          "note": ""
+        },
+        {
+          "phrase": "Trivy identifies the installed packages",
+          "note": ""
+        },
+        {
+          "phrase": "and checks their versions against a vulnerability database.",
+          "note": "vulnerability database 指记录已知漏洞的数据库。"
+        }
+      ],
+      "recallBlanks": [
+        "packages",
+        "versions",
+        "database"
+      ]
+    },
+    {
+      "id": "trivy-06",
+      "text": "The scan report lists the affected package, the installed version, and the severity of each vulnerability.",
+      "meaning": "扫描报告会列出受影响的软件包、已安装的版本以及每个漏洞的严重程度。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The scan report lists",
+          "note": ""
+        },
+        {
+          "phrase": "the affected package,",
+          "note": "affected package 指受漏洞影响的软件包。"
+        },
+        {
+          "phrase": "the installed version,",
+          "note": ""
+        },
+        {
+          "phrase": "and the severity of each vulnerability.",
+          "note": "severity 指漏洞的严重程度。"
+        }
+      ],
+      "recallBlanks": [
+        "report",
+        "installed",
+        "severity"
+      ]
+    },
+    {
+      "id": "trivy-07",
+      "text": "When a fix is available, the report can also show which version contains the fix.",
+      "meaning": "如果已有修复方案，报告还可以显示哪个版本包含该修复。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "When a fix is available,",
+          "note": ""
+        },
+        {
+          "phrase": "the report can also show",
+          "note": ""
+        },
+        {
+          "phrase": "which version contains the fix.",
+          "note": "a fix 指修复问题的补丁或代码改动。"
+        }
+      ],
+      "recallBlanks": [
+        "fix",
+        "version"
+      ]
+    },
+    {
+      "id": "trivy-08",
+      "text": "In this case, a library in the base image accounts for several high-severity findings.",
+      "meaning": "在这个例子中，多项高危问题都来自基础镜像中的同一个库。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "In this case,",
+          "note": ""
+        },
+        {
+          "phrase": "a library in the base image",
+          "note": ""
+        },
+        {
+          "phrase": "accounts for several high-severity findings.",
+          "note": "findings 指扫描发现的问题。"
+        }
+      ],
+      "recallBlanks": [
+        "library",
+        "findings"
+      ]
+    },
+    {
+      "id": "trivy-09",
+      "text": "The team updates the base image, rebuilds the application image, and runs another scan to verify the fix.",
+      "meaning": "团队更新基础镜像，重新构建应用镜像，然后再次扫描以验证修复是否生效。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The team updates the base image,",
+          "note": ""
+        },
+        {
+          "phrase": "rebuilds the application image,",
+          "note": ""
+        },
+        {
+          "phrase": "and runs another scan to verify the fix.",
+          "note": "verify the fix 指验证修复是否生效。"
+        }
+      ],
+      "recallBlanks": [
+        "rebuilds",
+        "verify"
+      ]
+    },
+    {
+      "id": "trivy-10",
+      "text": "Trivy can also scan the project repository for secrets such as API keys and access tokens.",
+      "meaning": "Trivy 还可以扫描项目仓库，查找 API 密钥和访问令牌等敏感信息。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Trivy can also scan the project repository",
+          "note": ""
+        },
+        {
+          "phrase": "for secrets such as API keys",
+          "note": ""
+        },
+        {
+          "phrase": "and access tokens.",
+          "note": "access token 指访问令牌，属于需要保护的敏感信息。"
+        }
+      ],
+      "recallBlanks": [
+        "repository",
+        "secrets",
+        "tokens"
+      ]
+    },
+    {
+      "id": "trivy-11",
+      "text": "If a developer accidentally commits a real API key, the team needs to revoke it and issue a replacement.",
+      "meaning": "如果开发者意外提交了真实的 API 密钥，团队需要撤销该密钥并签发新密钥。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "If a developer accidentally commits a real API key,",
+          "note": "commit 在这里指把改动提交到版本库。"
+        },
+        {
+          "phrase": "the team needs to revoke it",
+          "note": ""
+        },
+        {
+          "phrase": "and issue a replacement.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "commits",
+        "revoke"
+      ]
+    },
+    {
+      "id": "trivy-12",
+      "text": "Another check looks for misconfigurations in the Kubernetes manifests that describe how the application runs.",
+      "meaning": "另一项检查会查找 Kubernetes 清单中的配置错误，这些清单描述了应用的运行方式。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Another check looks for misconfigurations",
+          "note": ""
+        },
+        {
+          "phrase": "in the Kubernetes manifests",
+          "note": "Kubernetes manifest 指描述资源配置的清单文件。"
+        },
+        {
+          "phrase": "that describe how the application runs.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "misconfigurations",
+        "manifests"
+      ]
+    },
+    {
+      "id": "trivy-13",
+      "text": "For example, Trivy can flag a container that is allowed to run in privileged mode.",
+      "meaning": "例如，Trivy 可以标记出获准以特权模式运行的容器。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "For example, Trivy can flag a container",
+          "note": ""
+        },
+        {
+          "phrase": "that is allowed to run",
+          "note": ""
+        },
+        {
+          "phrase": "in privileged mode.",
+          "note": "privileged mode 指容器拥有额外系统权限的特权模式。"
+        }
+      ],
+      "recallBlanks": [
+        "flag",
+        "privileged"
+      ]
+    },
+    {
+      "id": "trivy-14",
+      "text": "The team also uses Trivy to generate a software bill of materials, often called an SBOM.",
+      "meaning": "团队还使用 Trivy 生成软件物料清单，通常简称为 SBOM。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The team also uses Trivy",
+          "note": ""
+        },
+        {
+          "phrase": "to generate a software bill of materials,",
+          "note": "software bill of materials 指软件物料清单。"
+        },
+        {
+          "phrase": "often called an SBOM.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "materials",
+        "SBOM"
+      ]
+    },
+    {
+      "id": "trivy-15",
+      "text": "This inventory helps engineers check which releases include a particular library when a new vulnerability is disclosed.",
+      "meaning": "新漏洞披露后，工程师可以利用这份清单查明哪些发布版本包含特定的库。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "This inventory helps engineers check",
+          "note": ""
+        },
+        {
+          "phrase": "which releases include a particular library",
+          "note": "release 在这里指已发布的软件版本。"
+        },
+        {
+          "phrase": "when a new vulnerability is disclosed.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "inventory",
+        "releases",
+        "library"
+      ]
+    },
+    {
+      "id": "trivy-16",
+      "text": "By adding these checks to the build pipeline, the team gets feedback while changes are still easy to make.",
+      "meaning": "团队将这些检查加入构建流水线，就能在还容易修改代码时获得反馈。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "By adding these checks to the build pipeline,",
+          "note": "build pipeline 指自动执行构建等任务的流水线。"
+        },
+        {
+          "phrase": "the team gets feedback",
+          "note": ""
+        },
+        {
+          "phrase": "while changes are still easy to make.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "pipeline",
+        "feedback"
+      ]
+    }
+  ]
+}

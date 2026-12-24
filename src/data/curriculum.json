@@ -24,7 +24,8 @@
         { "id": "kubernetes", "title": "Kubernetes" },
         { "id": "terraform", "title": "Terraform" },
         { "id": "postgresql", "title": "PostgreSQL" },
-        { "id": "devsecops", "title": "DevSecOps" }
+        { "id": "devsecops", "title": "DevSecOps" },
+        { "id": "security-tools", "title": "安全工具" }
       ]
     }
   ],
@@ -35,6 +36,10 @@
     "technology/devsecops/devsecops-b2.json",
     "technology/devsecops/devsecops-c1.json",
     "technology/devsecops/devsecops-c2.json",
+    "technology/security-tools/trivy.json",
+    "technology/security-tools/semgrep.json",
+    "technology/security-tools/falco.json",
+    "technology/security-tools/crowdsec.json",
     "job-description/jd-sre.json",
     "job-description/jd-devops.json",
     "job-description/jd-devsecops.json",

@@ -1,0 +1,393 @@
+{
+  "id": "semgrep",
+  "categoryId": "security-tools",
+  "title": "Semgrep · 静态代码分析",
+  "category": "安全工具",
+  "scene": "tech",
+  "description": "通过一次代码审查，熟悉静态分析、规则匹配、数据流和持续集成中的常用表达。",
+  "items": [
+    {
+      "id": "semgrep-01",
+      "text": "Semgrep helps developers find security issues in source code as they work on new features.",
+      "meaning": "Semgrep 帮助开发者在开发新功能时发现源代码中的安全问题。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Semgrep helps developers find security issues",
+          "note": ""
+        },
+        {
+          "phrase": "in source code",
+          "note": "source code 指开发者编写的源代码。"
+        },
+        {
+          "phrase": "as they work on new features.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "Semgrep",
+        "source"
+      ]
+    },
+    {
+      "id": "semgrep-02",
+      "text": "Semgrep Code uses static analysis to examine the code without running the application.",
+      "meaning": "Semgrep Code 使用静态分析技术，无需运行应用就能检查代码。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Semgrep Code uses static analysis",
+          "note": "static analysis 指无需运行应用就能分析代码的静态分析技术。"
+        },
+        {
+          "phrase": "to examine the code",
+          "note": ""
+        },
+        {
+          "phrase": "without running the application.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "static",
+        "analysis"
+      ]
+    },
+    {
+      "id": "semgrep-03",
+      "text": "A typical scan applies a set of rules to the files in a project.",
+      "meaning": "一次常规扫描会用一组规则检查项目中的文件。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "A typical scan applies a set of rules",
+          "note": "apply a rule 指使用一条规则进行检查。"
+        },
+        {
+          "phrase": "to the files in a project.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "scan",
+        "rules"
+      ]
+    },
+    {
+      "id": "semgrep-04",
+      "text": "Each rule describes a pattern to look for and explains why a match might matter.",
+      "meaning": "每条规则都会描述要查找的代码模式，并解释匹配结果为什么值得关注。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Each rule describes a pattern to look for",
+          "note": "pattern 指规则要匹配的代码结构。"
+        },
+        {
+          "phrase": "and explains why a match might matter.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "pattern",
+        "match"
+      ]
+    },
+    {
+      "id": "semgrep-05",
+      "text": "Developers can choose existing rules from the Semgrep Registry or write custom rules for their own projects.",
+      "meaning": "开发者可以从 Semgrep Registry 中选择现有规则，也可以为自己的项目编写自定义规则。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Developers can choose existing rules",
+          "note": ""
+        },
+        {
+          "phrase": "from the Semgrep Registry",
+          "note": "Semgrep Registry 是可供开发者选用的规则库。"
+        },
+        {
+          "phrase": "or write custom rules for their own projects.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "Registry",
+        "custom"
+      ]
+    },
+    {
+      "id": "semgrep-06",
+      "text": "Suppose a team maintains a web application that lets customers search for orders by reference number.",
+      "meaning": "假设一个团队维护着一个 Web 应用，客户可以通过订单编号查询订单。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Suppose a team maintains a web application",
+          "note": ""
+        },
+        {
+          "phrase": "that lets customers search for orders",
+          "note": ""
+        },
+        {
+          "phrase": "by reference number.",
+          "note": "reference number 在这里指订单编号。"
+        }
+      ],
+      "recallBlanks": [
+        "application",
+        "reference"
+      ]
+    },
+    {
+      "id": "semgrep-07",
+      "text": "The team wants every database query to keep user input separate from the SQL statement.",
+      "meaning": "团队希望每次查询数据库时，都能将用户输入与 SQL 语句分开处理。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The team wants every database query",
+          "note": ""
+        },
+        {
+          "phrase": "to keep user input separate",
+          "note": ""
+        },
+        {
+          "phrase": "from the SQL statement.",
+          "note": "SQL statement 指发送给数据库执行的 SQL 语句。"
+        }
+      ],
+      "recallBlanks": [
+        "query",
+        "input",
+        "SQL"
+      ]
+    },
+    {
+      "id": "semgrep-08",
+      "text": "A data flow rule can track a value from an incoming request to a database call.",
+      "meaning": "数据流规则可以追踪一个值如何从传入的请求传递到数据库调用。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "A data flow rule can track a value",
+          "note": "data flow 指数据在程序中的传递过程。"
+        },
+        {
+          "phrase": "from an incoming request",
+          "note": ""
+        },
+        {
+          "phrase": "to a database call.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "flow",
+        "request",
+        "database"
+      ]
+    },
+    {
+      "id": "semgrep-09",
+      "text": "In this rule, the request parameter is the source, and the database call is the sink.",
+      "meaning": "在这条规则中，请求参数是数据源，数据库调用是数据流的汇点。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "In this rule,",
+          "note": ""
+        },
+        {
+          "phrase": "the request parameter is the source,",
+          "note": "source 指数据的来源。"
+        },
+        {
+          "phrase": "and the database call is the sink.",
+          "note": "sink 指需要检查数据流向的目标位置。"
+        }
+      ],
+      "recallBlanks": [
+        "parameter",
+        "source",
+        "sink"
+      ]
+    },
+    {
+      "id": "semgrep-10",
+      "text": "Semgrep reports a finding when it detects a path that matches the conditions in the rule.",
+      "meaning": "当 Semgrep 检测到符合规则条件的数据路径时，就会报告一项检查结果。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "Semgrep reports a finding",
+          "note": ""
+        },
+        {
+          "phrase": "when it detects a path",
+          "note": ""
+        },
+        {
+          "phrase": "that matches the conditions in the rule.",
+          "note": "a finding 指扫描器报告的一项检查结果。"
+        }
+      ],
+      "recallBlanks": [
+        "finding",
+        "path",
+        "conditions"
+      ]
+    },
+    {
+      "id": "semgrep-11",
+      "text": "The finding points to the relevant code and includes a message that explains the potential risk.",
+      "meaning": "这项检查结果会指向相关代码，并附上说明潜在风险的消息。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The finding points to the relevant code",
+          "note": ""
+        },
+        {
+          "phrase": "and includes a message",
+          "note": "a message 在这里指规则提供的问题说明。"
+        },
+        {
+          "phrase": "that explains the potential risk.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "code",
+        "message",
+        "risk"
+      ]
+    },
+    {
+      "id": "semgrep-12",
+      "text": "During code review, a developer checks how the search function passes the order number to the database.",
+      "meaning": "在代码审查过程中，开发者会检查搜索函数如何将订单编号传给数据库。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "During code review,",
+          "note": "code review 指对代码改动进行审查。"
+        },
+        {
+          "phrase": "a developer checks how the search function",
+          "note": ""
+        },
+        {
+          "phrase": "passes the order number to the database.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "review",
+        "function"
+      ]
+    },
+    {
+      "id": "semgrep-13",
+      "text": "The developer updates the function to pass the order number as a parameter in a prepared statement.",
+      "meaning": "开发者修改了函数，将订单编号作为参数传给预编译语句。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The developer updates the function",
+          "note": ""
+        },
+        {
+          "phrase": "to pass the order number",
+          "note": ""
+        },
+        {
+          "phrase": "as a parameter in a prepared statement.",
+          "note": "prepared statement 指预编译语句，可以单独接收参数值。"
+        }
+      ],
+      "recallBlanks": [
+        "parameter",
+        "prepared"
+      ]
+    },
+    {
+      "id": "semgrep-14",
+      "text": "After testing the change, the developer runs Semgrep again to see whether the finding is resolved.",
+      "meaning": "测试完改动后，开发者再次运行 Semgrep，查看报告中的问题是否已解决。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "After testing the change,",
+          "note": ""
+        },
+        {
+          "phrase": "the developer runs Semgrep again",
+          "note": ""
+        },
+        {
+          "phrase": "to see whether the finding is resolved.",
+          "note": "resolve a finding 指解决扫描报告中的问题。"
+        }
+      ],
+      "recallBlanks": [
+        "testing",
+        "resolved"
+      ]
+    },
+    {
+      "id": "semgrep-15",
+      "text": "The team adds Semgrep to its continuous integration pipeline so that each pull request gets a scan.",
+      "meaning": "团队将 Semgrep 加入持续集成流水线，让每个拉取请求都接受扫描。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The team adds Semgrep",
+          "note": ""
+        },
+        {
+          "phrase": "to its continuous integration pipeline",
+          "note": "continuous integration 常缩写为 CI，指持续集成。"
+        },
+        {
+          "phrase": "so that each pull request gets a scan.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "continuous",
+        "integration",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "semgrep-16",
+      "text": "The team regularly reviews false positives and refines its rules to make future reports more useful.",
+      "meaning": "团队会定期审查误报并改进规则，让后续报告更有用。",
+      "contextTag": "Tech",
+      "chunks": [
+        {
+          "phrase": "The team regularly reviews false positives",
+          "note": "false positive 指把安全的代码误报为有问题。"
+        },
+        {
+          "phrase": "and refines its rules",
+          "note": ""
+        },
+        {
+          "phrase": "to make future reports more useful.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "false",
+        "positives",
+        "rules"
+      ]
+    }
+  ]
+}
