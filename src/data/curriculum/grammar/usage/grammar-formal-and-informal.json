@@ -1,0 +1,200 @@
+{
+  "id": "grammar-formal-and-informal",
+  "categoryId": "usage",
+  "title": "正式和非正式用法标签",
+  "category": "词义与用法",
+  "scene": "both",
+  "description": "根据对象和场合选择正式或非正式表达。",
+  "items": [
+    {
+      "id": "grammar-formal-and-informal-01",
+      "text": "Hi, Ben!",
+      "meaning": "嗨，本！",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "Hi,",
+          "note": "Hi 适合熟人间的问候。"
+        },
+        {
+          "phrase": "Ben!",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "hi"
+      ]
+    },
+    {
+      "id": "grammar-formal-and-informal-02",
+      "text": "Please accept my apologies.",
+      "meaning": "请接受我的歉意。",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "Please accept",
+          "note": "accept my apologies 用于正式道歉。"
+        },
+        {
+          "phrase": "my apologies.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "accept"
+      ]
+    },
+    {
+      "id": "grammar-formal-and-informal-03",
+      "text": "Thanks for the ride.",
+      "meaning": "谢谢你开车送我。",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "Thanks",
+          "note": "Thanks 较口语化。"
+        },
+        {
+          "phrase": "for the ride.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "thanks"
+      ]
+    },
+    {
+      "id": "grammar-formal-and-informal-04",
+      "text": "I appreciate your assistance.",
+      "meaning": "感谢您的协助。",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "I appreciate",
+          "note": "appreciate 比简单说 thanks 更正式。"
+        },
+        {
+          "phrase": "your assistance.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "appreciate"
+      ]
+    },
+    {
+      "id": "grammar-formal-and-informal-05",
+      "text": "Let's grab lunch.",
+      "meaning": "我们去吃个午饭吧。",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "Let's grab",
+          "note": "grab lunch 常用于随意邀约。"
+        },
+        {
+          "phrase": "lunch.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "grab"
+      ]
+    },
+    {
+      "id": "grammar-formal-and-informal-06",
+      "text": "Please confirm your attendance.",
+      "meaning": "请确认您是否出席。",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "Please confirm",
+          "note": "confirm 适合正式通知。"
+        },
+        {
+          "phrase": "your attendance.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "confirm"
+      ]
+    },
+    {
+      "id": "grammar-formal-and-informal-07",
+      "text": "Can you fix this bug today?",
+      "meaning": "你今天能修好这个缺陷吗？",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "Can you fix",
+          "note": "fix 是同事间常用的直接说法。"
+        },
+        {
+          "phrase": "this bug today?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "fix"
+      ]
+    },
+    {
+      "id": "grammar-formal-and-informal-08",
+      "text": "We regret the delay in delivery.",
+      "meaning": "对于交付延误，我们深表歉意。",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "We regret",
+          "note": "regret 常用于正式致歉。"
+        },
+        {
+          "phrase": "the delay in delivery.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "regret"
+      ]
+    },
+    {
+      "id": "grammar-formal-and-informal-09",
+      "text": "Just ping me when the build is ready.",
+      "meaning": "构建完成后给我发个消息就行。",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "Just ping me",
+          "note": "ping 在同事聊天中表示发消息。"
+        },
+        {
+          "phrase": "when the build is ready.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "ping"
+      ]
+    },
+    {
+      "id": "grammar-formal-and-informal-10",
+      "text": "We would be grateful if you could review the proposal.",
+      "meaning": "如您能审阅这份提案，我们将不胜感激。",
+      "contextTag": "正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "We would be grateful",
+          "note": "would be grateful 使请求更正式委婉。"
+        },
+        {
+          "phrase": "if you could review the proposal.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "grateful"
+      ]
+    }
+  ]
+}

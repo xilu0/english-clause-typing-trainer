@@ -1,0 +1,212 @@
+{
+  "id": "grammar-countable-and-uncountable",
+  "categoryId": "words",
+  "title": "可数名词和不可数名词",
+  "category": "词性",
+  "scene": "both",
+  "description": "用数量词和计量单位区分可数与不可数名词。",
+  "items": [
+    {
+      "id": "grammar-countable-and-uncountable-01",
+      "text": "Two apples fell.",
+      "meaning": "两个苹果掉了下来。",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "Two apples",
+          "note": "两个苹果用复数。"
+        },
+        {
+          "phrase": "fell.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "apples"
+      ]
+    },
+    {
+      "id": "grammar-countable-and-uncountable-02",
+      "text": "I need some milk.",
+      "meaning": "我需要一些牛奶。",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "I need",
+          "note": ""
+        },
+        {
+          "phrase": "some milk.",
+          "note": "milk 在这里按物质看待。"
+        }
+      ],
+      "recallBlanks": [
+        "milk"
+      ]
+    },
+    {
+      "id": "grammar-countable-and-uncountable-03",
+      "text": "How many cups do we need?",
+      "meaning": "我们需要多少个杯子？",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "How many cups",
+          "note": "many 修饰可数名词复数。"
+        },
+        {
+          "phrase": "do we need?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "many"
+      ]
+    },
+    {
+      "id": "grammar-countable-and-uncountable-04",
+      "text": "How much rice is left?",
+      "meaning": "还剩多少米？",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "How much rice",
+          "note": "much 修饰不可数名词。"
+        },
+        {
+          "phrase": "is left?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "much"
+      ]
+    },
+    {
+      "id": "grammar-countable-and-uncountable-05",
+      "text": "She gave me a piece of advice.",
+      "meaning": "她给了我一条建议。",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "She gave me",
+          "note": ""
+        },
+        {
+          "phrase": "a piece of advice.",
+          "note": "用 piece 来计量 advice。"
+        }
+      ],
+      "recallBlanks": [
+        "piece"
+      ]
+    },
+    {
+      "id": "grammar-countable-and-uncountable-06",
+      "text": "We bought three loaves of bread.",
+      "meaning": "我们买了三条面包。",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "We bought",
+          "note": ""
+        },
+        {
+          "phrase": "three loaves of bread.",
+          "note": "loaf 的复数是 loaves。"
+        }
+      ],
+      "recallBlanks": [
+        "loaves"
+      ]
+    },
+    {
+      "id": "grammar-countable-and-uncountable-07",
+      "text": "There are fewer errors now.",
+      "meaning": "现在错误更少了。",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "There are",
+          "note": ""
+        },
+        {
+          "phrase": "fewer errors",
+          "note": "fewer 后接复数名词。"
+        },
+        {
+          "phrase": "now.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "errors"
+      ]
+    },
+    {
+      "id": "grammar-countable-and-uncountable-08",
+      "text": "The new version uses less memory.",
+      "meaning": "新版本占用的内存更少。",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "The new version",
+          "note": ""
+        },
+        {
+          "phrase": "uses less memory.",
+          "note": "内存容量用不可数名词 memory。"
+        }
+      ],
+      "recallBlanks": [
+        "memory"
+      ]
+    },
+    {
+      "id": "grammar-countable-and-uncountable-09",
+      "text": "We need more information before we decide.",
+      "meaning": "我们做决定前需要更多信息。",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "more information",
+          "note": "information 通常不加 s。"
+        },
+        {
+          "phrase": "before we decide.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "information"
+      ]
+    },
+    {
+      "id": "grammar-countable-and-uncountable-10",
+      "text": "She has years of experience in network design.",
+      "meaning": "她有多年的网络设计经验。",
+      "contextTag": "可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "She has",
+          "note": ""
+        },
+        {
+          "phrase": "years of experience",
+          "note": "表示工作经验时 experience 不可数。"
+        },
+        {
+          "phrase": "in network design.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "experience"
+      ]
+    }
+  ]
+}

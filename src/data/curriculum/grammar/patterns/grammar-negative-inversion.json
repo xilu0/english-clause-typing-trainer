@@ -1,0 +1,208 @@
+{
+  "id": "grammar-negative-inversion",
+  "categoryId": "patterns",
+  "title": "否定倒装",
+  "category": "句型",
+  "scene": "both",
+  "description": "把否定或近似否定的词放在句首，练习助动词提前。",
+  "items": [
+    {
+      "id": "grammar-negative-inversion-01",
+      "text": "Never have I felt so free.",
+      "meaning": "我从未感到如此自由。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "Never",
+          "note": ""
+        },
+        {
+          "phrase": "have I felt so free.",
+          "note": "现在完成时把 have 提到主语前。"
+        }
+      ],
+      "recallBlanks": [
+        "have"
+      ]
+    },
+    {
+      "id": "grammar-negative-inversion-02",
+      "text": "Rarely do we eat out.",
+      "meaning": "我们很少在外面吃饭。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "Rarely",
+          "note": ""
+        },
+        {
+          "phrase": "do we eat out.",
+          "note": "一般现在时借助 do。"
+        }
+      ],
+      "recallBlanks": [
+        "do"
+      ]
+    },
+    {
+      "id": "grammar-negative-inversion-03",
+      "text": "Seldom does he complain.",
+      "meaning": "他很少抱怨。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "Seldom",
+          "note": ""
+        },
+        {
+          "phrase": "does he complain.",
+          "note": "does 提前后用 complain 原形。"
+        }
+      ],
+      "recallBlanks": [
+        "does"
+      ]
+    },
+    {
+      "id": "grammar-negative-inversion-04",
+      "text": "Never did I doubt you.",
+      "meaning": "我从未怀疑过你。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "Never",
+          "note": ""
+        },
+        {
+          "phrase": "did I doubt you.",
+          "note": "did 承担过去时。"
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-negative-inversion-05",
+      "text": "Nowhere could I find a seat.",
+      "meaning": "我哪里都找不到座位。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "Nowhere",
+          "note": ""
+        },
+        {
+          "phrase": "could I find a seat.",
+          "note": "情态动词 could 提前。"
+        }
+      ],
+      "recallBlanks": [
+        "could"
+      ]
+    },
+    {
+      "id": "grammar-negative-inversion-06",
+      "text": "At no time was the door open.",
+      "meaning": "门从未开过。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "At no time",
+          "note": ""
+        },
+        {
+          "phrase": "was the door open.",
+          "note": "be 动词直接移到主语前。"
+        }
+      ],
+      "recallBlanks": [
+        "was"
+      ]
+    },
+    {
+      "id": "grammar-negative-inversion-07",
+      "text": "Under no circumstances should you share this key.",
+      "meaning": "任何情况下你都不应分享这把密钥。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "Under no circumstances",
+          "note": ""
+        },
+        {
+          "phrase": "should you share this key.",
+          "note": "否定短语置首后提前 should。"
+        }
+      ],
+      "recallBlanks": [
+        "should"
+      ]
+    },
+    {
+      "id": "grammar-negative-inversion-08",
+      "text": "Not once did the service go offline.",
+      "meaning": "服务一次也没离线。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "Not once",
+          "note": ""
+        },
+        {
+          "phrase": "did the service go offline.",
+          "note": "did 后用 go 原形。"
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-negative-inversion-09",
+      "text": "Hardly had we started when the power went out.",
+      "meaning": "我们刚开始就停电了。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "Hardly",
+          "note": ""
+        },
+        {
+          "phrase": "had we started",
+          "note": "前一动作使用过去完成时倒装。"
+        },
+        {
+          "phrase": "when the power went out.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had"
+      ]
+    },
+    {
+      "id": "grammar-negative-inversion-10",
+      "text": "No sooner had the patch gone live than a new issue appeared.",
+      "meaning": "补丁刚上线就出现了新问题。",
+      "contextTag": "否定倒装",
+      "chunks": [
+        {
+          "phrase": "No sooner",
+          "note": ""
+        },
+        {
+          "phrase": "had the patch gone live",
+          "note": "No sooner 与 than 搭配。"
+        },
+        {
+          "phrase": "than a new issue appeared.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "grammar-present-continuous",
+  "categoryId": "tenses",
+  "title": "现在进行时",
+  "category": "时态",
+  "scene": "both",
+  "description": "现在进行时表示此刻或现阶段正在发生的动作。根据主语选择 am、is 或 are。",
+  "items": [
+    {
+      "id": "grammar-present-continuous-01",
+      "text": "I am cooking.",
+      "meaning": "我正在做饭。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "am cooking.",
+          "note": "I 搭配 am。"
+        }
+      ],
+      "recallBlanks": [
+        "am"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous-02",
+      "text": "He is running.",
+      "meaning": "他正在跑步。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "He",
+          "note": ""
+        },
+        {
+          "phrase": "is running.",
+          "note": "run 双写 n 再加 ing。"
+        }
+      ],
+      "recallBlanks": [
+        "running"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous-03",
+      "text": "They are dancing.",
+      "meaning": "他们正在跳舞。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "They",
+          "note": ""
+        },
+        {
+          "phrase": "are dancing.",
+          "note": "复数主语用 are。"
+        }
+      ],
+      "recallBlanks": [
+        "are"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous-04",
+      "text": "The baby is sleeping now.",
+      "meaning": "宝宝现在正在睡觉。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "The baby",
+          "note": ""
+        },
+        {
+          "phrase": "is sleeping",
+          "note": "sleeping 表示正在睡觉。"
+        },
+        {
+          "phrase": "now.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "sleeping"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous-05",
+      "text": "We are making lunch.",
+      "meaning": "我们正在做午饭。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "are making lunch.",
+          "note": "make 去掉 e 再加 ing。"
+        }
+      ],
+      "recallBlanks": [
+        "making"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous-06",
+      "text": "She is studying abroad this year.",
+      "meaning": "她今年在国外留学。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "She",
+          "note": ""
+        },
+        {
+          "phrase": "is studying abroad",
+          "note": "表示现阶段的活动。"
+        },
+        {
+          "phrase": "this year.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "is"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous-07",
+      "text": "My phone is charging on the desk.",
+      "meaning": "我的手机正在桌上充电。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "My phone",
+          "note": ""
+        },
+        {
+          "phrase": "is charging",
+          "note": "charging 表示充电过程。"
+        },
+        {
+          "phrase": "on the desk.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "charging"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous-08",
+      "text": "The team is testing a new feature.",
+      "meaning": "团队正在测试一个新功能。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "The team",
+          "note": ""
+        },
+        {
+          "phrase": "is testing",
+          "note": "团队作为整体用 is。"
+        },
+        {
+          "phrase": "a new feature.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "is"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous-09",
+      "text": "I am looking into the issue right now.",
+      "meaning": "我现在正在调查这个问题。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "am looking into",
+          "note": "look into 变为 looking into。"
+        },
+        {
+          "phrase": "the issue",
+          "note": ""
+        },
+        {
+          "phrase": "right now.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "looking"
+      ]
+    },
+    {
+      "id": "grammar-present-continuous-10",
+      "text": "More users are switching to the mobile version this month.",
+      "meaning": "本月越来越多的用户正在改用移动版。",
+      "contextTag": "现在进行时",
+      "chunks": [
+        {
+          "phrase": "More users",
+          "note": ""
+        },
+        {
+          "phrase": "are switching",
+          "note": "进行时可以表示变化趋势。"
+        },
+        {
+          "phrase": "to the mobile version",
+          "note": ""
+        },
+        {
+          "phrase": "this month.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "switching"
+      ]
+    }
+  ]
+}

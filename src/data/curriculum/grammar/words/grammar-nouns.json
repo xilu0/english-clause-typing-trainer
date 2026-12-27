@@ -1,0 +1,212 @@
+{
+  "id": "grammar-nouns",
+  "categoryId": "words",
+  "title": "名词",
+  "category": "词性",
+  "scene": "both",
+  "description": "练习用名词表示人、事物、地点和抽象概念。",
+  "items": [
+    {
+      "id": "grammar-nouns-01",
+      "text": "My sister paints.",
+      "meaning": "我姐姐画画。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "My sister",
+          "note": "sister 指人，作主语。"
+        },
+        {
+          "phrase": "paints.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "sister"
+      ]
+    },
+    {
+      "id": "grammar-nouns-02",
+      "text": "We need a ladder.",
+      "meaning": "我们需要一把梯子。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "a ladder.",
+          "note": "ladder 指物，作宾语。"
+        }
+      ],
+      "recallBlanks": [
+        "ladder"
+      ]
+    },
+    {
+      "id": "grammar-nouns-03",
+      "text": "The library closes at six.",
+      "meaning": "图书馆六点关门。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "The library",
+          "note": "library 指地点。"
+        },
+        {
+          "phrase": "closes at six.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "library"
+      ]
+    },
+    {
+      "id": "grammar-nouns-04",
+      "text": "He is a nurse.",
+      "meaning": "他是一名护士。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "He is",
+          "note": ""
+        },
+        {
+          "phrase": "a nurse.",
+          "note": "nurse 说明职业。"
+        }
+      ],
+      "recallBlanks": [
+        "nurse"
+      ]
+    },
+    {
+      "id": "grammar-nouns-05",
+      "text": "Her advice helped me.",
+      "meaning": "她的建议帮了我。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "Her advice",
+          "note": "advice 表示抽象概念，不可数。"
+        },
+        {
+          "phrase": "helped me.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "advice"
+      ]
+    },
+    {
+      "id": "grammar-nouns-06",
+      "text": "Three buses arrived together.",
+      "meaning": "三辆公交车同时到站。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "Three buses",
+          "note": "bus 的复数加 es。"
+        },
+        {
+          "phrase": "arrived together.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "buses"
+      ]
+    },
+    {
+      "id": "grammar-nouns-07",
+      "text": "Please save the file before lunch.",
+      "meaning": "请在午饭前保存文件。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "Please save",
+          "note": ""
+        },
+        {
+          "phrase": "the file",
+          "note": "file 是 save 的宾语。"
+        },
+        {
+          "phrase": "before lunch.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "file"
+      ]
+    },
+    {
+      "id": "grammar-nouns-08",
+      "text": "The team chose a new leader.",
+      "meaning": "团队选了一位新负责人。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "The team",
+          "note": "team 表示一个集体。"
+        },
+        {
+          "phrase": "chose a new leader.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "team"
+      ]
+    },
+    {
+      "id": "grammar-nouns-09",
+      "text": "We discussed the cost of the upgrade.",
+      "meaning": "我们讨论了升级费用。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "We discussed",
+          "note": ""
+        },
+        {
+          "phrase": "the cost",
+          "note": "cost 是名词短语的中心词。"
+        },
+        {
+          "phrase": "of the upgrade.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "cost"
+      ]
+    },
+    {
+      "id": "grammar-nouns-10",
+      "text": "The failure of one disk delayed the backup.",
+      "meaning": "一块磁盘的故障延误了备份。",
+      "contextTag": "名词",
+      "chunks": [
+        {
+          "phrase": "The failure",
+          "note": "failure 是 fail 对应的名词。"
+        },
+        {
+          "phrase": "of one disk",
+          "note": ""
+        },
+        {
+          "phrase": "delayed the backup.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "failure"
+      ]
+    }
+  ]
+}

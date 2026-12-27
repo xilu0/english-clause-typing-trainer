@@ -1,0 +1,200 @@
+{
+  "id": "grammar-pronouns",
+  "categoryId": "words",
+  "title": "代词",
+  "category": "词性",
+  "scene": "both",
+  "description": "代词用来指代人或事物。作主语和宾语时，形式可能不同。",
+  "items": [
+    {
+      "id": "grammar-pronouns-01",
+      "text": "She is here.",
+      "meaning": "她在这里。",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "She",
+          "note": "She 作主语。"
+        },
+        {
+          "phrase": "is here.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "she"
+      ]
+    },
+    {
+      "id": "grammar-pronouns-02",
+      "text": "Call him today.",
+      "meaning": "今天给他打电话。",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "Call him",
+          "note": "him 作宾语。"
+        },
+        {
+          "phrase": "today.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "him"
+      ]
+    },
+    {
+      "id": "grammar-pronouns-03",
+      "text": "They know us.",
+      "meaning": "他们认识我们。",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "They",
+          "note": "They 指多个人。"
+        },
+        {
+          "phrase": "know us.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "they"
+      ]
+    },
+    {
+      "id": "grammar-pronouns-04",
+      "text": "The blue one is mine.",
+      "meaning": "蓝色的那个是我的。",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "The blue one",
+          "note": ""
+        },
+        {
+          "phrase": "is mine.",
+          "note": "mine 可以单独表示我的东西。"
+        }
+      ],
+      "recallBlanks": [
+        "mine"
+      ]
+    },
+    {
+      "id": "grammar-pronouns-05",
+      "text": "Help yourself to some fruit.",
+      "meaning": "随便吃点水果吧。",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "Help yourself",
+          "note": "yourself 指向听话的人。"
+        },
+        {
+          "phrase": "to some fruit.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "yourself"
+      ]
+    },
+    {
+      "id": "grammar-pronouns-06",
+      "text": "We invited them.",
+      "meaning": "我们邀请了他们。",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": "We 作主语，them 作宾语。"
+        },
+        {
+          "phrase": "invited them.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "we"
+      ]
+    },
+    {
+      "id": "grammar-pronouns-07",
+      "text": "Can you send it to me?",
+      "meaning": "你能把它发给我吗？",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "Can you send it",
+          "note": "it 代替前面提到的事物。"
+        },
+        {
+          "phrase": "to me?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "it"
+      ]
+    },
+    {
+      "id": "grammar-pronouns-08",
+      "text": "Someone left a bag here.",
+      "meaning": "有人把包落在这里了。",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "Someone",
+          "note": "Someone 是不定代词。"
+        },
+        {
+          "phrase": "left a bag here.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "someone"
+      ]
+    },
+    {
+      "id": "grammar-pronouns-09",
+      "text": "The developers fixed it themselves.",
+      "meaning": "开发人员自己修好了它。",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "The developers",
+          "note": ""
+        },
+        {
+          "phrase": "fixed it themselves.",
+          "note": "themselves 强调亲自动手。"
+        }
+      ],
+      "recallBlanks": [
+        "themselves"
+      ]
+    },
+    {
+      "id": "grammar-pronouns-10",
+      "text": "Neither of the two files is empty.",
+      "meaning": "两个文件都不是空的。",
+      "contextTag": "代词",
+      "chunks": [
+        {
+          "phrase": "Neither of the two files",
+          "note": "Neither 代指两者中的任何一个，表示否定。"
+        },
+        {
+          "phrase": "is empty.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "neither"
+      ]
+    }
+  ]
+}

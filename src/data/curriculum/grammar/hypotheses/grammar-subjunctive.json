@@ -1,0 +1,200 @@
+{
+  "id": "grammar-subjunctive",
+  "categoryId": "hypotheses",
+  "title": "虚拟语气的基本用法",
+  "category": "虚拟语气",
+  "scene": "both",
+  "description": "用假设形式表达与现在或过去事实不同的情况。注意条件从句和主句的动词形式。",
+  "items": [
+    {
+      "id": "grammar-subjunctive-01",
+      "text": "I wish I knew.",
+      "meaning": "真希望我知道。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "I wish",
+          "note": ""
+        },
+        {
+          "phrase": "I knew.",
+          "note": "knew 表示与现在不同的愿望。"
+        }
+      ],
+      "recallBlanks": [
+        "knew"
+      ]
+    },
+    {
+      "id": "grammar-subjunctive-02",
+      "text": "If I were you, I would ask.",
+      "meaning": "如果我是你，我会问问。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "If I were you,",
+          "note": "were 表示非真实假设。"
+        },
+        {
+          "phrase": "I would ask.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were"
+      ]
+    },
+    {
+      "id": "grammar-subjunctive-03",
+      "text": "I wish it were Friday.",
+      "meaning": "真希望今天是周五。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "I wish",
+          "note": ""
+        },
+        {
+          "phrase": "it were Friday.",
+          "note": "were 表示现在并非周五。"
+        }
+      ],
+      "recallBlanks": [
+        "were"
+      ]
+    },
+    {
+      "id": "grammar-subjunctive-04",
+      "text": "If I had time, I would travel.",
+      "meaning": "如果有时间，我就会去旅行。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "If I had time,",
+          "note": ""
+        },
+        {
+          "phrase": "I would travel.",
+          "note": "would 表示假设的结果。"
+        }
+      ],
+      "recallBlanks": [
+        "would"
+      ]
+    },
+    {
+      "id": "grammar-subjunctive-05",
+      "text": "If she lived closer, we could meet more often.",
+      "meaning": "如果她住得近些，我们就能常见面了。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "If she lived closer,",
+          "note": "lived 表示与现在不同的情况。"
+        },
+        {
+          "phrase": "we could meet more often.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "lived"
+      ]
+    },
+    {
+      "id": "grammar-subjunctive-06",
+      "text": "I wish I had listened.",
+      "meaning": "真希望当初我听了劝。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "I wish",
+          "note": ""
+        },
+        {
+          "phrase": "I had listened.",
+          "note": "had listened 表示对过去的遗憾。"
+        }
+      ],
+      "recallBlanks": [
+        "had"
+      ]
+    },
+    {
+      "id": "grammar-subjunctive-07",
+      "text": "If the server were faster, this would take less time.",
+      "meaning": "如果服务器更快，这就会少花些时间。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "If the server were faster,",
+          "note": "were 表示对当前性能的假设。"
+        },
+        {
+          "phrase": "this would take less time.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were"
+      ]
+    },
+    {
+      "id": "grammar-subjunctive-08",
+      "text": "We could have saved time if we had planned ahead.",
+      "meaning": "如果提前规划，我们本来可以节省时间。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "We could have saved time",
+          "note": "could have 加过去分词表示过去未实现的可能。"
+        },
+        {
+          "phrase": "if we had planned ahead.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "could"
+      ]
+    },
+    {
+      "id": "grammar-subjunctive-09",
+      "text": "If I had seen the alert, I would have called you.",
+      "meaning": "如果我当时看到了警报，就会给你打电话。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "If I had seen the alert,",
+          "note": "过去的非真实条件用过去完成时。"
+        },
+        {
+          "phrase": "I would have called you.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had"
+      ]
+    },
+    {
+      "id": "grammar-subjunctive-10",
+      "text": "If we had tested earlier, we would have found the bug sooner.",
+      "meaning": "如果我们早点测试，就能更早发现缺陷。",
+      "contextTag": "虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "If we had tested earlier,",
+          "note": ""
+        },
+        {
+          "phrase": "we would have found the bug sooner.",
+          "note": "would have 加过去分词表示过去未发生的结果。"
+        }
+      ],
+      "recallBlanks": [
+        "would"
+      ]
+    }
+  ]
+}

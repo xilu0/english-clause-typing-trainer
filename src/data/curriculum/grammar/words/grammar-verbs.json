@@ -1,0 +1,216 @@
+{
+  "id": "grammar-verbs",
+  "categoryId": "words",
+  "title": "动词",
+  "category": "词性",
+  "scene": "both",
+  "description": "用动词描述动作、变化和状态，注意主语和时间。",
+  "items": [
+    {
+      "id": "grammar-verbs-01",
+      "text": "Birds fly.",
+      "meaning": "鸟会飞。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "Birds",
+          "note": ""
+        },
+        {
+          "phrase": "fly.",
+          "note": "fly 说明动作。"
+        }
+      ],
+      "recallBlanks": [
+        "fly"
+      ]
+    },
+    {
+      "id": "grammar-verbs-02",
+      "text": "Tom smiles a lot.",
+      "meaning": "汤姆经常微笑。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "Tom",
+          "note": ""
+        },
+        {
+          "phrase": "smiles a lot.",
+          "note": "单数第三人称加 s。"
+        }
+      ],
+      "recallBlanks": [
+        "smiles"
+      ]
+    },
+    {
+      "id": "grammar-verbs-03",
+      "text": "I know the answer.",
+      "meaning": "我知道答案。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "know the answer.",
+          "note": "know 表示认知状态。"
+        }
+      ],
+      "recallBlanks": [
+        "know"
+      ]
+    },
+    {
+      "id": "grammar-verbs-04",
+      "text": "The sky turned gray.",
+      "meaning": "天空变灰了。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "The sky",
+          "note": ""
+        },
+        {
+          "phrase": "turned gray.",
+          "note": "turned 表示状态变化。"
+        }
+      ],
+      "recallBlanks": [
+        "turned"
+      ]
+    },
+    {
+      "id": "grammar-verbs-05",
+      "text": "We built a small shed.",
+      "meaning": "我们搭了一间小棚屋。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "built a small shed.",
+          "note": "built 是 build 的过去式。"
+        }
+      ],
+      "recallBlanks": [
+        "built"
+      ]
+    },
+    {
+      "id": "grammar-verbs-06",
+      "text": "Please check the address.",
+      "meaning": "请核对地址。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "Please check",
+          "note": "祈使句用动词原形。"
+        },
+        {
+          "phrase": "the address.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "check"
+      ]
+    },
+    {
+      "id": "grammar-verbs-07",
+      "text": "The app stores data locally.",
+      "meaning": "这个应用在本地存储数据。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "The app",
+          "note": ""
+        },
+        {
+          "phrase": "stores data locally.",
+          "note": "stores 后接宾语 data。"
+        }
+      ],
+      "recallBlanks": [
+        "stores"
+      ]
+    },
+    {
+      "id": "grammar-verbs-08",
+      "text": "My phone stopped working yesterday.",
+      "meaning": "我的手机昨天坏了。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "My phone",
+          "note": ""
+        },
+        {
+          "phrase": "stopped working",
+          "note": "stop 后接动词的-ing 形式表示停止做某事。"
+        },
+        {
+          "phrase": "yesterday.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "working"
+      ]
+    },
+    {
+      "id": "grammar-verbs-09",
+      "text": "We plan to release the update tonight.",
+      "meaning": "我们计划今晚发布更新。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "We plan",
+          "note": ""
+        },
+        {
+          "phrase": "to release",
+          "note": "plan 后接 to 和动词原形。"
+        },
+        {
+          "phrase": "the update",
+          "note": ""
+        },
+        {
+          "phrase": "tonight.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "release"
+      ]
+    },
+    {
+      "id": "grammar-verbs-10",
+      "text": "The service restarts when a request times out.",
+      "meaning": "请求超时时，服务会重启。",
+      "contextTag": "动词",
+      "chunks": [
+        {
+          "phrase": "The service",
+          "note": ""
+        },
+        {
+          "phrase": "restarts",
+          "note": "restarts 是主句的谓语动词。"
+        },
+        {
+          "phrase": "when a request times out.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "restarts"
+      ]
+    }
+  ]
+}

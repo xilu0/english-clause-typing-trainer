@@ -1,0 +1,200 @@
+{
+  "id": "grammar-only-inversion",
+  "categoryId": "patterns",
+  "title": "限制性短语倒装",
+  "category": "句型",
+  "scene": "both",
+  "description": "练习 Only 和 Not until 置于句首时的主句倒装。",
+  "items": [
+    {
+      "id": "grammar-only-inversion-01",
+      "text": "Only then did I understand.",
+      "meaning": "直到那时我才明白。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only then",
+          "note": ""
+        },
+        {
+          "phrase": "did I understand.",
+          "note": "Only then 后提前 did。"
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-only-inversion-02",
+      "text": "Only here can we see the sea.",
+      "meaning": "只有在这里我们才能看到大海。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only here",
+          "note": ""
+        },
+        {
+          "phrase": "can we see the sea.",
+          "note": "地点受限，can 提前。"
+        }
+      ],
+      "recallBlanks": [
+        "can"
+      ]
+    },
+    {
+      "id": "grammar-only-inversion-03",
+      "text": "Only now am I ready.",
+      "meaning": "直到现在我才准备好。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only now",
+          "note": ""
+        },
+        {
+          "phrase": "am I ready.",
+          "note": "be 动词提前。"
+        }
+      ],
+      "recallBlanks": [
+        "am"
+      ]
+    },
+    {
+      "id": "grammar-only-inversion-04",
+      "text": "Only on Sundays does the shop close early.",
+      "meaning": "商店只在周日提前关门。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only on Sundays",
+          "note": ""
+        },
+        {
+          "phrase": "does the shop close early.",
+          "note": "does 后用 close 原形。"
+        }
+      ],
+      "recallBlanks": [
+        "does"
+      ]
+    },
+    {
+      "id": "grammar-only-inversion-05",
+      "text": "Only by practicing can you improve.",
+      "meaning": "只有通过练习你才能进步。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only by practicing",
+          "note": ""
+        },
+        {
+          "phrase": "can you improve.",
+          "note": "Only by 引出方式。"
+        }
+      ],
+      "recallBlanks": [
+        "can"
+      ]
+    },
+    {
+      "id": "grammar-only-inversion-06",
+      "text": "Only after dinner did she open the letter.",
+      "meaning": "晚饭后她才打开信。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only after dinner",
+          "note": ""
+        },
+        {
+          "phrase": "did she open the letter.",
+          "note": "只有主句倒装。"
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-only-inversion-07",
+      "text": "Not until midnight did the train arrive.",
+      "meaning": "火车直到午夜才到。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Not until midnight",
+          "note": ""
+        },
+        {
+          "phrase": "did the train arrive.",
+          "note": "Not until 引出时间界限。"
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-only-inversion-08",
+      "text": "Only when I zoomed in could I read the label.",
+      "meaning": "我放大后才看清标签。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only when I zoomed in",
+          "note": ""
+        },
+        {
+          "phrase": "could I read the label.",
+          "note": "when 从句保持陈述语序。"
+        }
+      ],
+      "recallBlanks": [
+        "could"
+      ]
+    },
+    {
+      "id": "grammar-only-inversion-09",
+      "text": "Only if the tests pass will we deploy the update.",
+      "meaning": "只有测试通过我们才会部署更新。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only if the tests pass",
+          "note": ""
+        },
+        {
+          "phrase": "will we deploy the update.",
+          "note": "will 提前到主句主语前。"
+        }
+      ],
+      "recallBlanks": [
+        "will"
+      ]
+    },
+    {
+      "id": "grammar-only-inversion-10",
+      "text": "Not until the traffic dropped did the server recover.",
+      "meaning": "直到流量下降，服务器才恢复正常。",
+      "contextTag": "限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Not until the traffic dropped",
+          "note": ""
+        },
+        {
+          "phrase": "did the server recover.",
+          "note": "did 后接 recover 原形。"
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    }
+  ]
+}

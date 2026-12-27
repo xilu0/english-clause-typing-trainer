@@ -1,0 +1,200 @@
+{
+  "id": "grammar-participles",
+  "categoryId": "nonfinite",
+  "title": "分词",
+  "category": "非谓语动词",
+  "scene": "both",
+  "description": "现在分词常表示主动或进行，过去分词常表示被动或完成。分词可以描述状态，也可以补充动作背景。",
+  "items": [
+    {
+      "id": "grammar-participles-01",
+      "text": "Look at the falling leaves.",
+      "meaning": "看那些正在飘落的叶子。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "Look at",
+          "note": ""
+        },
+        {
+          "phrase": "the falling leaves.",
+          "note": "falling 表示正在落下。"
+        }
+      ],
+      "recallBlanks": [
+        "falling"
+      ]
+    },
+    {
+      "id": "grammar-participles-02",
+      "text": "Sweep up the fallen leaves.",
+      "meaning": "把落叶扫起来。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "Sweep up",
+          "note": ""
+        },
+        {
+          "phrase": "the fallen leaves.",
+          "note": "fallen 表示已经落下。"
+        }
+      ],
+      "recallBlanks": [
+        "fallen"
+      ]
+    },
+    {
+      "id": "grammar-participles-03",
+      "text": "The story was boring.",
+      "meaning": "这个故事很无聊。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "The story was",
+          "note": ""
+        },
+        {
+          "phrase": "boring.",
+          "note": "boring 表示令人无聊。"
+        }
+      ],
+      "recallBlanks": [
+        "boring"
+      ]
+    },
+    {
+      "id": "grammar-participles-04",
+      "text": "The children looked bored.",
+      "meaning": "孩子们看起来很无聊。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "The children looked",
+          "note": ""
+        },
+        {
+          "phrase": "bored.",
+          "note": "bored 表示感到无聊。"
+        }
+      ],
+      "recallBlanks": [
+        "bored"
+      ]
+    },
+    {
+      "id": "grammar-participles-05",
+      "text": "I heard someone singing.",
+      "meaning": "我听见有人在唱歌。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "I heard",
+          "note": ""
+        },
+        {
+          "phrase": "someone singing.",
+          "note": "singing 说明正在发生的动作。"
+        }
+      ],
+      "recallBlanks": [
+        "singing"
+      ]
+    },
+    {
+      "id": "grammar-participles-06",
+      "text": "We replaced the broken lock.",
+      "meaning": "我们换掉了坏锁。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "We replaced",
+          "note": ""
+        },
+        {
+          "phrase": "the broken lock.",
+          "note": "broken 表示损坏后的状态。"
+        }
+      ],
+      "recallBlanks": [
+        "broken"
+      ]
+    },
+    {
+      "id": "grammar-participles-07",
+      "text": "Opening the file, I noticed a warning.",
+      "meaning": "打开文件时，我注意到一条警告。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "Opening the file,",
+          "note": "Opening 的动作执行者是 I。"
+        },
+        {
+          "phrase": "I noticed a warning.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "opening"
+      ]
+    },
+    {
+      "id": "grammar-participles-08",
+      "text": "The data stored here is private.",
+      "meaning": "存在这里的数据是私密的。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "The data stored here",
+          "note": "stored 表示数据被存储。"
+        },
+        {
+          "phrase": "is private.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "stored"
+      ]
+    },
+    {
+      "id": "grammar-participles-09",
+      "text": "Written in Python, the tool runs on Linux.",
+      "meaning": "这个工具用 Python 编写，可以在 Linux 上运行。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "Written in Python,",
+          "note": "Written 说明工具是被编写的。"
+        },
+        {
+          "phrase": "the tool runs on Linux.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "written"
+      ]
+    },
+    {
+      "id": "grammar-participles-10",
+      "text": "Having checked the logs, we restarted the service.",
+      "meaning": "检查完日志后，我们重启了服务。",
+      "contextTag": "分词",
+      "chunks": [
+        {
+          "phrase": "Having checked the logs,",
+          "note": "Having 加过去分词表示先完成的动作。"
+        },
+        {
+          "phrase": "we restarted the service.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "having"
+      ]
+    }
+  ]
+}

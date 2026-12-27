@@ -27,16 +27,46 @@ test('search prefers exact titles and keeps dictionary abbreviations distinct', 
   assert.equal(titles('  ').length, grammar.lessons.length)
 })
 
-test('every clause and modifier practice module has a concept in its category', () => {
+test('the module picker follows the concept directory and keeps mixed review last', () => {
+  const groups = curriculum.categories.find(category => category.id === 'grammar')!.children!
+  assert.deepEqual(groups.map(({ id, title }) => ({ id, title })), [
+    ...grammar.categories.map(({ id, titleZh }) => ({ id, title: titleZh })),
+    { id: 'basics', title: '综合练习' },
+  ])
+  const clauses = groups.find(group => group.id === 'clauses')!
+  assert.deepEqual(clauses.children?.map(group => group.id), ['nominal', 'relative', 'adverbial'])
+})
+
+test('each grammar concept has its own practice module and mixed review stays separate', () => {
+  const lessons = new Map(grammar.lessons.map(lesson => [lesson.practiceModuleId, lesson]))
+  assert.equal(lessons.size, grammar.lessons.length)
+  assert.ok(lessons.size >= 67)
+  let reviewCount = 0
   for (const path of curriculum.modules) {
-    if (!path.startsWith('grammar/') || path.startsWith('grammar/basics/')) continue
+    const [root, category] = path.split('/')
+    if (root !== 'grammar') continue
     const url = new URL('../src/data/curriculum/' + path, import.meta.url)
-    const { title, categoryId } = JSON.parse(readFileSync(url, 'utf8'))
-    const group = categoryId === 'modifiers' ? 'modifiers' : 'clauses'
-    assert.ok(grammar.lessons.some((lesson) =>
-      lesson.categoryId === group && lesson.titleZh === title,
-    ), title)
+    const { id, title, items } = JSON.parse(readFileSync(url, 'utf8'))
+    if (category === 'basics') {
+      assert.ok(!lessons.has(id))
+      reviewCount += items.length
+      continue
+    }
+    const lesson = lessons.get(id)
+    assert.equal(lesson?.categoryId, category, title)
+    assert.equal(lesson?.titleZh, title)
+    assert.ok(items.length >= 10, title)
+    lessons.delete(id)
   }
+  assert.equal(lessons.size, 0)
+  assert.equal(reviewCount, 34)
+})
+
+test('new grammar topics can be found by Chinese name or English term', () => {
+  assert.equal(titles('SVO')[0], '主谓宾')
+  assert.equal(titles('present perfect')[0], '现在完成时')
+  assert.equal(titles('被动语态')[0], '主动语态与被动语态')
+  assert.equal(titles('不定式')[0], '不定式')
 })
 
 test('the guide covers the basic grammar and special sentence patterns', () => {

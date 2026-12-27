@@ -1,0 +1,208 @@
+{
+  "id": "grammar-determiners",
+  "categoryId": "words",
+  "title": "限定词",
+  "category": "词性",
+  "scene": "both",
+  "description": "用限定词说明所指对象、所属关系和数量。",
+  "items": [
+    {
+      "id": "grammar-determiners-01",
+      "text": "This book is mine.",
+      "meaning": "这本书是我的。",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "This book",
+          "note": "this 指近处的单数事物。"
+        },
+        {
+          "phrase": "is mine.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "this"
+      ]
+    },
+    {
+      "id": "grammar-determiners-02",
+      "text": "Those shoes look new.",
+      "meaning": "那些鞋看起来很新。",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "Those shoes",
+          "note": "those 后接复数名词。"
+        },
+        {
+          "phrase": "look new.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "those"
+      ]
+    },
+    {
+      "id": "grammar-determiners-03",
+      "text": "Where is your coat?",
+      "meaning": "你的外套在哪里？",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "Where is",
+          "note": ""
+        },
+        {
+          "phrase": "your coat?",
+          "note": "your 放在名词前表示所属。"
+        }
+      ],
+      "recallBlanks": [
+        "your"
+      ]
+    },
+    {
+      "id": "grammar-determiners-04",
+      "text": "We need some water.",
+      "meaning": "我们需要一些水。",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "some water.",
+          "note": "some 可限定不可数名词。"
+        }
+      ],
+      "recallBlanks": [
+        "some"
+      ]
+    },
+    {
+      "id": "grammar-determiners-05",
+      "text": "Do you have any questions?",
+      "meaning": "你有什么问题吗？",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "Do you have",
+          "note": ""
+        },
+        {
+          "phrase": "any questions?",
+          "note": "疑问句中用 any 询问是否有。"
+        }
+      ],
+      "recallBlanks": [
+        "any"
+      ]
+    },
+    {
+      "id": "grammar-determiners-06",
+      "text": "Each student gets a key.",
+      "meaning": "每个学生都能拿到一把钥匙。",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "Each student",
+          "note": "each 后接单数名词。"
+        },
+        {
+          "phrase": "gets a key.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "each"
+      ]
+    },
+    {
+      "id": "grammar-determiners-07",
+      "text": "Both tests passed.",
+      "meaning": "两项测试都通过了。",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "Both tests",
+          "note": "both 表示两者都。"
+        },
+        {
+          "phrase": "passed.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "both"
+      ]
+    },
+    {
+      "id": "grammar-determiners-08",
+      "text": "There is little time left.",
+      "meaning": "剩下的时间很少了。",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "There is",
+          "note": ""
+        },
+        {
+          "phrase": "little time",
+          "note": "little 修饰不可数名词，表示几乎没有。"
+        },
+        {
+          "phrase": "left.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "little"
+      ]
+    },
+    {
+      "id": "grammar-determiners-09",
+      "text": "Neither option solves the problem.",
+      "meaning": "两个选项都解决不了问题。",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "Neither option",
+          "note": "neither 表示两者都不。"
+        },
+        {
+          "phrase": "solves the problem.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "neither"
+      ]
+    },
+    {
+      "id": "grammar-determiners-10",
+      "text": "We reviewed every change before the release.",
+      "meaning": "发布前我们检查了每一处改动。",
+      "contextTag": "限定词",
+      "chunks": [
+        {
+          "phrase": "We reviewed",
+          "note": ""
+        },
+        {
+          "phrase": "every change",
+          "note": "every 强调逐一覆盖。"
+        },
+        {
+          "phrase": "before the release.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "every"
+      ]
+    }
+  ]
+}

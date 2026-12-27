@@ -1,0 +1,208 @@
+{
+  "id": "grammar-linking",
+  "categoryId": "basic-patterns",
+  "title": "主系表",
+  "category": "基本句型",
+  "scene": "both",
+  "description": "系动词把主语和表语连起来。表语说明主语的身份、状态或变化。",
+  "items": [
+    {
+      "id": "grammar-linking-01",
+      "text": "I am ready.",
+      "meaning": "我准备好了。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "I am",
+          "note": ""
+        },
+        {
+          "phrase": "ready.",
+          "note": "ready 表示状态。"
+        }
+      ],
+      "recallBlanks": [
+        "ready"
+      ]
+    },
+    {
+      "id": "grammar-linking-02",
+      "text": "She is a doctor.",
+      "meaning": "她是医生。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "She is",
+          "note": ""
+        },
+        {
+          "phrase": "a doctor.",
+          "note": "doctor 说明身份。"
+        }
+      ],
+      "recallBlanks": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "grammar-linking-03",
+      "text": "The tea tastes sweet.",
+      "meaning": "茶尝起来很甜。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "The tea tastes",
+          "note": ""
+        },
+        {
+          "phrase": "sweet.",
+          "note": "tastes 后接形容词。"
+        }
+      ],
+      "recallBlanks": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "grammar-linking-04",
+      "text": "You look tired.",
+      "meaning": "你看起来很累。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "You look",
+          "note": ""
+        },
+        {
+          "phrase": "tired.",
+          "note": "tired 描述主语。"
+        }
+      ],
+      "recallBlanks": [
+        "tired"
+      ]
+    },
+    {
+      "id": "grammar-linking-05",
+      "text": "The room became quiet.",
+      "meaning": "房间安静下来了。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "The room became",
+          "note": ""
+        },
+        {
+          "phrase": "quiet.",
+          "note": "became 表示变化。"
+        }
+      ],
+      "recallBlanks": [
+        "quiet"
+      ]
+    },
+    {
+      "id": "grammar-linking-06",
+      "text": "The plan sounds reasonable.",
+      "meaning": "这个计划听起来合理。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "The plan sounds",
+          "note": ""
+        },
+        {
+          "phrase": "reasonable.",
+          "note": "sounds 连接主语和评价。"
+        }
+      ],
+      "recallBlanks": [
+        "reasonable"
+      ]
+    },
+    {
+      "id": "grammar-linking-07",
+      "text": "The screen went black.",
+      "meaning": "屏幕变黑了。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "The screen went",
+          "note": ""
+        },
+        {
+          "phrase": "black.",
+          "note": "went 在这里表示变成。"
+        }
+      ],
+      "recallBlanks": [
+        "black"
+      ]
+    },
+    {
+      "id": "grammar-linking-08",
+      "text": "Our main concern is cost.",
+      "meaning": "我们最关心的是成本。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "Our main concern",
+          "note": ""
+        },
+        {
+          "phrase": "is cost.",
+          "note": "cost 是名词表语。"
+        }
+      ],
+      "recallBlanks": [
+        "cost"
+      ]
+    },
+    {
+      "id": "grammar-linking-09",
+      "text": "The connection remained stable all night.",
+      "meaning": "连接整晚保持稳定。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "The connection remained",
+          "note": ""
+        },
+        {
+          "phrase": "stable",
+          "note": "remained 表示状态持续。"
+        },
+        {
+          "phrase": "all night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "stable"
+      ]
+    },
+    {
+      "id": "grammar-linking-10",
+      "text": "The results seem consistent with our earlier tests.",
+      "meaning": "结果似乎与之前的测试一致。",
+      "contextTag": "主系表",
+      "chunks": [
+        {
+          "phrase": "The results seem",
+          "note": ""
+        },
+        {
+          "phrase": "consistent",
+          "note": "consistent 和后面的介词短语一起作表语。"
+        },
+        {
+          "phrase": "with our earlier tests.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "consistent"
+      ]
+    }
+  ]
+}

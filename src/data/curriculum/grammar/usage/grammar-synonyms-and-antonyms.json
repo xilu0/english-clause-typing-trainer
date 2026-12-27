@@ -1,0 +1,200 @@
+{
+  "id": "grammar-synonyms-and-antonyms",
+  "categoryId": "usage",
+  "title": "同义词和反义词",
+  "category": "词义与用法",
+  "scene": "both",
+  "description": "比较近义词和反义词，注意语境与搭配。",
+  "items": [
+    {
+      "id": "grammar-synonyms-and-antonyms-01",
+      "text": "Big and large are synonyms.",
+      "meaning": "big 和 large 是近义词。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "Big and large",
+          "note": ""
+        },
+        {
+          "phrase": "are synonyms.",
+          "note": "synonyms 表示意思相近的词。"
+        }
+      ],
+      "recallBlanks": [
+        "synonyms"
+      ]
+    },
+    {
+      "id": "grammar-synonyms-and-antonyms-02",
+      "text": "Hot and cold are opposites.",
+      "meaning": "hot 和 cold 意思相反。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "Hot and cold",
+          "note": ""
+        },
+        {
+          "phrase": "are opposites.",
+          "note": "opposites 表示相反的事物或词。"
+        }
+      ],
+      "recallBlanks": [
+        "opposites"
+      ]
+    },
+    {
+      "id": "grammar-synonyms-and-antonyms-03",
+      "text": "The opposite of empty is full.",
+      "meaning": "empty 的反义词是 full。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "The opposite of empty",
+          "note": ""
+        },
+        {
+          "phrase": "is full.",
+          "note": "full 表示装满的。"
+        }
+      ],
+      "recallBlanks": [
+        "full"
+      ]
+    },
+    {
+      "id": "grammar-synonyms-and-antonyms-04",
+      "text": "Fast can mean quick.",
+      "meaning": "fast 可以表示快速的。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "Fast can mean",
+          "note": ""
+        },
+        {
+          "phrase": "quick.",
+          "note": "两词都可形容速度快。"
+        }
+      ],
+      "recallBlanks": [
+        "quick"
+      ]
+    },
+    {
+      "id": "grammar-synonyms-and-antonyms-05",
+      "text": "Buy and sell are antonyms.",
+      "meaning": "buy 和 sell 互为反义词。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "Buy and sell",
+          "note": ""
+        },
+        {
+          "phrase": "are antonyms.",
+          "note": "antonyms 指反义词。"
+        }
+      ],
+      "recallBlanks": [
+        "antonyms"
+      ]
+    },
+    {
+      "id": "grammar-synonyms-and-antonyms-06",
+      "text": "The room was quiet but not silent.",
+      "meaning": "房间很安静，但并非毫无声音。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "The room was quiet",
+          "note": ""
+        },
+        {
+          "phrase": "but not silent.",
+          "note": "silent 比 quiet 更强调无声。"
+        }
+      ],
+      "recallBlanks": [
+        "silent"
+      ]
+    },
+    {
+      "id": "grammar-synonyms-and-antonyms-07",
+      "text": "A small change can have a big impact.",
+      "meaning": "小改动也可能产生很大影响。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "A small change",
+          "note": ""
+        },
+        {
+          "phrase": "can have a big impact.",
+          "note": "small 与 big 形成对比。"
+        }
+      ],
+      "recallBlanks": [
+        "big"
+      ]
+    },
+    {
+      "id": "grammar-synonyms-and-antonyms-08",
+      "text": "We need to reduce costs, not increase them.",
+      "meaning": "我们需要降低成本，而非提高成本。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "We need to reduce costs,",
+          "note": ""
+        },
+        {
+          "phrase": "not increase them.",
+          "note": "increase 和 reduce 方向相反。"
+        }
+      ],
+      "recallBlanks": [
+        "increase"
+      ]
+    },
+    {
+      "id": "grammar-synonyms-and-antonyms-09",
+      "text": "In this message, remove means delete.",
+      "meaning": "在这条消息里，remove 的意思是删除。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "In this message,",
+          "note": ""
+        },
+        {
+          "phrase": "remove means delete.",
+          "note": "在当前语境中两词意思相近。"
+        }
+      ],
+      "recallBlanks": [
+        "delete"
+      ]
+    },
+    {
+      "id": "grammar-synonyms-and-antonyms-10",
+      "text": "The opposite of enabling a feature is disabling it.",
+      "meaning": "启用功能的反向操作是禁用它。",
+      "contextTag": "同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "The opposite of enabling a feature",
+          "note": ""
+        },
+        {
+          "phrase": "is disabling it.",
+          "note": "enable 和 disable 构成反义关系。"
+        }
+      ],
+      "recallBlanks": [
+        "disabling"
+      ]
+    }
+  ]
+}

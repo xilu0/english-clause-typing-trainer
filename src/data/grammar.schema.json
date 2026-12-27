@@ -27,11 +27,12 @@
     "id": { "type": "string", "pattern": "^[a-z]+(?:-[a-z]+)*$" },
     "lesson": {
       "type": "object",
-      "required": ["id", "categoryId", "title", "titleZh", "labels", "explanationZh", "patterns", "check"],
+      "required": ["id", "categoryId", "practiceModuleId", "title", "titleZh", "labels", "explanationZh", "patterns", "check"],
       "additionalProperties": false,
       "properties": {
         "id": { "$ref": "#/definitions/id" },
         "categoryId": { "$ref": "#/definitions/id" },
+        "practiceModuleId": { "$ref": "#/definitions/id" },
         "title": { "$ref": "#/definitions/text" },
         "titleZh": { "$ref": "#/definitions/text" },
         "labels": {

@@ -1,0 +1,224 @@
+{
+  "id": "grammar-emphatic-do",
+  "categoryId": "patterns",
+  "title": "助动词强调",
+  "category": "句型",
+  "scene": "both",
+  "description": "在肯定句中用 do、does 或 did 表示确实如此。",
+  "items": [
+    {
+      "id": "grammar-emphatic-do-01",
+      "text": "I do care.",
+      "meaning": "我真的在乎。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "do care.",
+          "note": "do 加强肯定语气。"
+        }
+      ],
+      "recallBlanks": [
+        "do"
+      ]
+    },
+    {
+      "id": "grammar-emphatic-do-02",
+      "text": "She does sing well.",
+      "meaning": "她唱歌确实很好听。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "She",
+          "note": ""
+        },
+        {
+          "phrase": "does sing well.",
+          "note": "does 后用 sing 原形。"
+        }
+      ],
+      "recallBlanks": [
+        "does"
+      ]
+    },
+    {
+      "id": "grammar-emphatic-do-03",
+      "text": "We did try.",
+      "meaning": "我们确实试过了。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "did try.",
+          "note": "did 强调过去的动作。"
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-emphatic-do-04",
+      "text": "Do come in.",
+      "meaning": "快请进。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "Do",
+          "note": "祈使句中 Do 加强邀请语气。"
+        },
+        {
+          "phrase": "come in.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "do"
+      ]
+    },
+    {
+      "id": "grammar-emphatic-do-05",
+      "text": "He does know the way.",
+      "meaning": "他的确认识路。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "He",
+          "note": ""
+        },
+        {
+          "phrase": "does know the way.",
+          "note": "does 与第三人称单数搭配。"
+        }
+      ],
+      "recallBlanks": [
+        "does"
+      ]
+    },
+    {
+      "id": "grammar-emphatic-do-06",
+      "text": "They do want to help.",
+      "meaning": "他们确实想帮忙。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "They",
+          "note": ""
+        },
+        {
+          "phrase": "do want to help.",
+          "note": "复数主语用 do。"
+        }
+      ],
+      "recallBlanks": [
+        "do"
+      ]
+    },
+    {
+      "id": "grammar-emphatic-do-07",
+      "text": "I did send the email yesterday.",
+      "meaning": "我昨天确实发了邮件。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "did send",
+          "note": "did 后不再用 sent。"
+        },
+        {
+          "phrase": "the email",
+          "note": ""
+        },
+        {
+          "phrase": "yesterday.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-emphatic-do-08",
+      "text": "This fix does reduce memory use.",
+      "meaning": "这项修复确实降低了内存用量。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "This fix",
+          "note": ""
+        },
+        {
+          "phrase": "does reduce",
+          "note": "does 强调修复效果。"
+        },
+        {
+          "phrase": "memory use.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "does"
+      ]
+    },
+    {
+      "id": "grammar-emphatic-do-09",
+      "text": "We do have a backup, but it is old.",
+      "meaning": "我们确实有备份，但它很旧了。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "do have a backup,",
+          "note": "do 强调实义动词 have。"
+        },
+        {
+          "phrase": "but it is old.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "do"
+      ]
+    },
+    {
+      "id": "grammar-emphatic-do-10",
+      "text": "The team did review the code before the release.",
+      "meaning": "团队在发布前确实审查过代码。",
+      "contextTag": "助动词强调",
+      "chunks": [
+        {
+          "phrase": "The team",
+          "note": ""
+        },
+        {
+          "phrase": "did review",
+          "note": "did 回应对过去事实的质疑。"
+        },
+        {
+          "phrase": "the code",
+          "note": ""
+        },
+        {
+          "phrase": "before the release.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    }
+  ]
+}

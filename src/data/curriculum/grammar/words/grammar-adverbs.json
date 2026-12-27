@@ -1,0 +1,204 @@
+{
+  "id": "grammar-adverbs",
+  "categoryId": "words",
+  "title": "副词",
+  "category": "词性",
+  "scene": "both",
+  "description": "练习用副词说明方式、频率、时间和程度。",
+  "items": [
+    {
+      "id": "grammar-adverbs-01",
+      "text": "Please speak slowly.",
+      "meaning": "请慢慢说。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "Please speak",
+          "note": ""
+        },
+        {
+          "phrase": "slowly.",
+          "note": "slowly 说明走路的方式。"
+        }
+      ],
+      "recallBlanks": [
+        "slowly"
+      ]
+    },
+    {
+      "id": "grammar-adverbs-02",
+      "text": "Come here, please.",
+      "meaning": "请到这里来。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "Come",
+          "note": ""
+        },
+        {
+          "phrase": "here,",
+          "note": "here 表示地点。"
+        },
+        {
+          "phrase": "please.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "here"
+      ]
+    },
+    {
+      "id": "grammar-adverbs-03",
+      "text": "We often cook together.",
+      "meaning": "我们经常一起做饭。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "often cook together.",
+          "note": "often 放在实义动词前。"
+        }
+      ],
+      "recallBlanks": [
+        "often"
+      ]
+    },
+    {
+      "id": "grammar-adverbs-04",
+      "text": "He runs fast.",
+      "meaning": "他跑得快。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "He runs",
+          "note": ""
+        },
+        {
+          "phrase": "fast.",
+          "note": "fast 作副词时不加 ly。"
+        }
+      ],
+      "recallBlanks": [
+        "fast"
+      ]
+    },
+    {
+      "id": "grammar-adverbs-05",
+      "text": "I am almost ready.",
+      "meaning": "我快准备好了。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "I am",
+          "note": ""
+        },
+        {
+          "phrase": "almost ready.",
+          "note": "almost 修饰形容词 ready。"
+        }
+      ],
+      "recallBlanks": [
+        "almost"
+      ]
+    },
+    {
+      "id": "grammar-adverbs-06",
+      "text": "She speaks very clearly.",
+      "meaning": "她说话非常清楚。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "She speaks",
+          "note": ""
+        },
+        {
+          "phrase": "very clearly.",
+          "note": "very 修饰副词 clearly。"
+        }
+      ],
+      "recallBlanks": [
+        "very"
+      ]
+    },
+    {
+      "id": "grammar-adverbs-07",
+      "text": "The build finished early.",
+      "meaning": "构建提前完成了。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "The build",
+          "note": ""
+        },
+        {
+          "phrase": "finished early.",
+          "note": "early 说明完成时间。"
+        }
+      ],
+      "recallBlanks": [
+        "early"
+      ]
+    },
+    {
+      "id": "grammar-adverbs-08",
+      "text": "We have already sent the report.",
+      "meaning": "我们已经发出了报告。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "have already sent the report.",
+          "note": "already 放在助动词与过去分词之间。"
+        }
+      ],
+      "recallBlanks": [
+        "already"
+      ]
+    },
+    {
+      "id": "grammar-adverbs-09",
+      "text": "The app automatically saves your changes.",
+      "meaning": "应用会自动保存你的修改。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "The app",
+          "note": ""
+        },
+        {
+          "phrase": "automatically saves your changes.",
+          "note": "automatically 说明保存方式。"
+        }
+      ],
+      "recallBlanks": [
+        "automatically"
+      ]
+    },
+    {
+      "id": "grammar-adverbs-10",
+      "text": "Fortunately, the backup was still intact.",
+      "meaning": "幸运的是，备份仍然完好。",
+      "contextTag": "副词",
+      "chunks": [
+        {
+          "phrase": "Fortunately,",
+          "note": "Fortunately 评价整句话。"
+        },
+        {
+          "phrase": "the backup was still intact.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "fortunately"
+      ]
+    }
+  ]
+}

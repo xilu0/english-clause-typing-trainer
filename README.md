@@ -96,6 +96,7 @@ When adding a module, list its path relative to `src/data/curriculum/` in the `m
 - Use `categories` to define the topics in the module picker. Give each topic a unique ID and title. Add subtopics under `children`.
 - Set `categoryId` to a topic ID. Set the title, card subtitle (`category`), description, and scene (`tech`, `daily`, or `both`).
 - Add 8–25 items per module, except for songs. For songs, use one file per song in `music/` with `categoryId` set to `music`. Include at least one line. Give each repeated line its own ID.
+- For each grammar concept in `src/data/grammar.json`, set `practiceModuleId` to a dedicated module ID. Match the Chinese title and category. Include 10–25 exercises. The mixed review modules in `grammar/basics/` stay separate.
 - Write a short English target using printable ASCII punctuation and ordinary spaces. Add a natural Chinese meaning and a context tag.
 - Split the target into ordered chunks. Joining the phrases with one space must reproduce the exact target. Include punctuation in the phrase. Write a Chinese note for the main teaching point. Other notes may be empty.
 - Choose whole target words for `recallBlanks`. Matching ignores case and masks all occurrences. A hint reveals one occurrence.

@@ -1,0 +1,200 @@
+{
+  "id": "grammar-prepositions",
+  "categoryId": "words",
+  "title": "介词",
+  "category": "词性",
+  "scene": "both",
+  "description": "用介词表示时间、地点、方向和关系。",
+  "items": [
+    {
+      "id": "grammar-prepositions-01",
+      "text": "Meet me at noon.",
+      "meaning": "中午来见我。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "Meet me",
+          "note": ""
+        },
+        {
+          "phrase": "at noon.",
+          "note": "at 表示具体时刻。"
+        }
+      ],
+      "recallBlanks": [
+        "at"
+      ]
+    },
+    {
+      "id": "grammar-prepositions-02",
+      "text": "The keys are on the desk.",
+      "meaning": "钥匙在桌上。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "The keys are",
+          "note": ""
+        },
+        {
+          "phrase": "on the desk.",
+          "note": "on 表示在表面上。"
+        }
+      ],
+      "recallBlanks": [
+        "on"
+      ]
+    },
+    {
+      "id": "grammar-prepositions-03",
+      "text": "We live in Shanghai.",
+      "meaning": "我们住在上海。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "We live",
+          "note": ""
+        },
+        {
+          "phrase": "in Shanghai.",
+          "note": "in 表示在城市内。"
+        }
+      ],
+      "recallBlanks": [
+        "in"
+      ]
+    },
+    {
+      "id": "grammar-prepositions-04",
+      "text": "Walk across the bridge.",
+      "meaning": "走过这座桥。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "Walk",
+          "note": ""
+        },
+        {
+          "phrase": "across the bridge.",
+          "note": "across 表示从一边到另一边。"
+        }
+      ],
+      "recallBlanks": [
+        "across"
+      ]
+    },
+    {
+      "id": "grammar-prepositions-05",
+      "text": "She sat between two friends.",
+      "meaning": "她坐在两个朋友中间。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "She sat",
+          "note": ""
+        },
+        {
+          "phrase": "between two friends.",
+          "note": "between 表示在两者之间。"
+        }
+      ],
+      "recallBlanks": [
+        "between"
+      ]
+    },
+    {
+      "id": "grammar-prepositions-06",
+      "text": "I paid for the tickets.",
+      "meaning": "我付了票钱。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "I paid",
+          "note": ""
+        },
+        {
+          "phrase": "for the tickets.",
+          "note": "pay for 表示为某物付款。"
+        }
+      ],
+      "recallBlanks": [
+        "for"
+      ]
+    },
+    {
+      "id": "grammar-prepositions-07",
+      "text": "We depend on this service.",
+      "meaning": "我们依赖这项服务。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "We depend",
+          "note": ""
+        },
+        {
+          "phrase": "on this service.",
+          "note": "depend 与 on 搭配。"
+        }
+      ],
+      "recallBlanks": [
+        "on"
+      ]
+    },
+    {
+      "id": "grammar-prepositions-08",
+      "text": "Send the report to the support team.",
+      "meaning": "把报告发给支持团队。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "Send the report",
+          "note": ""
+        },
+        {
+          "phrase": "to the support team.",
+          "note": "to 引出接收方。"
+        }
+      ],
+      "recallBlanks": [
+        "to"
+      ]
+    },
+    {
+      "id": "grammar-prepositions-09",
+      "text": "Check the logs before restarting the server.",
+      "meaning": "重启服务器之前检查日志。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "Check the logs",
+          "note": ""
+        },
+        {
+          "phrase": "before restarting the server.",
+          "note": "介词 before 后接动名词。"
+        }
+      ],
+      "recallBlanks": [
+        "before"
+      ]
+    },
+    {
+      "id": "grammar-prepositions-10",
+      "text": "We fixed the issue without changing the code.",
+      "meaning": "我们没改代码就解决了问题。",
+      "contextTag": "介词",
+      "chunks": [
+        {
+          "phrase": "We fixed the issue",
+          "note": ""
+        },
+        {
+          "phrase": "without changing the code.",
+          "note": "without 后用动词的-ing 形式。"
+        }
+      ],
+      "recallBlanks": [
+        "without"
+      ]
+    }
+  ]
+}

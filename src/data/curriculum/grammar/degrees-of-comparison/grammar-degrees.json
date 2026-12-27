@@ -1,0 +1,216 @@
+{
+  "id": "grammar-degrees",
+  "categoryId": "degrees-of-comparison",
+  "title": "比较级与最高级",
+  "category": "比较等级",
+  "scene": "both",
+  "description": "比较级用于比较两个对象，最高级用于指出一个范围内最突出的对象。注意不规则变化。",
+  "items": [
+    {
+      "id": "grammar-degrees-01",
+      "text": "I am taller than Sam.",
+      "meaning": "我比萨姆高。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "I am",
+          "note": ""
+        },
+        {
+          "phrase": "taller than Sam.",
+          "note": "tall 加 er。"
+        }
+      ],
+      "recallBlanks": [
+        "taller"
+      ]
+    },
+    {
+      "id": "grammar-degrees-02",
+      "text": "This bag is lighter.",
+      "meaning": "这个包更轻。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "This bag is",
+          "note": ""
+        },
+        {
+          "phrase": "lighter.",
+          "note": "比较对象明确时可省略 than 短语。"
+        }
+      ],
+      "recallBlanks": [
+        "lighter"
+      ]
+    },
+    {
+      "id": "grammar-degrees-03",
+      "text": "Today is hotter than yesterday.",
+      "meaning": "今天比昨天热。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "Today is",
+          "note": ""
+        },
+        {
+          "phrase": "hotter than yesterday.",
+          "note": "hot 双写 t 再加 er。"
+        }
+      ],
+      "recallBlanks": [
+        "hotter"
+      ]
+    },
+    {
+      "id": "grammar-degrees-04",
+      "text": "This is the smallest box.",
+      "meaning": "这是最小的箱子。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "This is",
+          "note": ""
+        },
+        {
+          "phrase": "the smallest box.",
+          "note": "small 加 est。"
+        }
+      ],
+      "recallBlanks": [
+        "smallest"
+      ]
+    },
+    {
+      "id": "grammar-degrees-05",
+      "text": "She is the best player on our team.",
+      "meaning": "她是我们队最好的球员。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "She is",
+          "note": ""
+        },
+        {
+          "phrase": "the best player",
+          "note": "good 的最高级是 best。"
+        },
+        {
+          "phrase": "on our team.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "best"
+      ]
+    },
+    {
+      "id": "grammar-degrees-06",
+      "text": "This test is easier than the last one.",
+      "meaning": "这个测试比上一个简单。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "This test is",
+          "note": ""
+        },
+        {
+          "phrase": "easier than the last one.",
+          "note": "easy 变 y 为 i 再加 er。"
+        }
+      ],
+      "recallBlanks": [
+        "easier"
+      ]
+    },
+    {
+      "id": "grammar-degrees-07",
+      "text": "The new version is more reliable than the old one.",
+      "meaning": "新版本比旧版本更可靠。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "The new version is",
+          "note": ""
+        },
+        {
+          "phrase": "more reliable",
+          "note": "reliable 前加 more。"
+        },
+        {
+          "phrase": "than the old one.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "more"
+      ]
+    },
+    {
+      "id": "grammar-degrees-08",
+      "text": "This is the most expensive option.",
+      "meaning": "这是最贵的选项。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "This is",
+          "note": ""
+        },
+        {
+          "phrase": "the most expensive option.",
+          "note": "expensive 用 most 构成最高级。"
+        }
+      ],
+      "recallBlanks": [
+        "most"
+      ]
+    },
+    {
+      "id": "grammar-degrees-09",
+      "text": "The second solution works better under heavy load.",
+      "meaning": "高负载下第二个方案表现更好。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "The second solution",
+          "note": ""
+        },
+        {
+          "phrase": "works better",
+          "note": "well 的比较级是 better。"
+        },
+        {
+          "phrase": "under heavy load.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "better"
+      ]
+    },
+    {
+      "id": "grammar-degrees-10",
+      "text": "Of all the queries, this one takes the longest time.",
+      "meaning": "所有查询中，这条耗时最长。",
+      "contextTag": "比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "Of all the queries,",
+          "note": ""
+        },
+        {
+          "phrase": "this one takes",
+          "note": ""
+        },
+        {
+          "phrase": "the longest time.",
+          "note": "of all 说明比较范围。"
+        }
+      ],
+      "recallBlanks": [
+        "longest"
+      ]
+    }
+  ]
+}

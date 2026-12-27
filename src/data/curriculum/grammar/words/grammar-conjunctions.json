@@ -1,0 +1,200 @@
+{
+  "id": "grammar-conjunctions",
+  "categoryId": "words",
+  "title": "连词",
+  "category": "词性",
+  "scene": "both",
+  "description": "连词连接词、短语或分句。根据并列、转折、选择或原因来选择连词。",
+  "items": [
+    {
+      "id": "grammar-conjunctions-01",
+      "text": "Tea or coffee?",
+      "meaning": "茶还是咖啡？",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "Tea",
+          "note": ""
+        },
+        {
+          "phrase": "or coffee?",
+          "note": "or 表示选择。"
+        }
+      ],
+      "recallBlanks": [
+        "or"
+      ]
+    },
+    {
+      "id": "grammar-conjunctions-02",
+      "text": "Sam and I cook together.",
+      "meaning": "萨姆和我一起做饭。",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "Sam and I",
+          "note": "and 连接两个主语。"
+        },
+        {
+          "phrase": "cook together.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "and"
+      ]
+    },
+    {
+      "id": "grammar-conjunctions-03",
+      "text": "It is cold but sunny.",
+      "meaning": "天气寒冷但阳光明媚。",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "It is cold",
+          "note": ""
+        },
+        {
+          "phrase": "but sunny.",
+          "note": "but 连接两个形容词，表示转折。"
+        }
+      ],
+      "recallBlanks": [
+        "but"
+      ]
+    },
+    {
+      "id": "grammar-conjunctions-04",
+      "text": "I ran because I was late.",
+      "meaning": "我跑了起来，因为我迟到了。",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "I ran",
+          "note": ""
+        },
+        {
+          "phrase": "because I was late.",
+          "note": "because 引出原因。"
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    },
+    {
+      "id": "grammar-conjunctions-05",
+      "text": "Wait here until I return.",
+      "meaning": "在这里等到我回来。",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "Wait here",
+          "note": ""
+        },
+        {
+          "phrase": "until I return.",
+          "note": "until 引出时间终点。"
+        }
+      ],
+      "recallBlanks": [
+        "until"
+      ]
+    },
+    {
+      "id": "grammar-conjunctions-06",
+      "text": "It was dark, so we went home.",
+      "meaning": "天黑了，所以我们回家了。",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "It was dark,",
+          "note": ""
+        },
+        {
+          "phrase": "so we went home.",
+          "note": "so 引出结果。"
+        }
+      ],
+      "recallBlanks": [
+        "so"
+      ]
+    },
+    {
+      "id": "grammar-conjunctions-07",
+      "text": "I took notes while she spoke.",
+      "meaning": "她讲话时我做了笔记。",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "I took notes",
+          "note": ""
+        },
+        {
+          "phrase": "while she spoke.",
+          "note": "while 表示同时发生。"
+        }
+      ],
+      "recallBlanks": [
+        "while"
+      ]
+    },
+    {
+      "id": "grammar-conjunctions-08",
+      "text": "Although the test passed, the bug remained.",
+      "meaning": "虽然测试通过了，但缺陷还在。",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "Although the test passed,",
+          "note": "Although 引出让步，主句不用 but。"
+        },
+        {
+          "phrase": "the bug remained.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "although"
+      ]
+    },
+    {
+      "id": "grammar-conjunctions-09",
+      "text": "We can either retry or cancel the request.",
+      "meaning": "我们可以重试，也可以取消请求。",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "We can either retry",
+          "note": ""
+        },
+        {
+          "phrase": "or cancel the request.",
+          "note": "either 和 or 连接两个动作。"
+        }
+      ],
+      "recallBlanks": [
+        "or"
+      ]
+    },
+    {
+      "id": "grammar-conjunctions-10",
+      "text": "Save your work before you close the editor.",
+      "meaning": "关闭编辑器前请保存工作内容。",
+      "contextTag": "连词",
+      "chunks": [
+        {
+          "phrase": "Save your work",
+          "note": ""
+        },
+        {
+          "phrase": "before you close the editor.",
+          "note": "before 引出时间从句。"
+        }
+      ],
+      "recallBlanks": [
+        "before"
+      ]
+    }
+  ]
+}

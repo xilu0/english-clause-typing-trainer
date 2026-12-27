@@ -1,0 +1,212 @@
+{
+  "id": "grammar-adjectives",
+  "categoryId": "words",
+  "title": "形容词",
+  "category": "词性",
+  "scene": "both",
+  "description": "区分名词前和系动词后的形容词。",
+  "items": [
+    {
+      "id": "grammar-adjectives-01",
+      "text": "A red bus stopped.",
+      "meaning": "一辆红色公交车停了下来。",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "A red bus",
+          "note": "red 说明颜色。"
+        },
+        {
+          "phrase": "stopped.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "red"
+      ]
+    },
+    {
+      "id": "grammar-adjectives-02",
+      "text": "The soup is hot.",
+      "meaning": "汤很烫。",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "The soup",
+          "note": ""
+        },
+        {
+          "phrase": "is hot.",
+          "note": "hot 说明主语的状态。"
+        }
+      ],
+      "recallBlanks": [
+        "hot"
+      ]
+    },
+    {
+      "id": "grammar-adjectives-03",
+      "text": "We found a quiet cafe.",
+      "meaning": "我们找到了一家安静的咖啡馆。",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "We found",
+          "note": ""
+        },
+        {
+          "phrase": "a quiet cafe.",
+          "note": "quiet 描述 cafe。"
+        }
+      ],
+      "recallBlanks": [
+        "quiet"
+      ]
+    },
+    {
+      "id": "grammar-adjectives-04",
+      "text": "That sounds great.",
+      "meaning": "那听起来很棒。",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "That sounds",
+          "note": ""
+        },
+        {
+          "phrase": "great.",
+          "note": "sound 后用形容词描述听感。"
+        }
+      ],
+      "recallBlanks": [
+        "great"
+      ]
+    },
+    {
+      "id": "grammar-adjectives-05",
+      "text": "The box looks empty.",
+      "meaning": "箱子看起来是空的。",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "The box",
+          "note": ""
+        },
+        {
+          "phrase": "looks empty.",
+          "note": "looks 后用形容词作表语。"
+        }
+      ],
+      "recallBlanks": [
+        "empty"
+      ]
+    },
+    {
+      "id": "grammar-adjectives-06",
+      "text": "Keep the floor dry.",
+      "meaning": "保持地面干燥。",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "Keep the floor",
+          "note": ""
+        },
+        {
+          "phrase": "dry.",
+          "note": "dry 描述宾语 floor 的状态。"
+        }
+      ],
+      "recallBlanks": [
+        "dry"
+      ]
+    },
+    {
+      "id": "grammar-adjectives-07",
+      "text": "Is the server available now?",
+      "meaning": "服务器现在可用吗？",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "Is the server",
+          "note": ""
+        },
+        {
+          "phrase": "available",
+          "note": "available 表示可以使用的。"
+        },
+        {
+          "phrase": "now?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "available"
+      ]
+    },
+    {
+      "id": "grammar-adjectives-08",
+      "text": "We need something simple.",
+      "meaning": "我们需要简单的东西。",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "something simple.",
+          "note": "形容词放在 something 后面。"
+        }
+      ],
+      "recallBlanks": [
+        "simple"
+      ]
+    },
+    {
+      "id": "grammar-adjectives-09",
+      "text": "The instructions were too vague to follow.",
+      "meaning": "说明太含糊，没法照着做。",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "The instructions",
+          "note": ""
+        },
+        {
+          "phrase": "were too vague",
+          "note": "too 修饰形容词 vague。"
+        },
+        {
+          "phrase": "to follow.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "vague"
+      ]
+    },
+    {
+      "id": "grammar-adjectives-10",
+      "text": "A reliable connection matters during a video call.",
+      "meaning": "视频通话时，稳定可靠的连接很重要。",
+      "contextTag": "形容词",
+      "chunks": [
+        {
+          "phrase": "A reliable connection",
+          "note": "reliable 描述连接的质量。"
+        },
+        {
+          "phrase": "matters",
+          "note": ""
+        },
+        {
+          "phrase": "during a video call.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "reliable"
+      ]
+    }
+  ]
+}

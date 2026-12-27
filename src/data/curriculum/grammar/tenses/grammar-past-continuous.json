@@ -1,0 +1,228 @@
+{
+  "id": "grammar-past-continuous",
+  "categoryId": "tenses",
+  "title": "过去进行时",
+  "category": "时态",
+  "scene": "both",
+  "description": "过去进行时描述过去某一时刻正在发生的动作，也能为另一件事交代背景。",
+  "items": [
+    {
+      "id": "grammar-past-continuous-01",
+      "text": "I was reading then.",
+      "meaning": "那时我正在看书。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "was reading then.",
+          "note": "I 后用 was。"
+        }
+      ],
+      "recallBlanks": [
+        "was"
+      ]
+    },
+    {
+      "id": "grammar-past-continuous-02",
+      "text": "We were eating at six.",
+      "meaning": "六点时我们正在吃饭。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "were eating at six.",
+          "note": "We 后用 were。"
+        }
+      ],
+      "recallBlanks": [
+        "were"
+      ]
+    },
+    {
+      "id": "grammar-past-continuous-03",
+      "text": "It was snowing last night.",
+      "meaning": "昨晚那会儿正在下雪。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "It",
+          "note": ""
+        },
+        {
+          "phrase": "was snowing",
+          "note": "snowing 强调当时的过程。"
+        },
+        {
+          "phrase": "last night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "snowing"
+      ]
+    },
+    {
+      "id": "grammar-past-continuous-04",
+      "text": "She was driving at noon.",
+      "meaning": "中午时她正在开车。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "She",
+          "note": ""
+        },
+        {
+          "phrase": "was driving",
+          "note": "drive 去 e 加 ing。"
+        },
+        {
+          "phrase": "at noon.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "driving"
+      ]
+    },
+    {
+      "id": "grammar-past-continuous-05",
+      "text": "The kids were playing when I arrived.",
+      "meaning": "我到的时候孩子们正在玩。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "The kids",
+          "note": ""
+        },
+        {
+          "phrase": "were playing",
+          "note": "复数主语搭配 were。"
+        },
+        {
+          "phrase": "when I arrived.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were"
+      ]
+    },
+    {
+      "id": "grammar-past-continuous-06",
+      "text": "He was sleeping when the alarm rang.",
+      "meaning": "闹钟响时他正在睡觉。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "He",
+          "note": ""
+        },
+        {
+          "phrase": "was sleeping",
+          "note": "睡觉是闹钟响起时的背景。"
+        },
+        {
+          "phrase": "when the alarm rang.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "was"
+      ]
+    },
+    {
+      "id": "grammar-past-continuous-07",
+      "text": "I was typing when the screen froze.",
+      "meaning": "屏幕卡住时我正在打字。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "was typing",
+          "note": "typing 是持续中的动作。"
+        },
+        {
+          "phrase": "when the screen froze.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "typing"
+      ]
+    },
+    {
+      "id": "grammar-past-continuous-08",
+      "text": "The servers were running normally at midnight.",
+      "meaning": "午夜时服务器运行正常。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "The servers",
+          "note": ""
+        },
+        {
+          "phrase": "were running normally",
+          "note": "过去某时的运行状态用 were running。"
+        },
+        {
+          "phrase": "at midnight.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were"
+      ]
+    },
+    {
+      "id": "grammar-past-continuous-09",
+      "text": "While we were testing, the network went down.",
+      "meaning": "我们正在测试时网络中断了。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "While we were testing,",
+          "note": "while 引出进行中的背景动作。"
+        },
+        {
+          "phrase": "the network went down.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "testing"
+      ]
+    },
+    {
+      "id": "grammar-past-continuous-10",
+      "text": "The team was reviewing the logs when the second alert arrived.",
+      "meaning": "第二条警报到达时团队正在查看日志。",
+      "contextTag": "过去进行时",
+      "chunks": [
+        {
+          "phrase": "The team",
+          "note": ""
+        },
+        {
+          "phrase": "was reviewing the logs",
+          "note": "was reviewing 与短暂动作 arrived 对照。"
+        },
+        {
+          "phrase": "when the second alert arrived.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "reviewing"
+      ]
+    }
+  ]
+}

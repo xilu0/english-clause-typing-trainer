@@ -1,0 +1,236 @@
+{
+  "id": "grammar-present-perfect",
+  "categoryId": "tenses",
+  "title": "现在完成时",
+  "category": "时态",
+  "scene": "both",
+  "description": "现在完成时把过去与现在联系起来，常用于经历、当前结果或持续到现在的情况。",
+  "items": [
+    {
+      "id": "grammar-present-perfect-01",
+      "text": "I have finished.",
+      "meaning": "我已经完成了。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "have finished.",
+          "note": "have 后接过去分词。"
+        }
+      ],
+      "recallBlanks": [
+        "finished"
+      ]
+    },
+    {
+      "id": "grammar-present-perfect-02",
+      "text": "She has just arrived.",
+      "meaning": "她刚刚到。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "She",
+          "note": ""
+        },
+        {
+          "phrase": "has just arrived.",
+          "note": "第三人称单数用 has。"
+        }
+      ],
+      "recallBlanks": [
+        "has"
+      ]
+    },
+    {
+      "id": "grammar-present-perfect-03",
+      "text": "We have met before.",
+      "meaning": "我们以前见过。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "have met",
+          "note": "met 表示以往经历。"
+        },
+        {
+          "phrase": "before.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "met"
+      ]
+    },
+    {
+      "id": "grammar-present-perfect-04",
+      "text": "He has lost his wallet.",
+      "meaning": "他把钱包弄丢了。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "He",
+          "note": ""
+        },
+        {
+          "phrase": "has lost",
+          "note": "强调现在找不到钱包。"
+        },
+        {
+          "phrase": "his wallet.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "lost"
+      ]
+    },
+    {
+      "id": "grammar-present-perfect-05",
+      "text": "They have lived here since May.",
+      "meaning": "他们从五月起就住在这里。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "They",
+          "note": ""
+        },
+        {
+          "phrase": "have lived here",
+          "note": "since 引出起点。"
+        },
+        {
+          "phrase": "since May.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "have"
+      ]
+    },
+    {
+      "id": "grammar-present-perfect-06",
+      "text": "I have known her for years.",
+      "meaning": "我认识她很多年了。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "have known her",
+          "note": "for 引出持续时间。"
+        },
+        {
+          "phrase": "for years.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "known"
+      ]
+    },
+    {
+      "id": "grammar-present-perfect-07",
+      "text": "The price has gone up again.",
+      "meaning": "价格又涨了。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "The price",
+          "note": ""
+        },
+        {
+          "phrase": "has gone up",
+          "note": "go 的过去分词是 gone。"
+        },
+        {
+          "phrase": "again.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "gone"
+      ]
+    },
+    {
+      "id": "grammar-present-perfect-08",
+      "text": "We have already fixed the login issue.",
+      "meaning": "我们已经修复了登录问题。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "have already fixed",
+          "note": "already 放在 have 和过去分词之间。"
+        },
+        {
+          "phrase": "the login issue.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "fixed"
+      ]
+    },
+    {
+      "id": "grammar-present-perfect-09",
+      "text": "The build has failed three times today.",
+      "meaning": "今天到现在构建已经失败三次了。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "The build",
+          "note": ""
+        },
+        {
+          "phrase": "has failed",
+          "note": "today 表示尚未结束的时间段。"
+        },
+        {
+          "phrase": "three times today.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "failed"
+      ]
+    },
+    {
+      "id": "grammar-present-perfect-10",
+      "text": "Our team has written two new tools since January.",
+      "meaning": "我们团队自一月以来编写了两个新工具。",
+      "contextTag": "现在完成时",
+      "chunks": [
+        {
+          "phrase": "Our team",
+          "note": ""
+        },
+        {
+          "phrase": "has written",
+          "note": "written 是 write 的过去分词。"
+        },
+        {
+          "phrase": "two new tools",
+          "note": ""
+        },
+        {
+          "phrase": "since January.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "written"
+      ]
+    }
+  ]
+}

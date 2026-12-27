@@ -1,0 +1,200 @@
+{
+  "id": "grammar-double-object",
+  "categoryId": "basic-patterns",
+  "title": "主谓双宾",
+  "category": "基本句型",
+  "scene": "both",
+  "description": "有些动词能同时接两个宾语。先说接收者，再说交给对方的东西。",
+  "items": [
+    {
+      "id": "grammar-double-object-01",
+      "text": "Give me a minute.",
+      "meaning": "给我一分钟。",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "Give me",
+          "note": "me 表示接收者。"
+        },
+        {
+          "phrase": "a minute.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "me"
+      ]
+    },
+    {
+      "id": "grammar-double-object-02",
+      "text": "She told us a story.",
+      "meaning": "她给我们讲了个故事。",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "She told us",
+          "note": "us 是听故事的人。"
+        },
+        {
+          "phrase": "a story.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "us"
+      ]
+    },
+    {
+      "id": "grammar-double-object-03",
+      "text": "I sent him a card.",
+      "meaning": "我寄给他一张卡片。",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "I sent him",
+          "note": "him 表示收件人。"
+        },
+        {
+          "phrase": "a card.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "him"
+      ]
+    },
+    {
+      "id": "grammar-double-object-04",
+      "text": "Dad made me a sandwich.",
+      "meaning": "爸爸给我做了个三明治。",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "Dad made me",
+          "note": "me 表示受益者。"
+        },
+        {
+          "phrase": "a sandwich.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "me"
+      ]
+    },
+    {
+      "id": "grammar-double-object-05",
+      "text": "We bought her a ticket.",
+      "meaning": "我们给她买了一张票。",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "We bought her",
+          "note": "her 是间接宾语。"
+        },
+        {
+          "phrase": "a ticket.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "her"
+      ]
+    },
+    {
+      "id": "grammar-double-object-06",
+      "text": "He showed me the map.",
+      "meaning": "他给我看了地图。",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "He showed me",
+          "note": "me 是看地图的人。"
+        },
+        {
+          "phrase": "the map.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "me"
+      ]
+    },
+    {
+      "id": "grammar-double-object-07",
+      "text": "Could you lend us your laptop?",
+      "meaning": "你能把笔记本电脑借给我们吗？",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "Could you lend us",
+          "note": "us 说明借给谁。"
+        },
+        {
+          "phrase": "your laptop?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "us"
+      ]
+    },
+    {
+      "id": "grammar-double-object-08",
+      "text": "The app sent everyone a reminder.",
+      "meaning": "应用给每个人发了一条提醒。",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "The app sent everyone",
+          "note": "everyone 是接收提醒的人。"
+        },
+        {
+          "phrase": "a reminder.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "everyone"
+      ]
+    },
+    {
+      "id": "grammar-double-object-09",
+      "text": "This shortcut saves developers a lot of time.",
+      "meaning": "这个快捷方式为开发人员节省了大量时间。",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "This shortcut saves developers",
+          "note": "developers 是受益者。"
+        },
+        {
+          "phrase": "a lot of time.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "developers"
+      ]
+    },
+    {
+      "id": "grammar-double-object-10",
+      "text": "The guide taught newcomers a useful debugging technique.",
+      "meaning": "这份指南教给新手一个实用的调试技巧。",
+      "contextTag": "主谓双宾",
+      "chunks": [
+        {
+          "phrase": "The guide taught newcomers",
+          "note": "newcomers 是学习者，technique 是所学内容。"
+        },
+        {
+          "phrase": "a useful debugging technique.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "newcomers"
+      ]
+    }
+  ]
+}

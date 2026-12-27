@@ -1,0 +1,220 @@
+{
+  "id": "grammar-dated-offensive-and-figurative",
+  "categoryId": "usage",
+  "title": "过时、冒犯和比喻用法标签",
+  "category": "词义与用法",
+  "scene": "both",
+  "description": "识别词典中的过时、冒犯和比喻标签，理解词语的使用限制。",
+  "items": [
+    {
+      "id": "grammar-dated-offensive-and-figurative-01",
+      "text": "This word sounds dated.",
+      "meaning": "这个词听起来有点过时。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "This word",
+          "note": ""
+        },
+        {
+          "phrase": "sounds dated.",
+          "note": "dated 表示如今听起来老派。"
+        }
+      ],
+      "recallBlanks": [
+        "dated"
+      ]
+    },
+    {
+      "id": "grammar-dated-offensive-and-figurative-02",
+      "text": "That joke was offensive.",
+      "meaning": "那个笑话很冒犯人。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "That joke",
+          "note": ""
+        },
+        {
+          "phrase": "was offensive.",
+          "note": "offensive 表示可能引起反感或伤害。"
+        }
+      ],
+      "recallBlanks": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "grammar-dated-offensive-and-figurative-03",
+      "text": "Time flies.",
+      "meaning": "时间过得真快。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "Time",
+          "note": ""
+        },
+        {
+          "phrase": "flies.",
+          "note": "flies 是比喻用法。"
+        }
+      ],
+      "recallBlanks": [
+        "flies"
+      ]
+    },
+    {
+      "id": "grammar-dated-offensive-and-figurative-04",
+      "text": "My desk is a disaster.",
+      "meaning": "我的桌子乱得一团糟。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "My desk",
+          "note": ""
+        },
+        {
+          "phrase": "is a disaster.",
+          "note": "disaster 在这里夸张地形容混乱。"
+        }
+      ],
+      "recallBlanks": [
+        "disaster"
+      ]
+    },
+    {
+      "id": "grammar-dated-offensive-and-figurative-05",
+      "text": "That phrase is old-fashioned now.",
+      "meaning": "那个说法现在显得过时了。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "That phrase",
+          "note": ""
+        },
+        {
+          "phrase": "is old-fashioned",
+          "note": "old-fashioned 表示不再流行。"
+        },
+        {
+          "phrase": "now.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "old"
+      ]
+    },
+    {
+      "id": "grammar-dated-offensive-and-figurative-06",
+      "text": "The dictionary marks this term as offensive.",
+      "meaning": "词典把这个词标为冒犯性用语。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "The dictionary",
+          "note": ""
+        },
+        {
+          "phrase": "marks this term as offensive.",
+          "note": "offensive 标签提醒读者慎用。"
+        }
+      ],
+      "recallBlanks": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "grammar-dated-offensive-and-figurative-07",
+      "text": "The expression is figurative, not literal.",
+      "meaning": "这个表达用的是比喻义，并非字面义。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "The expression",
+          "note": ""
+        },
+        {
+          "phrase": "is figurative,",
+          "note": "figurative 与 literal 相对。"
+        },
+        {
+          "phrase": "not literal.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "figurative"
+      ]
+    },
+    {
+      "id": "grammar-dated-offensive-and-figurative-08",
+      "text": "Her question sparked a lively discussion.",
+      "meaning": "她的问题引发了热烈的讨论。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "Her question",
+          "note": ""
+        },
+        {
+          "phrase": "sparked",
+          "note": "sparked 比喻引发某事。"
+        },
+        {
+          "phrase": "a lively discussion.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "sparked"
+      ]
+    },
+    {
+      "id": "grammar-dated-offensive-and-figurative-09",
+      "text": "The team hit a wall during the migration.",
+      "meaning": "团队在迁移时遇到了难以突破的障碍。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "The team hit",
+          "note": ""
+        },
+        {
+          "phrase": "a wall",
+          "note": "hit a wall 比喻无法继续推进。"
+        },
+        {
+          "phrase": "during the migration.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "wall"
+      ]
+    },
+    {
+      "id": "grammar-dated-offensive-and-figurative-10",
+      "text": "Check whether the label says dated or offensive before using the term.",
+      "meaning": "使用这个词之前，先看看标签写的是过时还是冒犯。",
+      "contextTag": "过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "Check whether the label says",
+          "note": ""
+        },
+        {
+          "phrase": "dated or offensive",
+          "note": "dated 说明年代感，offensive 提示冒犯风险。"
+        },
+        {
+          "phrase": "before using the term.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "dated"
+      ]
+    }
+  ]
+}

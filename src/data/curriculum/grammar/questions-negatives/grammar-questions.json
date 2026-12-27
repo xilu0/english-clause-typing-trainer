@@ -1,0 +1,200 @@
+{
+  "id": "grammar-questions",
+  "categoryId": "questions-negatives",
+  "title": "疑问句",
+  "category": "疑问与否定",
+  "scene": "both",
+  "description": "一般疑问句常把 be 动词、助动词或情态动词提前。特殊疑问句用疑问词指出想知道的信息。",
+  "items": [
+    {
+      "id": "grammar-questions-01",
+      "text": "Are you ready?",
+      "meaning": "你准备好了吗？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "Are you",
+          "note": "把 are 移到主语前。"
+        },
+        {
+          "phrase": "ready?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "are"
+      ]
+    },
+    {
+      "id": "grammar-questions-02",
+      "text": "Do you like tea?",
+      "meaning": "你喜欢茶吗？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "Do you",
+          "note": "一般现在时借助 do。"
+        },
+        {
+          "phrase": "like tea?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "do"
+      ]
+    },
+    {
+      "id": "grammar-questions-03",
+      "text": "Can she swim?",
+      "meaning": "她会游泳吗？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "Can she",
+          "note": "情态动词 can 提前。"
+        },
+        {
+          "phrase": "swim?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "can"
+      ]
+    },
+    {
+      "id": "grammar-questions-04",
+      "text": "Where is my phone?",
+      "meaning": "我的手机在哪里？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "Where is",
+          "note": "Where 询问地点。"
+        },
+        {
+          "phrase": "my phone?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "grammar-questions-05",
+      "text": "When did you arrive?",
+      "meaning": "你什么时候到的？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "When did you",
+          "note": "When 询问时间。"
+        },
+        {
+          "phrase": "arrive?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "when"
+      ]
+    },
+    {
+      "id": "grammar-questions-06",
+      "text": "Why does he walk to work?",
+      "meaning": "他为什么步行上班？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "Why does he",
+          "note": "does 后用 walk 原形。"
+        },
+        {
+          "phrase": "walk to work?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "does"
+      ]
+    },
+    {
+      "id": "grammar-questions-07",
+      "text": "Who changed the password?",
+      "meaning": "谁改了密码？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "Who",
+          "note": "Who 作主语时不需要 did。"
+        },
+        {
+          "phrase": "changed the password?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    },
+    {
+      "id": "grammar-questions-08",
+      "text": "Have you checked the logs?",
+      "meaning": "你检查过日志了吗？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "Have you",
+          "note": "现在完成时把 Have 提前。"
+        },
+        {
+          "phrase": "checked the logs?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "have"
+      ]
+    },
+    {
+      "id": "grammar-questions-09",
+      "text": "How long will the update take?",
+      "meaning": "更新需要多长时间？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "How long",
+          "note": "How long 询问时长。"
+        },
+        {
+          "phrase": "will the update take?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "how"
+      ]
+    },
+    {
+      "id": "grammar-questions-10",
+      "text": "Could you tell me where the file is?",
+      "meaning": "你能告诉我文件在哪里吗？",
+      "contextTag": "疑问句",
+      "chunks": [
+        {
+          "phrase": "Could you tell me",
+          "note": ""
+        },
+        {
+          "phrase": "where the file is?",
+          "note": "间接问句中 is 放在主语后面。"
+        }
+      ],
+      "recallBlanks": [
+        "is"
+      ]
+    }
+  ]
+}

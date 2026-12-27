@@ -1,0 +1,220 @@
+{
+  "id": "grammar-simple-future",
+  "categoryId": "tenses",
+  "title": "一般将来时",
+  "category": "时态",
+  "scene": "both",
+  "description": "用 will 表示对未来的预测、承诺或临时决定。will 后面使用动词原形。",
+  "items": [
+    {
+      "id": "grammar-simple-future-01",
+      "text": "I will help.",
+      "meaning": "我会帮忙的。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "will help.",
+          "note": "will 表示主动提出帮助。"
+        }
+      ],
+      "recallBlanks": [
+        "will"
+      ]
+    },
+    {
+      "id": "grammar-simple-future-02",
+      "text": "It will rain tonight.",
+      "meaning": "今晚会下雨。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "It",
+          "note": ""
+        },
+        {
+          "phrase": "will rain tonight.",
+          "note": "will 表示预测。"
+        }
+      ],
+      "recallBlanks": [
+        "will"
+      ]
+    },
+    {
+      "id": "grammar-simple-future-03",
+      "text": "We will wait here.",
+      "meaning": "我们会在这里等。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "will wait here.",
+          "note": "will 后用 wait 原形。"
+        }
+      ],
+      "recallBlanks": [
+        "wait"
+      ]
+    },
+    {
+      "id": "grammar-simple-future-04",
+      "text": "She will call you tomorrow.",
+      "meaning": "她明天会给你打电话。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "She",
+          "note": ""
+        },
+        {
+          "phrase": "will call you",
+          "note": "主语是 she 时 will 不变。"
+        },
+        {
+          "phrase": "tomorrow.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "will"
+      ]
+    },
+    {
+      "id": "grammar-simple-future-05",
+      "text": "I will bring some water.",
+      "meaning": "我会带些水来。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "will bring some water.",
+          "note": "bring 表示未来的动作。"
+        }
+      ],
+      "recallBlanks": [
+        "bring"
+      ]
+    },
+    {
+      "id": "grammar-simple-future-06",
+      "text": "The shop will close soon.",
+      "meaning": "商店很快就会关门。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "The shop",
+          "note": ""
+        },
+        {
+          "phrase": "will close soon.",
+          "note": "soon 表示不久之后。"
+        }
+      ],
+      "recallBlanks": [
+        "will"
+      ]
+    },
+    {
+      "id": "grammar-simple-future-07",
+      "text": "The update will take ten minutes.",
+      "meaning": "更新需要十分钟。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "The update",
+          "note": ""
+        },
+        {
+          "phrase": "will take",
+          "note": "take 表示预计耗时。"
+        },
+        {
+          "phrase": "ten minutes.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "take"
+      ]
+    },
+    {
+      "id": "grammar-simple-future-08",
+      "text": "You will receive a confirmation email.",
+      "meaning": "你会收到一封确认邮件。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "You",
+          "note": ""
+        },
+        {
+          "phrase": "will receive",
+          "note": "will 表示预期结果。"
+        },
+        {
+          "phrase": "a confirmation email.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "will"
+      ]
+    },
+    {
+      "id": "grammar-simple-future-09",
+      "text": "We will send the report when it is ready.",
+      "meaning": "报告准备好后我们会发出去。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "will send the report",
+          "note": "主句用 will，时间从句用一般现在时。"
+        },
+        {
+          "phrase": "when it is ready.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "send"
+      ]
+    },
+    {
+      "id": "grammar-simple-future-10",
+      "text": "If the test fails, the system will try again.",
+      "meaning": "如果测试失败，系统会重试。",
+      "contextTag": "一般将来时",
+      "chunks": [
+        {
+          "phrase": "If the test fails,",
+          "note": ""
+        },
+        {
+          "phrase": "the system",
+          "note": ""
+        },
+        {
+          "phrase": "will try again.",
+          "note": "条件从句用一般现在时，主句用 will。"
+        }
+      ],
+      "recallBlanks": [
+        "will"
+      ]
+    }
+  ]
+}

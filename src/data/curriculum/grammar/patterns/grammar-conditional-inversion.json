@@ -1,0 +1,200 @@
+{
+  "id": "grammar-conditional-inversion",
+  "categoryId": "patterns",
+  "title": "条件句倒装",
+  "category": "句型",
+  "scene": "both",
+  "description": "省略 if，把 should、were 或 had 放在条件从句开头。",
+  "items": [
+    {
+      "id": "grammar-conditional-inversion-01",
+      "text": "Should you need help, call me.",
+      "meaning": "如果需要帮助，请打给我。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Should you need help,",
+          "note": "Should you 相当于 If you should。"
+        },
+        {
+          "phrase": "call me.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "should"
+      ]
+    },
+    {
+      "id": "grammar-conditional-inversion-02",
+      "text": "Were I you, I would wait.",
+      "meaning": "如果我是你，我会等一等。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Were I you,",
+          "note": "Were I 表示与现实不同的假设。"
+        },
+        {
+          "phrase": "I would wait.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were"
+      ]
+    },
+    {
+      "id": "grammar-conditional-inversion-03",
+      "text": "Had I known, I would have stayed.",
+      "meaning": "如果早知道，我就留下了。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Had I known,",
+          "note": "Had I known 表示对过去的假设。"
+        },
+        {
+          "phrase": "I would have stayed.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had"
+      ]
+    },
+    {
+      "id": "grammar-conditional-inversion-04",
+      "text": "Should it rain, we will stay inside.",
+      "meaning": "如果下雨，我们就待在室内。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Should it rain,",
+          "note": "should 后用 rain 原形。"
+        },
+        {
+          "phrase": "we will stay inside.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "should"
+      ]
+    },
+    {
+      "id": "grammar-conditional-inversion-05",
+      "text": "Were he here, he could explain.",
+      "meaning": "如果他在这里，他就能解释清楚。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Were he here,",
+          "note": "假设语气中 he 也可用 were。"
+        },
+        {
+          "phrase": "he could explain.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were"
+      ]
+    },
+    {
+      "id": "grammar-conditional-inversion-06",
+      "text": "Had we left earlier, we might have won.",
+      "meaning": "如果早点出发，我们也许就赢了。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Had we left earlier,",
+          "note": "had 后用过去分词。"
+        },
+        {
+          "phrase": "we might have won.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had"
+      ]
+    },
+    {
+      "id": "grammar-conditional-inversion-07",
+      "text": "Should the build fail, check the logs.",
+      "meaning": "如果构建失败，请检查日志。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Should the build fail,",
+          "note": "正式指令中可用 Should 引出条件。"
+        },
+        {
+          "phrase": "check the logs.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "should"
+      ]
+    },
+    {
+      "id": "grammar-conditional-inversion-08",
+      "text": "Were the price to double, we would switch providers.",
+      "meaning": "如果价格翻倍，我们就会更换供应商。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Were the price to double,",
+          "note": "Were 加主语和不定式表示设想。"
+        },
+        {
+          "phrase": "we would switch providers.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were"
+      ]
+    },
+    {
+      "id": "grammar-conditional-inversion-09",
+      "text": "Had you saved the file, we could have recovered it.",
+      "meaning": "如果你保存了文件，我们本来可以恢复它。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Had you saved the file,",
+          "note": "过去未实现的条件用 had 提前。"
+        },
+        {
+          "phrase": "we could have recovered it.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had"
+      ]
+    },
+    {
+      "id": "grammar-conditional-inversion-10",
+      "text": "Had the alert not fired, we might have missed the outage.",
+      "meaning": "如果警报没有触发，我们可能就错过了这次中断。",
+      "contextTag": "条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Had the alert not fired,",
+          "note": "否定词 not 留在主语之后。"
+        },
+        {
+          "phrase": "we might have missed the outage.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had"
+      ]
+    }
+  ]
+}

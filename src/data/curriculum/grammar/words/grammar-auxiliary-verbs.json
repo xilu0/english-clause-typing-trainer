@@ -1,0 +1,224 @@
+{
+  "id": "grammar-auxiliary-verbs",
+  "categoryId": "words",
+  "title": "助动词",
+  "category": "词性",
+  "scene": "both",
+  "description": "用助动词构成疑问、否定、进行、完成和被动结构。",
+  "items": [
+    {
+      "id": "grammar-auxiliary-verbs-01",
+      "text": "Do you swim?",
+      "meaning": "你游泳吗？",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "Do you",
+          "note": "do 帮助构成一般疑问句。"
+        },
+        {
+          "phrase": "swim?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "do"
+      ]
+    },
+    {
+      "id": "grammar-auxiliary-verbs-02",
+      "text": "He does not drive.",
+      "meaning": "他不开车。",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "He",
+          "note": ""
+        },
+        {
+          "phrase": "does not drive.",
+          "note": "does 后接 not 和动词原形。"
+        }
+      ],
+      "recallBlanks": [
+        "does"
+      ]
+    },
+    {
+      "id": "grammar-auxiliary-verbs-03",
+      "text": "Did you call me?",
+      "meaning": "你给我打过电话吗？",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "Did you",
+          "note": "did 表示过去。"
+        },
+        {
+          "phrase": "call me?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-auxiliary-verbs-04",
+      "text": "We are waiting outside.",
+      "meaning": "我们正在外面等。",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "are waiting",
+          "note": "are 与 waiting 构成进行时。"
+        },
+        {
+          "phrase": "outside.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "are"
+      ]
+    },
+    {
+      "id": "grammar-auxiliary-verbs-05",
+      "text": "She has left already.",
+      "meaning": "她已经走了。",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "She",
+          "note": ""
+        },
+        {
+          "phrase": "has left",
+          "note": "has 与过去分词构成完成时。"
+        },
+        {
+          "phrase": "already.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "has"
+      ]
+    },
+    {
+      "id": "grammar-auxiliary-verbs-06",
+      "text": "The window was broken last night.",
+      "meaning": "窗户昨晚被打破了。",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "The window",
+          "note": ""
+        },
+        {
+          "phrase": "was broken",
+          "note": "was 与 broken 构成被动语态。"
+        },
+        {
+          "phrase": "last night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "was"
+      ]
+    },
+    {
+      "id": "grammar-auxiliary-verbs-07",
+      "text": "I will check the logs later.",
+      "meaning": "我稍后会检查日志。",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "will check",
+          "note": "will 后接动词原形。"
+        },
+        {
+          "phrase": "the logs later.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "will"
+      ]
+    },
+    {
+      "id": "grammar-auxiliary-verbs-08",
+      "text": "Have you ever used this tool?",
+      "meaning": "你用过这个工具吗？",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "Have you ever",
+          "note": "have 移到主语前构成疑问句。"
+        },
+        {
+          "phrase": "used this tool?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "have"
+      ]
+    },
+    {
+      "id": "grammar-auxiliary-verbs-09",
+      "text": "The server had stopped before we arrived.",
+      "meaning": "我们到达前服务器就停止运行了。",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "The server",
+          "note": ""
+        },
+        {
+          "phrase": "had stopped",
+          "note": "had 表示过去某时之前已经发生。"
+        },
+        {
+          "phrase": "before we arrived.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had"
+      ]
+    },
+    {
+      "id": "grammar-auxiliary-verbs-10",
+      "text": "The files are being copied to another disk.",
+      "meaning": "文件正在被复制到另一块磁盘。",
+      "contextTag": "助动词",
+      "chunks": [
+        {
+          "phrase": "The files",
+          "note": ""
+        },
+        {
+          "phrase": "are being copied",
+          "note": "being 和过去分词表示进行中的被动动作。"
+        },
+        {
+          "phrase": "to another disk.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "being"
+      ]
+    }
+  ]
+}

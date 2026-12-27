@@ -1185,7 +1185,10 @@ function Workspace({ account }: { account: Account }) {
         )}
         {grammarVisited && (
           <Suspense fallback={<p role="status">正在加载语法概念…</p>}>
-            <GrammarLessons active={page === 'grammar'} />
+            <GrammarLessons
+              active={page === 'grammar'}
+              onPractice={id => selectModule(modules.find(module => module.id === id)!)}
+            />
           </Suspense>
         )}
         {!(page === 'practice' && cfg.focusView) && (

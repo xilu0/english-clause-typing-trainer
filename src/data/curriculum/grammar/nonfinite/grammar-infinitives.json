@@ -1,0 +1,208 @@
+{
+  "id": "grammar-infinitives",
+  "categoryId": "nonfinite",
+  "title": "不定式",
+  "category": "非谓语动词",
+  "scene": "both",
+  "description": "带 to 的不定式可以表示目的，也可以跟在动词或形容词后面，说明要做的事。",
+  "items": [
+    {
+      "id": "grammar-infinitives-01",
+      "text": "I want to rest.",
+      "meaning": "我想休息。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "I want",
+          "note": ""
+        },
+        {
+          "phrase": "to rest.",
+          "note": "want 后接不定式。"
+        }
+      ],
+      "recallBlanks": [
+        "to"
+      ]
+    },
+    {
+      "id": "grammar-infinitives-02",
+      "text": "We hope to win.",
+      "meaning": "我们希望获胜。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "We hope",
+          "note": ""
+        },
+        {
+          "phrase": "to win.",
+          "note": "to 后接动词原形。"
+        }
+      ],
+      "recallBlanks": [
+        "win"
+      ]
+    },
+    {
+      "id": "grammar-infinitives-03",
+      "text": "She decided to stay.",
+      "meaning": "她决定留下来。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "She decided",
+          "note": ""
+        },
+        {
+          "phrase": "to stay.",
+          "note": "decide 后接不定式。"
+        }
+      ],
+      "recallBlanks": [
+        "to"
+      ]
+    },
+    {
+      "id": "grammar-infinitives-04",
+      "text": "I came to help.",
+      "meaning": "我来帮忙。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "I came",
+          "note": ""
+        },
+        {
+          "phrase": "to help.",
+          "note": "to help 说明目的。"
+        }
+      ],
+      "recallBlanks": [
+        "help"
+      ]
+    },
+    {
+      "id": "grammar-infinitives-05",
+      "text": "It is easy to learn.",
+      "meaning": "这很容易学。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "It is easy",
+          "note": ""
+        },
+        {
+          "phrase": "to learn.",
+          "note": "不定式补充说明 easy。"
+        }
+      ],
+      "recallBlanks": [
+        "learn"
+      ]
+    },
+    {
+      "id": "grammar-infinitives-06",
+      "text": "He asked me to wait outside.",
+      "meaning": "他让我在外面等。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "He asked me",
+          "note": ""
+        },
+        {
+          "phrase": "to wait outside.",
+          "note": "ask 后先接人，再接不定式。"
+        }
+      ],
+      "recallBlanks": [
+        "to"
+      ]
+    },
+    {
+      "id": "grammar-infinitives-07",
+      "text": "We need to update the app.",
+      "meaning": "我们需要更新应用。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "to update",
+          "note": "need to 表示需要做某事。"
+        },
+        {
+          "phrase": "the app.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "update"
+      ]
+    },
+    {
+      "id": "grammar-infinitives-08",
+      "text": "She promised not to change the settings.",
+      "meaning": "她答应不改设置。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "She promised",
+          "note": ""
+        },
+        {
+          "phrase": "not to change",
+          "note": "否定词 not 放在 to 前。"
+        },
+        {
+          "phrase": "the settings.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "to"
+      ]
+    },
+    {
+      "id": "grammar-infinitives-09",
+      "text": "I wrote a script to save time.",
+      "meaning": "我写了一个脚本来节省时间。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "I wrote a script",
+          "note": ""
+        },
+        {
+          "phrase": "to save time.",
+          "note": "不定式表示写脚本的目的。"
+        }
+      ],
+      "recallBlanks": [
+        "save"
+      ]
+    },
+    {
+      "id": "grammar-infinitives-10",
+      "text": "The guide explains how to restore a backup.",
+      "meaning": "指南解释了如何恢复备份。",
+      "contextTag": "不定式",
+      "chunks": [
+        {
+          "phrase": "The guide explains",
+          "note": ""
+        },
+        {
+          "phrase": "how to restore a backup.",
+          "note": "how 和不定式一起表示如何做。"
+        }
+      ],
+      "recallBlanks": [
+        "to"
+      ]
+    }
+  ]
+}

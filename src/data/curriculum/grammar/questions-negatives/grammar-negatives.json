@@ -1,0 +1,212 @@
+{
+  "id": "grammar-negatives",
+  "categoryId": "questions-negatives",
+  "title": "否定句",
+  "category": "疑问与否定",
+  "scene": "both",
+  "description": "在 be 动词、助动词或情态动词后加 not。一般现在时和一般过去时的实义动词常借助 do、does 或 did。",
+  "items": [
+    {
+      "id": "grammar-negatives-01",
+      "text": "I am not hungry.",
+      "meaning": "我不饿。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "am not hungry.",
+          "note": "not 放在 am 后。"
+        }
+      ],
+      "recallBlanks": [
+        "not"
+      ]
+    },
+    {
+      "id": "grammar-negatives-02",
+      "text": "She cannot swim.",
+      "meaning": "她不会游泳。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "She",
+          "note": ""
+        },
+        {
+          "phrase": "cannot swim.",
+          "note": "can 与 not 通常合写。"
+        }
+      ],
+      "recallBlanks": [
+        "cannot"
+      ]
+    },
+    {
+      "id": "grammar-negatives-03",
+      "text": "We do not agree.",
+      "meaning": "我们不同意。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "do not agree.",
+          "note": "We 后用 do not。"
+        }
+      ],
+      "recallBlanks": [
+        "do"
+      ]
+    },
+    {
+      "id": "grammar-negatives-04",
+      "text": "He does not eat meat.",
+      "meaning": "他不吃肉。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "He",
+          "note": ""
+        },
+        {
+          "phrase": "does not eat meat.",
+          "note": "does 后用 eat 原形。"
+        }
+      ],
+      "recallBlanks": [
+        "does"
+      ]
+    },
+    {
+      "id": "grammar-negatives-05",
+      "text": "They did not call yesterday.",
+      "meaning": "他们昨天没打电话。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "They",
+          "note": ""
+        },
+        {
+          "phrase": "did not call",
+          "note": "did not 表示过去的否定。"
+        },
+        {
+          "phrase": "yesterday.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did"
+      ]
+    },
+    {
+      "id": "grammar-negatives-06",
+      "text": "The shop is not open today.",
+      "meaning": "商店今天不开门。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "The shop",
+          "note": ""
+        },
+        {
+          "phrase": "is not open today.",
+          "note": "is 后加 not。"
+        }
+      ],
+      "recallBlanks": [
+        "not"
+      ]
+    },
+    {
+      "id": "grammar-negatives-07",
+      "text": "I have not seen that message.",
+      "meaning": "我没见过那条消息。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "have not seen",
+          "note": "完成时在 have 后加 not。"
+        },
+        {
+          "phrase": "that message.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "have"
+      ]
+    },
+    {
+      "id": "grammar-negatives-08",
+      "text": "Do not close this window.",
+      "meaning": "请勿关闭此窗口。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "Do not",
+          "note": "否定祈使句以 Do not 开头。"
+        },
+        {
+          "phrase": "close this window.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "not"
+      ]
+    },
+    {
+      "id": "grammar-negatives-09",
+      "text": "The script does not change your settings.",
+      "meaning": "脚本不会更改你的设置。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "The script",
+          "note": ""
+        },
+        {
+          "phrase": "does not change your settings.",
+          "note": "does not 后用 change 原形。"
+        }
+      ],
+      "recallBlanks": [
+        "change"
+      ]
+    },
+    {
+      "id": "grammar-negatives-10",
+      "text": "We will not deploy until all tests pass.",
+      "meaning": "所有测试通过后我们才会部署。",
+      "contextTag": "否定句",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "will not deploy",
+          "note": "not 与 until 搭配表示直到某时才发生。"
+        },
+        {
+          "phrase": "until all tests pass.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "not"
+      ]
+    }
+  ]
+}

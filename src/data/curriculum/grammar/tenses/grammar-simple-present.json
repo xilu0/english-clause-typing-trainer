@@ -1,0 +1,212 @@
+{
+  "id": "grammar-simple-present",
+  "categoryId": "tenses",
+  "title": "一般现在时",
+  "category": "时态",
+  "scene": "both",
+  "description": "一般现在时表示习惯、事实或稳定的状态。第三人称单数主语后的实义动词通常加 s 或 es。",
+  "items": [
+    {
+      "id": "grammar-simple-present-01",
+      "text": "I walk to school.",
+      "meaning": "我步行上学。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "I walk",
+          "note": "I 后用动词原形。"
+        },
+        {
+          "phrase": "to school.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "walk"
+      ]
+    },
+    {
+      "id": "grammar-simple-present-02",
+      "text": "She reads every night.",
+      "meaning": "她每晚读书。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "She reads",
+          "note": "She 后加 s。"
+        },
+        {
+          "phrase": "every night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "reads"
+      ]
+    },
+    {
+      "id": "grammar-simple-present-03",
+      "text": "Water freezes at zero degrees Celsius.",
+      "meaning": "水在零摄氏度时结冰。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "Water freezes",
+          "note": "一般现在时表示科学事实。"
+        },
+        {
+          "phrase": "at zero degrees Celsius.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "freezes"
+      ]
+    },
+    {
+      "id": "grammar-simple-present-04",
+      "text": "We meet on Fridays.",
+      "meaning": "我们每周五见面。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "We meet",
+          "note": "on Fridays 表示重复。"
+        },
+        {
+          "phrase": "on Fridays.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "meet"
+      ]
+    },
+    {
+      "id": "grammar-simple-present-05",
+      "text": "He watches the news after dinner.",
+      "meaning": "他晚饭后看新闻。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "He watches",
+          "note": "watch 以 ch 结尾，加 es。"
+        },
+        {
+          "phrase": "the news",
+          "note": ""
+        },
+        {
+          "phrase": "after dinner.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "watches"
+      ]
+    },
+    {
+      "id": "grammar-simple-present-06",
+      "text": "The bus leaves at eight every morning.",
+      "meaning": "公交车每天早上八点发车。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "The bus leaves",
+          "note": "时刻表用一般现在时。"
+        },
+        {
+          "phrase": "at eight every morning.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "leaves"
+      ]
+    },
+    {
+      "id": "grammar-simple-present-07",
+      "text": "My brother studies computer science.",
+      "meaning": "我弟弟学计算机科学。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "My brother studies",
+          "note": "辅音字母加 y 变为 ies。"
+        },
+        {
+          "phrase": "computer science.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "studies"
+      ]
+    },
+    {
+      "id": "grammar-simple-present-08",
+      "text": "The app checks for updates daily.",
+      "meaning": "应用每天检查更新。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "The app checks",
+          "note": "单数主语用 checks。"
+        },
+        {
+          "phrase": "for updates daily.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "checks"
+      ]
+    },
+    {
+      "id": "grammar-simple-present-09",
+      "text": "This script copies files to the server.",
+      "meaning": "这个脚本把文件复制到服务器。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "This script copies",
+          "note": "copy 变为 copies。"
+        },
+        {
+          "phrase": "files",
+          "note": ""
+        },
+        {
+          "phrase": "to the server.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "copies"
+      ]
+    },
+    {
+      "id": "grammar-simple-present-10",
+      "text": "The system sends an alert whenever a disk fills up.",
+      "meaning": "每当磁盘写满时，系统就发出警报。",
+      "contextTag": "一般现在时",
+      "chunks": [
+        {
+          "phrase": "The system sends",
+          "note": "sends 表示系统的常规行为。"
+        },
+        {
+          "phrase": "an alert",
+          "note": ""
+        },
+        {
+          "phrase": "whenever a disk fills up.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "sends"
+      ]
+    }
+  ]
+}

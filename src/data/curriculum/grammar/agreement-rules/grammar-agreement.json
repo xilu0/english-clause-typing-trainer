@@ -1,0 +1,212 @@
+{
+  "id": "grammar-agreement",
+  "categoryId": "agreement-rules",
+  "title": "主谓一致的基本规则",
+  "category": "主谓一致",
+  "scene": "both",
+  "description": "谓语动词要与主语在人称和数上保持一致。先找主语的中心词，再判断单复数。",
+  "items": [
+    {
+      "id": "grammar-agreement-01",
+      "text": "I am ready now.",
+      "meaning": "我现在准备好了。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "am ready now.",
+          "note": "I 搭配 am。"
+        }
+      ],
+      "recallBlanks": [
+        "am"
+      ]
+    },
+    {
+      "id": "grammar-agreement-02",
+      "text": "She likes tea.",
+      "meaning": "她喜欢茶。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "She",
+          "note": ""
+        },
+        {
+          "phrase": "likes tea.",
+          "note": "第三人称单数用 likes。"
+        }
+      ],
+      "recallBlanks": [
+        "likes"
+      ]
+    },
+    {
+      "id": "grammar-agreement-03",
+      "text": "They live nearby.",
+      "meaning": "他们住在附近。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "They",
+          "note": ""
+        },
+        {
+          "phrase": "live nearby.",
+          "note": "复数主语用 live。"
+        }
+      ],
+      "recallBlanks": [
+        "live"
+      ]
+    },
+    {
+      "id": "grammar-agreement-04",
+      "text": "The keys are here.",
+      "meaning": "钥匙都在这里。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "The keys",
+          "note": ""
+        },
+        {
+          "phrase": "are here.",
+          "note": "keys 是复数。"
+        }
+      ],
+      "recallBlanks": [
+        "are"
+      ]
+    },
+    {
+      "id": "grammar-agreement-05",
+      "text": "Everyone needs rest.",
+      "meaning": "每个人都需要休息。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "Everyone",
+          "note": ""
+        },
+        {
+          "phrase": "needs rest.",
+          "note": "Everyone 按单数处理。"
+        }
+      ],
+      "recallBlanks": [
+        "needs"
+      ]
+    },
+    {
+      "id": "grammar-agreement-06",
+      "text": "A bag of apples is on the table.",
+      "meaning": "桌上有一袋苹果。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "A bag of apples",
+          "note": ""
+        },
+        {
+          "phrase": "is on the table.",
+          "note": "主语中心词是 bag。"
+        }
+      ],
+      "recallBlanks": [
+        "is"
+      ]
+    },
+    {
+      "id": "grammar-agreement-07",
+      "text": "Tom and Mia work together.",
+      "meaning": "汤姆和米娅一起工作。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "Tom and Mia",
+          "note": ""
+        },
+        {
+          "phrase": "work",
+          "note": "and 连接两个人，用复数形式。"
+        },
+        {
+          "phrase": "together.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "work"
+      ]
+    },
+    {
+      "id": "grammar-agreement-08",
+      "text": "Each of the files has a name.",
+      "meaning": "每个文件都有名字。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "Each of the files",
+          "note": ""
+        },
+        {
+          "phrase": "has a name.",
+          "note": "Each 作主语时按单数处理。"
+        }
+      ],
+      "recallBlanks": [
+        "has"
+      ]
+    },
+    {
+      "id": "grammar-agreement-09",
+      "text": "The list of changes looks complete.",
+      "meaning": "改动清单看起来很完整。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "The list of changes",
+          "note": ""
+        },
+        {
+          "phrase": "looks",
+          "note": "谓语跟 list 一致。"
+        },
+        {
+          "phrase": "complete.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "looks"
+      ]
+    },
+    {
+      "id": "grammar-agreement-10",
+      "text": "The number of requests increases every morning.",
+      "meaning": "每天早上请求数量都会增加。",
+      "contextTag": "主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "The number of requests",
+          "note": ""
+        },
+        {
+          "phrase": "increases",
+          "note": "The number 作主语时谓语用单数。"
+        },
+        {
+          "phrase": "every morning.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "increases"
+      ]
+    }
+  ]
+}

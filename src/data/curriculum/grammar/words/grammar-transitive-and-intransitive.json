@@ -1,0 +1,216 @@
+{
+  "id": "grammar-transitive-and-intransitive",
+  "categoryId": "words",
+  "title": "及物动词和不及物动词",
+  "category": "词性",
+  "scene": "both",
+  "description": "观察动词是否直接接宾语，比较同一个动词的两种用法。",
+  "items": [
+    {
+      "id": "grammar-transitive-and-intransitive-01",
+      "text": "The baby slept.",
+      "meaning": "宝宝睡着了。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "The baby",
+          "note": ""
+        },
+        {
+          "phrase": "slept.",
+          "note": "slept 不需要宾语。"
+        }
+      ],
+      "recallBlanks": [
+        "slept"
+      ]
+    },
+    {
+      "id": "grammar-transitive-and-intransitive-02",
+      "text": "I opened the door.",
+      "meaning": "我打开了门。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "I opened",
+          "note": "opened 直接接宾语。"
+        },
+        {
+          "phrase": "the door.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "opened"
+      ]
+    },
+    {
+      "id": "grammar-transitive-and-intransitive-03",
+      "text": "The door opened slowly.",
+      "meaning": "门慢慢开了。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "The door",
+          "note": ""
+        },
+        {
+          "phrase": "opened",
+          "note": "opened 在这里不及物。"
+        },
+        {
+          "phrase": "slowly.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "opened"
+      ]
+    },
+    {
+      "id": "grammar-transitive-and-intransitive-04",
+      "text": "We reached the station.",
+      "meaning": "我们到达了车站。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "We reached",
+          "note": "reach 直接接地点。"
+        },
+        {
+          "phrase": "the station.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "reached"
+      ]
+    },
+    {
+      "id": "grammar-transitive-and-intransitive-05",
+      "text": "They arrived at noon.",
+      "meaning": "他们中午到了。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "They arrived",
+          "note": "at noon 表示时间，并非宾语。"
+        },
+        {
+          "phrase": "at noon.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "arrived"
+      ]
+    },
+    {
+      "id": "grammar-transitive-and-intransitive-06",
+      "text": "She listened to the radio.",
+      "meaning": "她听了广播。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "She listened",
+          "note": "listen 通过 to 引出对象。"
+        },
+        {
+          "phrase": "to the radio.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "listened"
+      ]
+    },
+    {
+      "id": "grammar-transitive-and-intransitive-07",
+      "text": "We discussed the new design.",
+      "meaning": "我们讨论了新设计。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "We discussed",
+          "note": "discuss 直接接讨论对象。"
+        },
+        {
+          "phrase": "the new design.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "discussed"
+      ]
+    },
+    {
+      "id": "grammar-transitive-and-intransitive-08",
+      "text": "The build failed without warning.",
+      "meaning": "构建毫无预兆地失败了。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "The build",
+          "note": ""
+        },
+        {
+          "phrase": "failed",
+          "note": "failed 后没有直接宾语。"
+        },
+        {
+          "phrase": "without warning.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "failed"
+      ]
+    },
+    {
+      "id": "grammar-transitive-and-intransitive-09",
+      "text": "Please run the tests again.",
+      "meaning": "请再运行一次测试。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "Please run",
+          "note": "run 表示执行，后接宾语。"
+        },
+        {
+          "phrase": "the tests again.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "run"
+      ]
+    },
+    {
+      "id": "grammar-transitive-and-intransitive-10",
+      "text": "The script runs in the background every night.",
+      "meaning": "脚本每天晚上都在后台运行。",
+      "contextTag": "及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "The script",
+          "note": ""
+        },
+        {
+          "phrase": "runs",
+          "note": "runs 表示自行运行。"
+        },
+        {
+          "phrase": "in the background",
+          "note": ""
+        },
+        {
+          "phrase": "every night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "runs"
+      ]
+    }
+  ]
+}

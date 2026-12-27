@@ -1,0 +1,216 @@
+{
+  "id": "grammar-voice",
+  "categoryId": "voice-types",
+  "title": "主动语态与被动语态",
+  "category": "语态",
+  "scene": "both",
+  "description": "主动语态关注动作的执行者，被动语态关注承受者。被动句用 be 的不同形式表示时间。",
+  "items": [
+    {
+      "id": "grammar-voice-01",
+      "text": "Mia baked a cake.",
+      "meaning": "米娅烤了一个蛋糕。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "Mia baked",
+          "note": "主动句用执行者作主语。"
+        },
+        {
+          "phrase": "a cake.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "baked"
+      ]
+    },
+    {
+      "id": "grammar-voice-02",
+      "text": "The cake was baked by Mia.",
+      "meaning": "蛋糕是米娅烤的。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "The cake",
+          "note": ""
+        },
+        {
+          "phrase": "was baked",
+          "note": "被动句用 by 引出执行者。"
+        },
+        {
+          "phrase": "by Mia.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "baked"
+      ]
+    },
+    {
+      "id": "grammar-voice-03",
+      "text": "We clean the room daily.",
+      "meaning": "我们每天打扫房间。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "We clean",
+          "note": "We 执行打扫这个动作。"
+        },
+        {
+          "phrase": "the room daily.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "clean"
+      ]
+    },
+    {
+      "id": "grammar-voice-04",
+      "text": "The room is cleaned daily.",
+      "meaning": "房间每天都有人打扫。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "The room",
+          "note": ""
+        },
+        {
+          "phrase": "is cleaned daily.",
+          "note": "一般现在时的被动结构用 is 加过去分词。"
+        }
+      ],
+      "recallBlanks": [
+        "is"
+      ]
+    },
+    {
+      "id": "grammar-voice-05",
+      "text": "Someone stole my bike.",
+      "meaning": "有人偷了我的自行车。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "Someone stole",
+          "note": "主动句指出有人执行动作。"
+        },
+        {
+          "phrase": "my bike.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "stole"
+      ]
+    },
+    {
+      "id": "grammar-voice-06",
+      "text": "My bike was stolen last night.",
+      "meaning": "我的自行车昨晚被偷了。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "My bike",
+          "note": ""
+        },
+        {
+          "phrase": "was stolen",
+          "note": "不知道执行者时可以省略 by 短语。"
+        },
+        {
+          "phrase": "last night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "stolen"
+      ]
+    },
+    {
+      "id": "grammar-voice-07",
+      "text": "The script checks every file.",
+      "meaning": "脚本检查每个文件。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "The script checks",
+          "note": "主动句强调脚本的功能。"
+        },
+        {
+          "phrase": "every file.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "checks"
+      ]
+    },
+    {
+      "id": "grammar-voice-08",
+      "text": "All requests are logged automatically.",
+      "meaning": "所有请求都会被自动记录。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "All requests",
+          "note": ""
+        },
+        {
+          "phrase": "are logged automatically.",
+          "note": "复数主语搭配 are。"
+        }
+      ],
+      "recallBlanks": [
+        "are"
+      ]
+    },
+    {
+      "id": "grammar-voice-09",
+      "text": "The patch will be released on Monday.",
+      "meaning": "补丁将在周一发布。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "The patch",
+          "note": ""
+        },
+        {
+          "phrase": "will be released",
+          "note": "will 后用 be 原形再接过去分词。"
+        },
+        {
+          "phrase": "on Monday.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "be"
+      ]
+    },
+    {
+      "id": "grammar-voice-10",
+      "text": "The report has been reviewed by two engineers.",
+      "meaning": "报告已经由两位工程师审阅过了。",
+      "contextTag": "主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "The report",
+          "note": ""
+        },
+        {
+          "phrase": "has been reviewed",
+          "note": "现在完成时被动结构用 has been 加过去分词。"
+        },
+        {
+          "phrase": "by two engineers.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "been"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "grammar-object-complement",
+  "categoryId": "basic-patterns",
+  "title": "主谓宾补",
+  "category": "基本句型",
+  "scene": "both",
+  "description": "宾语补足语说明宾语的身份、状态或动作。可以试着把宾语和补足语连起来理解。",
+  "items": [
+    {
+      "id": "grammar-object-complement-01",
+      "text": "Call me Sam.",
+      "meaning": "叫我萨姆吧。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "Call me",
+          "note": ""
+        },
+        {
+          "phrase": "Sam.",
+          "note": "Sam 说明 me 的称呼。"
+        }
+      ],
+      "recallBlanks": [
+        "sam"
+      ]
+    },
+    {
+      "id": "grammar-object-complement-02",
+      "text": "Keep it simple.",
+      "meaning": "保持简单。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "Keep it",
+          "note": ""
+        },
+        {
+          "phrase": "simple.",
+          "note": "simple 描述 it。"
+        }
+      ],
+      "recallBlanks": [
+        "simple"
+      ]
+    },
+    {
+      "id": "grammar-object-complement-03",
+      "text": "Music makes me happy.",
+      "meaning": "音乐让我快乐。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "Music makes me",
+          "note": ""
+        },
+        {
+          "phrase": "happy.",
+          "note": "happy 说明我的感受。"
+        }
+      ],
+      "recallBlanks": [
+        "happy"
+      ]
+    },
+    {
+      "id": "grammar-object-complement-04",
+      "text": "They named the dog Max.",
+      "meaning": "他们给狗取名为马克斯。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "They named the dog",
+          "note": ""
+        },
+        {
+          "phrase": "Max.",
+          "note": "Max 是狗的名字。"
+        }
+      ],
+      "recallBlanks": [
+        "max"
+      ]
+    },
+    {
+      "id": "grammar-object-complement-05",
+      "text": "We found the gate locked.",
+      "meaning": "我们发现大门锁着。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "We found the gate",
+          "note": ""
+        },
+        {
+          "phrase": "locked.",
+          "note": "locked 描述大门的状态。"
+        }
+      ],
+      "recallBlanks": [
+        "locked"
+      ]
+    },
+    {
+      "id": "grammar-object-complement-06",
+      "text": "She left the light on.",
+      "meaning": "她让灯一直亮着。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "She left the light",
+          "note": ""
+        },
+        {
+          "phrase": "on.",
+          "note": "on 表示灯亮着的状态。"
+        }
+      ],
+      "recallBlanks": [
+        "on"
+      ]
+    },
+    {
+      "id": "grammar-object-complement-07",
+      "text": "The news made us laugh.",
+      "meaning": "这条消息逗得我们大笑。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "The news made us",
+          "note": ""
+        },
+        {
+          "phrase": "laugh.",
+          "note": "make 后用动词原形作宾补。"
+        }
+      ],
+      "recallBlanks": [
+        "laugh"
+      ]
+    },
+    {
+      "id": "grammar-object-complement-08",
+      "text": "We elected Maya team leader.",
+      "meaning": "我们选玛雅当组长。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "We elected Maya",
+          "note": ""
+        },
+        {
+          "phrase": "team leader.",
+          "note": "team leader 说明玛雅的身份。"
+        }
+      ],
+      "recallBlanks": [
+        "leader"
+      ]
+    },
+    {
+      "id": "grammar-object-complement-09",
+      "text": "I saw the status light flashing.",
+      "meaning": "我看见状态灯在闪烁。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "I saw the status light",
+          "note": ""
+        },
+        {
+          "phrase": "flashing.",
+          "note": "flashing 表示正在进行的动作。"
+        }
+      ],
+      "recallBlanks": [
+        "flashing"
+      ]
+    },
+    {
+      "id": "grammar-object-complement-10",
+      "text": "The update made the interface easier to use.",
+      "meaning": "更新让界面更容易使用。",
+      "contextTag": "主谓宾补",
+      "chunks": [
+        {
+          "phrase": "The update made the interface",
+          "note": ""
+        },
+        {
+          "phrase": "easier to use.",
+          "note": "easier to use 整体说明界面的变化。"
+        }
+      ],
+      "recallBlanks": [
+        "easier"
+      ]
+    }
+  ]
+}

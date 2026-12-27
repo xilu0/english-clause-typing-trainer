@@ -68,10 +68,15 @@ function LessonCheck({ check }: { check: Lesson['check'] }) {
   )
 }
 
-function LessonContent({ lesson }: { lesson: Lesson }) {
+function LessonContent({ lesson, onPractice }: { lesson: Lesson; onPractice: (id: string) => void }) {
   return (
     <article className="panel grammar-content" aria-labelledby="grammar-lesson-title">
-      <h2 id="grammar-lesson-title" tabIndex={-1}>{lesson.titleZh}</h2>
+      <div className="grammar-heading">
+        <h2 id="grammar-lesson-title" tabIndex={-1}>{lesson.titleZh}</h2>
+        <button type="button" className="grammar-action" onClick={() => onPractice(lesson.practiceModuleId)}>
+          开始专项练习
+        </button>
+      </div>
       <p className="grammar-subtitle" lang="en">{lesson.title}</p>
       <p>{lesson.explanationZh}</p>
       {lesson.explanation && (
@@ -129,7 +134,10 @@ function LessonContent({ lesson }: { lesson: Lesson }) {
   )
 }
 
-export default function GrammarLessons({ active }: { active: boolean }) {
+export default function GrammarLessons({ active, onPractice }: {
+  active: boolean
+  onPractice: (id: string) => void
+}) {
   const [expanded, setExpanded] = useState<string | null>(categories[0].id)
   const [query, setQuery] = useState('')
   const [selectedId, setSelectedId] = useState(lessons[0].id)
@@ -229,7 +237,7 @@ export default function GrammarLessons({ active }: { active: boolean }) {
           </div>
         </div>
       </section>
-      {current && <LessonContent key={current.id} lesson={current} />}
+      {current && <LessonContent key={current.id} lesson={current} onPractice={onPractice} />}
     </div>
   )
 }

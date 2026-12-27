@@ -1,0 +1,216 @@
+{
+  "id": "grammar-modals",
+  "categoryId": "modality",
+  "title": "情态动词的基本用法",
+  "category": "情态动词",
+  "scene": "both",
+  "description": "情态动词表示能力、许可、可能性、义务或建议。根据想表达的语气选择合适的词。",
+  "items": [
+    {
+      "id": "grammar-modals-01",
+      "text": "I can swim.",
+      "meaning": "我会游泳。",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "can swim.",
+          "note": "can 表示能力。"
+        }
+      ],
+      "recallBlanks": [
+        "can"
+      ]
+    },
+    {
+      "id": "grammar-modals-02",
+      "text": "May I sit here?",
+      "meaning": "我可以坐这里吗？",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "May I",
+          "note": "May 用于礼貌地请求许可。"
+        },
+        {
+          "phrase": "sit here?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "may"
+      ]
+    },
+    {
+      "id": "grammar-modals-03",
+      "text": "You should rest.",
+      "meaning": "你应该休息一下。",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "You",
+          "note": ""
+        },
+        {
+          "phrase": "should rest.",
+          "note": "should 表示建议。"
+        }
+      ],
+      "recallBlanks": [
+        "should"
+      ]
+    },
+    {
+      "id": "grammar-modals-04",
+      "text": "It might snow tonight.",
+      "meaning": "今晚可能会下雪。",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "It",
+          "note": ""
+        },
+        {
+          "phrase": "might snow tonight.",
+          "note": "might 表示不确定的可能性。"
+        }
+      ],
+      "recallBlanks": [
+        "might"
+      ]
+    },
+    {
+      "id": "grammar-modals-05",
+      "text": "We must leave now.",
+      "meaning": "我们现在必须离开。",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "must leave now.",
+          "note": "must 表示必须。"
+        }
+      ],
+      "recallBlanks": [
+        "must"
+      ]
+    },
+    {
+      "id": "grammar-modals-06",
+      "text": "Could you open the window?",
+      "meaning": "能请你打开窗户吗？",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "Could you",
+          "note": "Could 用于委婉请求。"
+        },
+        {
+          "phrase": "open the window?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "could"
+      ]
+    },
+    {
+      "id": "grammar-modals-07",
+      "text": "You must not share this password.",
+      "meaning": "你绝不能分享这个密码。",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "You",
+          "note": ""
+        },
+        {
+          "phrase": "must not share",
+          "note": "must not 表示禁止。"
+        },
+        {
+          "phrase": "this password.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "must"
+      ]
+    },
+    {
+      "id": "grammar-modals-08",
+      "text": "The update may take a few minutes.",
+      "meaning": "更新可能需要几分钟。",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "The update",
+          "note": ""
+        },
+        {
+          "phrase": "may take",
+          "note": "may 表示可能。"
+        },
+        {
+          "phrase": "a few minutes.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "may"
+      ]
+    },
+    {
+      "id": "grammar-modals-09",
+      "text": "We could use a smaller image to save space.",
+      "meaning": "我们可以用更小的镜像节省空间。",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "We",
+          "note": ""
+        },
+        {
+          "phrase": "could use a smaller image",
+          "note": "could 提出可选方案。"
+        },
+        {
+          "phrase": "to save space.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "could"
+      ]
+    },
+    {
+      "id": "grammar-modals-10",
+      "text": "You should check the logs before restarting the service.",
+      "meaning": "重启服务前你应该检查日志。",
+      "contextTag": "情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "You",
+          "note": ""
+        },
+        {
+          "phrase": "should check the logs",
+          "note": "should 后用 check 原形。"
+        },
+        {
+          "phrase": "before restarting the service.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "should"
+      ]
+    }
+  ]
+}

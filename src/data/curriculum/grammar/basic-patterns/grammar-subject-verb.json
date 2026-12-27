@@ -1,0 +1,228 @@
+{
+  "id": "grammar-subject-verb",
+  "categoryId": "basic-patterns",
+  "title": "主谓",
+  "category": "基本句型",
+  "scene": "both",
+  "description": "主语说明谁或什么，谓语动词说明发生了什么。不及物动词不需要直接宾语。",
+  "items": [
+    {
+      "id": "grammar-subject-verb-01",
+      "text": "Dogs bark.",
+      "meaning": "狗会叫。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "Dogs",
+          "note": ""
+        },
+        {
+          "phrase": "bark.",
+          "note": "bark 不需要宾语。"
+        }
+      ],
+      "recallBlanks": [
+        "bark"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-02",
+      "text": "The sun rose.",
+      "meaning": "太阳升起来了。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "The sun",
+          "note": ""
+        },
+        {
+          "phrase": "rose.",
+          "note": "rose 说明主语的动作。"
+        }
+      ],
+      "recallBlanks": [
+        "rose"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-03",
+      "text": "My phone rang.",
+      "meaning": "我的手机响了。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "My phone",
+          "note": ""
+        },
+        {
+          "phrase": "rang.",
+          "note": "rang 是 ring 的过去式。"
+        }
+      ],
+      "recallBlanks": [
+        "rang"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-04",
+      "text": "The children laughed together.",
+      "meaning": "孩子们一起笑了。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "The children",
+          "note": ""
+        },
+        {
+          "phrase": "laughed",
+          "note": "together 补充方式。"
+        },
+        {
+          "phrase": "together.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "laughed"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-05",
+      "text": "A train arrived at dawn.",
+      "meaning": "一列火车在黎明时到达。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "A train",
+          "note": ""
+        },
+        {
+          "phrase": "arrived",
+          "note": "at dawn 补充时间。"
+        },
+        {
+          "phrase": "at dawn.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "arrived"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-06",
+      "text": "The baby cried for an hour.",
+      "meaning": "宝宝哭了一个小时。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "The baby",
+          "note": ""
+        },
+        {
+          "phrase": "cried",
+          "note": "cried 后面的短语表示时长。"
+        },
+        {
+          "phrase": "for an hour.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "cried"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-07",
+      "text": "The server crashed again.",
+      "meaning": "服务器又崩溃了。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "The server",
+          "note": ""
+        },
+        {
+          "phrase": "crashed",
+          "note": "crashed 在这里不接宾语。"
+        },
+        {
+          "phrase": "again.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "crashed"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-08",
+      "text": "All three tests passed yesterday.",
+      "meaning": "昨天三项测试全部通过了。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "All three tests",
+          "note": ""
+        },
+        {
+          "phrase": "passed",
+          "note": "passed 可以独立作谓语。"
+        },
+        {
+          "phrase": "yesterday.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "passed"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-09",
+      "text": "The number of users grew rapidly.",
+      "meaning": "用户数量迅速增长。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "The number of users",
+          "note": ""
+        },
+        {
+          "phrase": "grew",
+          "note": "主语的中心词是 number。"
+        },
+        {
+          "phrase": "rapidly.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "grew"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-10",
+      "text": "The last message disappeared from the screen.",
+      "meaning": "最后一条消息从屏幕上消失了。",
+      "contextTag": "主谓",
+      "chunks": [
+        {
+          "phrase": "The last message",
+          "note": ""
+        },
+        {
+          "phrase": "disappeared",
+          "note": "from 引出地点，句子主干是主谓结构。"
+        },
+        {
+          "phrase": "from the screen.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "disappeared"
+      ]
+    }
+  ]
+}

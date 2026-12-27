@@ -1,0 +1,204 @@
+{
+  "id": "grammar-numerals",
+  "categoryId": "words",
+  "title": "数词",
+  "category": "词性",
+  "scene": "both",
+  "description": "基数词表示数量，序数词表示顺序。留意不规则形式和分数的读法。",
+  "items": [
+    {
+      "id": "grammar-numerals-01",
+      "text": "I have two cats.",
+      "meaning": "我有两只猫。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "I have",
+          "note": ""
+        },
+        {
+          "phrase": "two cats.",
+          "note": "two 说明数量。"
+        }
+      ],
+      "recallBlanks": [
+        "two"
+      ]
+    },
+    {
+      "id": "grammar-numerals-02",
+      "text": "This is my first job.",
+      "meaning": "这是我的第一份工作。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "This is",
+          "note": ""
+        },
+        {
+          "phrase": "my first job.",
+          "note": "first 表示第一。"
+        }
+      ],
+      "recallBlanks": [
+        "first"
+      ]
+    },
+    {
+      "id": "grammar-numerals-03",
+      "text": "We need twelve chairs.",
+      "meaning": "我们需要十二把椅子。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "twelve chairs.",
+          "note": "twelve 后接复数名词。"
+        }
+      ],
+      "recallBlanks": [
+        "twelve"
+      ]
+    },
+    {
+      "id": "grammar-numerals-04",
+      "text": "Take the second exit.",
+      "meaning": "从第二个出口出去。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "Take",
+          "note": ""
+        },
+        {
+          "phrase": "the second exit.",
+          "note": "second 说明顺序。"
+        }
+      ],
+      "recallBlanks": [
+        "second"
+      ]
+    },
+    {
+      "id": "grammar-numerals-05",
+      "text": "The trip takes forty minutes.",
+      "meaning": "路程需要四十分钟。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "The trip takes",
+          "note": ""
+        },
+        {
+          "phrase": "forty minutes.",
+          "note": "forty 的拼写没有 u。"
+        }
+      ],
+      "recallBlanks": [
+        "forty"
+      ]
+    },
+    {
+      "id": "grammar-numerals-06",
+      "text": "The third train was full.",
+      "meaning": "第三班火车满员了。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "The third train",
+          "note": "third 是 three 对应的序数词。"
+        },
+        {
+          "phrase": "was full.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "third"
+      ]
+    },
+    {
+      "id": "grammar-numerals-07",
+      "text": "The file contains one hundred lines.",
+      "meaning": "文件包含一百行。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "The file contains",
+          "note": ""
+        },
+        {
+          "phrase": "one hundred lines.",
+          "note": "具体数字后 hundred 不加 s。"
+        }
+      ],
+      "recallBlanks": [
+        "one"
+      ]
+    },
+    {
+      "id": "grammar-numerals-08",
+      "text": "We fixed twenty-three bugs this week.",
+      "meaning": "本周我们修复了二十三个缺陷。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "We fixed",
+          "note": ""
+        },
+        {
+          "phrase": "twenty-three bugs",
+          "note": "两位数的十位和个位之间用连字符。"
+        },
+        {
+          "phrase": "this week.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "twenty"
+      ]
+    },
+    {
+      "id": "grammar-numerals-09",
+      "text": "The fifth attempt finally worked.",
+      "meaning": "第五次尝试终于成功了。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "The fifth attempt",
+          "note": "five 变成序数词时写作 fifth。"
+        },
+        {
+          "phrase": "finally worked.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "fifth"
+      ]
+    },
+    {
+      "id": "grammar-numerals-10",
+      "text": "Two thirds of the requests failed.",
+      "meaning": "三分之二的请求失败了。",
+      "contextTag": "数词",
+      "chunks": [
+        {
+          "phrase": "Two thirds of the requests",
+          "note": "分子大于一时分母用复数。"
+        },
+        {
+          "phrase": "failed.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "thirds"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "grammar-cleft",
+  "categoryId": "patterns",
+  "title": "强调句",
+  "category": "句型",
+  "scene": "both",
+  "description": "用 It is … that 和 What … is 突出人物、时间或重点信息。",
+  "items": [
+    {
+      "id": "grammar-cleft-01",
+      "text": "It is Mia who cooks.",
+      "meaning": "做饭的是米娅。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "It is Mia",
+          "note": "It is 引出强调对象。"
+        },
+        {
+          "phrase": "who cooks.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "it"
+      ]
+    },
+    {
+      "id": "grammar-cleft-02",
+      "text": "It was Tom who called.",
+      "meaning": "打电话的是汤姆。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "It was Tom",
+          "note": "用 was 强调过去事件中的人。"
+        },
+        {
+          "phrase": "who called.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "was"
+      ]
+    },
+    {
+      "id": "grammar-cleft-03",
+      "text": "It is tea that I want.",
+      "meaning": "我想要的是茶。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "It is tea",
+          "note": ""
+        },
+        {
+          "phrase": "that I want.",
+          "note": "that 引出其余信息。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-cleft-04",
+      "text": "It was on Monday that we met.",
+      "meaning": "我们是在周一见面的。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "It was on Monday",
+          "note": ""
+        },
+        {
+          "phrase": "that we met.",
+          "note": "强调时间仍可用 that。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-cleft-05",
+      "text": "What I need is a break.",
+      "meaning": "我需要的是休息一下。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "What I need",
+          "note": "What 引出主语从句。"
+        },
+        {
+          "phrase": "is a break.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "what"
+      ]
+    },
+    {
+      "id": "grammar-cleft-06",
+      "text": "What she loves is teaching.",
+      "meaning": "她热爱的是教学。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "What she loves",
+          "note": ""
+        },
+        {
+          "phrase": "is teaching.",
+          "note": "is 后给出强调内容。"
+        }
+      ],
+      "recallBlanks": [
+        "is"
+      ]
+    },
+    {
+      "id": "grammar-cleft-07",
+      "text": "It was the cache that slowed us down.",
+      "meaning": "拖慢我们的是缓存。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "It was the cache",
+          "note": ""
+        },
+        {
+          "phrase": "that slowed us down.",
+          "note": "突出造成问题的事物。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-cleft-08",
+      "text": "It was in the logs that we found the clue.",
+      "meaning": "我们是在日志里发现线索的。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "It was in the logs",
+          "note": ""
+        },
+        {
+          "phrase": "that we found the clue.",
+          "note": "强调地点用完整介词短语。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "grammar-cleft-09",
+      "text": "What matters most is how fast we respond.",
+      "meaning": "最重要的是我们的响应速度。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "What matters most",
+          "note": "What matters most 指出关注点。"
+        },
+        {
+          "phrase": "is",
+          "note": ""
+        },
+        {
+          "phrase": "how fast we respond.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "what"
+      ]
+    },
+    {
+      "id": "grammar-cleft-10",
+      "text": "It was not until Friday that we received approval.",
+      "meaning": "直到周五我们才获得批准。",
+      "contextTag": "强调句",
+      "chunks": [
+        {
+          "phrase": "It was not until Friday",
+          "note": ""
+        },
+        {
+          "phrase": "that we received approval.",
+          "note": "强调句中的 we received 保持陈述语序。"
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    }
+  ]
+}

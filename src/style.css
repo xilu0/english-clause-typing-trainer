@@ -1353,6 +1353,13 @@ input[type='checkbox'] {
   overflow-wrap: anywhere;
   line-height: 1.75;
 }
+.grammar-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
 .grammar-content h2 {
   scroll-margin-top: 3rem;
   font-size: clamp(1.35rem, 3vw, 2rem);

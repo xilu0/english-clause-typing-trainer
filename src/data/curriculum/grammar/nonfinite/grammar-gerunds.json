@@ -1,0 +1,204 @@
+{
+  "id": "grammar-gerunds",
+  "categoryId": "nonfinite",
+  "title": "动名词",
+  "category": "非谓语动词",
+  "scene": "both",
+  "description": "动名词用动词的 -ing 形式表示一项活动，可以作主语、动词宾语或介词宾语。",
+  "items": [
+    {
+      "id": "grammar-gerunds-01",
+      "text": "Swimming is fun.",
+      "meaning": "游泳很有趣。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "Swimming",
+          "note": "Swimming 作主语。"
+        },
+        {
+          "phrase": "is fun.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "swimming"
+      ]
+    },
+    {
+      "id": "grammar-gerunds-02",
+      "text": "I enjoy reading.",
+      "meaning": "我喜欢阅读。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "I enjoy",
+          "note": ""
+        },
+        {
+          "phrase": "reading.",
+          "note": "enjoy 后接动名词。"
+        }
+      ],
+      "recallBlanks": [
+        "reading"
+      ]
+    },
+    {
+      "id": "grammar-gerunds-03",
+      "text": "She finished packing.",
+      "meaning": "她收拾完了行李。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "She finished",
+          "note": ""
+        },
+        {
+          "phrase": "packing.",
+          "note": "finish 后接动名词。"
+        }
+      ],
+      "recallBlanks": [
+        "packing"
+      ]
+    },
+    {
+      "id": "grammar-gerunds-04",
+      "text": "Walking helps me relax.",
+      "meaning": "散步能帮我放松。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "Walking",
+          "note": "Walking 表示一项活动。"
+        },
+        {
+          "phrase": "helps me relax.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "walking"
+      ]
+    },
+    {
+      "id": "grammar-gerunds-05",
+      "text": "He avoids driving at night.",
+      "meaning": "他避免在夜间开车。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "He avoids",
+          "note": ""
+        },
+        {
+          "phrase": "driving",
+          "note": "avoid 后接动名词。"
+        },
+        {
+          "phrase": "at night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "driving"
+      ]
+    },
+    {
+      "id": "grammar-gerunds-06",
+      "text": "Thanks for coming.",
+      "meaning": "谢谢你来。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "Thanks",
+          "note": ""
+        },
+        {
+          "phrase": "for coming.",
+          "note": "介词 for 后接动名词。"
+        }
+      ],
+      "recallBlanks": [
+        "coming"
+      ]
+    },
+    {
+      "id": "grammar-gerunds-07",
+      "text": "Writing tests takes time.",
+      "meaning": "写测试需要时间。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "Writing tests",
+          "note": "Writing tests 整体作主语。"
+        },
+        {
+          "phrase": "takes time.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "writing"
+      ]
+    },
+    {
+      "id": "grammar-gerunds-08",
+      "text": "Try restarting the app.",
+      "meaning": "试试重启应用。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "Try",
+          "note": ""
+        },
+        {
+          "phrase": "restarting the app.",
+          "note": "try doing 表示尝试一种办法。"
+        }
+      ],
+      "recallBlanks": [
+        "restarting"
+      ]
+    },
+    {
+      "id": "grammar-gerunds-09",
+      "text": "We discussed moving the database.",
+      "meaning": "我们讨论了迁移数据库的事。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "We discussed",
+          "note": ""
+        },
+        {
+          "phrase": "moving the database.",
+          "note": "moving 引出讨论的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "moving"
+      ]
+    },
+    {
+      "id": "grammar-gerunds-10",
+      "text": "I look forward to working with your team.",
+      "meaning": "我期待与你们团队合作。",
+      "contextTag": "动名词",
+      "chunks": [
+        {
+          "phrase": "I look forward to",
+          "note": ""
+        },
+        {
+          "phrase": "working with your team.",
+          "note": "look forward to 中的 to 是介词。"
+        }
+      ],
+      "recallBlanks": [
+        "working"
+      ]
+    }
+  ]
+}

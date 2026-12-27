@@ -1,0 +1,212 @@
+{
+  "id": "grammar-particles",
+  "categoryId": "words",
+  "title": "小品词（助词）",
+  "category": "词性",
+  "scene": "both",
+  "description": "练习短语动词中的小品词，注意代词宾语的位置。",
+  "items": [
+    {
+      "id": "grammar-particles-01",
+      "text": "Sit down, please.",
+      "meaning": "请坐下。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "Sit down,",
+          "note": "down 表示向下。"
+        },
+        {
+          "phrase": "please.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "down"
+      ]
+    },
+    {
+      "id": "grammar-particles-02",
+      "text": "Wake up now.",
+      "meaning": "现在醒醒。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "Wake up",
+          "note": "up 和 wake 一起表示醒来。"
+        },
+        {
+          "phrase": "now.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "up"
+      ]
+    },
+    {
+      "id": "grammar-particles-03",
+      "text": "Turn off the light.",
+      "meaning": "把灯关掉。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "Turn off",
+          "note": "off 表示关闭。"
+        },
+        {
+          "phrase": "the light.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "off"
+      ]
+    },
+    {
+      "id": "grammar-particles-04",
+      "text": "Pick it up.",
+      "meaning": "把它捡起来。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "Pick it",
+          "note": ""
+        },
+        {
+          "phrase": "up.",
+          "note": "代词 it 放在 pick 和 up 之间。"
+        }
+      ],
+      "recallBlanks": [
+        "up"
+      ]
+    },
+    {
+      "id": "grammar-particles-05",
+      "text": "Put your coat on.",
+      "meaning": "把外套穿上。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "Put your coat",
+          "note": ""
+        },
+        {
+          "phrase": "on.",
+          "note": "名词宾语可以放在 on 前面。"
+        }
+      ],
+      "recallBlanks": [
+        "on"
+      ]
+    },
+    {
+      "id": "grammar-particles-06",
+      "text": "Please write that number down.",
+      "meaning": "请记下那个号码。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "Please",
+          "note": ""
+        },
+        {
+          "phrase": "write that number down.",
+          "note": "write down 表示记下。"
+        }
+      ],
+      "recallBlanks": [
+        "down"
+      ]
+    },
+    {
+      "id": "grammar-particles-07",
+      "text": "I looked it up in a dictionary.",
+      "meaning": "我在词典里查了它。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "looked it up",
+          "note": "代词 it 放在 up 前面。"
+        },
+        {
+          "phrase": "in a dictionary.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "up"
+      ]
+    },
+    {
+      "id": "grammar-particles-08",
+      "text": "Back up your files before you leave.",
+      "meaning": "离开前请备份文件。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "Back up",
+          "note": "back up 表示备份。"
+        },
+        {
+          "phrase": "your files",
+          "note": ""
+        },
+        {
+          "phrase": "before you leave.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "up"
+      ]
+    },
+    {
+      "id": "grammar-particles-09",
+      "text": "We need to roll it back today.",
+      "meaning": "我们今天需要回滚它。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "to roll it back",
+          "note": "roll back 表示撤销变更。"
+        },
+        {
+          "phrase": "today.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "back"
+      ]
+    },
+    {
+      "id": "grammar-particles-10",
+      "text": "She figured out why the build failed.",
+      "meaning": "她弄清了构建失败的原因。",
+      "contextTag": "小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "She figured out",
+          "note": "figure out 后可接疑问词引导的从句。"
+        },
+        {
+          "phrase": "why the build failed.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "out"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "grammar-subject-verb-object",
+  "categoryId": "basic-patterns",
+  "title": "主谓宾",
+  "category": "基本句型",
+  "scene": "both",
+  "description": "及物动词后面直接接宾语。宾语说明动作涉及的人或事物。",
+  "items": [
+    {
+      "id": "grammar-subject-verb-object-01",
+      "text": "I like tea.",
+      "meaning": "我喜欢茶。",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "I like",
+          "note": ""
+        },
+        {
+          "phrase": "tea.",
+          "note": "tea 是 like 的宾语。"
+        }
+      ],
+      "recallBlanks": [
+        "tea"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-object-02",
+      "text": "She plays chess.",
+      "meaning": "她下国际象棋。",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "She plays",
+          "note": ""
+        },
+        {
+          "phrase": "chess.",
+          "note": "chess 说明玩的内容。"
+        }
+      ],
+      "recallBlanks": [
+        "chess"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-object-03",
+      "text": "We bought a tent.",
+      "meaning": "我们买了一顶帐篷。",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "We bought",
+          "note": ""
+        },
+        {
+          "phrase": "a tent.",
+          "note": "a tent 是名词短语。"
+        }
+      ],
+      "recallBlanks": [
+        "tent"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-object-04",
+      "text": "The cat caught a mouse.",
+      "meaning": "猫抓到了一只老鼠。",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "The cat caught",
+          "note": ""
+        },
+        {
+          "phrase": "a mouse.",
+          "note": "mouse 是动作涉及的对象。"
+        }
+      ],
+      "recallBlanks": [
+        "mouse"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-object-05",
+      "text": "Can you hear me?",
+      "meaning": "你能听见我吗？",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "Can you hear",
+          "note": ""
+        },
+        {
+          "phrase": "me?",
+          "note": "me 是宾格代词。"
+        }
+      ],
+      "recallBlanks": [
+        "me"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-object-06",
+      "text": "The wind broke the window.",
+      "meaning": "风把窗户吹破了。",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "The wind broke",
+          "note": ""
+        },
+        {
+          "phrase": "the window.",
+          "note": "the window 承受动作。"
+        }
+      ],
+      "recallBlanks": [
+        "window"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-object-07",
+      "text": "I saved the report on my laptop.",
+      "meaning": "我把报告保存在笔记本电脑上。",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "I saved",
+          "note": ""
+        },
+        {
+          "phrase": "the report",
+          "note": "地点短语前的 report 是宾语。"
+        },
+        {
+          "phrase": "on my laptop.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "report"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-object-08",
+      "text": "The script checks each file.",
+      "meaning": "脚本检查每个文件。",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "The script checks",
+          "note": ""
+        },
+        {
+          "phrase": "each file.",
+          "note": "each 限定宾语 file。"
+        }
+      ],
+      "recallBlanks": [
+        "file"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-object-09",
+      "text": "Our team reviewed the proposed changes.",
+      "meaning": "我们团队审查了提议的改动。",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "Our team reviewed",
+          "note": ""
+        },
+        {
+          "phrase": "the proposed changes.",
+          "note": "changes 是宾语的中心词。"
+        }
+      ],
+      "recallBlanks": [
+        "changes"
+      ]
+    },
+    {
+      "id": "grammar-subject-verb-object-10",
+      "text": "The new rule prevents accidental deletion of important records.",
+      "meaning": "新规则防止意外删除重要记录。",
+      "contextTag": "主谓宾",
+      "chunks": [
+        {
+          "phrase": "The new rule prevents",
+          "note": ""
+        },
+        {
+          "phrase": "accidental deletion",
+          "note": "deletion 及其修饰语构成宾语。"
+        },
+        {
+          "phrase": "of important records.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "deletion"
+      ]
+    }
+  ]
+}

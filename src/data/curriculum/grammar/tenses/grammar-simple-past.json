@@ -1,0 +1,220 @@
+{
+  "id": "grammar-simple-past",
+  "categoryId": "tenses",
+  "title": "一般过去时",
+  "category": "时态",
+  "scene": "both",
+  "description": "一般过去时讲述过去发生的动作或状态。规则动词通常加 ed，不规则动词要单独记。",
+  "items": [
+    {
+      "id": "grammar-simple-past-01",
+      "text": "It rained yesterday.",
+      "meaning": "昨天下雨了。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "It rained",
+          "note": "rain 加 ed。"
+        },
+        {
+          "phrase": "yesterday.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "rained"
+      ]
+    },
+    {
+      "id": "grammar-simple-past-02",
+      "text": "She left early.",
+      "meaning": "她早早就走了。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "She left",
+          "note": "leave 的过去式是 left。"
+        },
+        {
+          "phrase": "early.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "left"
+      ]
+    },
+    {
+      "id": "grammar-simple-past-03",
+      "text": "I lost my keys.",
+      "meaning": "我弄丢了钥匙。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "I lost",
+          "note": "lose 变为 lost。"
+        },
+        {
+          "phrase": "my keys.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "lost"
+      ]
+    },
+    {
+      "id": "grammar-simple-past-04",
+      "text": "We visited the museum last week.",
+      "meaning": "上周我们参观了博物馆。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "We visited",
+          "note": "last week 指过去。"
+        },
+        {
+          "phrase": "the museum",
+          "note": ""
+        },
+        {
+          "phrase": "last week.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "visited"
+      ]
+    },
+    {
+      "id": "grammar-simple-past-05",
+      "text": "The train stopped here.",
+      "meaning": "火车在这里停了。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "The train stopped",
+          "note": "stop 双写 p 再加 ed。"
+        },
+        {
+          "phrase": "here.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "stopped"
+      ]
+    },
+    {
+      "id": "grammar-simple-past-06",
+      "text": "I wrote a letter last night.",
+      "meaning": "我昨晚写了一封信。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "I wrote",
+          "note": "write 变为 wrote。"
+        },
+        {
+          "phrase": "a letter",
+          "note": ""
+        },
+        {
+          "phrase": "last night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "wrote"
+      ]
+    },
+    {
+      "id": "grammar-simple-past-07",
+      "text": "The meeting was short.",
+      "meaning": "会议时间很短。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "The meeting was",
+          "note": "单数主语用 was。"
+        },
+        {
+          "phrase": "short.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "was"
+      ]
+    },
+    {
+      "id": "grammar-simple-past-08",
+      "text": "They found a bug during testing.",
+      "meaning": "他们在测试时发现了一个缺陷。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "They found",
+          "note": "find 变为 found。"
+        },
+        {
+          "phrase": "a bug",
+          "note": ""
+        },
+        {
+          "phrase": "during testing.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "found"
+      ]
+    },
+    {
+      "id": "grammar-simple-past-09",
+      "text": "We deployed the fix an hour ago.",
+      "meaning": "一小时前我们部署了修复补丁。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "We deployed",
+          "note": "ago 表示距今多久以前。"
+        },
+        {
+          "phrase": "the fix",
+          "note": ""
+        },
+        {
+          "phrase": "an hour ago.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "deployed"
+      ]
+    },
+    {
+      "id": "grammar-simple-past-10",
+      "text": "The team chose a simpler design after the review.",
+      "meaning": "评审后团队选择了更简单的设计。",
+      "contextTag": "一般过去时",
+      "chunks": [
+        {
+          "phrase": "The team chose",
+          "note": "choose 变为 chose。"
+        },
+        {
+          "phrase": "a simpler design",
+          "note": ""
+        },
+        {
+          "phrase": "after the review.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "chose"
+      ]
+    }
+  ]
+}

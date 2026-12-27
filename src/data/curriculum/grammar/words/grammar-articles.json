@@ -1,0 +1,216 @@
+{
+  "id": "grammar-articles",
+  "categoryId": "words",
+  "title": "冠词",
+  "category": "词性",
+  "scene": "both",
+  "description": "根据发音和语境选择 a、an、the 或零冠词。",
+  "items": [
+    {
+      "id": "grammar-articles-01",
+      "text": "I have a cat.",
+      "meaning": "我养了一只猫。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "I have",
+          "note": ""
+        },
+        {
+          "phrase": "a cat.",
+          "note": "cat 以辅音音素开头。"
+        }
+      ],
+      "recallBlanks": [
+        "a"
+      ]
+    },
+    {
+      "id": "grammar-articles-02",
+      "text": "She ate an egg.",
+      "meaning": "她吃了一个鸡蛋。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "She ate",
+          "note": ""
+        },
+        {
+          "phrase": "an egg.",
+          "note": "egg 以元音音素开头。"
+        }
+      ],
+      "recallBlanks": [
+        "an"
+      ]
+    },
+    {
+      "id": "grammar-articles-03",
+      "text": "Please close the door.",
+      "meaning": "请把门关上。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "Please close",
+          "note": ""
+        },
+        {
+          "phrase": "the door.",
+          "note": "双方知道指哪扇门。"
+        }
+      ],
+      "recallBlanks": [
+        "the"
+      ]
+    },
+    {
+      "id": "grammar-articles-04",
+      "text": "We waited an hour.",
+      "meaning": "我们等了一个小时。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "We waited",
+          "note": ""
+        },
+        {
+          "phrase": "an hour.",
+          "note": "hour 的 h 不发音。"
+        }
+      ],
+      "recallBlanks": [
+        "an"
+      ]
+    },
+    {
+      "id": "grammar-articles-05",
+      "text": "He works at a university.",
+      "meaning": "他在一所大学工作。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "He works",
+          "note": ""
+        },
+        {
+          "phrase": "at a university.",
+          "note": "university 开头是辅音音素/j/。"
+        }
+      ],
+      "recallBlanks": [
+        "a"
+      ]
+    },
+    {
+      "id": "grammar-articles-06",
+      "text": "I saw a dog. The dog was wet.",
+      "meaning": "我看到一条狗。那条狗浑身湿透了。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "I saw a dog.",
+          "note": ""
+        },
+        {
+          "phrase": "The dog",
+          "note": "再次提到同一条狗用 the。"
+        },
+        {
+          "phrase": "was wet.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "the"
+      ]
+    },
+    {
+      "id": "grammar-articles-07",
+      "text": "Music helps me focus on the task at hand.",
+      "meaning": "音乐帮助我专注于手头的任务。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "Music helps me",
+          "note": ""
+        },
+        {
+          "phrase": "focus on",
+          "note": ""
+        },
+        {
+          "phrase": "the task at hand.",
+          "note": "泛指音乐不用冠词，特指眼前的任务用 the。"
+        }
+      ],
+      "recallBlanks": [
+        "the"
+      ]
+    },
+    {
+      "id": "grammar-articles-08",
+      "text": "We found an error in the logs.",
+      "meaning": "我们在日志里发现了一个错误。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "We found",
+          "note": ""
+        },
+        {
+          "phrase": "an error",
+          "note": "首次提及且 error 以元音音素开头。"
+        },
+        {
+          "phrase": "in the logs.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "an"
+      ]
+    },
+    {
+      "id": "grammar-articles-09",
+      "text": "This is the fastest route home.",
+      "meaning": "这是回家最快的路线。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "This is",
+          "note": ""
+        },
+        {
+          "phrase": "the fastest route home.",
+          "note": "最高级前通常用 the。"
+        }
+      ],
+      "recallBlanks": [
+        "the"
+      ]
+    },
+    {
+      "id": "grammar-articles-10",
+      "text": "She wrote a script to clean up old files.",
+      "meaning": "她写了一个脚本来清理旧文件。",
+      "contextTag": "冠词",
+      "chunks": [
+        {
+          "phrase": "She wrote",
+          "note": ""
+        },
+        {
+          "phrase": "a script",
+          "note": "首次介绍一个脚本用 a。"
+        },
+        {
+          "phrase": "to clean up old files.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "a"
+      ]
+    }
+  ]
+}

@@ -56,6 +56,10 @@ for (const [index, module] of data.modules.entries()) {
 }
 const grammar = read('grammar.json')
 checkSchema(grammar, 'grammar.schema.json')
+const practiceModules = new Map(data.modules
+  .filter(module => categoryFolders.get(module.categoryId).startsWith('grammar/') && module.categoryId !== 'basics')
+  .map(module => [module.id, module]))
+const linkedModules = new Set()
 const categoryIds = new Set()
 for (const category of grammar.categories) {
   if (categoryIds.has(category.id)) throw Error('Duplicate grammar category: ' + category.id)
@@ -65,6 +69,14 @@ for (const lesson of grammar.lessons) {
   checkId(lesson.id)
   if (!categoryIds.has(lesson.categoryId))
     throw Error('Unknown grammar category for ' + lesson.id)
+  const module = practiceModules.get(lesson.practiceModuleId)
+  if (!module) throw Error('Missing grammar practice module for ' + lesson.id)
+  if (linkedModules.has(module.id)) throw Error('Duplicate grammar practice link: ' + module.id)
+  linkedModules.add(module.id)
+  if (!categoryFolders.get(module.categoryId).startsWith('grammar/' + lesson.categoryId + '/'))
+    throw Error('Grammar category mismatch for ' + lesson.id)
+  if (module.title !== lesson.titleZh) throw Error('Grammar title mismatch for ' + lesson.id)
+  if (module.items.length < 10) throw Error('Expected at least 10 exercises in ' + module.id)
   for (const pattern of lesson.patterns) {
     for (const example of pattern.examples) {
       if (!example.sentence.includes(example.emphasis))
@@ -73,6 +85,9 @@ for (const lesson of grammar.lessons) {
   }
   if (lesson.check.answer >= lesson.check.options.length)
     throw Error('Invalid grammar answer: ' + lesson.id)
+}
+for (const id of practiceModules.keys()) {
+  if (!linkedModules.has(id)) throw Error('Missing grammar concept for ' + id)
 }
 for (const id of categoryIds) {
   if (!grammar.lessons.some((lesson) => lesson.categoryId === id))

@@ -5,8 +5,44 @@
       "titleZh": "词性"
     },
     {
+      "id": "basic-patterns",
+      "titleZh": "基本句型"
+    },
+    {
       "id": "patterns",
       "titleZh": "句型"
+    },
+    {
+      "id": "tenses",
+      "titleZh": "时态"
+    },
+    {
+      "id": "voice-types",
+      "titleZh": "语态"
+    },
+    {
+      "id": "modality",
+      "titleZh": "情态动词"
+    },
+    {
+      "id": "nonfinite",
+      "titleZh": "非谓语动词"
+    },
+    {
+      "id": "hypotheses",
+      "titleZh": "虚拟语气"
+    },
+    {
+      "id": "agreement-rules",
+      "titleZh": "主谓一致"
+    },
+    {
+      "id": "degrees-of-comparison",
+      "titleZh": "比较等级"
+    },
+    {
+      "id": "questions-negatives",
+      "titleZh": "疑问与否定"
     },
     {
       "id": "clauses",
@@ -73,7 +109,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-nouns"
     },
     {
       "id": "verbs",
@@ -122,7 +159,8 @@
         ],
         "answer": 1,
         "feedbackZh": "这是一般现在时，主语 she 是第三人称单数，所以用 walks。"
-      }
+      },
+      "practiceModuleId": "grammar-verbs"
     },
     {
       "id": "adjectives-and-adverbs",
@@ -175,7 +213,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-adjectives"
     },
     {
       "id": "adverbs",
@@ -228,7 +267,8 @@
         ],
         "answer": 1,
         "feedbackZh": "这里要说明回答的方式，用副词 carefully。"
-      }
+      },
+      "practiceModuleId": "grammar-adverbs"
     },
     {
       "id": "determiners",
@@ -281,7 +321,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-determiners"
     },
     {
       "id": "articles",
@@ -343,7 +384,8 @@
         ],
         "answer": 1,
         "feedbackZh": "hour 开头的 h 不发音，第一个音是元音，所以用 an。"
-      }
+      },
+      "practiceModuleId": "grammar-articles"
     },
     {
       "id": "countable-and-uncountable",
@@ -400,7 +442,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-countable-and-uncountable"
     },
     {
       "id": "transitive-and-intransitive",
@@ -456,7 +499,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-transitive-and-intransitive"
     },
     {
       "id": "auxiliary-verbs",
@@ -523,7 +567,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-auxiliary-verbs"
     },
     {
       "id": "particles-and-prepositions",
@@ -583,7 +628,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-particles"
     },
     {
       "id": "prepositions",
@@ -632,7 +678,343 @@
         ],
         "answer": 2,
         "feedbackZh": "count on 表示依靠。on 是介词，us 要放在 on 之后。"
-      }
+      },
+      "practiceModuleId": "grammar-prepositions"
+    },
+    {
+      "id": "guide-pronouns",
+      "categoryId": "words",
+      "title": "Pronouns",
+      "titleZh": "代词",
+      "labels": [
+        "pron.",
+        "人称代词",
+        "物主代词",
+        "反身代词"
+      ],
+      "explanationZh": "代词用来指代人或事物。作主语和宾语时，形式可能不同。",
+      "patterns": [
+        {
+          "name": "代词在句中的位置",
+          "formula": "主格 + 动词 + 宾格",
+          "note": "主格表示动作的执行者，宾格可以放在动词或介词后面。",
+          "examples": [
+            {
+              "sentence": "They helped us.",
+              "translation": "他们帮了我们。",
+              "emphasis": "They"
+            },
+            {
+              "sentence": "We thanked them.",
+              "translation": "我们向他们道谢了。",
+              "emphasis": "them"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Please call ___ tonight.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "me",
+          "I"
+        ],
+        "answer": 0,
+        "feedbackZh": "call 后面需要宾格 me。"
+      },
+      "practiceModuleId": "grammar-pronouns"
+    },
+    {
+      "id": "guide-conjunctions",
+      "categoryId": "words",
+      "title": "Conjunctions",
+      "titleZh": "连词",
+      "labels": [
+        "conj.",
+        "并列连词",
+        "从属连词"
+      ],
+      "explanationZh": "连词连接词、短语或分句。根据并列、转折、选择或原因来选择连词。",
+      "patterns": [
+        {
+          "name": "连接两个分句",
+          "formula": "分句 + 连词 + 分句",
+          "note": "先判断两个分句的关系。but 表示转折，because 说明原因。",
+          "examples": [
+            {
+              "sentence": "I tried, but I failed.",
+              "translation": "我试过了，但失败了。",
+              "emphasis": "but"
+            },
+            {
+              "sentence": "I left because it was late.",
+              "translation": "我走了，因为时间很晚了。",
+              "emphasis": "because"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "I stayed home ___ I was sick.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "or",
+          "because"
+        ],
+        "answer": 1,
+        "feedbackZh": "后半句解释原因，用 because。"
+      },
+      "practiceModuleId": "grammar-conjunctions"
+    },
+    {
+      "id": "guide-numerals",
+      "categoryId": "words",
+      "title": "Numerals",
+      "titleZh": "数词",
+      "labels": [
+        "基数词",
+        "序数词",
+        "cardinal",
+        "ordinal"
+      ],
+      "explanationZh": "基数词表示数量，序数词表示顺序。留意不规则形式和分数的读法。",
+      "patterns": [
+        {
+          "name": "数量和次序",
+          "formula": "基数词 + 名词 / the + 序数词 + 名词",
+          "note": "回答“几个”用基数词，回答“第几个”用序数词。序数词前也可以用物主代词。",
+          "examples": [
+            {
+              "sentence": "We need three copies.",
+              "translation": "我们需要三份副本。",
+              "emphasis": "three"
+            },
+            {
+              "sentence": "This is my third attempt.",
+              "translation": "这是我的第三次尝试。",
+              "emphasis": "third"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "She finished in ___ place.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "third",
+          "three"
+        ],
+        "answer": 0,
+        "feedbackZh": "表达名次用序数词 third。"
+      },
+      "practiceModuleId": "grammar-numerals"
+    },
+    {
+      "id": "guide-subject-verb",
+      "categoryId": "basic-patterns",
+      "title": "Subject and verb",
+      "titleZh": "主谓",
+      "labels": [
+        "SV",
+        "主谓结构"
+      ],
+      "explanationZh": "主语说明谁或什么，谓语动词说明发生了什么。不及物动词不需要直接宾语。",
+      "patterns": [
+        {
+          "name": "找出动作",
+          "formula": "主语 + 不及物动词",
+          "note": "去掉说明时间、地点或方式的短语，主语和谓语仍然能表达完整的意思。",
+          "examples": [
+            {
+              "sentence": "The bell rang.",
+              "translation": "铃响了。",
+              "emphasis": "rang"
+            },
+            {
+              "sentence": "The sun sets in the west.",
+              "translation": "太阳从西边落下。",
+              "emphasis": "sets"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Birds fly.",
+        "questionZh": "哪个词是谓语动词？",
+        "options": [
+          "Birds",
+          "fly"
+        ],
+        "answer": 1,
+        "feedbackZh": "fly 说明鸟做什么，是谓语动词。"
+      },
+      "practiceModuleId": "grammar-subject-verb"
+    },
+    {
+      "id": "guide-subject-verb-object",
+      "categoryId": "basic-patterns",
+      "title": "Subject, verb and object",
+      "titleZh": "主谓宾",
+      "labels": [
+        "SVO",
+        "主谓宾结构"
+      ],
+      "explanationZh": "及物动词后面直接接宾语。宾语说明动作涉及的人或事物。",
+      "patterns": [
+        {
+          "name": "找出动作对象",
+          "formula": "主语 + 及物动词 + 宾语",
+          "note": "在动词后问“谁”或“什么”。答案可能是一个词，也可能是整个名词短语。",
+          "examples": [
+            {
+              "sentence": "I trust you.",
+              "translation": "我信任你。",
+              "emphasis": "you"
+            },
+            {
+              "sentence": "She opened the front door.",
+              "translation": "她打开了前门。",
+              "emphasis": "the front door"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Mia reads books.",
+        "questionZh": "哪个词作宾语？",
+        "options": [
+          "reads",
+          "books"
+        ],
+        "answer": 1,
+        "feedbackZh": "books 回答读什么，是宾语。"
+      },
+      "practiceModuleId": "grammar-subject-verb-object"
+    },
+    {
+      "id": "guide-linking",
+      "categoryId": "basic-patterns",
+      "title": "Subject, linking verb and complement",
+      "titleZh": "主系表",
+      "labels": [
+        "SVC",
+        "系动词",
+        "表语"
+      ],
+      "explanationZh": "系动词把主语和表语连起来。表语说明主语的身份、状态或变化。",
+      "patterns": [
+        {
+          "name": "描述主语",
+          "formula": "主语 + 系动词 + 表语",
+          "note": "be 可以连接身份，look、feel 和 sound 等系动词后常接形容词。",
+          "examples": [
+            {
+              "sentence": "Lee is my neighbor.",
+              "translation": "李是我的邻居。",
+              "emphasis": "my neighbor"
+            },
+            {
+              "sentence": "This blanket feels soft.",
+              "translation": "这条毯子摸起来很柔软。",
+              "emphasis": "soft"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "The soup smells ___.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "good",
+          "well"
+        ],
+        "answer": 0,
+        "feedbackZh": "描述汤的气味用形容词 good。"
+      },
+      "practiceModuleId": "grammar-linking"
+    },
+    {
+      "id": "guide-double-object",
+      "categoryId": "basic-patterns",
+      "title": "Verbs with two objects",
+      "titleZh": "主谓双宾",
+      "labels": [
+        "SVOO",
+        "间接宾语",
+        "直接宾语"
+      ],
+      "explanationZh": "有些动词能同时接两个宾语。先说接收者，再说交给对方的东西。",
+      "patterns": [
+        {
+          "name": "先说给谁，再说给什么",
+          "formula": "主语 + 动词 + 间接宾语 + 直接宾语",
+          "note": "give 和 send 等动词也可以把物放在前面，再用 to 引出接收者。",
+          "examples": [
+            {
+              "sentence": "He gave me a pen.",
+              "translation": "他给了我一支笔。",
+              "emphasis": "me a pen"
+            },
+            {
+              "sentence": "He gave a pen to me.",
+              "translation": "他把一支笔给了我。",
+              "emphasis": "a pen to me"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "She gave Tom a key.",
+        "questionZh": "哪一项是间接宾语？",
+        "options": [
+          "a key",
+          "Tom"
+        ],
+        "answer": 1,
+        "feedbackZh": "Tom 是接收钥匙的人，作间接宾语。"
+      },
+      "practiceModuleId": "grammar-double-object"
+    },
+    {
+      "id": "guide-object-complement",
+      "categoryId": "basic-patterns",
+      "title": "Object complements",
+      "titleZh": "主谓宾补",
+      "labels": [
+        "SVOC",
+        "宾语补足语"
+      ],
+      "explanationZh": "宾语补足语说明宾语的身份、状态或动作。可以试着把宾语和补足语连起来理解。",
+      "patterns": [
+        {
+          "name": "说明宾语的状态",
+          "formula": "主语 + 动词 + 宾语 + 宾语补足语",
+          "note": "宾语与补足语之间有描述关系。例如，门开着，或者人感到安心。",
+          "examples": [
+            {
+              "sentence": "Leave the door open.",
+              "translation": "让门开着。",
+              "emphasis": "open"
+            },
+            {
+              "sentence": "Your message made me calm.",
+              "translation": "你的消息让我平静下来。",
+              "emphasis": "calm"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "We painted the door ___.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "blue",
+          "blueness"
+        ],
+        "answer": 0,
+        "feedbackZh": "blue 说明门刷完后的颜色。"
+      },
+      "practiceModuleId": "grammar-object-complement"
     },
     {
       "id": "negative-and-restrictive-inversion",
@@ -708,7 +1090,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-negative-inversion"
     },
     {
       "id": "only-inversion",
@@ -763,7 +1146,8 @@
         ],
         "answer": 1,
         "feedbackZh": "only after lunch 放在句首，主句用 did I read。"
-      }
+      },
+      "practiceModuleId": "grammar-only-inversion"
     },
     {
       "id": "conditional-inversion",
@@ -831,7 +1215,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-conditional-inversion"
     },
     {
       "id": "cleft",
@@ -886,7 +1271,8 @@
         ],
         "answer": 1,
         "feedbackZh": "强调的是时间 yesterday，用 that 引出剩余部分。"
-      }
+      },
+      "practiceModuleId": "grammar-cleft"
     },
     {
       "id": "emphatic-do",
@@ -936,7 +1322,676 @@
         ],
         "answer": 2,
         "feedbackZh": "does 已经表示第三人称单数，后面用原形 know。"
-      }
+      },
+      "practiceModuleId": "grammar-emphatic-do"
+    },
+    {
+      "id": "guide-simple-present",
+      "categoryId": "tenses",
+      "title": "Simple present",
+      "titleZh": "一般现在时",
+      "labels": [
+        "present simple",
+        "一般现在"
+      ],
+      "explanationZh": "一般现在时表示习惯、事实或稳定的状态。第三人称单数主语后的实义动词通常加 s 或 es。",
+      "patterns": [
+        {
+          "name": "习惯和事实",
+          "formula": "主语 + 动词原形或第三人称单数形式",
+          "note": "观察主语和表示频率的词。同样的习惯，主语换成 she 时，动词形式也会变化。",
+          "examples": [
+            {
+              "sentence": "I run every day.",
+              "translation": "我每天跑步。",
+              "emphasis": "run"
+            },
+            {
+              "sentence": "She runs every day.",
+              "translation": "她每天跑步。",
+              "emphasis": "runs"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "He ___ here every day.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "work",
+          "works"
+        ],
+        "answer": 1,
+        "feedbackZh": "He 是第三人称单数，习惯性动作用 works。"
+      },
+      "practiceModuleId": "grammar-simple-present"
+    },
+    {
+      "id": "guide-simple-past",
+      "categoryId": "tenses",
+      "title": "Simple past",
+      "titleZh": "一般过去时",
+      "labels": [
+        "past simple",
+        "过去式"
+      ],
+      "explanationZh": "一般过去时讲述过去发生的动作或状态。规则动词通常加 ed，不规则动词要单独记。",
+      "patterns": [
+        {
+          "name": "已经发生的动作",
+          "formula": "主语 + 动词过去式",
+          "note": "last night 和 yesterday 都指过去。动词的过去式通常不随主语的人称改变。",
+          "examples": [
+            {
+              "sentence": "I called last night.",
+              "translation": "我昨晚打了电话。",
+              "emphasis": "called"
+            },
+            {
+              "sentence": "They came yesterday.",
+              "translation": "他们昨天来了。",
+              "emphasis": "came"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "We ___ home yesterday.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "go",
+          "went"
+        ],
+        "answer": 1,
+        "feedbackZh": "yesterday 指出过去时间，go 的过去式是 went。"
+      },
+      "practiceModuleId": "grammar-simple-past"
+    },
+    {
+      "id": "guide-simple-future",
+      "categoryId": "tenses",
+      "title": "Simple future",
+      "titleZh": "一般将来时",
+      "labels": [
+        "future simple",
+        "will"
+      ],
+      "explanationZh": "用 will 表示对未来的预测、承诺或临时决定。will 后面使用动词原形。",
+      "patterns": [
+        {
+          "name": "预测或承诺",
+          "formula": "主语 + will + 动词原形",
+          "note": "will 不随人称变化。be going to 也能表达将来，常用于已有计划。",
+          "examples": [
+            {
+              "sentence": "I will pay for lunch.",
+              "translation": "午饭我来付钱。",
+              "emphasis": "will pay"
+            },
+            {
+              "sentence": "The bus will arrive soon.",
+              "translation": "公交车很快就到。",
+              "emphasis": "will arrive"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "She will ___ tomorrow.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "come",
+          "comes"
+        ],
+        "answer": 0,
+        "feedbackZh": "will 后用 come 原形。"
+      },
+      "practiceModuleId": "grammar-simple-future"
+    },
+    {
+      "id": "guide-present-continuous",
+      "categoryId": "tenses",
+      "title": "Present continuous",
+      "titleZh": "现在进行时",
+      "labels": [
+        "present progressive",
+        "现在进行"
+      ],
+      "explanationZh": "现在进行时表示此刻或现阶段正在发生的动作。根据主语选择 am、is 或 are。",
+      "patterns": [
+        {
+          "name": "正在做什么",
+          "formula": "主语 + am / is / are + 动词-ing",
+          "note": "be 随主语变化。动词以不发音的 e 结尾时，通常去掉 e 再加 ing。",
+          "examples": [
+            {
+              "sentence": "I am writing a note.",
+              "translation": "我正在写便条。",
+              "emphasis": "am writing"
+            },
+            {
+              "sentence": "They are waiting for us.",
+              "translation": "他们正在等我们。",
+              "emphasis": "are waiting"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "They ___ waiting outside now.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "is",
+          "are"
+        ],
+        "answer": 1,
+        "feedbackZh": "They 与 are 搭配，waiting 表示正在等待。"
+      },
+      "practiceModuleId": "grammar-present-continuous"
+    },
+    {
+      "id": "guide-past-continuous",
+      "categoryId": "tenses",
+      "title": "Past continuous",
+      "titleZh": "过去进行时",
+      "labels": [
+        "past progressive",
+        "过去进行"
+      ],
+      "explanationZh": "过去进行时描述过去某一时刻正在发生的动作，也能为另一件事交代背景。",
+      "patterns": [
+        {
+          "name": "过去的背景动作",
+          "formula": "主语 + was / were + 动词-ing",
+          "note": "把正在持续的动作放在过去进行时里。中途发生的短暂动作常用一般过去时。",
+          "examples": [
+            {
+              "sentence": "At nine I was studying.",
+              "translation": "九点时我正在学习。",
+              "emphasis": "was studying"
+            },
+            {
+              "sentence": "We were eating when the lights went out.",
+              "translation": "停电时我们正在吃饭。",
+              "emphasis": "were eating"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "I ___ cooking when you called.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "was",
+          "were"
+        ],
+        "answer": 0,
+        "feedbackZh": "I 与 was 搭配，做饭是当时正在进行的动作。"
+      },
+      "practiceModuleId": "grammar-past-continuous"
+    },
+    {
+      "id": "guide-present-perfect",
+      "categoryId": "tenses",
+      "title": "Present perfect",
+      "titleZh": "现在完成时",
+      "labels": [
+        "过去分词",
+        "现在完成"
+      ],
+      "explanationZh": "现在完成时把过去与现在联系起来，常用于经历、当前结果或持续到现在的情况。",
+      "patterns": [
+        {
+          "name": "过去和现在的联系",
+          "formula": "主语 + have / has + 过去分词",
+          "note": "说经历时可以用 before。说持续到现在的情况时，用 since 引出起点，用 for 引出时长。",
+          "examples": [
+            {
+              "sentence": "I have seen this before.",
+              "translation": "我以前见过这个。",
+              "emphasis": "have seen"
+            },
+            {
+              "sentence": "She has worked here for a year.",
+              "translation": "她在这里工作一年了。",
+              "emphasis": "has worked"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "She has ___ the report.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "wrote",
+          "written"
+        ],
+        "answer": 1,
+        "feedbackZh": "has 后接过去分词 written。"
+      },
+      "practiceModuleId": "grammar-present-perfect"
+    },
+    {
+      "id": "guide-voice",
+      "categoryId": "voice-types",
+      "title": "Active and passive voice",
+      "titleZh": "主动语态与被动语态",
+      "labels": [
+        "主动语态",
+        "被动语态",
+        "passive voice"
+      ],
+      "explanationZh": "主动语态关注动作的执行者，被动语态关注承受者。被动句用 be 的不同形式表示时间。",
+      "patterns": [
+        {
+          "name": "改变句子的关注点",
+          "formula": "执行者 + 动词 + 对象 / 对象 + be + 过去分词",
+          "note": "主动句的宾语可以变成被动句的主语。需要说明执行者时，在句尾加 by 和执行者。",
+          "examples": [
+            {
+              "sentence": "The team fixed the bug.",
+              "translation": "团队修复了缺陷。",
+              "emphasis": "fixed"
+            },
+            {
+              "sentence": "The bug was fixed by the team.",
+              "translation": "缺陷由团队修复了。",
+              "emphasis": "was fixed"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "The files were ___ yesterday.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "deleting",
+          "deleted"
+        ],
+        "answer": 1,
+        "feedbackZh": "文件是被删除的，were 后用过去分词 deleted。"
+      },
+      "practiceModuleId": "grammar-voice"
+    },
+    {
+      "id": "guide-modals",
+      "categoryId": "modality",
+      "title": "Modal verbs",
+      "titleZh": "情态动词的基本用法",
+      "labels": [
+        "情态动词",
+        "can",
+        "may",
+        "must",
+        "should"
+      ],
+      "explanationZh": "情态动词表示能力、许可、可能性、义务或建议。根据想表达的语气选择合适的词。",
+      "patterns": [
+        {
+          "name": "选择合适的语气",
+          "formula": "主语 + 情态动词 + 动词原形",
+          "note": "can 可以表示能力，should 常用于建议，must 表示强烈的义务。情态动词后不加第三人称单数词尾。",
+          "examples": [
+            {
+              "sentence": "He can read this chart.",
+              "translation": "他能看懂这张图表。",
+              "emphasis": "can read"
+            },
+            {
+              "sentence": "You should ask first.",
+              "translation": "你应该先问一下。",
+              "emphasis": "should ask"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "You should ___ now.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "leave",
+          "to leave"
+        ],
+        "answer": 0,
+        "feedbackZh": "should 后直接接动词原形。"
+      },
+      "practiceModuleId": "grammar-modals"
+    },
+    {
+      "id": "guide-infinitives",
+      "categoryId": "nonfinite",
+      "title": "Infinitives",
+      "titleZh": "不定式",
+      "labels": [
+        "动词不定式",
+        "to do"
+      ],
+      "explanationZh": "带 to 的不定式可以表示目的，也可以跟在动词或形容词后面，说明要做的事。",
+      "patterns": [
+        {
+          "name": "说明意图和目的",
+          "formula": "to + 动词原形",
+          "note": "want 后面的不定式说明想做什么。放在完整动作之后的不定式可以回答“为什么”。",
+          "examples": [
+            {
+              "sentence": "We want to learn.",
+              "translation": "我们想学习。",
+              "emphasis": "to learn"
+            },
+            {
+              "sentence": "I stopped to rest.",
+              "translation": "我停下来休息。",
+              "emphasis": "to rest"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "We decided ___ early.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "leaving",
+          "to leave"
+        ],
+        "answer": 1,
+        "feedbackZh": "decide 后用带 to 的不定式。"
+      },
+      "practiceModuleId": "grammar-infinitives"
+    },
+    {
+      "id": "guide-gerunds",
+      "categoryId": "nonfinite",
+      "title": "Gerunds",
+      "titleZh": "动名词",
+      "labels": [
+        "gerund",
+        "动名词作主语"
+      ],
+      "explanationZh": "动名词用动词的 -ing 形式表示一项活动，可以作主语、动词宾语或介词宾语。",
+      "patterns": [
+        {
+          "name": "把动作当作一件事",
+          "formula": "动词-ing 作主语 / enjoy 或介词 + 动词-ing",
+          "note": "动名词短语作主语时通常按单数处理。介词后表示动作时也常用动名词。",
+          "examples": [
+            {
+              "sentence": "Learning English takes time.",
+              "translation": "学英语需要时间。",
+              "emphasis": "Learning English"
+            },
+            {
+              "sentence": "She is good at drawing.",
+              "translation": "她擅长画画。",
+              "emphasis": "drawing"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "She enjoys ___ music.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "playing",
+          "to play"
+        ],
+        "answer": 0,
+        "feedbackZh": "enjoy 后接动名词 playing。"
+      },
+      "practiceModuleId": "grammar-gerunds"
+    },
+    {
+      "id": "guide-participles",
+      "categoryId": "nonfinite",
+      "title": "Participles",
+      "titleZh": "分词",
+      "labels": [
+        "现在分词",
+        "过去分词",
+        "participle"
+      ],
+      "explanationZh": "现在分词常表示主动或进行，过去分词常表示被动或完成。分词可以描述状态，也可以补充动作背景。",
+      "patterns": [
+        {
+          "name": "区分主动和被动",
+          "formula": "动词-ing / 过去分词 + 名词",
+          "note": "想一想名词与动作的关系。正在沸腾的水自己发生变化，煮过的水则经过了处理。",
+          "examples": [
+            {
+              "sentence": "Watch out for the boiling water.",
+              "translation": "小心正在沸腾的水。",
+              "emphasis": "boiling"
+            },
+            {
+              "sentence": "Use boiled water.",
+              "translation": "使用烧开过的水。",
+              "emphasis": "boiled"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "The film was very ___.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "excited",
+          "exciting"
+        ],
+        "answer": 1,
+        "feedbackZh": "电影让人兴奋，用 exciting。"
+      },
+      "practiceModuleId": "grammar-participles"
+    },
+    {
+      "id": "guide-subjunctive",
+      "categoryId": "hypotheses",
+      "title": "Unreal conditions and wishes",
+      "titleZh": "虚拟语气的基本用法",
+      "labels": [
+        "虚拟语气",
+        "subjunctive",
+        "if I were",
+        "wish"
+      ],
+      "explanationZh": "用假设形式表达与现在或过去事实不同的情况。注意条件从句和主句的动词形式。",
+      "patterns": [
+        {
+          "name": "设想不同的情况",
+          "formula": "If + 主语 + 过去式，主语 + would + 动词原形",
+          "note": "假设过去的情况时，条件从句用 had 加过去分词，主句常用 would have 加过去分词。",
+          "examples": [
+            {
+              "sentence": "If I were taller, I would reach it.",
+              "translation": "如果我高一点，就够得着了。",
+              "emphasis": "were"
+            },
+            {
+              "sentence": "If we had hurried, we would have caught the bus.",
+              "translation": "如果当时赶快一点，我们就赶上公交车了。",
+              "emphasis": "had hurried"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "If I were you, I ___ wait.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "will",
+          "would"
+        ],
+        "answer": 1,
+        "feedbackZh": "假设自己是对方，主句用 would。"
+      },
+      "practiceModuleId": "grammar-subjunctive"
+    },
+    {
+      "id": "guide-agreement",
+      "categoryId": "agreement-rules",
+      "title": "Subject-verb agreement",
+      "titleZh": "主谓一致的基本规则",
+      "labels": [
+        "主谓一致",
+        "subject verb agreement"
+      ],
+      "explanationZh": "谓语动词要与主语在人称和数上保持一致。先找主语的中心词，再判断单复数。",
+      "patterns": [
+        {
+          "name": "找准主语的中心词",
+          "formula": "单数主语 + is / 复数主语 + are",
+          "note": "of 后的名词说明内容，通常不决定谓语的单复数。",
+          "examples": [
+            {
+              "sentence": "The box of keys is heavy.",
+              "translation": "那盒钥匙很重。",
+              "emphasis": "is"
+            },
+            {
+              "sentence": "The boxes of paper are heavy.",
+              "translation": "那几箱纸很重。",
+              "emphasis": "are"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "The box of tools ___ heavy.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "feedbackZh": "主语的中心词是单数 box，不能跟着 tools 选 are。"
+      },
+      "practiceModuleId": "grammar-agreement"
+    },
+    {
+      "id": "guide-degrees",
+      "categoryId": "degrees-of-comparison",
+      "title": "Comparatives and superlatives",
+      "titleZh": "比较级与最高级",
+      "labels": [
+        "比较级",
+        "最高级",
+        "comparative",
+        "superlative"
+      ],
+      "explanationZh": "比较级用于比较两个对象，最高级用于指出一个范围内最突出的对象。注意不规则变化。",
+      "patterns": [
+        {
+          "name": "比较两个或多个对象",
+          "formula": "比较级 + than / the + 最高级 + 范围",
+          "note": "短形容词常加 er 或 est。较长的形容词常用 more 或 most，不要同时使用两种标记。",
+          "examples": [
+            {
+              "sentence": "This road is wider than that one.",
+              "translation": "这条路比那条宽。",
+              "emphasis": "wider"
+            },
+            {
+              "sentence": "This is the widest road in town.",
+              "translation": "这是镇上最宽的路。",
+              "emphasis": "the widest"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "This route is ___ than that one.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "shortest",
+          "shorter"
+        ],
+        "answer": 1,
+        "feedbackZh": "than 引出比较对象，使用比较级 shorter。"
+      },
+      "practiceModuleId": "grammar-degrees"
+    },
+    {
+      "id": "guide-questions",
+      "categoryId": "questions-negatives",
+      "title": "Questions",
+      "titleZh": "疑问句",
+      "labels": [
+        "一般疑问句",
+        "特殊疑问句",
+        "yes-no questions",
+        "wh-questions"
+      ],
+      "explanationZh": "一般疑问句常把 be 动词、助动词或情态动词提前。特殊疑问句用疑问词指出想知道的信息。",
+      "patterns": [
+        {
+          "name": "提问时的语序",
+          "formula": "疑问词 + 助动词 + 主语 + 动词原形？",
+          "note": "实义动词的一般现在时疑问句常用 do 或 does。询问主语本身时，通常保留陈述语序。",
+          "examples": [
+            {
+              "sentence": "Where do you work?",
+              "translation": "你在哪里工作？",
+              "emphasis": "do you work"
+            },
+            {
+              "sentence": "Who works here?",
+              "translation": "谁在这里工作？",
+              "emphasis": "Who works"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "Where ___ she live?",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "does",
+          "do"
+        ],
+        "answer": 0,
+        "feedbackZh": "she 是第三人称单数，疑问句用 does 加动词原形。"
+      },
+      "practiceModuleId": "grammar-questions"
+    },
+    {
+      "id": "guide-negatives",
+      "categoryId": "questions-negatives",
+      "title": "Negative sentences",
+      "titleZh": "否定句",
+      "labels": [
+        "否定",
+        "negation",
+        "not"
+      ],
+      "explanationZh": "在 be 动词、助动词或情态动词后加 not。一般现在时和一般过去时的实义动词常借助 do、does 或 did。",
+      "patterns": [
+        {
+          "name": "否定动作或状态",
+          "formula": "主语 + do / does / did + not + 动词原形",
+          "note": "be 后直接加 not。用 does 或 did 构成否定时，后面的实义动词恢复原形。",
+          "examples": [
+            {
+              "sentence": "He is not busy.",
+              "translation": "他不忙。",
+              "emphasis": "is not"
+            },
+            {
+              "sentence": "He does not work here.",
+              "translation": "他不在这里工作。",
+              "emphasis": "does not work"
+            }
+          ]
+        }
+      ],
+      "check": {
+        "entry": "He did not ___ yesterday.",
+        "questionZh": "空格中应填哪一项？",
+        "options": [
+          "came",
+          "come"
+        ],
+        "answer": 1,
+        "feedbackZh": "did 已经表示过去，后面用 come 原形。"
+      },
+      "practiceModuleId": "grammar-negatives"
     },
     {
       "id": "guide-subject",
@@ -998,7 +2053,8 @@
         ],
         "answer": 1,
         "feedbackZh": "need 缺少宾语。what 既引出从句，又表示「我需要的东西」。"
-      }
+      },
+      "practiceModuleId": "grammar-subject"
     },
     {
       "id": "guide-object",
@@ -1066,7 +2122,8 @@
         ],
         "answer": 1,
         "feedbackZh": "外层是疑问句，里面的宾语从句仍用陈述语序。"
-      }
+      },
+      "practiceModuleId": "grammar-object"
     },
     {
       "id": "guide-predicative",
@@ -1128,7 +2185,8 @@
         ],
         "answer": 2,
         "feedbackZh": "whether … or not 用来说明是否有时间。"
-      }
+      },
+      "practiceModuleId": "grammar-predicative"
     },
     {
       "id": "guide-content",
@@ -1178,7 +2236,8 @@
         ],
         "answer": 0,
         "feedbackZh": "she had won 本身意思完整。that 后面说的就是消息的内容。"
-      }
+      },
+      "practiceModuleId": "grammar-content"
     },
     {
       "id": "guide-restrictive",
@@ -1247,7 +2306,8 @@
         ],
         "answer": 1,
         "feedbackZh": "key 指物，关系代词在从句中作主语，用 that 或 which，不能省略。"
-      }
+      },
+      "practiceModuleId": "grammar-restrictive"
     },
     {
       "id": "guide-extra",
@@ -1304,7 +2364,8 @@
         ],
         "answer": 1,
         "feedbackZh": "Anna 指人，逗号后补充信息，用 who 作从句主语。"
-      }
+      },
+      "practiceModuleId": "grammar-extra"
     },
     {
       "id": "guide-relative-adverbs",
@@ -1366,7 +2427,8 @@
         ],
         "answer": 1,
         "feedbackZh": "we play 缺少的是地点状语。where 相当于 in which。"
-      }
+      },
+      "practiceModuleId": "grammar-relative-adverbs"
     },
     {
       "id": "guide-time",
@@ -1447,7 +2509,8 @@
         ],
         "answer": 1,
         "feedbackZh": "主句用将来时。when 引导时间状语从句，用一般现在时表示将来。"
-      }
+      },
+      "practiceModuleId": "grammar-time"
     },
     {
       "id": "guide-place",
@@ -1495,7 +2558,8 @@
         ],
         "answer": 1,
         "feedbackZh": "要说明箱子放在哪里，所以用 where。"
-      }
+      },
+      "practiceModuleId": "grammar-place"
     },
     {
       "id": "guide-reason",
@@ -1548,7 +2612,8 @@
         ],
         "answer": 1,
         "feedbackZh": "the disk was full 是完整的句子。because of 后面通常接名词短语。"
-      }
+      },
+      "practiceModuleId": "grammar-reason"
     },
     {
       "id": "guide-purpose",
@@ -1601,7 +2666,8 @@
         ],
         "answer": 1,
         "feedbackZh": "we could catch the train 是完整从句，用 so that 引出目的。in order to 后面接动词原形。"
-      }
+      },
+      "practiceModuleId": "grammar-purpose"
     },
     {
       "id": "guide-result",
@@ -1697,7 +2763,8 @@
           "pattern": "so + 数量词 + 名词",
           "example": "so many requests that"
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-result"
     },
     {
       "id": "guide-condition",
@@ -1769,7 +2836,8 @@
         ],
         "answer": 1,
         "feedbackZh": "unless 相当于 if … not。表示将来的真实条件时，从句用一般现在时。"
-      }
+      },
+      "practiceModuleId": "grammar-condition"
     },
     {
       "id": "guide-concession",
@@ -1831,7 +2899,8 @@
         ],
         "answer": 1,
         "feedbackZh": "although 已经连接两个分句，主句前不用再加 but。"
-      }
+      },
+      "practiceModuleId": "grammar-concession"
     },
     {
       "id": "guide-manner",
@@ -1885,7 +2954,8 @@
         ],
         "answer": 1,
         "feedbackZh": "exactly as 表示完全按照示范的方式。"
-      }
+      },
+      "practiceModuleId": "grammar-manner"
     },
     {
       "id": "guide-comparison",
@@ -1946,7 +3016,8 @@
         ],
         "answer": 1,
         "feedbackZh": "do 代替 run，和主语 I 一致。"
-      }
+      },
+      "practiceModuleId": "grammar-comparison"
     },
     {
       "id": "guide-adjective",
@@ -1993,7 +3064,8 @@
         ],
         "answer": 1,
         "feedbackZh": "service 是名词，用形容词 reliable 修饰。"
-      }
+      },
+      "practiceModuleId": "grammar-adjective"
     },
     {
       "id": "guide-adverb",
@@ -2046,7 +3118,8 @@
         ],
         "answer": 1,
         "feedbackZh": "quickly 修饰 recovered，surprisingly 再修饰 quickly。"
-      }
+      },
+      "practiceModuleId": "grammar-adverb"
     },
     {
       "id": "guide-noun",
@@ -2094,7 +3167,8 @@
         ],
         "answer": 1,
         "feedbackZh": "中心名词是 ticket，表示三张时把 ticket 变成 tickets。"
-      }
+      },
+      "practiceModuleId": "grammar-noun"
     },
     {
       "id": "guide-preposition",
@@ -2149,7 +3223,8 @@
         ],
         "answer": 0,
         "feedbackZh": "with glasses 表示戴眼镜，修饰前面的 man。"
-      }
+      },
+      "practiceModuleId": "grammar-preposition"
     },
     {
       "id": "guide-infinitive",
@@ -2203,7 +3278,8 @@
         ],
         "answer": 0,
         "feedbackZh": "坐在椅子上用 sit on a chair。chair 放到前面后，仍要保留 on。"
-      }
+      },
+      "practiceModuleId": "grammar-infinitive"
     },
     {
       "id": "guide-present-participle",
@@ -2252,7 +3328,8 @@
         ],
         "answer": 1,
         "feedbackZh": "people 执行等待这个动作。waiting outside 修饰 people，look 是主句谓语。"
-      }
+      },
+      "practiceModuleId": "grammar-present-participle"
     },
     {
       "id": "guide-past-participle",
@@ -2301,7 +3378,8 @@
         ],
         "answer": 2,
         "feedbackZh": "测试是被 Sam 编写的，用过去分词 written。主句谓语是 passed。"
-      }
+      },
+      "practiceModuleId": "grammar-past-participle"
     },
     {
       "id": "guide-apposition",
@@ -2348,7 +3426,8 @@
         ],
         "answer": 1,
         "feedbackZh": "our manager 和 Sam 指同一个人。去掉同位语后，主句仍是 Sam agreed。"
-      }
+      },
+      "practiceModuleId": "grammar-apposition"
     },
     {
       "id": "synonyms-and-antonyms",
@@ -2405,7 +3484,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-synonyms-and-antonyms"
     },
     {
       "id": "formal-and-informal",
@@ -2460,7 +3540,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-formal-and-informal"
     },
     {
       "id": "dated-offensive-and-figurative",
@@ -2516,7 +3597,8 @@
             }
           ]
         }
-      ]
+      ],
+      "practiceModuleId": "grammar-dated-offensive-and-figurative"
     }
   ]
 }
