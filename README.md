@@ -80,7 +80,7 @@ Press Ctrl/Cmd + Enter to continue from the summary. A break reminder appears at
 
 ### Practice song lyrics
 
-Open **音乐** and select a song title. **Twinkle, Twinkle, Little Star** includes all five verses and the repeated lines. [Take Me to Your Heart by Michael Learns to Rock](https://www.youtube.com/watch?v=TbLT12eg-lw) includes a short chorus excerpt.
+Open **音乐** and select a song title. **Twinkle, Twinkle, Little Star** includes all five verses and the repeated lines.
 
 To add your own song, choose **添加歌曲**. Enter the title and paste one English line per exercise. Add an optional Chinese hint after `|`, as in `A new day begins | 新的一天开始了。`
 

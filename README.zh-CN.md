@@ -82,7 +82,7 @@ npm run dev
 
 ### 练习英文歌词
 
-展开「音乐」，点击歌名即可练习。《Twinkle, Twinkle, Little Star》收录了完整的五段歌词，含每段末尾的重复句，共 30 行。[Michael Learns to Rock《Take Me to Your Heart》](https://www.youtube.com/watch?v=TbLT12eg-lw) 收录了副歌节选。
+展开「音乐」，点击歌名即可练习。《Twinkle, Twinkle, Little Star》收录了完整的五段歌词，含每段末尾的重复句，共 30 行。
 
 要添加自己的歌曲，点击「添加歌曲」，输入歌名，粘贴英文歌词，每行一句。可以在 `|` 后加中文提示，例如 `A new day begins | 新的一天开始了。`
 

@@ -18,7 +18,7 @@ export default function SongForm({ onAdd }: { onAdd: (song: Song) => void }) {
       }
     }}>
       <label htmlFor="song-title">歌名</label>
-      <input id="song-title" name="title" required placeholder="Take Me to Your Heart" />
+      <input id="song-title" name="title" required placeholder="A New Day" />
       <label htmlFor="song-lyrics">英文歌词 · 每行一句</label>
       <textarea
         id="song-lyrics"

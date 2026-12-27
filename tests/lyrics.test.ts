@@ -3,6 +3,7 @@ import test from 'node:test'
 import curriculum from '../src/data/curriculum.json' with { type: 'json' }
 import star from '../src/data/curriculum/music/twinkle-twinkle-little-star.json' with { type: 'json' }
 import { blanks, initial, input, parseBackup, songItems } from '../src/model.ts'
+import { createRound } from '../src/learning.ts'
 
 const song = {
   id: 'song-example',
@@ -20,6 +21,35 @@ test('Music lists the full song directly and keeps each refrain separate', () =>
     assert.deepEqual(star.items.slice(end - 2, end).map(item => item.text), refrain)
   }
   assert.equal(new Set(star.items.map(item => item.id)).size, star.items.length)
+})
+
+test('removing a song keeps other progress and resumes the remaining review', () => {
+  const [first, second] = star.items
+  const retired = { ...first, id: 'take-me-to-your-heart-chorus-01' }
+  let state = initial(retired.id)
+  state.settings.mode = 'recall'
+  state.review = [retired.id, second.id]
+  state.completed[first.id] = { attempts: 30, errors: 1 }
+  for (const char of retired.text) state = input(state, retired, char)
+
+  const restored = parseBackup(JSON.stringify(state), star.items)
+  assert.deepEqual(restored.completed, { [first.id]: state.completed[first.id] })
+  assert.deepEqual(restored.learning.memory, {})
+  assert.deepEqual(restored.learning.history, [])
+  assert.deepEqual(restored.review, [second.id])
+  assert.equal(restored.draft.id, second.id)
+  assert.deepEqual(restored.practice, state.practice)
+})
+
+test('a saved smart round with a retired song returns to guided practice', () => {
+  const id = 'take-me-to-your-heart-chorus-02'
+  const state = initial(id)
+  state.settings.mode = 'smart'
+  state.learning.round = createRound(state, [id], id)
+  const restored = parseBackup(JSON.stringify(state), star.items)
+  assert.equal(restored.settings.mode, 'guided')
+  assert.equal(restored.learning.round, undefined)
+  assert.equal(restored.draft.id, star.items[0].id)
 })
 
 test('lyrics keep repeated lines in order and create separate exercises', () => {

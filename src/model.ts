@@ -356,6 +356,36 @@ function validPractice(v: unknown) {
     })
   )
 }
+// Only skip known retired exercises. Other unknown IDs still fail validation.
+const retiredIds = new Set([
+  'take-me-to-your-heart-chorus-01',
+  'take-me-to-your-heart-chorus-02',
+])
+
+function removeRetiredExercises(s: State, fallback: string) {
+  for (const id of retiredIds) {
+    delete s.completed?.[id]
+    delete s.learning?.memory?.[id]
+  }
+  if (Array.isArray(s.learning?.history))
+    s.learning.history = s.learning.history.filter(entry => !retiredIds.has(entry?.id))
+  if (Array.isArray(s.review))
+    s.review = s.review.filter(id => !retiredIds.has(id))
+
+  const round = s.learning?.round
+  if (round && s.settings?.mode === 'smart' && s.draft && (
+    retiredIds.has(round.nextId) ||
+    (Array.isArray(round.steps) && round.steps.some(step => retiredIds.has(step?.id))) ||
+    (Array.isArray(round.retry) && round.retry.some(id => retiredIds.has(id)))
+  )) {
+    delete s.learning.round
+    s.settings.mode = 'guided'
+    s.draft.revealed = []
+  }
+  if (retiredIds.has(s.draft?.id) && Array.isArray(s.review))
+    s.draft = freshDraft(s.review[0] ?? fallback)
+}
+
 const invalidBackup = '备份格式无效，或题库版本不匹配。'
 export function parseBackup(raw: string, items: Item[]): State {
   const s = JSON.parse(raw)
@@ -367,6 +397,7 @@ export function parseBackup(raw: string, items: Item[]): State {
       throw Error(invalidBackup)
     items = [...items, ...lyrics]
   }
+  if (s && items.length) removeRetiredExercises(s, items[0].id)
   const ids = new Set(items.map((i) => i.id))
   const d = s?.draft,
     p = s?.settings
