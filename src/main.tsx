@@ -602,9 +602,14 @@ function Workspace({ account }: { account: Account }) {
       onSelect={selectModule}
     />
   )
+  const moduleSwitch = (
+    <button className="mobile-mod" onClick={() => openModal('modules')}>
+      <PanelLeft size={16} /> {s.review.length ? '专项复习' : mod.title} · 切换模块
+    </button>
+  )
+  const note = item.chunks.map(c => c.note).filter(Boolean).join(' ')
   let offset = 0
   const pageLabels = {
-    practice: 'PRACTICE WORKSPACE',
     stats: 'LEARNING PROGRESS',
     about: 'ABOUT CLAUSE STUDIO',
   }
@@ -706,7 +711,7 @@ function Workspace({ account }: { account: Account }) {
       <main className={page === 'practice' && cfg.focusView ? 'focused' : ''}>
         <div className={'page-title' + (page === 'practice' ? ' practice-title' : '')}>
           <div>
-            {page !== 'grammar' && (
+            {page !== 'grammar' && page !== 'practice' && (
               <div className="eyebrow">
                 <i />
                 {pageLabels[page]}
@@ -760,12 +765,7 @@ function Workspace({ account }: { account: Account }) {
               </button>
             </aside>
             <div className="main-column">
-              <button
-                className="mobile-mod"
-                onClick={() => openModal('modules')}
-              >
-                <PanelLeft size={16} /> {mod.title} · 切换模块
-              </button>
+              {round?.finished && moduleSwitch}
               {round?.finished ? (
                 <RoundSummary state={s} resume={resume} transfer={transfer} report={reportAttention}
                   retry={() => beginRound(item.id, [...new Set(round.retry)])}
@@ -776,6 +776,7 @@ function Workspace({ account }: { account: Account }) {
               ) : <>
               <section className="panel arena">
                 <div className="arena-top">
+                  {moduleSwitch}
                   <span className="lesson-name">
                     <i />
                     {s.review.length ? '专项复习' : mod.title}
@@ -820,25 +821,37 @@ function Workspace({ account }: { account: Account }) {
                         item.scene === 'daily' ? <House size={12} /> : <Monitor size={12} />}
                       {item.contextTag}
                     </span>
-                    {round && !round.review && <select aria-label="每轮题数（更改后重新开始）"
-                      title="更改后重新开始本轮" value={cfg.roundSize}
-                      onChange={e => {
-                        setting('roundSize', Number(e.target.value) as Settings['roundSize'])
-                        focus()
-                      }}>
-                      <option value={5}>快速 · 5 句</option>
-                      <option value={10}>标准 · 10 句</option>
-                      <option value={20}>深度 · 20 句</option>
-                      <option value={0}>自由练习</option>
-                    </select>}
-                    {(round || level > 1) && <select aria-label="本句难度" value={level}
-                      disabled={!!round && d.done}
-                      onChange={e => {
-                        changeLevel(Number(e.target.value) as Level)
-                        focus()
-                      }}>
-                      {levels.map((name, i) => <option key={name} value={i + 1}>L{i + 1} {name}</option>)}
-                    </select>}
+                    {d.done && (
+                      <span className="sentence-result" role="status">
+                        <CircleCheck size={15} />
+                        {level > 1 ? (d.revealed.length || d.audio || d.wrongRecall
+                          ? '已完成 · 明天再练' : '独立回忆成功') :
+                          cfg.autoAdvance ? '已完成 · 即将自动继续' : '本句已完成'}
+                      </span>
+                    )}
+                    {(round || level > 1) && (
+                      <div className="practice-options">
+                        {round && !round.review && <select aria-label="每轮题数（更改后重新开始）"
+                          title="更改后重新开始本轮" value={cfg.roundSize}
+                          onChange={e => {
+                            setting('roundSize', Number(e.target.value) as Settings['roundSize'])
+                            focus()
+                          }}>
+                          <option value={5}>快速 · 5 句</option>
+                          <option value={10}>标准 · 10 句</option>
+                          <option value={20}>深度 · 20 句</option>
+                          <option value={0}>自由练习</option>
+                        </select>}
+                        <select aria-label="本句难度" value={level}
+                          disabled={!!round && d.done}
+                          onChange={e => {
+                            changeLevel(Number(e.target.value) as Level)
+                            focus()
+                          }}>
+                          {levels.map((name, i) => <option key={name} value={i + 1}>L{i + 1} {name}</option>)}
+                        </select>
+                      </div>
+                    )}
                   </div>
                   {level === 4 && <p className="reference-tip">按参考句核对，其他译法也可能正确。</p>}
                   <h2 className="meaning">{item.meaning}</h2>
@@ -895,6 +908,11 @@ function Workspace({ account }: { account: Account }) {
                       })}
                     </div>
                   </div>
+                  {cfg.chunks && (level === 1 || d.done) && note && (
+                    <p className="note">{note}</p>
+                  )}
+                </div>
+                <div className="arena-bottom">
                   <div className="exercise-tools">
                     <button
                       onClick={() => {
@@ -936,32 +954,23 @@ function Workspace({ account }: { account: Account }) {
                       </button>
                     )}
                   </div>
-                  {cfg.chunks && (level === 1 || d.done) && (
-                    <p className="note">
-                      {item.chunks
-                        .map((c) => c.note)
-                        .filter(Boolean)
-                        .join(' ')}
-                    </p>
-                  )}
-                </div>
-                <div className="arena-bottom">
-                  <span>
-                    {d.done ? (
-                      <>
-                        <CircleCheck size={16} />
-                        {level > 1 ? (d.revealed.length || d.audio || d.wrongRecall
-                          ? '已完成 · 明天再练' : '独立回忆成功') :
-                          cfg.autoAdvance ? '已完成 · 即将自动继续' : '本句已完成'}
-                      </>
-                    ) : (
-                      <>
-                        <span className="live-dot" />
-                        {d.attempts ? '正在练习' : '等待输入'}
-                      </>
+                  <div className="metrics" role="group" aria-label="本句数据">
+                    <span title="打字速度">
+                      <Gauge size={15} />
+                      <strong>{speed({ ...d, elapsed }, item.text)}</strong> WPM
+                    </span>
+                    <span title="准确率">
+                      <Crosshair size={15} />
+                      准确率 <strong>{accuracy(d)}%</strong>
+                    </span>
+                    {d.done && (
+                      <span title="本句用时">
+                        <Clock3 size={15} />
+                        <strong>{pad(focusMinutes(elapsed))}:{pad(Math.floor(elapsed / 1000) % 60)}</strong>
+                      </span>
                     )}
-                  </span>
-                  <div>
+                  </div>
+                  <div className="sentence-actions">
                     <button
                       className="reset"
                       title="重置当前句 (Esc)"
@@ -980,6 +989,23 @@ function Workspace({ account }: { account: Account }) {
                   </div>
                 </div>
               </section>
+              <Keyboard
+                target={
+                  d.done || hidden(d.typed.length)
+                    ? undefined
+                    : item.text[d.typed.length]
+                }
+                open={cfg.keyboard}
+                handGuide={cfg.handGuide}
+                toggleHands={() => {
+                  setting('handGuide', !cfg.handGuide)
+                  focus()
+                }}
+                toggle={() => {
+                  setting('keyboard', !cfg.keyboard)
+                  focus()
+                }}
+              />
               {mod.speakingCues && !s.review.length && !round && (
                 <details className="panel speaking-practice" key={mod.id}>
                   <summary>口语练习 · 从一句到三分钟</summary>
@@ -999,57 +1025,6 @@ function Workspace({ account }: { account: Account }) {
                   </details>
                 </details>
               )}
-              <div className="metrics">
-                {[
-                  [
-                    Gauge,
-                    '打字速度',
-                    speed({ ...d, elapsed }, item.text),
-                    'WPM',
-                  ],
-                  [Crosshair, '准确率', accuracy(d), '%'],
-                  [
-                    Clock3,
-                    '本轮用时',
-                    d.done
-                      ? pad(focusMinutes(elapsed)) + ':' + pad(Math.floor(elapsed / 1000) % 60)
-                      : '—',
-                    '',
-                  ],
-                ].map(([Icon, label, val, unit], k) => {
-                  const I = Icon as typeof Gauge
-                  return (
-                    <div className="metric" key={k}>
-                      <div className={'metric-icon m' + k}>
-                        <I size={19} />
-                      </div>
-                      <div>
-                        <small>{String(label)}</small>
-                        <strong>
-                          {String(val)} <em>{String(unit)}</em>
-                        </strong>
-                      </div>
-                    </div>
-                  )
-                })}
-              </div>
-              <Keyboard
-                target={
-                  d.done || hidden(d.typed.length)
-                    ? undefined
-                    : item.text[d.typed.length]
-                }
-                open={cfg.keyboard}
-                handGuide={cfg.handGuide}
-                toggleHands={() => {
-                  setting('handGuide', !cfg.handGuide)
-                  focus()
-                }}
-                toggle={() => {
-                  setting('keyboard', !cfg.keyboard)
-                  focus()
-                }}
-              />
               <div className="shortcuts">
                 <Command size={13} />
                 <span>
