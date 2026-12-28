@@ -1,0 +1,520 @@
+{
+  "id": "review-b1-time",
+  "categoryId": "basics",
+  "title": "B1 · 时间与动作",
+  "category": "选择时态，练习提问和否定",
+  "scene": "both",
+  "description": "根据时间线索选择动词形式，比较习惯、过去经历、正在进行的动作和将来安排。",
+  "items": [
+    {
+      "id": "review-simple-present-tech",
+      "grammarLessonId": "guide-simple-present",
+      "scene": "tech",
+      "text": "The system checks for updates every morning.",
+      "meaning": "系统每天早上检查更新。",
+      "contextTag": "软件开发 · 一般现在时",
+      "chunks": [
+        {
+          "phrase": "The system",
+          "note": ""
+        },
+        {
+          "phrase": "checks for updates",
+          "note": "every morning 表示惯例。主语是单数，check 加 s。"
+        },
+        {
+          "phrase": "every morning.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "checks"
+      ]
+    },
+    {
+      "id": "review-simple-present-daily",
+      "grammarLessonId": "guide-simple-present",
+      "scene": "daily",
+      "text": "My neighbor feeds the birds every evening.",
+      "meaning": "我的邻居每天傍晚喂鸟。",
+      "contextTag": "日常生活 · 一般现在时",
+      "chunks": [
+        {
+          "phrase": "My neighbor",
+          "note": ""
+        },
+        {
+          "phrase": "feeds the birds",
+          "note": "反复发生的事用一般现在时。my neighbor 是单数，所以用 feeds。"
+        },
+        {
+          "phrase": "every evening.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "feeds"
+      ]
+    },
+    {
+      "id": "review-simple-past-tech",
+      "grammarLessonId": "guide-simple-past",
+      "scene": "tech",
+      "text": "I found a typo in the report yesterday.",
+      "meaning": "我昨天在报告里发现了一处拼写错误。",
+      "contextTag": "软件开发 · 一般过去时",
+      "chunks": [
+        {
+          "phrase": "I found a typo",
+          "note": "yesterday 指明过去时间。find 的过去式是 found。"
+        },
+        {
+          "phrase": "in the report",
+          "note": ""
+        },
+        {
+          "phrase": "yesterday.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "found"
+      ]
+    },
+    {
+      "id": "review-simple-past-daily",
+      "grammarLessonId": "guide-simple-past",
+      "scene": "daily",
+      "text": "I found a coin in my coat last night.",
+      "meaning": "昨晚我在外套里发现了一枚硬币。",
+      "contextTag": "日常生活 · 一般过去时",
+      "chunks": [
+        {
+          "phrase": "I found a coin",
+          "note": "last night 是已经结束的时间，不能在 found 前加 have。"
+        },
+        {
+          "phrase": "in my coat",
+          "note": ""
+        },
+        {
+          "phrase": "last night.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "found"
+      ]
+    },
+    {
+      "id": "review-questions-tech",
+      "grammarLessonId": "guide-questions",
+      "scene": "tech",
+      "text": "Where did you save the final version?",
+      "meaning": "你把最终版本存到哪里了？",
+      "contextTag": "软件开发 · 疑问句",
+      "chunks": [
+        {
+          "phrase": "Where did you save",
+          "note": "询问过去的动作时，把 did 放在主语前，save 用原形。"
+        },
+        {
+          "phrase": "the final version?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did",
+        "save"
+      ]
+    },
+    {
+      "id": "review-questions-daily",
+      "grammarLessonId": "guide-questions",
+      "scene": "daily",
+      "text": "Where did you park the rental car?",
+      "meaning": "你把租来的车停在哪里了？",
+      "contextTag": "日常生活 · 疑问句",
+      "chunks": [
+        {
+          "phrase": "Where did you park",
+          "note": "did 已经表示过去，不能再把 park 改成 parked。"
+        },
+        {
+          "phrase": "the rental car?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did",
+        "park"
+      ]
+    },
+    {
+      "id": "review-present-continuous-tech",
+      "grammarLessonId": "guide-present-continuous",
+      "scene": "tech",
+      "text": "We are moving the files to a new folder now.",
+      "meaning": "我们现在正把文件移到新文件夹。",
+      "contextTag": "软件开发 · 现在进行时",
+      "chunks": [
+        {
+          "phrase": "We are moving",
+          "note": "现在正在进行的动作要保留 are。move 去掉 e 再加 ing。"
+        },
+        {
+          "phrase": "the files",
+          "note": ""
+        },
+        {
+          "phrase": "to a new folder now.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "are",
+        "moving"
+      ]
+    },
+    {
+      "id": "review-present-continuous-daily",
+      "grammarLessonId": "guide-present-continuous",
+      "scene": "daily",
+      "text": "We are moving the chairs into the garden now.",
+      "meaning": "我们现在正把椅子搬进花园。",
+      "contextTag": "日常生活 · 现在进行时",
+      "chunks": [
+        {
+          "phrase": "We are moving",
+          "note": "主语 we 搭配 are。只用 moving 不能构成完整的谓语。"
+        },
+        {
+          "phrase": "the chairs",
+          "note": ""
+        },
+        {
+          "phrase": "into the garden now.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "are",
+        "moving"
+      ]
+    },
+    {
+      "id": "review-negatives-tech",
+      "grammarLessonId": "guide-negatives",
+      "scene": "tech",
+      "text": "This tool does not require an account.",
+      "meaning": "这个工具不需要账号。",
+      "contextTag": "软件开发 · 否定句",
+      "chunks": [
+        {
+          "phrase": "This tool",
+          "note": ""
+        },
+        {
+          "phrase": "does not require",
+          "note": "单数主语用 does not。require 不再加 s。"
+        },
+        {
+          "phrase": "an account.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "does",
+        "not",
+        "require"
+      ]
+    },
+    {
+      "id": "review-negatives-daily",
+      "grammarLessonId": "guide-negatives",
+      "scene": "daily",
+      "text": "This recipe does not require an oven.",
+      "meaning": "这个食谱不需要烤箱。",
+      "contextTag": "日常生活 · 否定句",
+      "chunks": [
+        {
+          "phrase": "This recipe",
+          "note": ""
+        },
+        {
+          "phrase": "does not require",
+          "note": "does 承担人称和时态变化，否定词 not 后接动词原形。"
+        },
+        {
+          "phrase": "an oven.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "does",
+        "not",
+        "require"
+      ]
+    },
+    {
+      "id": "review-simple-future-tech",
+      "grammarLessonId": "guide-simple-future",
+      "scene": "tech",
+      "text": "I will send you the results after the test.",
+      "meaning": "测试结束后我会把结果发给你。",
+      "contextTag": "软件开发 · 一般将来时",
+      "chunks": [
+        {
+          "phrase": "I will send",
+          "note": "will 表示承诺。后面直接用 send，不加 to。"
+        },
+        {
+          "phrase": "you the results",
+          "note": ""
+        },
+        {
+          "phrase": "after the test.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "will",
+        "send"
+      ]
+    },
+    {
+      "id": "review-simple-future-daily",
+      "grammarLessonId": "guide-simple-future",
+      "scene": "daily",
+      "text": "I will bring you a blanket after dinner.",
+      "meaning": "晚饭后我会给你拿条毯子。",
+      "contextTag": "日常生活 · 一般将来时",
+      "chunks": [
+        {
+          "phrase": "I will bring",
+          "note": "will 后用 bring 原形。after dinner 说明将来的时间。"
+        },
+        {
+          "phrase": "you a blanket",
+          "note": ""
+        },
+        {
+          "phrase": "after dinner.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "will",
+        "bring"
+      ]
+    },
+    {
+      "id": "review-modals-tech",
+      "grammarLessonId": "guide-modals",
+      "scene": "tech",
+      "text": "You should save your work before signing out.",
+      "meaning": "退出登录前，你应该保存工作内容。",
+      "contextTag": "软件开发 · 情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "You should save",
+          "note": "should 表示建议，后面直接接 save。用 must 时语气更强。"
+        },
+        {
+          "phrase": "your work",
+          "note": ""
+        },
+        {
+          "phrase": "before signing out.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "should",
+        "save"
+      ]
+    },
+    {
+      "id": "review-modals-daily",
+      "grammarLessonId": "guide-modals",
+      "scene": "daily",
+      "text": "You should wash the fruit before eating it.",
+      "meaning": "吃水果之前，你应该先洗一洗。",
+      "contextTag": "日常生活 · 情态动词的基本用法",
+      "chunks": [
+        {
+          "phrase": "You should wash",
+          "note": "should 后不用 to。before 后的 eating 和主句的 wash 形式不同。"
+        },
+        {
+          "phrase": "the fruit",
+          "note": ""
+        },
+        {
+          "phrase": "before eating it.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "should",
+        "wash"
+      ]
+    },
+    {
+      "id": "review-past-continuous-tech",
+      "grammarLessonId": "guide-past-continuous",
+      "scene": "tech",
+      "text": "I was reading the error message when the app closed.",
+      "meaning": "应用关闭时，我正在读错误信息。",
+      "contextTag": "软件开发 · 过去进行时",
+      "chunks": [
+        {
+          "phrase": "I was reading",
+          "note": "was reading 是当时持续的动作，closed 是中途发生的事。"
+        },
+        {
+          "phrase": "the error message",
+          "note": ""
+        },
+        {
+          "phrase": "when the app closed.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "was",
+        "reading"
+      ]
+    },
+    {
+      "id": "review-past-continuous-daily",
+      "grammarLessonId": "guide-past-continuous",
+      "scene": "daily",
+      "text": "I was crossing the street when the rain started.",
+      "meaning": "开始下雨时，我正在过马路。",
+      "contextTag": "日常生活 · 过去进行时",
+      "chunks": [
+        {
+          "phrase": "I was crossing",
+          "note": "过去进行时强调当时还没走完。when 后用一般过去时。"
+        },
+        {
+          "phrase": "the street",
+          "note": ""
+        },
+        {
+          "phrase": "when the rain started.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "was",
+        "crossing"
+      ]
+    },
+    {
+      "id": "review-present-perfect-tech",
+      "grammarLessonId": "guide-present-perfect",
+      "scene": "tech",
+      "text": "We have used this framework since March.",
+      "meaning": "我们从三月起一直用这个框架。",
+      "contextTag": "软件开发 · 现在完成时",
+      "chunks": [
+        {
+          "phrase": "We have used",
+          "note": "since 引出起点。动作持续到现在，用 have 加过去分词。"
+        },
+        {
+          "phrase": "this framework",
+          "note": ""
+        },
+        {
+          "phrase": "since March.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "have",
+        "used"
+      ]
+    },
+    {
+      "id": "review-present-perfect-daily",
+      "grammarLessonId": "guide-present-perfect",
+      "scene": "daily",
+      "text": "We have lived in this neighborhood since last spring.",
+      "meaning": "我们从去年春天起就住在这个街区。",
+      "contextTag": "日常生活 · 现在完成时",
+      "chunks": [
+        {
+          "phrase": "We have lived",
+          "note": "since 后接起点。说明持续时间时用 for 加时长。"
+        },
+        {
+          "phrase": "in this neighborhood",
+          "note": ""
+        },
+        {
+          "phrase": "since last spring.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "have",
+        "lived"
+      ]
+    },
+    {
+      "id": "review-auxiliary-verbs-tech",
+      "grammarLessonId": "auxiliary-verbs",
+      "scene": "tech",
+      "text": "Has the new build passed all the tests yet?",
+      "meaning": "新构建的版本已经通过所有测试了吗？",
+      "contextTag": "软件开发 · 助动词",
+      "chunks": [
+        {
+          "phrase": "Has the new build",
+          "note": "现在完成时疑问句把 has 提到单数主语前，passed 保持过去分词形式。"
+        },
+        {
+          "phrase": "passed all the tests",
+          "note": ""
+        },
+        {
+          "phrase": "yet?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "has",
+        "passed"
+      ]
+    },
+    {
+      "id": "review-auxiliary-verbs-daily",
+      "grammarLessonId": "auxiliary-verbs",
+      "scene": "daily",
+      "text": "Has the last train left the station yet?",
+      "meaning": "末班车已经离站了吗？",
+      "contextTag": "日常生活 · 助动词",
+      "chunks": [
+        {
+          "phrase": "Has the last train",
+          "note": "has 帮助构成疑问句，后面仍用 leave 的过去分词 left，不用 did。"
+        },
+        {
+          "phrase": "left the station",
+          "note": ""
+        },
+        {
+          "phrase": "yet?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "has",
+        "left"
+      ]
+    }
+  ]
+}

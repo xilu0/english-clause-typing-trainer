@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { blanks, freshDraft, initial, input, parseBackup, type Item, type State } from '../src/model.ts'
-import { createRound, currentLevel, dueIds, engagement, learningStats, transferTarget } from '../src/learning.ts'
+import { createRound, createTransferLookup, currentLevel, dueIds, engagement, learningStats } from '../src/learning.ts'
 
 const item: Item = {
   id: 'a',
@@ -136,9 +136,19 @@ test('legacy backups start with no memory data and invalid round data fails', ()
 })
 
 test('transfer practice only uses explicit sentence pairs', () => {
+  const transferTarget = createTransferLookup(items)
   assert.equal(transferTarget('paired-scenes-01'), 'paired-scenes-02')
   assert.equal(transferTarget('paired-scenes-08'), 'paired-scenes-07')
   assert.equal(transferTarget('a'), undefined)
+})
+
+test('adjacent exercises with different lessons or the same scene are not paired', () => {
+  const lookup = createTransferLookup([
+    { ...item, id: 'one', grammarLessonId: 'time', scene: 'tech' },
+    { ...item, id: 'two', grammarLessonId: 'time', scene: 'tech' },
+    { ...item, id: 'three', grammarLessonId: 'reason', scene: 'daily' },
+  ])
+  for (const id of ['one', 'two', 'three']) assert.equal(lookup(id), undefined)
 })
 
 test('a one-word target chunk still gains another phrase at level three', () => {

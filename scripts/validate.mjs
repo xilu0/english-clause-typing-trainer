@@ -32,6 +32,8 @@ function checkCategories(categories, parent = '') {
 }
 checkCategories(data.categories)
 
+const sentenceKey = text => text.toLowerCase().replace(/[^a-z0-9']+/g, ' ').trim()
+const sentenceCounts = new Map()
 const phraseKeys = new Set()
 const ids = new Set()
 function checkId(id) {
@@ -48,6 +50,8 @@ for (const [index, module] of data.modules.entries()) {
     throw Error('Expected module file at ' + expectedPath + ', found ' + modulePaths[index])
   for (const item of module.items) {
     checkId(item.id)
+    const key = sentenceKey(item.text)
+    sentenceCounts.set(key, (sentenceCounts.get(key) ?? 0) + 1)
     if (item.chunks.map((c) => c.phrase).join(' ') !== item.text)
       throw Error('Chunk mismatch: ' + item.id)
     const words = item.text.toLowerCase().match(/[a-z]+(?:'[a-z]+)*/g) ?? []
@@ -70,6 +74,7 @@ for (const [index, module] of data.modules.entries()) {
 }
 const grammar = read('grammar.json')
 checkSchema(grammar, 'grammar.schema.json')
+validateGrammarReviews(data.modules, grammar.lessons)
 const practiceModules = new Map(data.modules
   .filter(module => categoryFolders.get(module.categoryId).startsWith('grammar/') && module.categoryId !== 'basics')
   .map(module => [module.id, module]))
@@ -116,3 +121,33 @@ console.log(
     grammar.lessons.length +
     ' grammar lessons, and ' + phraseKeys.size + ' phrases.',
 )
+
+function validateGrammarReviews(modules, lessons) {
+  const supplements = new Set(['grammar-concepts', 'sentence-patterns-c1'])
+  const reviewLessons = new Map(lessons.map(lesson => [lesson.id, lesson.titleZh]))
+  for (const module of modules) {
+    const graded = module.categoryId === 'basics' && !supplements.has(module.id)
+    if (!graded) {
+      if (module.items.some(item => item.grammarLessonId))
+        throw Error('Unexpected grammar review metadata in ' + module.id)
+      continue
+    }
+    for (let i = 0; i < module.items.length; i += 2) {
+      const tech = module.items[i]
+      const daily = module.items[i + 1]
+      const title = reviewLessons.get(tech.grammarLessonId)
+      if (!title) throw Error('Missing, unknown or repeated grammar review concept: ' + tech.id)
+      if (tech.scene !== 'tech' || daily?.scene !== 'daily' || daily.grammarLessonId !== tech.grammarLessonId)
+        throw Error('Expected a technical and daily pair at ' + tech.id)
+      for (const item of [tech, daily]) {
+        const scene = item.scene === 'tech' ? '软件开发' : '日常生活'
+        if (item.contextTag !== scene + ' · ' + title) throw Error('Invalid review label: ' + item.id)
+        if (sentenceCounts.get(sentenceKey(item.text)) !== 1) throw Error('Duplicate review sentence: ' + item.id)
+        if (!/[\u4e00-\u9fff]/.test(item.meaning) || !item.chunks.some(chunk => /[\u4e00-\u9fff]/.test(chunk.note)))
+          throw Error('Missing Chinese translation or grammar note: ' + item.id)
+      }
+      reviewLessons.delete(tech.grammarLessonId)
+    }
+  }
+  if (reviewLessons.size) throw Error('Missing grammar review pairs: ' + [...reviewLessons.keys()].join(', '))
+}

@@ -65,6 +65,10 @@ Type the full sentence in all three practice modes. At L2, only the target phras
 
 All four modules use shared review, statistics, JSON backups, and account sync. Your progress in **常用短语** stays the same. Records from the former standalone page remain separate in your browser.
 
+### Mixed grammar practice
+
+Open **学习模块 → 语法 → 综合练习**. Seven modules progress from A1 to C1. Each of the 67 concepts has two examples. Type the software example first, then use the same structure in daily life. The two supplementary modules keep the original 34 exercises and your progress.
+
 ### Smart practice and focus
 
 Choose 智能练习 for a round of 5, 10, or 20 sentences. Each appearance counts as one sentence. The default is 10. 自由练习 continues without a summary. Changing the round size starts a new round. Press Alt + F to toggle 专注. You can still collapse the keyboard.
@@ -72,7 +76,8 @@ Choose 智能练习 for a round of 5, 10, or 20 sentences. Each appearance count
 Smart practice starts with due sentences from the current module. New sentences use guided typing first. The app brings them back for recall when space allows. You can change the current level to copy the sentence, recall keywords, recall a chunk, or recall all words. The app checks the reference sentence. Other translations may also be correct.
 
 - Type the hidden words correctly on the first try for independent recall. Using 提示 or replaying the sentence before completion counts as help. Visible typos still affect typing accuracy.
-- Two consecutive independent recalls at one level increase the difficulty. Two unsuccessful recalls reduce it. You can retry missed sentences from the summary. Four paired examples also offer 迁移练习 in a new context.
+- Two consecutive independent recalls at one level increase the difficulty. Two unsuccessful recalls reduce it. You can retry missed sentences from the summary.
+- After an independent recall, choose 迁移练习 in the round summary or 学习统计 to practice the paired sentence. This works for the seven graded grammar modules and four DevSecOps pairs.
 - Reviews use local calendar days. Successful recalls schedule reviews after 1, 3, 7, then 14 days. Early repeats cannot advance the schedule. Guided typing and unsuccessful recalls schedule a review tomorrow.
 - Open 学习统计 to review due sentences across modules. The next-day and seven-day rates use the time since the previous completion. Old backups start with empty memory records.
 
@@ -101,7 +106,7 @@ When adding a module, list its path relative to `src/data/curriculum/` in the `m
 - Split the target into ordered chunks. Joining the phrases with one space must reproduce the exact target. Include punctuation in the phrase. Write a Chinese note for the main teaching point. Other notes may be empty.
 - Choose whole target words for `recallBlanks`. By default, matching ignores case and masks all occurrences. A hint reveals one occurrence.
 - In every module under `phrases/`, set `recallPhrase` to the exact phrase without punctuation. Choose a unique target across all phrase modules. Use it once as a separate chunk. Include its meaning and memory tip in the note. List its words in order in `recallBlanks`. L2 hides only those words within the phrase.
-- For paired practice, place the technical sentence immediately before its daily-life partner. Use the same grammar pattern in both sentences.
+- In graded grammar review, add one pair per concept. Set `grammarLessonId` to the same lesson ID on both items. Put the `tech` scene immediately before the `daily` scene. Use the same grammar pattern in both sentences.
 
 Run these checks after editing.
 

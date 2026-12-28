@@ -76,6 +76,7 @@
         "text": { "type": "string", "pattern": "^[ -~]+$" },
         "meaning": { "$ref": "#/definitions/string" },
         "contextTag": { "$ref": "#/definitions/string" },
+        "grammarLessonId": { "$ref": "#/definitions/string" },
         "scene": { "enum": ["tech", "daily"] },
         "chunks": {
           "type": "array",

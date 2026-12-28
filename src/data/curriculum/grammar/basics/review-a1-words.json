@@ -1,0 +1,346 @@
+{
+  "id": "review-a1-words",
+  "categoryId": "basics",
+  "title": "A1 · 词汇与简单表达",
+  "category": "说清人、物和动作",
+  "scene": "both",
+  "description": "在短句里辨认词性，练习向别人介绍物品、数量和状态。",
+  "items": [
+    {
+      "id": "review-nouns-and-verbs-tech",
+      "grammarLessonId": "nouns-and-verbs",
+      "scene": "tech",
+      "text": "My screen is black.",
+      "meaning": "我的屏幕是黑的。",
+      "contextTag": "软件开发 · 名词",
+      "chunks": [
+        {
+          "phrase": "My screen",
+          "note": "screen 指屏幕，是主语的中心词。my 后面直接接名词。"
+        },
+        {
+          "phrase": "is black.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "screen"
+      ]
+    },
+    {
+      "id": "review-nouns-and-verbs-daily",
+      "grammarLessonId": "nouns-and-verbs",
+      "scene": "daily",
+      "text": "My bag is green.",
+      "meaning": "我的包是绿色的。",
+      "contextTag": "日常生活 · 名词",
+      "chunks": [
+        {
+          "phrase": "My bag",
+          "note": "bag 指包。这里说的是一个包，名词不用复数。"
+        },
+        {
+          "phrase": "is green.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "bag"
+      ]
+    },
+    {
+      "id": "review-verbs-tech",
+      "grammarLessonId": "verbs",
+      "scene": "tech",
+      "text": "We write code.",
+      "meaning": "我们写代码。",
+      "contextTag": "软件开发 · 动词",
+      "chunks": [
+        {
+          "phrase": "We write",
+          "note": "write 表示动作。主语是 we，动词不用加 s。"
+        },
+        {
+          "phrase": "code.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "write"
+      ]
+    },
+    {
+      "id": "review-verbs-daily",
+      "grammarLessonId": "verbs",
+      "scene": "daily",
+      "text": "We grow tomatoes.",
+      "meaning": "我们种西红柿。",
+      "contextTag": "日常生活 · 动词",
+      "chunks": [
+        {
+          "phrase": "We grow",
+          "note": "grow 在这里表示种植。we 后用动词原形。"
+        },
+        {
+          "phrase": "tomatoes.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "grow"
+      ]
+    },
+    {
+      "id": "review-pronouns-tech",
+      "grammarLessonId": "guide-pronouns",
+      "scene": "tech",
+      "text": "Please show me the settings.",
+      "meaning": "请给我看看设置。",
+      "contextTag": "软件开发 · 代词",
+      "chunks": [
+        {
+          "phrase": "Please show me",
+          "note": "show 后用宾格 me 表示给谁看，不能用主格 I。"
+        },
+        {
+          "phrase": "the settings.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "me"
+      ]
+    },
+    {
+      "id": "review-pronouns-daily",
+      "grammarLessonId": "guide-pronouns",
+      "scene": "daily",
+      "text": "Please show him the way.",
+      "meaning": "请给他指路。",
+      "contextTag": "日常生活 · 代词",
+      "chunks": [
+        {
+          "phrase": "Please show him",
+          "note": "him 是 he 的宾格，放在 show 后面表示给谁指路。"
+        },
+        {
+          "phrase": "the way.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "him"
+      ]
+    },
+    {
+      "id": "review-articles-tech",
+      "grammarLessonId": "articles",
+      "scene": "tech",
+      "text": "I see an icon.",
+      "meaning": "我看到一个图标。",
+      "contextTag": "软件开发 · 冠词",
+      "chunks": [
+        {
+          "phrase": "I see",
+          "note": ""
+        },
+        {
+          "phrase": "an icon.",
+          "note": "icon 以元音音素开头，第一次提到一个图标用 an。"
+        }
+      ],
+      "recallBlanks": [
+        "an"
+      ]
+    },
+    {
+      "id": "review-articles-daily",
+      "grammarLessonId": "articles",
+      "scene": "daily",
+      "text": "I see a bird.",
+      "meaning": "我看到一只鸟。",
+      "contextTag": "日常生活 · 冠词",
+      "chunks": [
+        {
+          "phrase": "I see",
+          "note": ""
+        },
+        {
+          "phrase": "a bird.",
+          "note": "bird 以辅音音素开头，第一次提到一只鸟用 a。"
+        }
+      ],
+      "recallBlanks": [
+        "a"
+      ]
+    },
+    {
+      "id": "review-adjectives-and-adverbs-tech",
+      "grammarLessonId": "adjectives-and-adverbs",
+      "scene": "tech",
+      "text": "The code looks clean.",
+      "meaning": "代码看起来很简洁。",
+      "contextTag": "软件开发 · 形容词",
+      "chunks": [
+        {
+          "phrase": "The code",
+          "note": ""
+        },
+        {
+          "phrase": "looks clean.",
+          "note": "look 表示看起来，后面用形容词 clean 描述代码。"
+        }
+      ],
+      "recallBlanks": [
+        "clean"
+      ]
+    },
+    {
+      "id": "review-adjectives-and-adverbs-daily",
+      "grammarLessonId": "adjectives-and-adverbs",
+      "scene": "daily",
+      "text": "The bread looks fresh.",
+      "meaning": "面包看起来很新鲜。",
+      "contextTag": "日常生活 · 形容词",
+      "chunks": [
+        {
+          "phrase": "The bread",
+          "note": ""
+        },
+        {
+          "phrase": "looks fresh.",
+          "note": "fresh 描述面包的状态，不能换成副词 freshly。"
+        }
+      ],
+      "recallBlanks": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "review-numerals-tech",
+      "grammarLessonId": "guide-numerals",
+      "scene": "tech",
+      "text": "Open the first file.",
+      "meaning": "打开第一个文件。",
+      "contextTag": "软件开发 · 数词",
+      "chunks": [
+        {
+          "phrase": "Open",
+          "note": ""
+        },
+        {
+          "phrase": "the first file.",
+          "note": "first 表示顺序。这里是第一个文件，不是一个文件。"
+        }
+      ],
+      "recallBlanks": [
+        "first"
+      ]
+    },
+    {
+      "id": "review-numerals-daily",
+      "grammarLessonId": "guide-numerals",
+      "scene": "daily",
+      "text": "Take the third seat.",
+      "meaning": "坐第三个座位吧。",
+      "contextTag": "日常生活 · 数词",
+      "chunks": [
+        {
+          "phrase": "Take",
+          "note": ""
+        },
+        {
+          "phrase": "the third seat.",
+          "note": "third 是 three 对应的序数词，前面用 the。"
+        }
+      ],
+      "recallBlanks": [
+        "third"
+      ]
+    },
+    {
+      "id": "review-determiners-tech",
+      "grammarLessonId": "determiners",
+      "scene": "tech",
+      "text": "These keys feel small.",
+      "meaning": "这些按键摸起来很小。",
+      "contextTag": "软件开发 · 限定词",
+      "chunks": [
+        {
+          "phrase": "These keys",
+          "note": "keys 是复数，指近处的多个按键要用 these。"
+        },
+        {
+          "phrase": "feel small.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "these"
+      ]
+    },
+    {
+      "id": "review-determiners-daily",
+      "grammarLessonId": "determiners",
+      "scene": "daily",
+      "text": "Those shoes feel tight.",
+      "meaning": "那双鞋穿起来有点紧。",
+      "contextTag": "日常生活 · 限定词",
+      "chunks": [
+        {
+          "phrase": "Those shoes",
+          "note": "shoes 是复数，指较远处的鞋用 those，不能用 that。"
+        },
+        {
+          "phrase": "feel tight.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "those"
+      ]
+    },
+    {
+      "id": "review-adverbs-tech",
+      "grammarLessonId": "adverbs",
+      "scene": "tech",
+      "text": "The page loads slowly.",
+      "meaning": "这个页面加载得很慢。",
+      "contextTag": "软件开发 · 副词",
+      "chunks": [
+        {
+          "phrase": "The page",
+          "note": ""
+        },
+        {
+          "phrase": "loads slowly.",
+          "note": "slowly 说明加载的速度，修饰动词 loads。"
+        }
+      ],
+      "recallBlanks": [
+        "slowly"
+      ]
+    },
+    {
+      "id": "review-adverbs-daily",
+      "grammarLessonId": "adverbs",
+      "scene": "daily",
+      "text": "The girl speaks softly.",
+      "meaning": "那个女孩说话很轻。",
+      "contextTag": "日常生活 · 副词",
+      "chunks": [
+        {
+          "phrase": "The girl",
+          "note": ""
+        },
+        {
+          "phrase": "speaks softly.",
+          "note": "softly 说明说话的方式。形容词 soft 通常用来描述事物。"
+        }
+      ],
+      "recallBlanks": [
+        "softly"
+      ]
+    }
+  ]
+}

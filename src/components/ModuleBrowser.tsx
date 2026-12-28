@@ -113,7 +113,7 @@ export function ModuleBrowser({
                         <li key={module.id}>
                           <button
                             type="button"
-                            className="module-card"
+                            className={id === 'basics' ? 'module-card grammar-review' : 'module-card'}
                             aria-current={module.id === selectedModuleId || undefined}
                             onClick={() => onSelect(module)}
                           >

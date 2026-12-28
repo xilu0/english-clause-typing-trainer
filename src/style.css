@@ -403,6 +403,19 @@ kbd {
   color: var(--muted);
   font-size: 0.71rem;
 }
+aside .grammar-review .module-icon {
+  display: none;
+}
+aside .grammar-review :is(b, small) {
+  grid-column: 1 / -1;
+  text-wrap: balance;
+}
+aside .grammar-review b {
+  word-break: keep-all;
+}
+aside .grammar-review .module-progress {
+  grid-column: 1 / 3;
+}
 .module-progress,
 .bar {
   display: block;

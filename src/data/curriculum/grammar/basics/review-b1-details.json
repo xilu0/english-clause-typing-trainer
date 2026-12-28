@@ -1,0 +1,510 @@
+{
+  "id": "review-b1-details",
+  "categoryId": "basics",
+  "title": "B1 · 描述与修饰",
+  "category": "补充细节，比较事物",
+  "scene": "both",
+  "description": "练习修饰语的位置，找出长主语的中心词，并用比较级和最高级说明差异。",
+  "items": [
+    {
+      "id": "review-adjective-tech",
+      "grammarLessonId": "guide-adjective",
+      "scene": "tech",
+      "text": "We need a clear description of the bug.",
+      "meaning": "我们需要一段清楚的缺陷描述。",
+      "contextTag": "软件开发 · 形容词修饰",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "a clear description",
+          "note": "clear 放在名词 description 前。描述事物的特征时不用副词 clearly。"
+        },
+        {
+          "phrase": "of the bug.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "clear"
+      ]
+    },
+    {
+      "id": "review-adjective-daily",
+      "grammarLessonId": "guide-adjective",
+      "scene": "daily",
+      "text": "We need a quiet corner of the library.",
+      "meaning": "我们需要图书馆里一个安静的角落。",
+      "contextTag": "日常生活 · 形容词修饰",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "a quiet corner",
+          "note": "quiet 直接修饰 corner。形容词放在冠词 a 和名词之间。"
+        },
+        {
+          "phrase": "of the library.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "quiet"
+      ]
+    },
+    {
+      "id": "review-adverb-tech",
+      "grammarLessonId": "guide-adverb",
+      "scene": "tech",
+      "text": "The new search tool works surprisingly well.",
+      "meaning": "新的搜索工具出乎意料地好用。",
+      "contextTag": "软件开发 · 副词修饰",
+      "chunks": [
+        {
+          "phrase": "The new search tool",
+          "note": ""
+        },
+        {
+          "phrase": "works surprisingly well.",
+          "note": "well 修饰 works，surprisingly 再说明好到出乎意料的程度。"
+        }
+      ],
+      "recallBlanks": [
+        "surprisingly"
+      ]
+    },
+    {
+      "id": "review-adverb-daily",
+      "grammarLessonId": "guide-adverb",
+      "scene": "daily",
+      "text": "The old fridge runs surprisingly quietly.",
+      "meaning": "这台旧冰箱运转起来出奇地安静。",
+      "contextTag": "日常生活 · 副词修饰",
+      "chunks": [
+        {
+          "phrase": "The old fridge",
+          "note": ""
+        },
+        {
+          "phrase": "runs surprisingly quietly.",
+          "note": "quietly 说明运转方式，surprisingly 修饰 quietly。这里不用形容词 quiet。"
+        }
+      ],
+      "recallBlanks": [
+        "surprisingly"
+      ]
+    },
+    {
+      "id": "review-noun-tech",
+      "grammarLessonId": "guide-noun",
+      "scene": "tech",
+      "text": "Please check the server logs before the meeting.",
+      "meaning": "开会前请检查服务器日志。",
+      "contextTag": "软件开发 · 名词作定语",
+      "chunks": [
+        {
+          "phrase": "Please check",
+          "note": ""
+        },
+        {
+          "phrase": "the server logs",
+          "note": "server 是名词，在 logs 前说明日志的来源。复数标记加在 logs 上。"
+        },
+        {
+          "phrase": "before the meeting.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "server"
+      ]
+    },
+    {
+      "id": "review-noun-daily",
+      "grammarLessonId": "guide-noun",
+      "scene": "daily",
+      "text": "Please check the train times before the trip.",
+      "meaning": "出发前请查一下火车时刻。",
+      "contextTag": "日常生活 · 名词作定语",
+      "chunks": [
+        {
+          "phrase": "Please check",
+          "note": ""
+        },
+        {
+          "phrase": "the train times",
+          "note": "train 作定语，说明是哪类时刻。这里用 train times，不用 trains times。"
+        },
+        {
+          "phrase": "before the trip.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "train"
+      ]
+    },
+    {
+      "id": "review-preposition-tech",
+      "grammarLessonId": "guide-preposition",
+      "scene": "tech",
+      "text": "The icon next to the search box opens the filter menu.",
+      "meaning": "搜索框旁边的图标能打开筛选菜单。",
+      "contextTag": "软件开发 · 介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The icon",
+          "note": ""
+        },
+        {
+          "phrase": "next to the search box",
+          "note": "next to 引出的介词短语紧跟 icon，说明是哪个图标。opens 才是主句动词。"
+        },
+        {
+          "phrase": "opens the filter menu.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "next",
+        "to"
+      ]
+    },
+    {
+      "id": "review-preposition-daily",
+      "grammarLessonId": "guide-preposition",
+      "scene": "daily",
+      "text": "The shop next to the bus stop sells fresh bread.",
+      "meaning": "公交站旁边的商店卖新鲜面包。",
+      "contextTag": "日常生活 · 介词短语修饰",
+      "chunks": [
+        {
+          "phrase": "The shop",
+          "note": ""
+        },
+        {
+          "phrase": "next to the bus stop",
+          "note": "next to the bus stop 修饰 shop。短语前无需再加 is。"
+        },
+        {
+          "phrase": "sells fresh bread.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "next",
+        "to"
+      ]
+    },
+    {
+      "id": "review-agreement-tech",
+      "grammarLessonId": "guide-agreement",
+      "scene": "tech",
+      "text": "The list of open issues gets longer every week.",
+      "meaning": "待解决的问题清单每周都在变长。",
+      "contextTag": "软件开发 · 主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "The list of open issues",
+          "note": ""
+        },
+        {
+          "phrase": "gets longer",
+          "note": "主语的中心词是单数 list。不要被离动词更近的复数 issues 影响。"
+        },
+        {
+          "phrase": "every week.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "gets"
+      ]
+    },
+    {
+      "id": "review-agreement-daily",
+      "grammarLessonId": "guide-agreement",
+      "scene": "daily",
+      "text": "The price of fresh vegetables goes up every winter.",
+      "meaning": "新鲜蔬菜的价格每年冬天都会上涨。",
+      "contextTag": "日常生活 · 主谓一致的基本规则",
+      "chunks": [
+        {
+          "phrase": "The price of fresh vegetables",
+          "note": ""
+        },
+        {
+          "phrase": "goes up",
+          "note": "决定动词形式的是 price，所以用 goes，不用 go。"
+        },
+        {
+          "phrase": "every winter.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "goes"
+      ]
+    },
+    {
+      "id": "review-infinitive-tech",
+      "grammarLessonId": "guide-infinitive",
+      "scene": "tech",
+      "text": "We need a quieter place to record the demo.",
+      "meaning": "我们需要一个更安静的地方来录制演示。",
+      "contextTag": "软件开发 · 不定式修饰",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "a quieter place",
+          "note": ""
+        },
+        {
+          "phrase": "to record the demo.",
+          "note": "to record 说明地方的用途，放在 place 后。to 后用动词原形。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "record"
+      ]
+    },
+    {
+      "id": "review-infinitive-daily",
+      "grammarLessonId": "guide-infinitive",
+      "scene": "daily",
+      "text": "We need a larger bag to carry the blankets.",
+      "meaning": "我们需要一个更大的包来装这些毯子。",
+      "contextTag": "日常生活 · 不定式修饰",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "a larger bag",
+          "note": ""
+        },
+        {
+          "phrase": "to carry the blankets.",
+          "note": "to carry 修饰 bag，说明包用来做什么。这里不说 for carry。"
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "carry"
+      ]
+    },
+    {
+      "id": "review-present-participle-tech",
+      "grammarLessonId": "guide-present-participle",
+      "scene": "tech",
+      "text": "The developer testing the new feature found a serious bug.",
+      "meaning": "正在测试新功能的开发人员发现了一个严重缺陷。",
+      "contextTag": "软件开发 · 现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The developer",
+          "note": ""
+        },
+        {
+          "phrase": "testing the new feature",
+          "note": "开发人员主动测试。testing 相当于 who was testing，主句的谓语是 found。"
+        },
+        {
+          "phrase": "found a serious bug.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "testing"
+      ]
+    },
+    {
+      "id": "review-present-participle-daily",
+      "grammarLessonId": "guide-present-participle",
+      "scene": "daily",
+      "text": "The woman walking the dog found a lost wallet.",
+      "meaning": "正在遛狗的女士捡到了一个遗失的钱包。",
+      "contextTag": "日常生活 · 现在分词修饰",
+      "chunks": [
+        {
+          "phrase": "The woman",
+          "note": ""
+        },
+        {
+          "phrase": "walking the dog",
+          "note": "walking the dog 修饰 woman。不能把 walking 换成过去式 walked 来直接修饰人。"
+        },
+        {
+          "phrase": "found a lost wallet.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "walking"
+      ]
+    },
+    {
+      "id": "review-past-participle-tech",
+      "grammarLessonId": "guide-past-participle",
+      "scene": "tech",
+      "text": "The changes requested by the client will take a week.",
+      "meaning": "客户要求的这些改动需要一周时间。",
+      "contextTag": "软件开发 · 过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The changes",
+          "note": ""
+        },
+        {
+          "phrase": "requested by the client",
+          "note": "改动是被提出的。requested by the client 相当于 that were requested by the client。"
+        },
+        {
+          "phrase": "will take a week.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "requested"
+      ]
+    },
+    {
+      "id": "review-past-participle-daily",
+      "grammarLessonId": "guide-past-participle",
+      "scene": "daily",
+      "text": "The meals prepared by the volunteers will feed fifty people.",
+      "meaning": "志愿者准备的饭菜足够五十个人吃。",
+      "contextTag": "日常生活 · 过去分词修饰",
+      "chunks": [
+        {
+          "phrase": "The meals",
+          "note": ""
+        },
+        {
+          "phrase": "prepared by the volunteers",
+          "note": "饭菜是被准备的，用 prepared 表示被动。主句谓语是 will feed。"
+        },
+        {
+          "phrase": "will feed fifty people.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "prepared"
+      ]
+    },
+    {
+      "id": "review-apposition-tech",
+      "grammarLessonId": "guide-apposition",
+      "scene": "tech",
+      "text": "Nora, our lead designer, will present the new layout.",
+      "meaning": "我们的首席设计师诺拉将介绍新版布局。",
+      "contextTag": "软件开发 · 同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Nora,",
+          "note": ""
+        },
+        {
+          "phrase": "our lead designer,",
+          "note": "our lead designer 和 Nora 指同一个人。补充身份的同位语前后都用逗号。"
+        },
+        {
+          "phrase": "will present the new layout.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "lead",
+        "designer"
+      ]
+    },
+    {
+      "id": "review-apposition-daily",
+      "grammarLessonId": "guide-apposition",
+      "scene": "daily",
+      "text": "Leo, my younger brother, will drive us to the airport.",
+      "meaning": "我弟弟利奥会开车送我们去机场。",
+      "contextTag": "日常生活 · 同位语修饰",
+      "chunks": [
+        {
+          "phrase": "Leo,",
+          "note": ""
+        },
+        {
+          "phrase": "my younger brother,",
+          "note": "my younger brother 补充说明 Leo 的身份。去掉这部分，主句依然完整。"
+        },
+        {
+          "phrase": "will drive us to the airport.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "younger",
+        "brother"
+      ]
+    },
+    {
+      "id": "review-degrees-tech",
+      "grammarLessonId": "guide-degrees",
+      "scene": "tech",
+      "text": "The second build is faster than the first, but the third is the fastest.",
+      "meaning": "第二个版本比第一个快，但第三个是最快的。",
+      "contextTag": "软件开发 · 比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "The second build",
+          "note": ""
+        },
+        {
+          "phrase": "is faster than the first,",
+          "note": "比较两者用 faster than。三个版本里最快的用 the fastest，不再加 most。"
+        },
+        {
+          "phrase": "but the third is the fastest.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "faster",
+        "fastest"
+      ]
+    },
+    {
+      "id": "review-degrees-daily",
+      "grammarLessonId": "guide-degrees",
+      "scene": "daily",
+      "text": "The second route is shorter than the first, but the third is the shortest.",
+      "meaning": "第二条路线比第一条短，但第三条是最短的。",
+      "contextTag": "日常生活 · 比较级与最高级",
+      "chunks": [
+        {
+          "phrase": "The second route",
+          "note": ""
+        },
+        {
+          "phrase": "is shorter than the first,",
+          "note": "than 前用比较级 shorter。指出三条中最短的一条时，用 the shortest。"
+        },
+        {
+          "phrase": "but the third is the shortest.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "shorter",
+        "shortest"
+      ]
+    }
+  ]
+}

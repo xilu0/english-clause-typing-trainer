@@ -1,0 +1,494 @@
+{
+  "id": "review-b2-logic",
+  "categoryId": "basics",
+  "title": "B2 · 逻辑与条件",
+  "category": "表达条件、原因和结果",
+  "scene": "both",
+  "description": "在两种场景中区分时间、地点、因果、目的、让步和比较关系，并练习被动语态。",
+  "items": [
+    {
+      "id": "review-time-tech",
+      "grammarLessonId": "guide-time",
+      "scene": "tech",
+      "text": "Once the build finishes, we will publish the test results.",
+      "meaning": "构建一完成，我们就会公布测试结果。",
+      "contextTag": "软件开发 · 时间状语从句",
+      "chunks": [
+        {
+          "phrase": "Once the build finishes,",
+          "note": "Once 表示一旦。谈将来时，时间从句用一般现在时 finishes，主句才用 will。"
+        },
+        {
+          "phrase": "we will publish",
+          "note": ""
+        },
+        {
+          "phrase": "the test results.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "once",
+        "finishes"
+      ]
+    },
+    {
+      "id": "review-time-daily",
+      "grammarLessonId": "guide-time",
+      "scene": "daily",
+      "text": "Once the rain stops, we will take the children outside.",
+      "meaning": "雨一停，我们就带孩子出去。",
+      "contextTag": "日常生活 · 时间状语从句",
+      "chunks": [
+        {
+          "phrase": "Once the rain stops,",
+          "note": "Once 后用 stops 表示将来的时间条件，不要写成 will stop。"
+        },
+        {
+          "phrase": "we will take",
+          "note": ""
+        },
+        {
+          "phrase": "the children outside.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "once",
+        "stops"
+      ]
+    },
+    {
+      "id": "review-condition-tech",
+      "grammarLessonId": "guide-condition",
+      "scene": "tech",
+      "text": "If the build fails, check the logs.",
+      "meaning": "如果构建失败，请检查日志。",
+      "contextTag": "软件开发 · 条件状语从句",
+      "chunks": [
+        {
+          "phrase": "If the build fails,",
+          "note": "If 从句用一般现在时表示可能的情况。主句是指令，用 check 原形。"
+        },
+        {
+          "phrase": "check the logs.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "if",
+        "fails"
+      ]
+    },
+    {
+      "id": "review-condition-daily",
+      "grammarLessonId": "guide-condition",
+      "scene": "daily",
+      "text": "If the weather changes, bring a jacket.",
+      "meaning": "如果天气有变，就带件外套。",
+      "contextTag": "日常生活 · 条件状语从句",
+      "chunks": [
+        {
+          "phrase": "If the weather changes,",
+          "note": "If 引出条件，主句用祈使句。weather 是单数，从句动词用 changes。"
+        },
+        {
+          "phrase": "bring a jacket.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "if",
+        "changes"
+      ]
+    },
+    {
+      "id": "review-place-tech",
+      "grammarLessonId": "guide-place",
+      "scene": "tech",
+      "text": "Add a comment where the logic gets confusing.",
+      "meaning": "在逻辑变得难懂的地方加一条注释。",
+      "contextTag": "软件开发 · 地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Add a comment",
+          "note": ""
+        },
+        {
+          "phrase": "where the logic gets confusing.",
+          "note": "where 从句直接说明在哪里加注释，前面不需要再加 at。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "review-place-daily",
+      "grammarLessonId": "guide-place",
+      "scene": "daily",
+      "text": "Put a lamp where the hallway gets dark.",
+      "meaning": "在走廊光线变暗的地方放盏灯。",
+      "contextTag": "日常生活 · 地点状语从句",
+      "chunks": [
+        {
+          "phrase": "Put a lamp",
+          "note": ""
+        },
+        {
+          "phrase": "where the hallway gets dark.",
+          "note": "where 引出放灯的位置，直接修饰 put。句中没有需要它限定的地点名词。"
+        }
+      ],
+      "recallBlanks": [
+        "where"
+      ]
+    },
+    {
+      "id": "review-reason-tech",
+      "grammarLessonId": "guide-reason",
+      "scene": "tech",
+      "text": "We paused the rollout because the error rate was rising.",
+      "meaning": "我们暂停了逐步发布，因为错误率在上升。",
+      "contextTag": "软件开发 · 原因状语从句",
+      "chunks": [
+        {
+          "phrase": "We paused the rollout",
+          "note": ""
+        },
+        {
+          "phrase": "because the error rate",
+          "note": "because 后接有主语和谓语的分句。because of 后面才接名词短语。"
+        },
+        {
+          "phrase": "was rising.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    },
+    {
+      "id": "review-reason-daily",
+      "grammarLessonId": "guide-reason",
+      "scene": "daily",
+      "text": "We canceled the picnic because the wind was getting stronger.",
+      "meaning": "我们取消了野餐，因为风越来越大。",
+      "contextTag": "日常生活 · 原因状语从句",
+      "chunks": [
+        {
+          "phrase": "We canceled the picnic",
+          "note": ""
+        },
+        {
+          "phrase": "because the wind",
+          "note": "because 引出原因。主句已经说明结果，不要再加 so 连接主句。"
+        },
+        {
+          "phrase": "was getting stronger.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "because"
+      ]
+    },
+    {
+      "id": "review-voice-tech",
+      "grammarLessonId": "guide-voice",
+      "scene": "tech",
+      "text": "The release notes were written by two engineers and reviewed by the team.",
+      "meaning": "发布说明由两位工程师撰写，经团队审核。",
+      "contextTag": "软件开发 · 主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "The release notes",
+          "note": ""
+        },
+        {
+          "phrase": "were written by two engineers",
+          "note": "notes 是复数，过去时被动结构用 were written。并列的 reviewed 共用 were。"
+        },
+        {
+          "phrase": "and reviewed by the team.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were",
+        "written"
+      ]
+    },
+    {
+      "id": "review-voice-daily",
+      "grammarLessonId": "guide-voice",
+      "scene": "daily",
+      "text": "The invitations were written by the children and checked by their teacher.",
+      "meaning": "邀请函由孩子们写好，再由老师检查。",
+      "contextTag": "日常生活 · 主动语态与被动语态",
+      "chunks": [
+        {
+          "phrase": "The invitations",
+          "note": ""
+        },
+        {
+          "phrase": "were written by the children",
+          "note": "邀请函承受动作。were 后用过去分词 written，不用过去式 wrote。"
+        },
+        {
+          "phrase": "and checked by their teacher.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "were",
+        "written"
+      ]
+    },
+    {
+      "id": "review-purpose-tech",
+      "grammarLessonId": "guide-purpose",
+      "scene": "tech",
+      "text": "We kept the old version so that users could switch back easily.",
+      "meaning": "我们保留旧版本，以便用户能轻松切换回去。",
+      "contextTag": "软件开发 · 目的状语从句",
+      "chunks": [
+        {
+          "phrase": "We kept the old version",
+          "note": ""
+        },
+        {
+          "phrase": "so that users could",
+          "note": "so that 引出保留旧版本的目的。could 表示希望用户具备的能力。"
+        },
+        {
+          "phrase": "switch back easily.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that",
+        "could"
+      ]
+    },
+    {
+      "id": "review-purpose-daily",
+      "grammarLessonId": "guide-purpose",
+      "scene": "daily",
+      "text": "We saved two seats so that our friends could sit together.",
+      "meaning": "我们留了两个座位，好让朋友们能坐在一起。",
+      "contextTag": "日常生活 · 目的状语从句",
+      "chunks": [
+        {
+          "phrase": "We saved two seats",
+          "note": ""
+        },
+        {
+          "phrase": "so that our friends could",
+          "note": "so that 加从句表示目的。主句是过去时，说明当时的打算用 could。"
+        },
+        {
+          "phrase": "sit together.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that",
+        "could"
+      ]
+    },
+    {
+      "id": "review-result-tech",
+      "grammarLessonId": "guide-result",
+      "scene": "tech",
+      "text": "The queue was so long that several requests timed out.",
+      "meaning": "队列太长，导致几个请求超时了。",
+      "contextTag": "软件开发 · 结果状语从句",
+      "chunks": [
+        {
+          "phrase": "The queue was so long",
+          "note": "so 后紧跟形容词 long，that 引出实际结果。不要把 so 和 that 连着写。"
+        },
+        {
+          "phrase": "that several requests",
+          "note": ""
+        },
+        {
+          "phrase": "timed out.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "review-result-daily",
+      "grammarLessonId": "guide-result",
+      "scene": "daily",
+      "text": "The music was so loud that several guests left early.",
+      "meaning": "音乐太响，几位客人提前走了。",
+      "contextTag": "日常生活 · 结果状语从句",
+      "chunks": [
+        {
+          "phrase": "The music was so loud",
+          "note": "so loud that 表示响到造成某个结果。直接修饰形容词用 so，不用 such。"
+        },
+        {
+          "phrase": "that several guests",
+          "note": ""
+        },
+        {
+          "phrase": "left early.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "so",
+        "that"
+      ]
+    },
+    {
+      "id": "review-manner-tech",
+      "grammarLessonId": "guide-manner",
+      "scene": "tech",
+      "text": "Configure the client exactly as the guide shows.",
+      "meaning": "请完全按照指南演示的方式配置客户端。",
+      "contextTag": "软件开发 · 方式状语从句",
+      "chunks": [
+        {
+          "phrase": "Configure the client",
+          "note": ""
+        },
+        {
+          "phrase": "exactly as the guide shows.",
+          "note": "as 引出描述做法的完整分句。exactly 强调步骤要一致。"
+        }
+      ],
+      "recallBlanks": [
+        "as",
+        "shows"
+      ]
+    },
+    {
+      "id": "review-manner-daily",
+      "grammarLessonId": "guide-manner",
+      "scene": "daily",
+      "text": "Fold the towel exactly as your coach showed you.",
+      "meaning": "完全按照教练教你的方法叠毛巾。",
+      "contextTag": "日常生活 · 方式状语从句",
+      "chunks": [
+        {
+          "phrase": "Fold the towel",
+          "note": ""
+        },
+        {
+          "phrase": "exactly as your coach showed you.",
+          "note": "as 后接主语和谓语，说明怎样叠。这里的 as 表示方式，不是原因。"
+        }
+      ],
+      "recallBlanks": [
+        "as",
+        "showed"
+      ]
+    },
+    {
+      "id": "review-concession-tech",
+      "grammarLessonId": "guide-concession",
+      "scene": "tech",
+      "text": "Although the change looked small, it affected every service.",
+      "meaning": "尽管这次改动看起来很小，却影响了所有服务。",
+      "contextTag": "软件开发 · 让步状语从句",
+      "chunks": [
+        {
+          "phrase": "Although the change looked small,",
+          "note": "Although 先承认一个事实，再引出意外结果。主句前不要再加 but。"
+        },
+        {
+          "phrase": "it affected",
+          "note": ""
+        },
+        {
+          "phrase": "every service.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "although"
+      ]
+    },
+    {
+      "id": "review-concession-daily",
+      "grammarLessonId": "guide-concession",
+      "scene": "daily",
+      "text": "Although the trail looked short, it took us three hours.",
+      "meaning": "尽管这条小径看起来不长，我们却走了三个小时。",
+      "contextTag": "日常生活 · 让步状语从句",
+      "chunks": [
+        {
+          "phrase": "Although the trail looked short,",
+          "note": "Although 已经连接两个分句，主句直接从 it 开始。"
+        },
+        {
+          "phrase": "it took us",
+          "note": ""
+        },
+        {
+          "phrase": "three hours.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "although"
+      ]
+    },
+    {
+      "id": "review-comparison-tech",
+      "grammarLessonId": "guide-comparison",
+      "scene": "tech",
+      "text": "The migration took longer than we had expected.",
+      "meaning": "这次迁移比我们原先预计的更久。",
+      "contextTag": "软件开发 · 比较状语从句",
+      "chunks": [
+        {
+          "phrase": "The migration took",
+          "note": ""
+        },
+        {
+          "phrase": "longer than we had expected.",
+          "note": "longer 和 than 搭配。than 后接比较从句，had expected 表示事先的预期。"
+        }
+      ],
+      "recallBlanks": [
+        "longer",
+        "than"
+      ]
+    },
+    {
+      "id": "review-comparison-daily",
+      "grammarLessonId": "guide-comparison",
+      "scene": "daily",
+      "text": "The repairs cost more than we had planned.",
+      "meaning": "维修费比我们原先计划的更高。",
+      "contextTag": "日常生活 · 比较状语从句",
+      "chunks": [
+        {
+          "phrase": "The repairs cost",
+          "note": ""
+        },
+        {
+          "phrase": "more than we had planned.",
+          "note": "more 表示金额更多，than 引出原计划的金额。不要把 than 写成 then。"
+        }
+      ],
+      "recallBlanks": [
+        "more",
+        "than"
+      ]
+    }
+  ]
+}

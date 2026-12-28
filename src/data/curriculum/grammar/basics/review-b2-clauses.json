@@ -1,0 +1,510 @@
+{
+  "id": "review-b2-clauses",
+  "categoryId": "basics",
+  "title": "B2 · 复杂句子结构",
+  "category": "用从句和非谓语组织信息",
+  "scene": "both",
+  "description": "把完整的想法放进主语、宾语和表语位置，再用定语从句与非谓语形式压缩信息。",
+  "items": [
+    {
+      "id": "review-gerunds-tech",
+      "grammarLessonId": "guide-gerunds",
+      "scene": "tech",
+      "text": "Writing shorter functions makes the code easier to test.",
+      "meaning": "把函数写短一些能让代码更容易测试。",
+      "contextTag": "软件开发 · 动名词",
+      "chunks": [
+        {
+          "phrase": "Writing shorter functions",
+          "note": "Writing shorter functions 整体作主语。虽然 functions 是复数，主句仍用 makes。"
+        },
+        {
+          "phrase": "makes the code",
+          "note": ""
+        },
+        {
+          "phrase": "easier to test.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "writing"
+      ]
+    },
+    {
+      "id": "review-gerunds-daily",
+      "grammarLessonId": "guide-gerunds",
+      "scene": "daily",
+      "text": "Planning meals in advance makes shopping easier.",
+      "meaning": "提前安排好每顿吃什么，买东西就更轻松了。",
+      "contextTag": "日常生活 · 动名词",
+      "chunks": [
+        {
+          "phrase": "Planning meals in advance",
+          "note": "Planning 引出一项活动，整个动名词短语作主语。不要直接用动词原形 Plan 作主语。"
+        },
+        {
+          "phrase": "makes shopping",
+          "note": ""
+        },
+        {
+          "phrase": "easier.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "planning"
+      ]
+    },
+    {
+      "id": "review-object-tech",
+      "grammarLessonId": "guide-object",
+      "scene": "tech",
+      "text": "Can you tell me why the upload failed last night?",
+      "meaning": "你能告诉我昨晚上传为什么失败了吗？",
+      "contextTag": "软件开发 · 宾语从句",
+      "chunks": [
+        {
+          "phrase": "Can you tell me",
+          "note": ""
+        },
+        {
+          "phrase": "why the upload failed",
+          "note": "主句已经是疑问句。宾语从句用 why 加主语和谓语，不用 why did the upload fail。"
+        },
+        {
+          "phrase": "last night?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "why",
+        "failed"
+      ]
+    },
+    {
+      "id": "review-object-daily",
+      "grammarLessonId": "guide-object",
+      "scene": "daily",
+      "text": "Can you tell me why the shop closed so early?",
+      "meaning": "你能告诉我那家店为什么那么早就关门了吗？",
+      "contextTag": "日常生活 · 宾语从句",
+      "chunks": [
+        {
+          "phrase": "Can you tell me",
+          "note": ""
+        },
+        {
+          "phrase": "why the shop closed",
+          "note": "why 后面保留 the shop closed 的陈述语序，不再把助动词提前。"
+        },
+        {
+          "phrase": "so early?",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "why",
+        "closed"
+      ]
+    },
+    {
+      "id": "review-restrictive-tech",
+      "grammarLessonId": "guide-restrictive",
+      "scene": "tech",
+      "text": "The users who reported the bug will receive an update.",
+      "meaning": "报告了这个缺陷的用户会收到最新消息。",
+      "contextTag": "软件开发 · 限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "The users",
+          "note": ""
+        },
+        {
+          "phrase": "who reported the bug",
+          "note": "who 限定哪些用户会收到消息。它在从句中作主语，不能省略。"
+        },
+        {
+          "phrase": "will receive an update.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    },
+    {
+      "id": "review-restrictive-daily",
+      "grammarLessonId": "guide-restrictive",
+      "scene": "daily",
+      "text": "The runners who finished the race will receive a medal.",
+      "meaning": "跑完全程的选手将获得一枚奖牌。",
+      "contextTag": "日常生活 · 限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "The runners",
+          "note": ""
+        },
+        {
+          "phrase": "who finished the race",
+          "note": "who 引出的从句限定 runners 的范围，前面不用逗号，也不再加 they。"
+        },
+        {
+          "phrase": "will receive a medal.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "who"
+      ]
+    },
+    {
+      "id": "review-infinitives-tech",
+      "grammarLessonId": "guide-infinitives",
+      "scene": "tech",
+      "text": "The team decided to delay the release until the tests passed.",
+      "meaning": "团队决定等测试通过后再发布。",
+      "contextTag": "软件开发 · 不定式",
+      "chunks": [
+        {
+          "phrase": "The team decided",
+          "note": ""
+        },
+        {
+          "phrase": "to delay the release",
+          "note": "decide 后接带 to 的不定式说明决定的内容。不能说 decided delaying。"
+        },
+        {
+          "phrase": "until the tests passed.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "delay"
+      ]
+    },
+    {
+      "id": "review-infinitives-daily",
+      "grammarLessonId": "guide-infinitives",
+      "scene": "daily",
+      "text": "The family decided to postpone the trip until the weather improved.",
+      "meaning": "这家人决定等天气好转后再出行。",
+      "contextTag": "日常生活 · 不定式",
+      "chunks": [
+        {
+          "phrase": "The family decided",
+          "note": ""
+        },
+        {
+          "phrase": "to postpone the trip",
+          "note": "decided 后用 to postpone。过去时间已经由 decided 表示，postpone 用原形。"
+        },
+        {
+          "phrase": "until the weather improved.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "to",
+        "postpone"
+      ]
+    },
+    {
+      "id": "review-subject-tech",
+      "grammarLessonId": "guide-subject",
+      "scene": "tech",
+      "text": "What caused the outage is still unclear.",
+      "meaning": "是什么导致了这次服务中断，目前还不清楚。",
+      "contextTag": "软件开发 · 主语从句",
+      "chunks": [
+        {
+          "phrase": "What caused the outage",
+          "note": "What 既引导主语从句，也在从句中作主语。整件事作主语，主句用 is。"
+        },
+        {
+          "phrase": "is still unclear.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "what",
+        "caused"
+      ]
+    },
+    {
+      "id": "review-subject-daily",
+      "grammarLessonId": "guide-subject",
+      "scene": "daily",
+      "text": "What woke the baby is still a mystery.",
+      "meaning": "是什么吵醒了宝宝，至今还是个谜。",
+      "contextTag": "日常生活 · 主语从句",
+      "chunks": [
+        {
+          "phrase": "What woke the baby",
+          "note": "What woke the baby 整体作主语。这里 what 已经表示未知的事物，不能再加 it。"
+        },
+        {
+          "phrase": "is still a mystery.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "what",
+        "woke"
+      ]
+    },
+    {
+      "id": "review-predicative-tech",
+      "grammarLessonId": "guide-predicative",
+      "scene": "tech",
+      "text": "The problem is that the logs contain no timestamps.",
+      "meaning": "问题在于日志里没有时间戳。",
+      "contextTag": "软件开发 · 表语从句",
+      "chunks": [
+        {
+          "phrase": "The problem is",
+          "note": ""
+        },
+        {
+          "phrase": "that the logs contain",
+          "note": "is 后的 that 从句解释问题的内容。that 只负责连接，不充当从句的主语。"
+        },
+        {
+          "phrase": "no timestamps.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "review-predicative-daily",
+      "grammarLessonId": "guide-predicative",
+      "scene": "daily",
+      "text": "The problem is that the tickets cover only the return trip.",
+      "meaning": "问题在于这些票只包含返程。",
+      "contextTag": "日常生活 · 表语从句",
+      "chunks": [
+        {
+          "phrase": "The problem is",
+          "note": ""
+        },
+        {
+          "phrase": "that the tickets cover",
+          "note": "that 引出表语从句，说明问题是什么。tickets 才是从句主语。"
+        },
+        {
+          "phrase": "only the return trip.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "review-relative-adverbs-tech",
+      "grammarLessonId": "guide-relative-adverbs",
+      "scene": "tech",
+      "text": "I remember the day when we launched our first app.",
+      "meaning": "我记得我们发布第一款应用的那一天。",
+      "contextTag": "软件开发 · 关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "I remember the day",
+          "note": ""
+        },
+        {
+          "phrase": "when we launched",
+          "note": "when 修饰时间名词 day，相当于 on which。不要在从句末尾重复加 on。"
+        },
+        {
+          "phrase": "our first app.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "when"
+      ]
+    },
+    {
+      "id": "review-relative-adverbs-daily",
+      "grammarLessonId": "guide-relative-adverbs",
+      "scene": "daily",
+      "text": "I remember the day when we moved into our first apartment.",
+      "meaning": "我记得我们搬进第一套公寓的那一天。",
+      "contextTag": "日常生活 · 关系副词引导的定语从句",
+      "chunks": [
+        {
+          "phrase": "I remember the day",
+          "note": ""
+        },
+        {
+          "phrase": "when we moved",
+          "note": "when 在从句中表示时间。moved 已有主语 we，不需要再用表示事物的关系代词作主语。"
+        },
+        {
+          "phrase": "into our first apartment.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "when"
+      ]
+    },
+    {
+      "id": "review-participles-tech",
+      "grammarLessonId": "guide-participles",
+      "scene": "tech",
+      "text": "Having reviewed the logs, we ruled out a network failure.",
+      "meaning": "查看完日志后，我们排除了网络故障。",
+      "contextTag": "软件开发 · 分词",
+      "chunks": [
+        {
+          "phrase": "Having reviewed the logs,",
+          "note": "Having 加过去分词说明先完成的动作。查看日志的人必须与主句的 we 一致。"
+        },
+        {
+          "phrase": "we ruled out",
+          "note": ""
+        },
+        {
+          "phrase": "a network failure.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "having",
+        "reviewed"
+      ]
+    },
+    {
+      "id": "review-participles-daily",
+      "grammarLessonId": "guide-participles",
+      "scene": "daily",
+      "text": "Having packed our bags, we headed for the train station.",
+      "meaning": "收拾好行李后，我们便前往火车站。",
+      "contextTag": "日常生活 · 分词",
+      "chunks": [
+        {
+          "phrase": "Having packed our bags,",
+          "note": "打包先于出发，用 Having packed。不能把主句的主语换成没有打包的事物。"
+        },
+        {
+          "phrase": "we headed for",
+          "note": ""
+        },
+        {
+          "phrase": "the train station.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "having",
+        "packed"
+      ]
+    },
+    {
+      "id": "review-extra-tech",
+      "grammarLessonId": "guide-extra",
+      "scene": "tech",
+      "text": "The new editor, which supports three languages, will replace the old tool.",
+      "meaning": "新编辑器支持三种语言，将取代旧工具。",
+      "contextTag": "软件开发 · 非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "The new editor,",
+          "note": ""
+        },
+        {
+          "phrase": "which supports three languages,",
+          "note": "逗号间的信息只作补充。指物用 which，不能用 that 引导这种非限制性定语从句。"
+        },
+        {
+          "phrase": "will replace the old tool.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "which"
+      ]
+    },
+    {
+      "id": "review-extra-daily",
+      "grammarLessonId": "guide-extra",
+      "scene": "daily",
+      "text": "The town library, which opens on Sundays, will host a book fair.",
+      "meaning": "镇图书馆周日也开放，即将举办书展。",
+      "contextTag": "日常生活 · 非限制性定语从句",
+      "chunks": [
+        {
+          "phrase": "The town library,",
+          "note": ""
+        },
+        {
+          "phrase": "which opens on Sundays,",
+          "note": "the town library 已明确所指。补充信息用逗号隔开，作主语的 which 不能省略。"
+        },
+        {
+          "phrase": "will host a book fair.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "which"
+      ]
+    },
+    {
+      "id": "review-content-tech",
+      "grammarLessonId": "guide-content",
+      "scene": "tech",
+      "text": "We received confirmation that the patch had reached all users.",
+      "meaning": "我们收到确认消息，补丁已推送给所有用户。",
+      "contextTag": "软件开发 · 同位语从句",
+      "chunks": [
+        {
+          "phrase": "We received confirmation",
+          "note": ""
+        },
+        {
+          "phrase": "that the patch had reached",
+          "note": "that 后是确认消息的具体内容。从句已有主语 the patch 和完整谓语，that 不代替任何成分。"
+        },
+        {
+          "phrase": "all users.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    },
+    {
+      "id": "review-content-daily",
+      "grammarLessonId": "guide-content",
+      "scene": "daily",
+      "text": "We received confirmation that the package had reached the hotel.",
+      "meaning": "我们收到确认消息，包裹已经送达酒店。",
+      "contextTag": "日常生活 · 同位语从句",
+      "chunks": [
+        {
+          "phrase": "We received confirmation",
+          "note": ""
+        },
+        {
+          "phrase": "that the package had reached",
+          "note": "that 从句解释 confirmation 的内容。它回答“确认了什么”，而不是“哪一条确认消息”。"
+        },
+        {
+          "phrase": "the hotel.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "that"
+      ]
+    }
+  ]
+}

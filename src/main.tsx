@@ -33,7 +33,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react'
-import curriculum, { songModule } from './data/curriculum'
+import curriculum, { builtInItems, songModule } from './data/curriculum'
 import {
   accuracy,
   blanks,
@@ -73,7 +73,6 @@ const About = lazy(() => import('./components/About'))
 const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
 type Page = 'practice' | 'grammar' | 'stats' | 'about'
 type Modal = 'account' | 'settings' | 'modules' | 'share' | 'song' | WeChatCode
-const builtInItems = curriculum.modules.flatMap((m) => m.items)
 const autoAdvanceDelayMs = 1200
 const englishLetter = /^[a-z]$/i
 const pad = (n: number) => String(n).padStart(2, '0')
@@ -575,6 +574,8 @@ function Workspace({ account }: { account: Account }) {
     if (queue.length) start(queue[0], queue)
   }
   function selectModule(module: (typeof modules)[number]) {
+    // A long module list can leave the practice area above the viewport.
+    window.scrollTo(0, 0)
     if (module === mod && !s.review.length) {
       setModal(null)
       setPage('practice')

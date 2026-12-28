@@ -1,4 +1,4 @@
-import type { Draft, State } from './model.ts'
+import type { Draft, Item, State } from './model.ts'
 
 export type Level = 1 | 2 | 3 | 4
 export const levels = ['跟打', '关键词回忆', '语块回忆', '整句回忆']
@@ -209,13 +209,26 @@ export function learningStats(state: State, signedIn = false) {
   ]
 }
 
-// These four pairs use the same sentence pattern in two different settings.
-const pairs = [
+const devSecOpsPairs = [
   ['paired-scenes-01', 'paired-scenes-02'],
   ['paired-scenes-03', 'paired-scenes-04'],
   ['paired-scenes-05', 'paired-scenes-06'],
   ['paired-scenes-07', 'paired-scenes-08'],
 ]
-export function transferTarget(id: string) {
-  return pairs.find(pair => pair.includes(id))?.find(other => other !== id)
+
+export function createTransferLookup(items: Item[]) {
+  const targets = new Map<string, string>()
+  function pair(a: string, b: string) {
+    targets.set(a, b)
+    targets.set(b, a)
+  }
+  for (const [tech, daily] of devSecOpsPairs) pair(tech, daily)
+  // The curriculum lists each technical example immediately before its daily partner.
+  for (const [index, item] of items.entries()) {
+    if (!item.grammarLessonId || item.scene !== 'tech') continue
+    const next = items[index + 1]
+    if (next?.scene === 'daily' && next.grammarLessonId === item.grammarLessonId)
+      pair(item.id, next.id)
+  }
+  return (id: string) => targets.get(id)
 }

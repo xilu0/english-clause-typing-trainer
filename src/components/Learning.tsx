@@ -1,7 +1,10 @@
 import { useEffect, useState } from 'react'
 import { CalendarDays, ChevronRight, Coffee, Repeat2 } from 'lucide-react'
-import { engagement, learningStats, transferTarget } from '../learning'
+import { builtInItems } from '../data/curriculum'
+import { createTransferLookup, engagement, learningStats } from '../learning'
 import type { State } from '../model'
+
+const transferTarget = createTransferLookup(builtInItems)
 
 export function LearningStats({ state, due, review, transfer, signedIn }: {
   signedIn: boolean

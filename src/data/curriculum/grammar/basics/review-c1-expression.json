@@ -1,0 +1,476 @@
+{
+  "id": "review-c1-expression",
+  "categoryId": "basics",
+  "title": "C1 · 高级表达",
+  "category": "调整语序、重点和语气",
+  "scene": "both",
+  "description": "练习正式表达、词义辨析、强调和倒装，说明与事实不同的假设。",
+  "items": [
+    {
+      "id": "review-emphatic-do-tech",
+      "grammarLessonId": "emphatic-do",
+      "scene": "tech",
+      "text": "We did verify the backup, but we never tested the restore process.",
+      "meaning": "我们确实验证了备份，却从未测试过恢复流程。",
+      "contextTag": "软件开发 · 助动词强调",
+      "chunks": [
+        {
+          "phrase": "We did verify the backup,",
+          "note": "肯定句中的 did 强调这一步确实做了。did 已表示过去，所以用 verify 原形。"
+        },
+        {
+          "phrase": "but we never tested",
+          "note": ""
+        },
+        {
+          "phrase": "the restore process.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did",
+        "verify"
+      ]
+    },
+    {
+      "id": "review-emphatic-do-daily",
+      "grammarLessonId": "emphatic-do",
+      "scene": "daily",
+      "text": "I did reserve a table, but I forgot to mention the high chair.",
+      "meaning": "我确实订了桌，却忘了提需要儿童餐椅。",
+      "contextTag": "日常生活 · 助动词强调",
+      "chunks": [
+        {
+          "phrase": "I did reserve a table,",
+          "note": "did 表示对事实的强调。它后面不能再用过去式 reserved。"
+        },
+        {
+          "phrase": "but I forgot to mention",
+          "note": ""
+        },
+        {
+          "phrase": "the high chair.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did",
+        "reserve"
+      ]
+    },
+    {
+      "id": "review-synonyms-and-antonyms-tech",
+      "grammarLessonId": "synonyms-and-antonyms",
+      "scene": "tech",
+      "text": "The two patches are similar, but they are not identical.",
+      "meaning": "这两个补丁很相似，但并不完全相同。",
+      "contextTag": "软件开发 · 同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "The two patches",
+          "note": ""
+        },
+        {
+          "phrase": "are similar,",
+          "note": "similar 表示有相似之处，identical 表示完全相同。两个词意义接近，但程度不同。"
+        },
+        {
+          "phrase": "but they are not identical.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "similar",
+        "identical"
+      ]
+    },
+    {
+      "id": "review-synonyms-and-antonyms-daily",
+      "grammarLessonId": "synonyms-and-antonyms",
+      "scene": "daily",
+      "text": "The two jackets are similar, but they are not identical in color.",
+      "meaning": "这两件外套很相似，但颜色并不完全一样。",
+      "contextTag": "日常生活 · 同义词和反义词",
+      "chunks": [
+        {
+          "phrase": "The two jackets",
+          "note": ""
+        },
+        {
+          "phrase": "are similar,",
+          "note": "similar 允许有差异。identical in color 表示颜色完全相同，通常无需再加 exactly。"
+        },
+        {
+          "phrase": "but they are not identical",
+          "note": ""
+        },
+        {
+          "phrase": "in color.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "similar",
+        "identical"
+      ]
+    },
+    {
+      "id": "review-cleft-tech",
+      "grammarLessonId": "cleft",
+      "scene": "tech",
+      "text": "It was the last configuration change that caused the unexpected restart.",
+      "meaning": "正是最后一次配置改动导致了意外重启。",
+      "contextTag": "软件开发 · 强调句",
+      "chunks": [
+        {
+          "phrase": "It was the last configuration change",
+          "note": "It was 和 that 之间是被强调的原因。that 后不再重复主语 it。"
+        },
+        {
+          "phrase": "that caused the unexpected restart.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "was",
+        "that"
+      ]
+    },
+    {
+      "id": "review-cleft-daily",
+      "grammarLessonId": "cleft",
+      "scene": "daily",
+      "text": "It was a loose window frame that caused the strange noise.",
+      "meaning": "正是松动的窗框发出了那阵怪声。",
+      "contextTag": "日常生活 · 强调句",
+      "chunks": [
+        {
+          "phrase": "It was a loose window frame",
+          "note": "用 It was ... that 突出引起声音的东西。去掉强调结构后，原因仍然是主语。"
+        },
+        {
+          "phrase": "that caused the strange noise.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "was",
+        "that"
+      ]
+    },
+    {
+      "id": "review-formal-and-informal-tech",
+      "grammarLessonId": "formal-and-informal",
+      "scene": "tech",
+      "text": "We would appreciate it if you could provide a detailed incident report.",
+      "meaning": "如能提供详细的事故报告，我们将不胜感激。",
+      "contextTag": "软件开发 · 正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "We would appreciate it",
+          "note": "正式邮件中用 would appreciate it if 委婉提出请求，注意保留 it。熟人间可以直接说“Please send us the report.”"
+        },
+        {
+          "phrase": "if you could provide",
+          "note": ""
+        },
+        {
+          "phrase": "a detailed incident report.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "appreciate",
+        "provide"
+      ]
+    },
+    {
+      "id": "review-formal-and-informal-daily",
+      "grammarLessonId": "formal-and-informal",
+      "scene": "daily",
+      "text": "We would appreciate it if you could confirm the number of guests by Friday.",
+      "meaning": "如能在周五前确认来宾人数，我们将不胜感激。",
+      "contextTag": "日常生活 · 正式和非正式用法标签",
+      "chunks": [
+        {
+          "phrase": "We would appreciate it",
+          "note": "would appreciate it if 比日常说法 Please let us know 更正式。could 后用 confirm 原形。"
+        },
+        {
+          "phrase": "if you could confirm",
+          "note": ""
+        },
+        {
+          "phrase": "the number of guests by Friday.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "appreciate",
+        "confirm"
+      ]
+    },
+    {
+      "id": "review-only-inversion-tech",
+      "grammarLessonId": "only-inversion",
+      "scene": "tech",
+      "text": "Only after we compared the logs did we notice the missing request.",
+      "meaning": "直到比对了日志，我们才发现少了一条请求。",
+      "contextTag": "软件开发 · 限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only after we compared the logs",
+          "note": ""
+        },
+        {
+          "phrase": "did we notice",
+          "note": "Only 修饰的时间从句放在句首，倒装发生在主句。主句用 did we notice，不用 we noticed。"
+        },
+        {
+          "phrase": "the missing request.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did",
+        "notice"
+      ]
+    },
+    {
+      "id": "review-only-inversion-daily",
+      "grammarLessonId": "only-inversion",
+      "scene": "daily",
+      "text": "Only after the guests had left did I realize my keys were missing.",
+      "meaning": "直到客人都走了，我才发现钥匙不见了。",
+      "contextTag": "日常生活 · 限制性短语倒装",
+      "chunks": [
+        {
+          "phrase": "Only after the guests had left",
+          "note": ""
+        },
+        {
+          "phrase": "did I realize",
+          "note": "after 从句内不倒装。把 did 放在主句主语 I 前，realize 恢复原形。"
+        },
+        {
+          "phrase": "my keys were missing.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "did",
+        "realize"
+      ]
+    },
+    {
+      "id": "review-dated-offensive-and-figurative-tech",
+      "grammarLessonId": "dated-offensive-and-figurative",
+      "scene": "tech",
+      "text": "The term sounds dated, but some developers still use it in a figurative sense.",
+      "meaning": "这个术语听起来有些过时，但有些开发人员仍会用它的比喻义。",
+      "contextTag": "软件开发 · 过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "The term sounds dated,",
+          "note": "dated 表示用词老派。in a figurative sense 表示取比喻义，例如用 bottleneck 指性能瓶颈。"
+        },
+        {
+          "phrase": "but some developers still use it",
+          "note": ""
+        },
+        {
+          "phrase": "in a figurative sense.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "dated",
+        "figurative"
+      ]
+    },
+    {
+      "id": "review-dated-offensive-and-figurative-daily",
+      "grammarLessonId": "dated-offensive-and-figurative",
+      "scene": "daily",
+      "text": "The nickname sounds harmless, but some people still use it in an offensive way.",
+      "meaning": "这个外号听起来无伤大雅，但有些人用它的方式仍然很冒犯。",
+      "contextTag": "日常生活 · 过时、冒犯和比喻用法标签",
+      "chunks": [
+        {
+          "phrase": "The nickname sounds harmless,",
+          "note": "offensive 提醒使用者这种表达可能伤人。它与仅表示过时的 dated 不同。"
+        },
+        {
+          "phrase": "but some people still use it",
+          "note": ""
+        },
+        {
+          "phrase": "in an offensive way.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "harmless",
+        "offensive"
+      ]
+    },
+    {
+      "id": "review-negative-and-restrictive-inversion-tech",
+      "grammarLessonId": "negative-and-restrictive-inversion",
+      "scene": "tech",
+      "text": "Rarely have we seen a minor update affect so many users.",
+      "meaning": "我们很少见到一次小更新影响这么多用户。",
+      "contextTag": "软件开发 · 否定倒装",
+      "chunks": [
+        {
+          "phrase": "Rarely have we seen",
+          "note": "Rarely 含否定意味，放在句首时把 have 移到 we 前。see 后接宾语和动词原形 affect。"
+        },
+        {
+          "phrase": "a minor update",
+          "note": ""
+        },
+        {
+          "phrase": "affect so many users.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "have",
+        "seen"
+      ]
+    },
+    {
+      "id": "review-negative-and-restrictive-inversion-daily",
+      "grammarLessonId": "negative-and-restrictive-inversion",
+      "scene": "daily",
+      "text": "Rarely have I seen a single photo bring back so many memories.",
+      "meaning": "我很少见到一张照片能唤起这么多回忆。",
+      "contextTag": "日常生活 · 否定倒装",
+      "chunks": [
+        {
+          "phrase": "Rarely have I seen",
+          "note": "正常语序是 I have rarely seen。Rarely 提前后要用 have I seen，不能保留原语序。"
+        },
+        {
+          "phrase": "a single photo",
+          "note": ""
+        },
+        {
+          "phrase": "bring back so many memories.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "have",
+        "seen"
+      ]
+    },
+    {
+      "id": "review-subjunctive-tech",
+      "grammarLessonId": "guide-subjunctive",
+      "scene": "tech",
+      "text": "If we had kept the original logs, we could have identified the cause much sooner.",
+      "meaning": "如果当初保留了原始日志，我们本可以更早查明原因。",
+      "contextTag": "软件开发 · 虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "If we had kept the original logs,",
+          "note": "假设过去没有发生的事，条件从句用 had 加过去分词。主句用 could have identified 表示错过的可能。"
+        },
+        {
+          "phrase": "we could have identified",
+          "note": ""
+        },
+        {
+          "phrase": "the cause much sooner.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had",
+        "kept",
+        "could"
+      ]
+    },
+    {
+      "id": "review-subjunctive-daily",
+      "grammarLessonId": "guide-subjunctive",
+      "scene": "daily",
+      "text": "If I had kept the receipt, I could have returned the damaged suitcase.",
+      "meaning": "如果我当初留着收据，就可以退掉那个破损的行李箱了。",
+      "contextTag": "日常生活 · 虚拟语气的基本用法",
+      "chunks": [
+        {
+          "phrase": "If I had kept the receipt,",
+          "note": "从句用 had kept 表示与过去事实相反的条件。主句不能把 could have returned 简化成 could return。"
+        },
+        {
+          "phrase": "I could have returned",
+          "note": ""
+        },
+        {
+          "phrase": "the damaged suitcase.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had",
+        "kept",
+        "could"
+      ]
+    },
+    {
+      "id": "review-conditional-inversion-tech",
+      "grammarLessonId": "conditional-inversion",
+      "scene": "tech",
+      "text": "Had we noticed the warning sooner, we would have avoided the service interruption.",
+      "meaning": "要是我们早点注意到警告，就能避免这次服务中断。",
+      "contextTag": "软件开发 · 条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Had we noticed the warning sooner,",
+          "note": "Had we noticed 相当于 If we had noticed。把 had 提前后要省去 if。"
+        },
+        {
+          "phrase": "we would have avoided",
+          "note": ""
+        },
+        {
+          "phrase": "the service interruption.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had",
+        "noticed"
+      ]
+    },
+    {
+      "id": "review-conditional-inversion-daily",
+      "grammarLessonId": "conditional-inversion",
+      "scene": "daily",
+      "text": "Had I known the bridge was closed, I would have taken a different route.",
+      "meaning": "要是早知道桥封了，我就走另一条路了。",
+      "contextTag": "日常生活 · 条件句倒装",
+      "chunks": [
+        {
+          "phrase": "Had I known the bridge was closed,",
+          "note": "Had I known 省略了 if，表示对过去的假设。主句用 would have 加过去分词 taken。"
+        },
+        {
+          "phrase": "I would have taken",
+          "note": ""
+        },
+        {
+          "phrase": "a different route.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "had",
+        "known"
+      ]
+    }
+  ]
+}

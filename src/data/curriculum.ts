@@ -31,11 +31,11 @@ export function songModule(song: Song): Module {
   }
 }
 
-export default {
-  ...index,
-  modules: index.modules.map((path) => {
-    const module = moduleFiles['./curriculum/' + path]
-    if (!module) throw Error('Missing curriculum module: ' + path)
-    return module
-  }),
-}
+const modules = index.modules.map((path) => {
+  const module = moduleFiles['./curriculum/' + path]
+  if (!module) throw Error('Missing curriculum module: ' + path)
+  return module
+})
+
+export const builtInItems = modules.flatMap(module => module.items)
+export default { ...index, modules }

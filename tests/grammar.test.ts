@@ -2,6 +2,8 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { searchGrammar } from '../src/grammar.ts'
+import { createRound, createTransferLookup } from '../src/learning.ts'
+import { blanks, initial, input, parseBackup, type Item } from '../src/model.ts'
 import grammar from '../src/data/grammar.json' with { type: 'json' }
 import curriculum from '../src/data/curriculum.json' with { type: 'json' }
 
@@ -41,7 +43,6 @@ test('each grammar concept has its own practice module and mixed review stays se
   const lessons = new Map(grammar.lessons.map(lesson => [lesson.practiceModuleId, lesson]))
   assert.equal(lessons.size, grammar.lessons.length)
   assert.ok(lessons.size >= 67)
-  let reviewCount = 0
   for (const path of curriculum.modules) {
     const [root, category] = path.split('/')
     if (root !== 'grammar') continue
@@ -49,7 +50,6 @@ test('each grammar concept has its own practice module and mixed review stays se
     const { id, title, items } = JSON.parse(readFileSync(url, 'utf8'))
     if (category === 'basics') {
       assert.ok(!lessons.has(id))
-      reviewCount += items.length
       continue
     }
     const lesson = lessons.get(id)
@@ -59,7 +59,67 @@ test('each grammar concept has its own practice module and mixed review stays se
     lessons.delete(id)
   }
   assert.equal(lessons.size, 0)
-  assert.equal(reviewCount, 34)
+})
+
+const reviewModules = curriculum.modules.filter(path => path.startsWith('grammar/basics/'))
+  .map(path => JSON.parse(readFileSync(new URL('../src/data/curriculum/' + path, import.meta.url), 'utf8')) as {
+    id: string
+    title: string
+    items: Item[]
+  })
+const reviewItems = reviewModules.flatMap(module => module.items)
+
+test('seven graded reviews cover every concept in both scenes before the two supplements', () => {
+  const graded = reviewModules.slice(0, 7)
+  assert.deepEqual(graded.map(module => module.title.split(' · ')[0]), ['A1', 'A2', 'B1', 'B1', 'B2', 'B2', 'C1'])
+  assert.deepEqual(graded.map(module => module.items.length), [16, 20, 20, 20, 20, 20, 18])
+  assert.deepEqual(reviewModules.slice(7).map(module => module.id), ['grammar-concepts', 'sentence-patterns-c1'])
+  assert.equal(reviewItems.length, 168)
+
+  const remaining = new Set(grammar.lessons.map(lesson => lesson.id))
+  const transfer = createTransferLookup(reviewItems)
+  for (const { items } of graded) {
+    for (let i = 0; i < items.length; i += 2) {
+      const tech = items[i]
+      const daily = items[i + 1]
+      assert.ok(tech.grammarLessonId && remaining.delete(tech.grammarLessonId), tech.id)
+      assert.equal(daily.grammarLessonId, tech.grammarLessonId)
+      assert.equal(tech.scene, 'tech')
+      assert.equal(daily.scene, 'daily')
+      assert.equal(transfer(tech.id), daily.id)
+      assert.equal(transfer(daily.id), tech.id)
+      for (const item of [tech, daily]) {
+        assert.ok(blanks(item, 2).length > 0, item.id)
+        assert.ok(blanks(item, 3).length > blanks(item, 2).length, item.id)
+      }
+    }
+  }
+  assert.equal(remaining.size, 0)
+})
+
+test('smart practice schedules both scenes and preserves the round on reload', () => {
+  const ids = reviewModules[0].items.map(item => item.id)
+  const state = initial(ids[0])
+  state.settings.mode = 'smart'
+  const round = createRound(state, ids, ids[0])
+  state.learning.round = round
+  for (const id of ids.slice(0, 2)) {
+    assert.deepEqual(round.steps.filter(step => step.id === id).map(step => step.level), [1, 2])
+  }
+  assert.deepEqual(parseBackup(JSON.stringify(state), reviewItems), state)
+})
+
+test('supplement progress and review dates still load with graded modules installed', () => {
+  const transfer = createTransferLookup(reviewItems)
+  for (const { items } of reviewModules.slice(7)) {
+    const item = items[0]
+    assert.equal(transfer(item.id), undefined)
+    let state = initial(item.id)
+    for (const char of item.text) state = input(state, item, char, false)
+    assert.ok(state.completed[item.id])
+    assert.ok(state.learning.memory[item.id].nextReviewAt)
+    assert.deepEqual(parseBackup(JSON.stringify(state), reviewItems), state)
+  }
 })
 
 test('new grammar topics can be found by Chinese name or English term', () => {

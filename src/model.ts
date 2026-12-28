@@ -5,6 +5,7 @@ export interface Item {
   text: string
   meaning: string
   contextTag: string
+  grammarLessonId?: string
   scene?: 'tech' | 'daily'
   chunks: { phrase: string; note: string }[]
   recallPhrase?: string

@@ -1,0 +1,486 @@
+{
+  "id": "review-a2-structure",
+  "categoryId": "basics",
+  "title": "A2 · 基本句子结构",
+  "category": "从简单句到双宾语和宾补",
+  "scene": "both",
+  "description": "找出主语和谓语，判断动作是否需要宾语，再补充地点、对象或结果。",
+  "items": [
+    {
+      "id": "review-subject-verb-tech",
+      "grammarLessonId": "guide-subject-verb",
+      "scene": "tech",
+      "text": "The download started at noon.",
+      "meaning": "下载在中午开始了。",
+      "contextTag": "软件开发 · 主谓",
+      "chunks": [
+        {
+          "phrase": "The download",
+          "note": ""
+        },
+        {
+          "phrase": "started",
+          "note": "started 在这里不及物。去掉时间短语 at noon，句子仍完整。"
+        },
+        {
+          "phrase": "at noon.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "started"
+      ]
+    },
+    {
+      "id": "review-subject-verb-daily",
+      "grammarLessonId": "guide-subject-verb",
+      "scene": "daily",
+      "text": "The guests arrived at sunset.",
+      "meaning": "客人在日落时到了。",
+      "contextTag": "日常生活 · 主谓",
+      "chunks": [
+        {
+          "phrase": "The guests",
+          "note": ""
+        },
+        {
+          "phrase": "arrived",
+          "note": "arrived 已经说明发生了什么，at sunset 只补充时间。"
+        },
+        {
+          "phrase": "at sunset.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "arrived"
+      ]
+    },
+    {
+      "id": "review-linking-tech",
+      "grammarLessonId": "guide-linking",
+      "scene": "tech",
+      "text": "The link seems safe.",
+      "meaning": "这个链接似乎很安全。",
+      "contextTag": "软件开发 · 主系表",
+      "chunks": [
+        {
+          "phrase": "The link",
+          "note": ""
+        },
+        {
+          "phrase": "seems safe.",
+          "note": "seems 是系动词。safe 描述链接本身，不用副词 safely。"
+        }
+      ],
+      "recallBlanks": [
+        "safe"
+      ]
+    },
+    {
+      "id": "review-linking-daily",
+      "grammarLessonId": "guide-linking",
+      "scene": "daily",
+      "text": "The path seems narrow.",
+      "meaning": "这条小路似乎很窄。",
+      "contextTag": "日常生活 · 主系表",
+      "chunks": [
+        {
+          "phrase": "The path",
+          "note": ""
+        },
+        {
+          "phrase": "seems narrow.",
+          "note": "narrow 作表语，说明主语 the path 的特征。"
+        }
+      ],
+      "recallBlanks": [
+        "narrow"
+      ]
+    },
+    {
+      "id": "review-subject-verb-object-tech",
+      "grammarLessonId": "guide-subject-verb-object",
+      "scene": "tech",
+      "text": "Our team designed a new interface.",
+      "meaning": "我们团队设计了一个新界面。",
+      "contextTag": "软件开发 · 主谓宾",
+      "chunks": [
+        {
+          "phrase": "Our team",
+          "note": ""
+        },
+        {
+          "phrase": "designed",
+          "note": ""
+        },
+        {
+          "phrase": "a new interface.",
+          "note": "问“设计了什么”就能找出宾语 a new interface。"
+        }
+      ],
+      "recallBlanks": [
+        "interface"
+      ]
+    },
+    {
+      "id": "review-subject-verb-object-daily",
+      "grammarLessonId": "guide-subject-verb-object",
+      "scene": "daily",
+      "text": "My aunt painted a small boat.",
+      "meaning": "我姨妈给一艘小船刷了漆。",
+      "contextTag": "日常生活 · 主谓宾",
+      "chunks": [
+        {
+          "phrase": "My aunt",
+          "note": ""
+        },
+        {
+          "phrase": "painted",
+          "note": ""
+        },
+        {
+          "phrase": "a small boat.",
+          "note": "a small boat 是 painted 的直接宾语，前面不加介词。"
+        }
+      ],
+      "recallBlanks": [
+        "boat"
+      ]
+    },
+    {
+      "id": "review-prepositions-tech",
+      "grammarLessonId": "prepositions",
+      "scene": "tech",
+      "text": "The cursor is between the two words.",
+      "meaning": "光标在这两个词之间。",
+      "contextTag": "软件开发 · 介词",
+      "chunks": [
+        {
+          "phrase": "The cursor",
+          "note": ""
+        },
+        {
+          "phrase": "is between the two words.",
+          "note": "between 后接两个位置的整体。这里用 the two words。"
+        }
+      ],
+      "recallBlanks": [
+        "between"
+      ]
+    },
+    {
+      "id": "review-prepositions-daily",
+      "grammarLessonId": "prepositions",
+      "scene": "daily",
+      "text": "The bank is between the two shops.",
+      "meaning": "银行在两家商店之间。",
+      "contextTag": "日常生活 · 介词",
+      "chunks": [
+        {
+          "phrase": "The bank",
+          "note": ""
+        },
+        {
+          "phrase": "is between the two shops.",
+          "note": "两个明确的地点之间用 between，不能漏掉介词。"
+        }
+      ],
+      "recallBlanks": [
+        "between"
+      ]
+    },
+    {
+      "id": "review-countable-and-uncountable-tech",
+      "grammarLessonId": "countable-and-uncountable",
+      "scene": "tech",
+      "text": "We need a piece of information from the logs.",
+      "meaning": "我们需要从日志中获取一条信息。",
+      "contextTag": "软件开发 · 可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "a piece of information",
+          "note": "information 不可数。说一条信息用 a piece of information。"
+        },
+        {
+          "phrase": "from the logs.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "piece"
+      ]
+    },
+    {
+      "id": "review-countable-and-uncountable-daily",
+      "grammarLessonId": "countable-and-uncountable",
+      "scene": "daily",
+      "text": "We need a loaf of bread for lunch.",
+      "meaning": "午饭我们需要一条面包。",
+      "contextTag": "日常生活 · 可数名词和不可数名词",
+      "chunks": [
+        {
+          "phrase": "We need",
+          "note": ""
+        },
+        {
+          "phrase": "a loaf of bread",
+          "note": "bread 表示食物时不可数，按条计量可以用 loaf。"
+        },
+        {
+          "phrase": "for lunch.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "loaf"
+      ]
+    },
+    {
+      "id": "review-transitive-and-intransitive-tech",
+      "grammarLessonId": "transitive-and-intransitive",
+      "scene": "tech",
+      "text": "The engineer started the server after lunch.",
+      "meaning": "工程师午饭后启动了服务器。",
+      "contextTag": "软件开发 · 及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "The engineer",
+          "note": ""
+        },
+        {
+          "phrase": "started the server",
+          "note": "这里是人启动机器。started 是及物动词，后面直接接 the server。"
+        },
+        {
+          "phrase": "after lunch.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "started"
+      ]
+    },
+    {
+      "id": "review-transitive-and-intransitive-daily",
+      "grammarLessonId": "transitive-and-intransitive",
+      "scene": "daily",
+      "text": "The driver started the engine before dawn.",
+      "meaning": "司机在天亮前发动了引擎。",
+      "contextTag": "日常生活 · 及物动词和不及物动词",
+      "chunks": [
+        {
+          "phrase": "The driver",
+          "note": ""
+        },
+        {
+          "phrase": "started the engine",
+          "note": "started 后直接跟 the engine，说明启动了什么。引擎自行启动则说“The engine started.”"
+        },
+        {
+          "phrase": "before dawn.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "started"
+      ]
+    },
+    {
+      "id": "review-double-object-tech",
+      "grammarLessonId": "guide-double-object",
+      "scene": "tech",
+      "text": "Leo sent us a test link.",
+      "meaning": "利奥给我们发了一个测试链接。",
+      "contextTag": "软件开发 · 主谓双宾",
+      "chunks": [
+        {
+          "phrase": "Leo",
+          "note": ""
+        },
+        {
+          "phrase": "sent us",
+          "note": "先说接收者 us，再说发送的东西。也可以说 sent a test link to us。"
+        },
+        {
+          "phrase": "a test link.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "us"
+      ]
+    },
+    {
+      "id": "review-double-object-daily",
+      "grammarLessonId": "guide-double-object",
+      "scene": "daily",
+      "text": "Mia sent me a birthday card.",
+      "meaning": "米娅给我寄了一张生日卡。",
+      "contextTag": "日常生活 · 主谓双宾",
+      "chunks": [
+        {
+          "phrase": "Mia",
+          "note": ""
+        },
+        {
+          "phrase": "sent me",
+          "note": "me 是间接宾语，放在物品前时不用加 to。"
+        },
+        {
+          "phrase": "a birthday card.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "me"
+      ]
+    },
+    {
+      "id": "review-particles-and-prepositions-tech",
+      "grammarLessonId": "particles-and-prepositions",
+      "scene": "tech",
+      "text": "The laptop is hot. Turn it off.",
+      "meaning": "笔记本电脑很烫。把它关掉吧。",
+      "contextTag": "软件开发 · 小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "The laptop is hot.",
+          "note": ""
+        },
+        {
+          "phrase": "Turn it off.",
+          "note": "turn off 表示关掉。宾语是代词 it 时要放在 turn 和 off 中间。"
+        }
+      ],
+      "recallBlanks": [
+        "off"
+      ]
+    },
+    {
+      "id": "review-particles-and-prepositions-daily",
+      "grammarLessonId": "particles-and-prepositions",
+      "scene": "daily",
+      "text": "The radio is too quiet. Turn it up.",
+      "meaning": "收音机声音太小了。把音量调大吧。",
+      "contextTag": "日常生活 · 小品词（助词）",
+      "chunks": [
+        {
+          "phrase": "The radio is too quiet.",
+          "note": ""
+        },
+        {
+          "phrase": "Turn it up.",
+          "note": "turn up 表示调高音量。代词 it 放在 up 前面。"
+        }
+      ],
+      "recallBlanks": [
+        "up"
+      ]
+    },
+    {
+      "id": "review-object-complement-tech",
+      "grammarLessonId": "guide-object-complement",
+      "scene": "tech",
+      "text": "Please keep the tab open during the test.",
+      "meaning": "测试期间请让这个标签页保持打开。",
+      "contextTag": "软件开发 · 主谓宾补",
+      "chunks": [
+        {
+          "phrase": "Please keep",
+          "note": ""
+        },
+        {
+          "phrase": "the tab",
+          "note": ""
+        },
+        {
+          "phrase": "open",
+          "note": "open 是形容词，说明希望标签页保持的状态。这里不用 opened。"
+        },
+        {
+          "phrase": "during the test.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "open"
+      ]
+    },
+    {
+      "id": "review-object-complement-daily",
+      "grammarLessonId": "guide-object-complement",
+      "scene": "daily",
+      "text": "Please keep the towels dry on the trip.",
+      "meaning": "旅途中请让毛巾保持干燥。",
+      "contextTag": "日常生活 · 主谓宾补",
+      "chunks": [
+        {
+          "phrase": "Please keep",
+          "note": ""
+        },
+        {
+          "phrase": "the towels",
+          "note": ""
+        },
+        {
+          "phrase": "dry",
+          "note": "keep 后先说物品，再用形容词 dry 补充说明状态。"
+        },
+        {
+          "phrase": "on the trip.",
+          "note": ""
+        }
+      ],
+      "recallBlanks": [
+        "dry"
+      ]
+    },
+    {
+      "id": "review-conjunctions-tech",
+      "grammarLessonId": "guide-conjunctions",
+      "scene": "tech",
+      "text": "I checked the code, but I missed one error.",
+      "meaning": "我检查了代码，却漏掉了一个错误。",
+      "contextTag": "软件开发 · 连词",
+      "chunks": [
+        {
+          "phrase": "I checked the code,",
+          "note": ""
+        },
+        {
+          "phrase": "but I missed one error.",
+          "note": "前后结果出乎意料，用 but 连接两个分句。"
+        }
+      ],
+      "recallBlanks": [
+        "but"
+      ]
+    },
+    {
+      "id": "review-conjunctions-daily",
+      "grammarLessonId": "guide-conjunctions",
+      "scene": "daily",
+      "text": "I checked my bag, but I forgot my lunch.",
+      "meaning": "我检查了包，却忘了带午饭。",
+      "contextTag": "日常生活 · 连词",
+      "chunks": [
+        {
+          "phrase": "I checked my bag,",
+          "note": ""
+        },
+        {
+          "phrase": "but I forgot my lunch.",
+          "note": "but 表示转折。这里不需要再在开头加 although。"
+        }
+      ],
+      "recallBlanks": [
+        "but"
+      ]
+    }
+  ]
+}
