@@ -50,13 +50,20 @@ Choose 跟打 to copy a sentence, or 回忆 to recall missing words. Changing mo
 
 Accuracy counts all character attempts. Correcting a mistake keeps the original error count. WPM uses correct characters in the current answer and five characters per word. Time starts with the first character and pauses when the typing field loses focus. Module accuracy combines attempts from completed sentences. Review uses the five weakest words and five weakest keys, ranked by error rate.
 
-### Common phrases
+### Phrase practice
 
-Open **练习台 → 学习模块 → 短语 → 常用短语**. On mobile, tap **切换模块** to open the module picker. The 30 examples cover work, DevOps, and daily conversations.
+Open **练习台 → 学习模块 → 短语**. On mobile, tap **切换模块**. Choose from 60 phrases across four modules.
+
+| Module | What you practice | Phrases |
+| --- | --- | ---: |
+| 常用短语 | Talk about work, DevOps, and daily life. | 30 |
+| 入职 · 认识新同事 | Introduce yourself, ask about projects, and invite a coworker to lunch. | 10 |
+| 深圳旅游 · 问路 | Ask for directions, check metro exits, and ask someone to repeat an answer. | 10 |
+| 优衣库 · 购物 | Ask about sizes, try on clothes, and pay at the counter. | 10 |
 
 Type the full sentence in all three practice modes. At L2, only the target phrase is hidden. Turn on **语块** to see the meaning and memory tip during guided typing or after you finish the sentence.
 
-The module uses shared review, statistics, JSON backups, and account sync. Progress starts fresh. The browser keeps any records from the old phrase page.
+All four modules use shared review, statistics, JSON backups, and account sync. Your progress in **常用短语** stays the same. Records from the former standalone page remain separate in your browser.
 
 ### Smart practice and focus
 
@@ -93,7 +100,7 @@ When adding a module, list its path relative to `src/data/curriculum/` in the `m
 - Write a short English target using printable ASCII punctuation and ordinary spaces. Add a natural Chinese meaning and a context tag.
 - Split the target into ordered chunks. Joining the phrases with one space must reproduce the exact target. Include punctuation in the phrase. Write a Chinese note for the main teaching point. Other notes may be empty.
 - Choose whole target words for `recallBlanks`. By default, matching ignores case and masks all occurrences. A hint reveals one occurrence.
-- In the common phrases module, set `recallPhrase` to the exact phrase without punctuation. Use it once as a separate chunk. Include its meaning and memory tip in the note. List its words in order in `recallBlanks`. L2 hides only those words within the phrase.
+- In every module under `phrases/`, set `recallPhrase` to the exact phrase without punctuation. Choose a unique target across all phrase modules. Use it once as a separate chunk. Include its meaning and memory tip in the note. List its words in order in `recallBlanks`. L2 hides only those words within the phrase.
 - For paired practice, place the technical sentence immediately before its daily-life partner. Use the same grammar pattern in both sentences.
 
 Run these checks after editing.

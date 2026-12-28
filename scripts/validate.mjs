@@ -53,7 +53,7 @@ for (const [index, module] of data.modules.entries()) {
     const words = item.text.toLowerCase().match(/[a-z]+(?:'[a-z]+)*/g) ?? []
     if (item.recallBlanks.some((w) => !words.includes(w.toLowerCase())))
       throw Error('Unknown recall word: ' + item.id)
-    if (module.id === 'common-phrases' && !item.recallPhrase)
+    if (module.categoryId === 'phrases' && !item.recallPhrase)
       throw Error('Missing recall phrase: ' + item.id)
     if (item.recallPhrase) {
       const phrase = item.recallPhrase

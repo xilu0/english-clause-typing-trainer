@@ -1,0 +1,239 @@
+{
+  "id": "uniqlo-shopping",
+  "title": "优衣库 · 购物",
+  "categoryId": "phrases",
+  "category": "选款、试穿与结账",
+  "scene": "daily",
+  "description": "在优衣库挑选衣服，询问尺码和颜色，试穿后换大一码，再确认折扣和付款方式。",
+  "items": [
+    {
+      "id": "phrase-where-can-i-find",
+      "text": "Where can I find the T-shirts?",
+      "meaning": "请问 T 恤在哪儿？",
+      "contextTag": "寻找商品",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Where can I find",
+          "note": "Where can I find（在哪里能找到）。在 find 后加上想找的商品，比如 jeans 或 jackets。"
+        },
+        {
+          "phrase": "the T-shirts?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "Where can I find",
+      "recallBlanks": [
+        "Where",
+        "can",
+        "I",
+        "find"
+      ]
+    },
+    {
+      "id": "phrase-in-a-medium",
+      "text": "Do you have this in a medium?",
+      "meaning": "这件有 M 码吗？",
+      "contextTag": "询问尺码",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Do you have this",
+          "note": ""
+        },
+        {
+          "phrase": "in a medium?",
+          "note": "in a medium（中码的）。问尺码时可以把 medium 换成 small 或 large。"
+        }
+      ],
+      "recallPhrase": "in a medium",
+      "recallBlanks": [
+        "in",
+        "a",
+        "medium"
+      ]
+    },
+    {
+      "id": "phrase-in-another-color",
+      "text": "Does this jacket come in another color?",
+      "meaning": "这件夹克还有别的颜色吗？",
+      "contextTag": "挑选颜色",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Does this jacket come",
+          "note": ""
+        },
+        {
+          "phrase": "in another color?",
+          "note": "in another color（其他颜色的）。想问具体颜色时，可以把 in another color 换成 in black。"
+        }
+      ],
+      "recallPhrase": "in another color",
+      "recallBlanks": [
+        "in",
+        "another",
+        "color"
+      ]
+    },
+    {
+      "id": "phrase-in-stock",
+      "text": "Is the blue one in stock?",
+      "meaning": "蓝色那件有货吗？",
+      "contextTag": "查询库存",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Is the blue one",
+          "note": ""
+        },
+        {
+          "phrase": "in stock?",
+          "note": "in stock（有现货）。有货是 in stock，没货是 out of stock。"
+        }
+      ],
+      "recallPhrase": "in stock",
+      "recallBlanks": [
+        "in",
+        "stock"
+      ]
+    },
+    {
+      "id": "phrase-try-this-on",
+      "text": "Can I try this on?",
+      "meaning": "我可以试穿这件吗？",
+      "contextTag": "请求试穿",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Can I",
+          "note": ""
+        },
+        {
+          "phrase": "try this on?",
+          "note": "try this on（试穿这件）。把 this 放在 try 和 on 中间。试穿多件时可以说 try these on。"
+        }
+      ],
+      "recallPhrase": "try this on",
+      "recallBlanks": [
+        "try",
+        "this",
+        "on"
+      ]
+    },
+    {
+      "id": "phrase-the-fitting-rooms",
+      "text": "Where are the fitting rooms?",
+      "meaning": "试衣间在哪里？",
+      "contextTag": "找试衣间",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Where are",
+          "note": ""
+        },
+        {
+          "phrase": "the fitting rooms?",
+          "note": "the fitting rooms（试衣间）。fit 表示衣服合身，fitting room 就是试穿衣服的地方。"
+        }
+      ],
+      "recallPhrase": "the fitting rooms",
+      "recallBlanks": [
+        "the",
+        "fitting",
+        "rooms"
+      ]
+    },
+    {
+      "id": "phrase-a-little-tight",
+      "text": "It's a little tight.",
+      "meaning": "这件有点紧。",
+      "contextTag": "描述松紧",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "It's",
+          "note": ""
+        },
+        {
+          "phrase": "a little tight.",
+          "note": "a little tight（有点紧）。a little 表示“有点”。换成 a little loose 就是“有点松”。"
+        }
+      ],
+      "recallPhrase": "a little tight",
+      "recallBlanks": [
+        "a",
+        "little",
+        "tight"
+      ]
+    },
+    {
+      "id": "phrase-one-size-up",
+      "text": "Can I try one size up?",
+      "meaning": "我能试一下大一码的吗？",
+      "contextTag": "换大一码",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Can I try",
+          "note": ""
+        },
+        {
+          "phrase": "one size up?",
+          "note": "one size up（大一码）。up 表示往大了换，想要小一码就说 one size down。"
+        }
+      ],
+      "recallPhrase": "one size up",
+      "recallBlanks": [
+        "one",
+        "size",
+        "up"
+      ]
+    },
+    {
+      "id": "phrase-on-sale",
+      "text": "Is this jacket on sale?",
+      "meaning": "这件夹克在打折吗？",
+      "contextTag": "确认折扣",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Is this jacket",
+          "note": ""
+        },
+        {
+          "phrase": "on sale?",
+          "note": "on sale（正在打折）。问折扣用 on sale，for sale 只表示有售。"
+        }
+      ],
+      "recallPhrase": "on sale",
+      "recallBlanks": [
+        "on",
+        "sale"
+      ]
+    },
+    {
+      "id": "phrase-pay-by-card",
+      "text": "Can I pay by card?",
+      "meaning": "我可以刷卡付款吗？",
+      "contextTag": "结账付款",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Can I",
+          "note": ""
+        },
+        {
+          "phrase": "pay by card?",
+          "note": "pay by card（刷卡付款）。by 后面接付款方式，用现金付款则说 pay in cash。"
+        }
+      ],
+      "recallPhrase": "pay by card",
+      "recallBlanks": [
+        "pay",
+        "by",
+        "card"
+      ]
+    }
+  ]
+}

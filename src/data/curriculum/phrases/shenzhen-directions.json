@@ -1,0 +1,248 @@
+{
+  "id": "shenzhen-directions",
+  "title": "深圳旅游 · 问路",
+  "categoryId": "phrases",
+  "category": "地铁换乘与步行路线",
+  "scene": "daily",
+  "description": "在深圳旅行时，练习向路人问路、确认地铁出口和换乘方式，听不清时请对方再说一遍。",
+  "items": [
+    {
+      "id": "phrase-excuse-me",
+      "text": "Excuse me, is this Futian Station?",
+      "meaning": "打扰一下，这里是福田站吗？",
+      "contextTag": "礼貌开口",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Excuse me,",
+          "note": "Excuse me（打扰一下）。向陌生人问路前，先用 Excuse me 引起对方的注意。"
+        },
+        {
+          "phrase": "is this Futian Station?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "Excuse me",
+      "recallBlanks": [
+        "Excuse",
+        "me"
+      ]
+    },
+    {
+      "id": "phrase-the-nearest-metro-station",
+      "text": "Where's the nearest metro station?",
+      "meaning": "最近的地铁站在哪里？",
+      "contextTag": "找地铁站",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Where's",
+          "note": ""
+        },
+        {
+          "phrase": "the nearest metro station?",
+          "note": "the nearest metro station（最近的地铁站）。用 the nearest 加地点，也可以问最近的洗手间或公交站。"
+        }
+      ],
+      "recallPhrase": "the nearest metro station",
+      "recallBlanks": [
+        "the",
+        "nearest",
+        "metro",
+        "station"
+      ]
+    },
+    {
+      "id": "phrase-get-to",
+      "text": "How do I get to Shenzhen Bay Park?",
+      "meaning": "去深圳湾公园怎么走？",
+      "contextTag": "询问路线",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "How do I",
+          "note": ""
+        },
+        {
+          "phrase": "get to",
+          "note": "get to（到达，去往）。把目的地放在 get to 后面，就能问去别处的路线。"
+        },
+        {
+          "phrase": "Shenzhen Bay Park?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "get to",
+      "recallBlanks": [
+        "get",
+        "to"
+      ]
+    },
+    {
+      "id": "phrase-change-trains",
+      "text": "Do I need to change trains?",
+      "meaning": "我需要换乘吗？",
+      "contextTag": "确认换乘",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Do I need to",
+          "note": ""
+        },
+        {
+          "phrase": "change trains?",
+          "note": "change trains（换乘列车）。从一班车换到另一班车，trains 用复数。"
+        }
+      ],
+      "recallPhrase": "change trains",
+      "recallBlanks": [
+        "change",
+        "trains"
+      ]
+    },
+    {
+      "id": "phrase-which-exit",
+      "text": "Which exit should I take for Dongmen?",
+      "meaning": "去东门应该走哪个出口？",
+      "contextTag": "选择出口",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Which exit",
+          "note": "Which exit（哪个出口）。在几个出口中选一个，用 which 来问。"
+        },
+        {
+          "phrase": "should I take",
+          "note": ""
+        },
+        {
+          "phrase": "for Dongmen?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "Which exit",
+      "recallBlanks": [
+        "Which",
+        "exit"
+      ]
+    },
+    {
+      "id": "phrase-the-right-way",
+      "text": "Is this the right way to Window of the World?",
+      "meaning": "去世界之窗是走这边吗？",
+      "contextTag": "确认方向",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Is this",
+          "note": ""
+        },
+        {
+          "phrase": "the right way",
+          "note": "the right way（正确的路线）。这里的 right 表示“正确的”，向右转才说 turn right。"
+        },
+        {
+          "phrase": "to Window of the World?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "the right way",
+      "recallBlanks": [
+        "the",
+        "right",
+        "way"
+      ]
+    },
+    {
+      "id": "phrase-on-foot",
+      "text": "How far is it on foot?",
+      "meaning": "走路过去有多远？",
+      "contextTag": "询问步行距离",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "How far is it",
+          "note": ""
+        },
+        {
+          "phrase": "on foot?",
+          "note": "on foot（步行）。步行用 on foot，坐地铁用 by metro。"
+        }
+      ],
+      "recallPhrase": "on foot",
+      "recallBlanks": [
+        "on",
+        "foot"
+      ]
+    },
+    {
+      "id": "phrase-on-the-map",
+      "text": "Could you show me on the map?",
+      "meaning": "你能在地图上指给我看吗？",
+      "contextTag": "查看地图",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Could you show me",
+          "note": ""
+        },
+        {
+          "phrase": "on the map?",
+          "note": "on the map（在地图上）。指着手机地图问这句话，请对方指出位置。"
+        }
+      ],
+      "recallPhrase": "on the map",
+      "recallBlanks": [
+        "on",
+        "the",
+        "map"
+      ]
+    },
+    {
+      "id": "phrase-say-that-again",
+      "text": "Could you say that again?",
+      "meaning": "你能再说一遍吗？",
+      "contextTag": "请求重复",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Could you",
+          "note": ""
+        },
+        {
+          "phrase": "say that again?",
+          "note": "say that again（再说一遍）。that 指对方刚才说的话，again 表示再来一次。"
+        }
+      ],
+      "recallPhrase": "say that again",
+      "recallBlanks": [
+        "say",
+        "that",
+        "again"
+      ]
+    },
+    {
+      "id": "phrase-thanks-so-much",
+      "text": "Thanks so much for your help!",
+      "meaning": "非常感谢你的帮助！",
+      "contextTag": "向路人道谢",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Thanks so much",
+          "note": "Thanks so much（非常感谢）。在 Thanks 后加 so much，语气更热情。"
+        },
+        {
+          "phrase": "for your help!",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "Thanks so much",
+      "recallBlanks": [
+        "Thanks",
+        "so",
+        "much"
+      ]
+    }
+  ]
+}

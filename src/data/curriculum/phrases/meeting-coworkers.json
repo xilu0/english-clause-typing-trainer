@@ -1,0 +1,262 @@
+{
+  "id": "meeting-coworkers",
+  "title": "入职 · 认识新同事",
+  "categoryId": "phrases",
+  "category": "自我介绍与午餐邀约",
+  "scene": "tech",
+  "description": "入职第一天，向同事介绍自己，了解分工，请人带你熟悉办公室，再约同事一起吃午饭。",
+  "items": [
+    {
+      "id": "phrase-you-can-call-me",
+      "text": "Hi, you can call me Lin.",
+      "meaning": "你好，叫我小林就行。",
+      "contextTag": "自我介绍",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Hi,",
+          "note": ""
+        },
+        {
+          "phrase": "you can call me",
+          "note": "you can call me（你可以叫我）。在 me 后加上你希望同事用的名字或昵称。"
+        },
+        {
+          "phrase": "Lin.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "you can call me",
+      "recallBlanks": [
+        "you",
+        "can",
+        "call",
+        "me"
+      ]
+    },
+    {
+      "id": "phrase-my-first-day",
+      "text": "It's my first day here.",
+      "meaning": "今天是我在这里上班的第一天。",
+      "contextTag": "第一天报到",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "It's",
+          "note": ""
+        },
+        {
+          "phrase": "my first day",
+          "note": "my first day（我的第一天）。想说“我入职的第一天”，可以说 my first day at work。"
+        },
+        {
+          "phrase": "here.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "my first day",
+      "recallBlanks": [
+        "my",
+        "first",
+        "day"
+      ]
+    },
+    {
+      "id": "phrase-nice-to-meet-you",
+      "text": "It's nice to meet you, Alex.",
+      "meaning": "亚历克斯，很高兴认识你。",
+      "contextTag": "初次见面",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "It's",
+          "note": ""
+        },
+        {
+          "phrase": "nice to meet you,",
+          "note": "nice to meet you（很高兴认识你）。初次见面用 meet，再次见面可以说 nice to see you。"
+        },
+        {
+          "phrase": "Alex.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "nice to meet you",
+      "recallBlanks": [
+        "nice",
+        "to",
+        "meet",
+        "you"
+      ]
+    },
+    {
+      "id": "phrase-just-joined",
+      "text": "I just joined the engineering team.",
+      "meaning": "我刚加入工程团队。",
+      "contextTag": "介绍团队",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "I",
+          "note": ""
+        },
+        {
+          "phrase": "just joined",
+          "note": "just joined（刚加入）。joined 后面直接接团队名称，just 表示刚刚。"
+        },
+        {
+          "phrase": "the engineering team.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "just joined",
+      "recallBlanks": [
+        "just",
+        "joined"
+      ]
+    },
+    {
+      "id": "phrase-on-the-same-team",
+      "text": "Are we on the same team?",
+      "meaning": "我们在同一个团队吗？",
+      "contextTag": "确认同组",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Are we",
+          "note": ""
+        },
+        {
+          "phrase": "on the same team?",
+          "note": "on the same team（在同一个团队）。问同事是不是和你同组，也可以说 Are you on my team?"
+        }
+      ],
+      "recallPhrase": "on the same team",
+      "recallBlanks": [
+        "on",
+        "the",
+        "same",
+        "team"
+      ]
+    },
+    {
+      "id": "phrase-work-on",
+      "text": "What projects do you work on?",
+      "meaning": "你平时参与哪些项目？",
+      "contextTag": "了解分工",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "What projects",
+          "note": ""
+        },
+        {
+          "phrase": "do you",
+          "note": ""
+        },
+        {
+          "phrase": "work on?",
+          "note": "work on（参与，做某项工作）。回答时可以说 I work on the mobile app.（我负责手机应用的开发。）"
+        }
+      ],
+      "recallPhrase": "work on",
+      "recallBlanks": [
+        "work",
+        "on"
+      ]
+    },
+    {
+      "id": "phrase-show-me-around",
+      "text": "Could you show me around?",
+      "meaning": "你能带我四处看看吗？",
+      "contextTag": "熟悉办公室",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Could you",
+          "note": ""
+        },
+        {
+          "phrase": "show me around?",
+          "note": "show me around（带我四处看看）。想说清楚参观哪里，可以在后面加 the office。"
+        }
+      ],
+      "recallPhrase": "show me around",
+      "recallBlanks": [
+        "show",
+        "me",
+        "around"
+      ]
+    },
+    {
+      "id": "phrase-sit-here",
+      "text": "Can I sit here?",
+      "meaning": "我可以坐这里吗？",
+      "contextTag": "询问座位",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Can I",
+          "note": ""
+        },
+        {
+          "phrase": "sit here?",
+          "note": "sit here（坐在这里）。指着旁边的空位问，here 就指这个位置。"
+        }
+      ],
+      "recallPhrase": "sit here",
+      "recallBlanks": [
+        "sit",
+        "here"
+      ]
+    },
+    {
+      "id": "phrase-grab-lunch",
+      "text": "Would you like to grab lunch together?",
+      "meaning": "要一起吃午饭吗？",
+      "contextTag": "午餐邀约",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Would you like to",
+          "note": ""
+        },
+        {
+          "phrase": "grab lunch",
+          "note": "grab lunch（吃个午饭）。约同事吃午饭可以说 grab lunch，约喝咖啡可以说 grab coffee。"
+        },
+        {
+          "phrase": "together?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "grab lunch",
+      "recallBlanks": [
+        "grab",
+        "lunch"
+      ]
+    },
+    {
+      "id": "phrase-see-you",
+      "text": "See you tomorrow morning!",
+      "meaning": "明天早上见！",
+      "contextTag": "下班道别",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "See you",
+          "note": "See you（回头见）。后面可以加下次见面的时间，比如 tomorrow 或 next week。"
+        },
+        {
+          "phrase": "tomorrow morning!",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "See you",
+      "recallBlanks": [
+        "See",
+        "you"
+      ]
+    }
+  ]
+}
