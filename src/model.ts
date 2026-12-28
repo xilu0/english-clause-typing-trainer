@@ -36,6 +36,7 @@ export interface Settings {
   strict: boolean
   chunks: boolean
   keyboard: boolean
+  handGuide: boolean
   autoAdvance: boolean
   typingSound: boolean
   sentenceAudio: boolean
@@ -105,6 +106,7 @@ export const initial = (id: string): State => ({
     strict: false,
     chunks: true,
     keyboard: true,
+    handGuide: true,
     autoAdvance: false,
     typingSound: true,
     sentenceAudio: true,
@@ -435,6 +437,7 @@ export function parseBackup(raw: string, items: Item[]): State {
     !['strict', 'chunks', 'keyboard', 'sentenceAudio'].every(
       (k) => typeof p[k] === 'boolean',
     ) ||
+    ('handGuide' in p && typeof p.handGuide !== 'boolean') ||
     ('autoAdvance' in p && typeof p.autoAdvance !== 'boolean') ||
     ('typingSound' in p && typeof p.typingSound !== 'boolean') ||
     !count(d) ||

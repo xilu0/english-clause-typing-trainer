@@ -3,7 +3,11 @@ import {
   ChevronDown,
   ChevronUp,
   KeyboardMusic,
+  Hand,
 } from 'lucide-react'
+import { fingers, fingering } from '../fingering'
+import { HandGuide } from './HandGuide'
+
 const rows = [
   [
     '`',
@@ -26,43 +30,33 @@ const rows = [
   ['Shift', 'Z', 'X', 'C', 'V', 'B', 'N', 'M', ',', '.', '/', 'Shift'],
   ['Ctrl', 'Meta', 'Alt', 'Space', 'Alt', 'Meta', 'Ctrl'],
 ]
-const fingers = [
-  ['左小指', '`1QAZ', '#a58cce'],
-  ['左无名指', '2WSX', '#df98a7'],
-  ['左中指', '3EDC', '#e6ae72'],
-  ['左食指', '45RTFGVB', '#97ae7e'],
-  ['右食指', '67YUHJNM', '#7aafaa'],
-  ['右中指', '8IK,', '#87a6cc'],
-  ['右无名指', '9OL.', '#9494c3'],
-  ['右小指', "0-=P[]\\;'/", '#b392b9'],
-  ['拇指', ' ', '#a4a6a7'],
-]
-const shifted = '~!@#$%^&*()_+{}|:"<>?'
-const bases = "`1234567890-=[]\\;',./"
+
 export function Keyboard({
   target,
   open,
   toggle,
+  handGuide,
+  toggleHands,
 }: {
   target?: string
   open: boolean
   toggle: () => void
+  handGuide: boolean
+  toggleHands: () => void
 }) {
-  const shift = !!target && (/[A-Z]/.test(target) || shifted.includes(target))
-  const base =
-    target &&
-    (shifted.includes(target)
-      ? bases[shifted.indexOf(target)]
-      : target.toUpperCase())
-  const finger = fingers.find((f) => base && f[1].includes(base))
-  const label = base === ' ' ? 'Space' : base
-  const shiftSide = finger?.[0].startsWith('左') ? 1 : 0
+  const hint = fingering(target)
   return (
     <section className="panel keyboard-panel">
       <div className="section-line">
         <h2>
           <KeyboardIcon size={19} /> 指法键盘
         </h2>
+        {open && (
+          <button className="text-btn hand-toggle" onClick={toggleHands}>
+            <Hand size={15} />
+            {handGuide ? '隐藏手势' : '显示手势'}
+          </button>
+        )}
         <button className="text-btn" onClick={toggle}>
           {open ? '收起键盘' : '展开键盘'}
           {open ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
@@ -71,17 +65,12 @@ export function Keyboard({
       {open && (
         <>
           <div className="keyboard-scroll">
-            <div className="keybed" aria-label="ANSI QWERTY">
+            <div className={handGuide ? 'keybed with-hands' : 'keybed'} aria-label="ANSI QWERTY">
               {rows.map((row, r) => (
                 <div className="keyrow" key={r}>
                   {row.map((key, k) => {
-                    const activeShift =
-                      key === 'Shift' &&
-                      shift &&
-                      (k === 0 ? 0 : 1) === shiftSide
-                    const group = fingers.find(
-                      (f) => key.length === 1 && f[1].includes(key),
-                    )
+                    const id = key === 'Shift' ? (k === 0 ? 'ShiftLeft' : 'ShiftRight') : key
+                    const group = key.length === 1 && fingers.find(f => f.keys.includes(key))
                     const weight =
                       key === 'Space'
                         ? 7
@@ -101,9 +90,10 @@ export function Keyboard({
                     return (
                       <div
                         key={k}
+                        data-key={id}
                         className={
                           'key ' +
-                          (key === label || activeShift ? ' lit' : '') +
+                          (id === hint?.key || id === hint?.shift ? ' lit' : '') +
                           (key.length > 1 ? ' special' : '')
                         }
                         style={{ flexGrow: weight }}
@@ -115,29 +105,30 @@ export function Keyboard({
                               ? 'space'
                               : key}
                         </span>
-                        {group && <i style={{ background: group[2] }} />}
+                        {group && <i style={{ background: group.color }} />}
                       </div>
                     )
                   })}
                 </div>
               ))}
+              {handGuide && <HandGuide hint={hint} />}
             </div>
           </div>
           <div className="finger-line">
             <KeyboardMusic size={15} />
-            {finger ? (
+            {hint ? (
               <>
-                下一键 <b>{label}</b>
+                下一键 <b>{hint.key}</b>
                 <span>·</span>
-                {finger[0]}
-                {shift && ' + ' + (shiftSide ? '右' : '左') + ' Shift'}
+                {hint.finger.name}
+                {hint.shift && (hint.shift === 'ShiftRight' ? ' + 右 Shift' : ' + 左 Shift')}
               </>
             ) : (
               '等待输入'
             )}
           </div>
           <div className="finger-legend">
-            {fingers.map(([name, , color]) => (
+            {fingers.map(({ name, color }) => (
               <span key={name}>
                 <i style={{ background: color }} />
                 {name}

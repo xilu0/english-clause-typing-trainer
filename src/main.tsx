@@ -1040,6 +1040,11 @@ function Workspace({ account }: { account: Account }) {
                     : item.text[d.typed.length]
                 }
                 open={cfg.keyboard}
+                handGuide={cfg.handGuide}
+                toggleHands={() => {
+                  setting('handGuide', !cfg.handGuide)
+                  focus()
+                }}
                 toggle={() => {
                   setting('keyboard', !cfg.keyboard)
                   focus()

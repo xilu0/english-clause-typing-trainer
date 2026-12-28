@@ -59,6 +59,7 @@ test('backup rejects invalid types, missing lesson IDs and incomplete results', 
     { ...s, settings: { ...s.settings, strict: 'true' } },
     { ...s, settings: { ...s.settings, autoAdvance: null } },
     { ...s, settings: { ...s.settings, typingSound: 'false' } },
+    { ...s, settings: { ...s.settings, handGuide: 1 } },
     { ...s, words: { go: { errors: 2, attempts: 1 } } },
   ]) {
     assert.throws(() => parseBackup(JSON.stringify(value), [item]))
@@ -78,6 +79,15 @@ test('backups preserve auto-advance and default older saves to manual practice',
   const legacy = { ...state, settings: legacySettings }
   assert.deepEqual(parseBackup(JSON.stringify(legacy), [item]), state)
   state.settings.autoAdvance = true
+  assert.deepEqual(parseBackup(JSON.stringify(state), [item]), state)
+})
+
+test('older backups show the hand guide and new backups preserve an explicit off', () => {
+  const state = initial(item.id)
+  const { handGuide, ...settings } = state.settings
+  assert.equal(handGuide, true)
+  assert.deepEqual(parseBackup(JSON.stringify({ ...state, settings }), [item]), state)
+  state.settings.handGuide = false
   assert.deepEqual(parseBackup(JSON.stringify(state), [item]), state)
 })
 
