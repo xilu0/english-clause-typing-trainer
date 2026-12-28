@@ -1,7 +1,7 @@
-import { useId, useLayoutEffect, useRef, useState } from 'react'
+import { useId, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { fingers, type Hint } from '../fingering'
+import { fingerJoint, handPose, interpolatePose, knuckles, thumb, type Point, type Pose } from '../handPose'
 
-type Point = { x: number; y: number }
 type Centers = Record<string, Point>
 
 function useKeyCenters() {
@@ -28,80 +28,91 @@ function useKeyCenters() {
   return { svg, centers }
 }
 
-function useMovingTip(x: number, y: number) {
-  const [tip, setTip] = useState({ x, y })
-  const current = useRef(tip)
+function useMovingHand(target: Pose) {
+  const [pose, setPose] = useState(target)
+  const current = useRef(target)
   useLayoutEffect(() => {
     const from = current.current
-    if (x === from.x && y === from.y) return
+    if (from === target) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      current.current = { x, y }
-      setTip(current.current)
+      current.current = target
+      setPose(target)
       return
     }
     const start = performance.now()
     let frame: number
     function move(now: number) {
-      const t = Math.min(1, Math.max(0, now - start) / 120)
-      const ease = 1 - (1 - t) ** 3
-      current.current = {
-        x: from.x + (x - from.x) * ease,
-        y: from.y + (y - from.y) * ease,
-      }
-      setTip(current.current)
+      const t = Math.min(1, Math.max(0, now - start) / 150)
+      current.current = t === 1 ? target : interpolatePose(from, target, t * t * (3 - 2 * t))
+      setPose(current.current)
       if (t < 1) frame = requestAnimationFrame(move)
     }
     frame = requestAnimationFrame(move)
     return () => cancelAnimationFrame(frame)
-  }, [x, y])
-  return tip
+  }, [target])
+  return pose
 }
 
 type DigitProps = {
   base: Point
-  target: Point
+  tip: Point
+  joint: Point
   width: number
   color?: string
 }
 
-function Digit({ base, target, width, color }: DigitProps) {
-  const gradient = useId()
-  const tip = useMovingTip(target.x, target.y)
-  const dx = tip.x - base.x
-  const dy = tip.y - base.y
-  const length = Math.hypot(dx, dy)
-  const angle = Math.atan2(dx, -dy) * 180 / Math.PI
-  const bend = Math.max(-width * 0.4, Math.min(width * 0.4, -dx * 0.18))
+function Digit({ base, tip, joint, width, color }: DigitProps) {
+  const back = useId()
+  const front = useId()
+  const x = base.x - tip.x
+  const y = base.y - tip.y
   const r = width / 2
-  const root = r * 1.2
-  const mid = length / 2
-  // Draw along the finger's own axis. The fingertip stays on the key as the joint bends.
+  const angle = Math.atan2(-joint.x, joint.y) * 180 / Math.PI
+  const arch = Math.min(r, Math.max(0, -joint.y * 0.8))
+  // Both curves share a tangent at the knuckle. As the finger straightens,
+  // the tangent turns from the top of the arch toward the key.
+  const flat = 1 - arch / r
+  const tx = arch * 0.63 - joint.x * flat * 0.36
+  const ty = -arch * 0.35 - joint.y * flat * 0.36
+  const archPath = `C${joint.x + tx} ${joint.y + ty} ${joint.x * flat * 0.34} ${joint.y * 0.4} 0 0`
+  const fill = color ?? '#ffe1c6'
+  const shade = color ?? '#e7a67c'
+  const crease = Math.hypot(joint.x, joint.y) * 0.61
   return (
-    <g transform={`translate(${tip.x} ${tip.y}) rotate(${angle})`}>
-      {color && (
-        <linearGradient id={gradient} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2={length + root}>
-          <stop offset=".5" stopColor={color} />
-          <stop offset="1" stopColor="currentColor" />
-        </linearGradient>
-      )}
+    <g transform={`translate(${tip.x} ${tip.y})`}>
+      <linearGradient id={back} gradientUnits="userSpaceOnUse"
+        x1={joint.x} y1={joint.y} x2={x} y2={y}>
+        <stop stopColor={fill} />
+        <stop offset=".45" stopColor={color ?? '#f2b78c'} />
+        <stop offset=".91" stopColor="currentColor" />
+      </linearGradient>
+      <linearGradient id={front} gradientUnits="userSpaceOnUse"
+        x1={joint.x} y1={joint.y} x2="0" y2="0">
+        <stop stopColor={fill} stopOpacity="0" />
+        <stop offset=".5" stopColor={fill} />
+        <stop offset="1" stopColor={shade} />
+      </linearGradient>
       <path
-        d={`M${-r} 0 A${r} ${r} 0 0 1 ${r} 0
-            Q${root + 2 * bend} ${mid} ${root} ${length}
-            A${root} ${root} 0 0 1 ${-root} ${length}
-            Q${-root + 2 * bend} ${mid} ${-r} 0Z`}
-        fill={color ? `url(#${gradient})` : 'currentColor'}
+        d={`M${x} ${y} C${x + (joint.x - x) * flat * 0.36} ${y * 0.62}
+            ${joint.x - tx} ${joint.y - ty} ${joint.x} ${joint.y}
+            ${archPath}`}
+        fill="none" stroke={`url(#${back})`} strokeWidth={width * 1.02} strokeLinecap="round"
       />
-      {color ? (
-        <circle r={r * 0.85} fill="white" fillOpacity=".24" stroke="white" strokeWidth={2} />
-      ) : (
-        <rect x={-r * 0.62} y={-r * 0.68} width={r * 1.24}
-          height={r * 1.28} rx={r * 0.48} fill="white" opacity=".68" />
+      <path d={`M${joint.x} ${joint.y} ${archPath}`} fill="none" stroke={`url(#${front})`}
+        strokeWidth={width} strokeLinecap="round" />
+      {arch > 0 && (
+        <path transform={`translate(${joint.x} ${joint.y}) scale(${r})`}
+          d="M-.68 -.42 Q-.3 -1 .43 -.67" stroke="white" strokeWidth=".16"
+          opacity={arch / r * 0.72} strokeLinecap="round" fill="none" />
       )}
-      <path
-        d={`M${bend - r * 0.45} ${mid} q${r * 0.45} -3 ${r * 0.9} 0
-            m${-r * 0.68} 2.5 q${r * 0.23} -1 ${r * 0.46} 0`}
-        fill="none" stroke="#956851" opacity=".48" strokeLinecap="round"
-      />
+      <g transform={`rotate(${angle})`}>
+        <path transform={`translate(0 ${crease}) scale(${r})`}
+          d="M-.57 .04 Q0 -.28 .57 .04 M-.32 .18 Q0 .04 .32 .18"
+          stroke="#985c3b" opacity=".52" strokeWidth=".075" strokeLinecap="round" fill="none" />
+        <rect x={-r * 0.56} y={-r * 0.52} width={r * 1.12}
+          height={r * 0.95} rx={r * 0.38} fill="white" opacity={color ? 0.12 : 0.7} />
+      </g>
+      {color && <circle r={r * 0.85} fill="none" stroke="white" strokeWidth={2} />}
     </g>
   )
 }
@@ -118,42 +129,50 @@ function Hand({ centers, hint, left }: { centers: Centers; hint: Hint; left: boo
   const origin = centers[left ? 'A' : ';']
   const step = Math.abs(centers[left ? 'F' : 'J'].x - origin.x) / 3
   const row = (centers.Space.y - origin.y) / 2
-  const width = Math.min(step * 0.64, row * 0.84)
+  const width = Math.min(step * 0.57, row * 0.81)
   const hand = hands[side]
-  const digits: (DigitProps & { home: string })[] = hand.map((finger, i) => {
-    const shift = i === 0 && hint?.shift === (left ? 'ShiftLeft' : 'ShiftRight')
-    const key = shift ? hint.shift : hint?.finger === finger ? hint.key : undefined
-    const center = centers[key ?? finger.home]
-    return {
-      home: finger.home,
-      base: { x: [0.4, 1.14, 1.9, 2.76][i] * step, y: [2.24, 1.97, 2, 2.12][i] * row },
-      target: { x: direction * (center.x - origin.x), y: center.y - origin.y },
-      width: width * [0.88, 0.96, 1, 1][i],
-      color: key ? finger.color : undefined,
-    }
-  })
-  const space = hint?.key === 'Space' && !left
-  digits.push({
-    home: 'Space',
-    base: { x: 2.59 * step, y: 3.24 * row },
-    target: space
-      ? { x: origin.x - centers.Space.x, y: centers.Space.y - origin.y }
-      : { x: step * 3.68, y: row * 2.67 },
-    width: width * 1.14,
-    color: space ? hint.finger.color : undefined,
-  })
-  // Paint the active finger last when neighboring fingers overlap.
-  digits.sort((a, b) => Number(!!a.color) - Number(!!b.color))
-  return (
-    <g transform={`translate(${origin.x} ${origin.y}) scale(${direction} 1)`}>
-      <path
-        transform={`scale(${step} ${row})`}
-        fill="currentColor"
-        d="M.09 2.26 Q.14 1.83 .6 1.73 Q1.5 1.32 2.62 1.6
-           C3.15 1.73 2.9 2.44 3.22 2.48 L3.1 3.24 Q3.06 3.65 2.62 4.2
-           L.63 4.2 C.66 3.42 .04 3.2 .09 2.26Z"
+  const shift = hint?.shift === (left ? 'ShiftLeft' : 'ShiftRight')
+  const key = shift ? hint.shift : hint?.finger.side === side ? hint.key : undefined
+  const active = shift ? 0 : key === 'Space' ? thumb : hand.findIndex(f => f === hint?.finger)
+  const target = useMemo(() => {
+    const local = (point: Point) => ({
+      x: direction * (point.x - origin.x) / step,
+      y: (point.y - origin.y) / row,
+    })
+    const home = hand.map(finger => local(centers[finger.home]))
+    return handPose(home, active, key ? local(centers[key]) : undefined, step / row)
+  }, [active, centers, direction, hand, key, origin, row, step])
+  const { palm, tips } = useMovingHand(target)
+  const wrist = -palm.x * 0.6
+  const digits = tips.map((point, i) => {
+    const tip = { x: point.x - palm.x, y: point.y - palm.y }
+    const base = knuckles[i]
+    const joint = fingerJoint(i, tip, step / row)
+    return (
+      <Digit
+        key={i}
+        base={{ x: (base.x - 0.15) * step, y: (base.y - 0.36) * row }}
+        tip={{ x: tip.x * step, y: tip.y * row }}
+        joint={{ x: joint.x * step, y: joint.y * row }}
+        width={width * base.width}
+        color={i === active ? (shift ? hand[0].color : hint?.finger.color) : undefined}
       />
-      {digits.map(({ home, ...digit }) => <Digit key={home} {...digit} />)}
+    )
+  })
+  // Keep the pressing finger visible when the hand curls over the bottom row.
+  if (active >= 0) digits.push(...digits.splice(active, 1))
+  return (
+    <g transform={`translate(${origin.x} ${origin.y}) scale(${direction} 1) translate(${palm.x * step} ${palm.y * row})`}>
+      <path
+        transform={`scale(${step} ${row}) translate(-0.15 -0.36)`}
+        fill="currentColor"
+        d={`M-.12 2.24 Q-.09 1.77 .46 1.76 Q1.46 1.32 2.53 1.65
+           C2.94 1.79 3 2.73 2.9 3.3
+           C2.76 3.96 2.3 4.05 ${2.25 + wrist * 0.25} 4.86
+           L${2.18 + wrist} 7 H${0.25 + wrist}
+           C${0.55 + wrist * 0.25} 4.1 -.17 3.52 -.12 2.24Z`}
+      />
+      {digits}
     </g>
   )
 }
