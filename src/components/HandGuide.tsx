@@ -53,66 +53,161 @@ function useMovingHand(target: Pose) {
   return pose
 }
 
+function taperedDigitPath(base: Point, tip: Point, rBase: number, rTip: number, curveOffset: number) {
+  const dx = tip.x - base.x
+  const dy = tip.y - base.y
+  const len = Math.hypot(dx, dy) || 1
+  const ux = dx / len
+  const uy = dy / len
+  // Perpendicular vector pointing smoothly outward from the finger spine.
+  const nx = -uy
+  const ny = ux
+
+  const samples = 10
+  const left: Point[] = []
+  const right: Point[] = []
+
+  for (let i = 0; i <= samples; i++) {
+    const t = i / samples
+    // Gentle organic S/arc bend along the centerline, zero at endpoints.
+    const bend = Math.sin(t * Math.PI) * curveOffset
+    const cx = base.x + dx * t + nx * bend
+    const cy = base.y + dy * t + ny * bend
+    // Slight knuckle fullness near base, tapering smoothly toward tip.
+    const r = rBase + (rTip - rBase) * Math.pow(t, 0.88)
+    left.push({ x: cx + nx * r, y: cy + ny * r })
+    right.push({ x: cx - nx * r, y: cy - ny * r })
+  }
+
+  const fmt = (p: Point) => `${p.x.toFixed(2)} ${p.y.toFixed(2)}`
+  const tipCap = `A ${rTip.toFixed(2)} ${rTip.toFixed(2)} 0 0 0 ${fmt(right[samples])}`
+  const baseCap = `A ${rBase.toFixed(2)} ${rBase.toFixed(2)} 0 0 0 ${fmt(left[0])}`
+
+  return [
+    `M ${fmt(left[0])}`,
+    ...left.slice(1).map(p => `L ${fmt(p)}`),
+    tipCap,
+    ...right.slice(0, -1).reverse().map(p => `L ${fmt(p)}`),
+    baseCap,
+    'Z',
+  ].join(' ')
+}
+
 type DigitProps = {
   base: Point
   tip: Point
   joint: Point
   width: number
+  isThumb: boolean
   color?: string
 }
 
-function Digit({ base, tip, joint, width, color }: DigitProps) {
-  const back = useId()
-  const front = useId()
-  const x = base.x - tip.x
-  const y = base.y - tip.y
-  const r = width / 2
-  const angle = Math.atan2(-joint.x, joint.y) * 180 / Math.PI
-  const arch = Math.min(r, Math.max(0, -joint.y * 0.8))
-  // Both curves share a tangent at the knuckle. As the finger straightens,
-  // the tangent turns from the top of the arch toward the key.
-  const flat = 1 - arch / r
-  const tx = arch * 0.63 - joint.x * flat * 0.36
-  const ty = -arch * 0.35 - joint.y * flat * 0.36
-  const archPath = `C${joint.x + tx} ${joint.y + ty} ${joint.x * flat * 0.34} ${joint.y * 0.4} 0 0`
-  const fill = color ?? '#ffe1c6'
-  const shade = color ?? '#e7a67c'
-  const crease = Math.hypot(joint.x, joint.y) * 0.61
+function Digit({ base, tip, joint, width, isThumb, color }: DigitProps) {
+  const gradId = useId()
+  const rBase = (width / 2) * (isThumb ? 1.06 : 1.02)
+  const rTip = (width / 2) * (isThumb ? 0.84 : 0.78)
+  const dx = tip.x - base.x
+  const dy = tip.y - base.y
+  const len = Math.hypot(dx, dy) || 1
+  const ux = dx / len
+  const uy = dy / len
+  const nx = -uy
+  const ny = ux
+  const angle = Math.atan2(dy, dx) * (180 / Math.PI) + 90
+
+  // Curl factor derived from joint elevation: higher when resting/curled, lower when reaching.
+  const curl = isThumb ? 0 : Math.min(1, Math.max(0, -joint.y / (width * 1.1)))
+  const curveOffset = isThumb ? width * 0.08 : -width * 0.09 * curl
+
+  const d = taperedDigitPath(base, tip, rBase, rTip, curveOffset)
+
+  // Minimalist joint indicator arc along the finger midline (gives subtle depth cue).
+  const jt = 0.56 - curl * 0.06
+  const jBend = Math.sin(jt * Math.PI) * curveOffset
+  const jx = base.x + dx * jt + nx * jBend
+  const jy = base.y + dy * jt + ny * jBend
+  const jr = rBase + (rTip - rBase) * Math.pow(jt, 0.88)
+
+  // Tip center accent (subtle capsule outline, no heavy fleshy nail).
+  const tipArcW = rTip * 0.62
+
   return (
-    <g transform={`translate(${tip.x} ${tip.y})`}>
-      <linearGradient id={back} gradientUnits="userSpaceOnUse"
-        x1={joint.x} y1={joint.y} x2={x} y2={y}>
-        <stop stopColor={fill} />
-        <stop offset=".45" stopColor={color ?? '#f2b78c'} />
-        <stop offset=".91" stopColor="currentColor" />
-      </linearGradient>
-      <linearGradient id={front} gradientUnits="userSpaceOnUse"
-        x1={joint.x} y1={joint.y} x2="0" y2="0">
-        <stop stopColor={fill} stopOpacity="0" />
-        <stop offset=".5" stopColor={fill} />
-        <stop offset="1" stopColor={shade} />
-      </linearGradient>
+    <g className={color ? 'hand-digit active' : 'hand-digit'}>
+      <defs>
+        <linearGradient
+          id={gradId}
+          gradientUnits="userSpaceOnUse"
+          x1={base.x}
+          y1={base.y}
+          x2={tip.x}
+          y2={tip.y}
+        >
+          {color ? (
+            <>
+              <stop offset="0%" stopColor={color} stopOpacity="0.16" />
+              <stop offset="55%" stopColor={color} stopOpacity="0.30" />
+              <stop offset="100%" stopColor={color} stopOpacity="0.10" />
+            </>
+          ) : (
+            <>
+              <stop offset="0%" stopColor="var(--hand-fill-base)" />
+              <stop offset="100%" stopColor="var(--hand-fill-tip)" />
+            </>
+          )}
+        </linearGradient>
+      </defs>
+
       <path
-        d={`M${x} ${y} C${x + (joint.x - x) * flat * 0.36} ${y * 0.62}
-            ${joint.x - tx} ${joint.y - ty} ${joint.x} ${joint.y}
-            ${archPath}`}
-        fill="none" stroke={`url(#${back})`} strokeWidth={width * 1.02} strokeLinecap="round"
+        d={d}
+        fill={`url(#${gradId})`}
+        stroke={color ?? 'var(--hand-stroke)'}
+        strokeWidth={color ? 1.5 : 1.1}
+        strokeOpacity={color ? 0.88 : 1}
+        strokeLinejoin="round"
       />
-      <path d={`M${joint.x} ${joint.y} ${archPath}`} fill="none" stroke={`url(#${front})`}
-        strokeWidth={width} strokeLinecap="round" />
-      {arch > 0 && (
-        <path transform={`translate(${joint.x} ${joint.y}) scale(${r})`}
-          d="M-.68 -.42 Q-.3 -1 .43 -.67" stroke="white" strokeWidth=".16"
-          opacity={arch / r * 0.72} strokeLinecap="round" fill="none" />
+
+      {!isThumb && (
+        <g transform={`translate(${jx.toFixed(2)} ${jy.toFixed(2)}) rotate(${angle.toFixed(1)})`}>
+          <path
+            d={`M ${(-jr * 0.52).toFixed(2)} 0 Q 0 ${(-jr * (0.18 + curl * 0.22)).toFixed(2)} ${(jr * 0.52).toFixed(2)} 0`}
+            fill="none"
+            stroke={color ?? 'var(--hand-detail)'}
+            strokeOpacity={color ? 0.48 : 0.45}
+            strokeWidth={1}
+            strokeLinecap="round"
+          />
+        </g>
       )}
-      <g transform={`rotate(${angle})`}>
-        <path transform={`translate(0 ${crease}) scale(${r})`}
-          d="M-.57 .04 Q0 -.28 .57 .04 M-.32 .18 Q0 .04 .32 .18"
-          stroke="#985c3b" opacity=".52" strokeWidth=".075" strokeLinecap="round" fill="none" />
-        <rect x={-r * 0.56} y={-r * 0.52} width={r * 1.12}
-          height={r * 0.95} rx={r * 0.38} fill="white" opacity={color ? 0.12 : 0.7} />
-      </g>
-      {color && <circle r={r * 0.85} fill="none" stroke="white" strokeWidth={2} />}
+
+      {color ? (
+        <g transform={`translate(${tip.x.toFixed(2)} ${tip.y.toFixed(2)})`}>
+          <circle
+            r={rTip * 0.92}
+            fill="none"
+            stroke={color}
+            strokeWidth={1.6}
+            strokeOpacity={0.92}
+          />
+          <circle
+            r={rTip * 0.78}
+            fill="none"
+            stroke="white"
+            strokeWidth={1}
+            strokeOpacity={0.75}
+          />
+        </g>
+      ) : (
+        <g transform={`translate(${tip.x.toFixed(2)} ${tip.y.toFixed(2)}) rotate(${angle.toFixed(1)})`}>
+          <path
+            d={`M ${(-tipArcW).toFixed(2)} ${(rTip * 0.12).toFixed(2)} A ${tipArcW.toFixed(2)} ${(rTip * 0.58).toFixed(2)} 0 0 1 ${tipArcW.toFixed(2)} ${(rTip * 0.12).toFixed(2)}`}
+            fill="none"
+            stroke="var(--hand-detail)"
+            strokeWidth={0.95}
+            strokeOpacity={0.34}
+            strokeLinecap="round"
+          />
+        </g>
+      )}
     </g>
   )
 }
@@ -129,7 +224,7 @@ function Hand({ centers, hint, left }: { centers: Centers; hint: Hint; left: boo
   const origin = centers[left ? 'A' : ';']
   const step = Math.abs(centers[left ? 'F' : 'J'].x - origin.x) / 3
   const row = (centers.Space.y - origin.y) / 2
-  const width = Math.min(step * 0.57, row * 0.81)
+  const width = Math.min(step * 0.54, row * 0.78)
   const hand = hands[side]
   const shift = hint?.shift === (left ? 'ShiftLeft' : 'ShiftRight')
   const key = shift ? hint.shift : hint?.finger.side === side ? hint.key : undefined
@@ -143,7 +238,9 @@ function Hand({ centers, hint, left }: { centers: Centers; hint: Hint; left: boo
     return handPose(home, active, key ? local(centers[key]) : undefined, step / row)
   }, [active, centers, direction, hand, key, origin, row, step])
   const { palm, tips } = useMovingHand(target)
-  const wrist = -palm.x * 0.6
+  const wrist = -palm.x * 0.55
+  const palmGradId = useId()
+
   const digits = tips.map((point, i) => {
     const tip = { x: point.x - palm.x, y: point.y - palm.y }
     const base = knuckles[i]
@@ -155,22 +252,39 @@ function Hand({ centers, hint, left }: { centers: Centers; hint: Hint; left: boo
         tip={{ x: tip.x * step, y: tip.y * row }}
         joint={{ x: joint.x * step, y: joint.y * row }}
         width={width * base.width}
+        isThumb={i === thumb}
         color={i === active ? (shift ? hand[0].color : hint?.finger.color) : undefined}
       />
     )
   })
   // Keep the pressing finger visible when the hand curls over the bottom row.
   if (active >= 0) digits.push(...digits.splice(active, 1))
+
+  const palmPath = `M-.14 2.28
+    Q-.10 1.76 .46 1.72
+    Q1.48 1.38 2.52 1.66
+    C2.90 1.78 2.98 2.66 2.86 3.24
+    C2.72 3.88 2.26 4.02 ${2.22 + wrist * 0.25} 4.86
+    L${2.14 + wrist} 6.9
+    H${0.28 + wrist}
+    C${0.56 + wrist * 0.25} 4.08 -.18 3.48 -.14 2.28Z`
+
   return (
     <g transform={`translate(${origin.x} ${origin.y}) scale(${direction} 1) translate(${palm.x * step} ${palm.y * row})`}>
+      <defs>
+        <linearGradient id={palmGradId} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="var(--hand-fill-tip)" />
+          <stop offset="65%" stopColor="var(--hand-fill-base)" />
+          <stop offset="100%" stopColor="var(--hand-fill-wrist)" />
+        </linearGradient>
+      </defs>
       <path
         transform={`scale(${step} ${row}) translate(-0.15 -0.36)`}
-        fill="currentColor"
-        d={`M-.12 2.24 Q-.09 1.77 .46 1.76 Q1.46 1.32 2.53 1.65
-           C2.94 1.79 3 2.73 2.9 3.3
-           C2.76 3.96 2.3 4.05 ${2.25 + wrist * 0.25} 4.86
-           L${2.18 + wrist} 7 H${0.25 + wrist}
-           C${0.55 + wrist * 0.25} 4.1 -.17 3.52 -.12 2.24Z`}
+        fill={`url(#${palmGradId})`}
+        stroke="var(--hand-stroke)"
+        strokeWidth={1.1}
+        vectorEffect="non-scaling-stroke"
+        d={palmPath}
       />
       {digits}
     </g>

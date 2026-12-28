@@ -718,20 +718,21 @@ kbd {
   width: 100%;
   height: 100%;
   pointer-events: none;
-  mask-image: linear-gradient(black 87%, transparent 100%);
+  mask-image: linear-gradient(black 82%, transparent 100%);
 }
 .hand-shapes {
-  color: #f5c9a6;
-  opacity: 0.73;
-  filter: drop-shadow(1px 0 #704d38) drop-shadow(-1px 0 #704d38)
-    drop-shadow(0 1px #704d38) drop-shadow(0 -1px #704d38);
+  --hand-fill-tip: rgba(110, 120, 108, 0.09);
+  --hand-fill-base: rgba(110, 120, 108, 0.14);
+  --hand-fill-wrist: rgba(110, 120, 108, 0.04);
+  --hand-stroke: rgba(74, 83, 72, 0.36);
+  --hand-detail: rgba(74, 83, 72, 0.42);
 }
 .keybed.with-hands .key.lit {
   transform: none;
 }
 .keybed.with-hands .key.lit span {
-  color: #31241c;
-  text-shadow: 0 0 3px white, 0 0 3px white;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(49, 36, 28, 0.45);
 }
 .with-hands .key span {
   position: relative;
