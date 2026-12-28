@@ -1,0 +1,801 @@
+{
+  "id": "common-phrases",
+  "title": "常用短语",
+  "categoryId": "phrases",
+  "category": "职场与日常口语",
+  "scene": "both",
+  "description": "在职场沟通、DevOps 和日常对话中练习常用英语短语。",
+  "items": [
+    {
+      "id": "phrase-figure-out",
+      "text": "We need to figure out why the build failed.",
+      "meaning": "我们得弄明白这次构建为什么失败了。",
+      "contextTag": "DevOps",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "We need to",
+          "note": ""
+        },
+        {
+          "phrase": "figure out",
+          "note": "figure out（弄明白，想出办法）。把零散的线索拼起来，直到想出答案。"
+        },
+        {
+          "phrase": "why the build failed.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "figure out",
+      "recallBlanks": [
+        "figure",
+        "out"
+      ]
+    },
+    {
+      "id": "phrase-look-into",
+      "text": "Can you look into the sudden spike in traffic?",
+      "meaning": "你能查一下流量突然飙升的原因吗？",
+      "contextTag": "DevOps",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Can you",
+          "note": ""
+        },
+        {
+          "phrase": "look into",
+          "note": "look into（调查，深入了解）。想象往问题里面看，找出背后的原因。"
+        },
+        {
+          "phrase": "the sudden spike in traffic?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "look into",
+      "recallBlanks": [
+        "look",
+        "into"
+      ]
+    },
+    {
+      "id": "phrase-rule-out",
+      "text": "We can rule out a network issue now.",
+      "meaning": "现在我们可以排除网络问题了。",
+      "contextTag": "DevOps",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "We can",
+          "note": ""
+        },
+        {
+          "phrase": "rule out",
+          "note": "rule out（排除某种可能性）。把不可能的原因从清单上划掉。"
+        },
+        {
+          "phrase": "a network issue now.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "rule out",
+      "recallBlanks": [
+        "rule",
+        "out"
+      ]
+    },
+    {
+      "id": "phrase-follow-up-on",
+      "text": "I wanted to follow up on my request for access.",
+      "meaning": "我想跟进一下之前的权限申请。",
+      "contextTag": "职场沟通",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "I wanted to",
+          "note": ""
+        },
+        {
+          "phrase": "follow up on",
+          "note": "follow up on（跟进，追问进展）。事情还没结束，跟上去再问一次。"
+        },
+        {
+          "phrase": "my request for access.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "follow up on",
+      "recallBlanks": [
+        "follow",
+        "up",
+        "on"
+      ]
+    },
+    {
+      "id": "phrase-bring-up",
+      "text": "I'll bring up the budget at our next meeting.",
+      "meaning": "下次开会时我会提一下预算的事。",
+      "contextTag": "职场沟通",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "I'll",
+          "note": ""
+        },
+        {
+          "phrase": "bring up",
+          "note": "bring up（提起，提出）。想象把话题拿到桌面上，大家一起讨论。"
+        },
+        {
+          "phrase": "the budget at our next meeting.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "bring up",
+      "recallBlanks": [
+        "bring",
+        "up"
+      ]
+    },
+    {
+      "id": "phrase-roll-back",
+      "text": "Let's roll back the latest release.",
+      "meaning": "我们把最新发布的版本回滚吧。",
+      "contextTag": "DevOps",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Let's",
+          "note": ""
+        },
+        {
+          "phrase": "roll back",
+          "note": "roll back（回滚，恢复到之前的版本）。想象沿着版本时间线往回滚。"
+        },
+        {
+          "phrase": "the latest release.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "roll back",
+      "recallBlanks": [
+        "roll",
+        "back"
+      ]
+    },
+    {
+      "id": "phrase-roll-out",
+      "text": "We'll roll out the new feature in stages.",
+      "meaning": "我们会分阶段上线这项新功能。",
+      "contextTag": "DevOps",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "We'll",
+          "note": ""
+        },
+        {
+          "phrase": "roll out",
+          "note": "roll out（逐步推出，上线）。像展开地毯一样，让新功能逐步覆盖更多用户。"
+        },
+        {
+          "phrase": "the new feature in stages.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "roll out",
+      "recallBlanks": [
+        "roll",
+        "out"
+      ]
+    },
+    {
+      "id": "phrase-walk-through",
+      "text": "Could you walk through the plan one more time?",
+      "meaning": "你能再把这个计划一步步讲一遍吗？",
+      "contextTag": "职场沟通",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Could you",
+          "note": ""
+        },
+        {
+          "phrase": "walk through",
+          "note": "walk through（逐步讲解，带着过一遍）。像沿着路线走一遍那样，逐步说明每个环节。"
+        },
+        {
+          "phrase": "the plan one more time?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "walk through",
+      "recallBlanks": [
+        "walk",
+        "through"
+      ]
+    },
+    {
+      "id": "phrase-keep-track-of",
+      "text": "We use a shared board to keep track of tasks.",
+      "meaning": "我们用共享看板跟踪任务进度。",
+      "contextTag": "职场沟通",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "We use a shared board to",
+          "note": ""
+        },
+        {
+          "phrase": "keep track of",
+          "note": "keep track of（持续跟踪，记录）。想象一路沿着脚印走，随时知道进展到了哪里。"
+        },
+        {
+          "phrase": "tasks.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "keep track of",
+      "recallBlanks": [
+        "keep",
+        "track",
+        "of"
+      ]
+    },
+    {
+      "id": "phrase-set-up",
+      "text": "I'll set up a test environment this afternoon.",
+      "meaning": "我今天下午会搭建一个测试环境。",
+      "contextTag": "DevOps",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "I'll",
+          "note": ""
+        },
+        {
+          "phrase": "set up",
+          "note": "set up（搭建，配置好）。像搭帐篷一样，把各个部分装好就能用了。"
+        },
+        {
+          "phrase": "a test environment this afternoon.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "set up",
+      "recallBlanks": [
+        "set",
+        "up"
+      ]
+    },
+    {
+      "id": "phrase-track-down",
+      "text": "These logs helped us track down the bug.",
+      "meaning": "这些日志帮我们找到了那个程序错误。",
+      "contextTag": "DevOps",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "These logs helped us",
+          "note": ""
+        },
+        {
+          "phrase": "track down",
+          "note": "track down（追查到，找到）。顺着线索一直追，直到锁定目标。"
+        },
+        {
+          "phrase": "the bug.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "track down",
+      "recallBlanks": [
+        "track",
+        "down"
+      ]
+    },
+    {
+      "id": "phrase-on-the-same-page",
+      "text": "Let's make sure we're on the same page before we start.",
+      "meaning": "开始之前，我们先确认一下大家的理解是否一致。",
+      "contextTag": "职场沟通",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Let's make sure we're",
+          "note": ""
+        },
+        {
+          "phrase": "on the same page",
+          "note": "on the same page（理解一致，达成共识）。想象大家都翻到同一页，看到的内容一样。"
+        },
+        {
+          "phrase": "before we start.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "on the same page",
+      "recallBlanks": [
+        "on",
+        "the",
+        "same",
+        "page"
+      ]
+    },
+    {
+      "id": "phrase-back-up",
+      "text": "Please back up the database before the upgrade.",
+      "meaning": "请在升级前备份数据库。",
+      "contextTag": "DevOps",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Please",
+          "note": ""
+        },
+        {
+          "phrase": "back up",
+          "note": "back up（备份）。多留一份副本，出问题时就有后备。"
+        },
+        {
+          "phrase": "the database before the upgrade.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "back up",
+      "recallBlanks": [
+        "back",
+        "up"
+      ]
+    },
+    {
+      "id": "phrase-get-back-to",
+      "text": "I'll get back to you by Friday.",
+      "meaning": "我最迟周五给你答复。",
+      "contextTag": "职场沟通",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "I'll",
+          "note": ""
+        },
+        {
+          "phrase": "get back to",
+          "note": "get back to（稍后回复，回头联系）。先去确认信息，再回到对方这里给答复。"
+        },
+        {
+          "phrase": "you by Friday.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "get back to",
+      "recallBlanks": [
+        "get",
+        "back",
+        "to"
+      ]
+    },
+    {
+      "id": "phrase-wrap-up",
+      "text": "Let's wrap up the meeting a few minutes early.",
+      "meaning": "我们提前几分钟结束会议吧。",
+      "contextTag": "职场沟通",
+      "scene": "tech",
+      "chunks": [
+        {
+          "phrase": "Let's",
+          "note": ""
+        },
+        {
+          "phrase": "wrap up",
+          "note": "wrap up（收尾，结束）。像给礼物包上最后一层纸一样，把事情做完。"
+        },
+        {
+          "phrase": "the meeting a few minutes early.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "wrap up",
+      "recallBlanks": [
+        "wrap",
+        "up"
+      ]
+    },
+    {
+      "id": "phrase-run-out-of",
+      "text": "We've run out of milk again.",
+      "meaning": "家里的牛奶又喝完了。",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "We've",
+          "note": ""
+        },
+        {
+          "phrase": "run out of",
+          "note": "run out of（用完，耗尽）。想象最后一滴水也流出去了，一点都没剩。"
+        },
+        {
+          "phrase": "milk again.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "run out of",
+      "recallBlanks": [
+        "run",
+        "out",
+        "of"
+      ]
+    },
+    {
+      "id": "phrase-pick-up",
+      "text": "Can you pick up some bread on your way home?",
+      "meaning": "你回家路上能顺便买点面包吗？",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Can you",
+          "note": ""
+        },
+        {
+          "phrase": "pick up",
+          "note": "pick up（顺路买，顺便取）。想象路过商店时顺手拿上要买的东西。"
+        },
+        {
+          "phrase": "some bread on your way home?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "pick up",
+      "recallBlanks": [
+        "pick",
+        "up"
+      ]
+    },
+    {
+      "id": "phrase-look-forward-to",
+      "text": "I always look forward to seeing you.",
+      "meaning": "我总是很期待见到你。",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "I always",
+          "note": ""
+        },
+        {
+          "phrase": "look forward to",
+          "note": "look forward to（期待，盼望）。目光投向未来，后面接名词或动词的 -ing 形式。"
+        },
+        {
+          "phrase": "seeing you.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "look forward to",
+      "recallBlanks": [
+        "look",
+        "forward",
+        "to"
+      ]
+    },
+    {
+      "id": "phrase-get-along-with",
+      "text": "Do you get along with your roommates?",
+      "meaning": "你和室友相处得好吗？",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Do you",
+          "note": ""
+        },
+        {
+          "phrase": "get along with",
+          "note": "get along with（和某人相处融洽）。想象两个人并肩走，一路聊得很愉快。"
+        },
+        {
+          "phrase": "your roommates?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "get along with",
+      "recallBlanks": [
+        "get",
+        "along",
+        "with"
+      ]
+    },
+    {
+      "id": "phrase-in-a-hurry",
+      "text": "Sorry, I'm in a hurry right now.",
+      "meaning": "抱歉，我现在赶时间。",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Sorry, I'm",
+          "note": ""
+        },
+        {
+          "phrase": "in a hurry",
+          "note": "in a hurry（赶时间，很匆忙）。想象自己已经快迟到了，正急着出门。"
+        },
+        {
+          "phrase": "right now.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "in a hurry",
+      "recallBlanks": [
+        "in",
+        "a",
+        "hurry"
+      ]
+    },
+    {
+      "id": "phrase-hang-out",
+      "text": "Do you want to hang out after class?",
+      "meaning": "下课后想一起出去玩吗？",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Do you want to",
+          "note": ""
+        },
+        {
+          "phrase": "hang out",
+          "note": "hang out（一起消磨时间，出去玩）。和朋友待在一起，不用安排具体活动。"
+        },
+        {
+          "phrase": "after class?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "hang out",
+      "recallBlanks": [
+        "hang",
+        "out"
+      ]
+    },
+    {
+      "id": "phrase-put-off",
+      "text": "I keep trying to put off going to the dentist.",
+      "meaning": "我总想把看牙的事往后拖。",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "I keep trying to",
+          "note": ""
+        },
+        {
+          "phrase": "put off",
+          "note": "put off（推迟，拖延）。想象把今天要做的事推到日历的下一页。"
+        },
+        {
+          "phrase": "going to the dentist.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "put off",
+      "recallBlanks": [
+        "put",
+        "off"
+      ]
+    },
+    {
+      "id": "phrase-take-care-of",
+      "text": "Could you take care of my cat this weekend?",
+      "meaning": "这个周末你能帮我照顾一下猫吗？",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Could you",
+          "note": ""
+        },
+        {
+          "phrase": "take care of",
+          "note": "take care of（照顾，照料）。把关心落实到喂食、陪伴这些具体行动上。"
+        },
+        {
+          "phrase": "my cat this weekend?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "take care of",
+      "recallBlanks": [
+        "take",
+        "care",
+        "of"
+      ]
+    },
+    {
+      "id": "phrase-by-the-way",
+      "text": "How was your trip, by the way?",
+      "meaning": "对了，你这次旅行怎么样？",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "How was your trip,",
+          "note": ""
+        },
+        {
+          "phrase": "by the way?",
+          "note": "by the way（顺便说一下）。聊天时顺路拐个弯，提起另一件事。"
+        }
+      ],
+      "recallPhrase": "by the way",
+      "recallBlanks": [
+        "by",
+        "the",
+        "way"
+      ]
+    },
+    {
+      "id": "phrase-come-over",
+      "text": "Would you like to come over for dinner?",
+      "meaning": "你愿意来我家吃晚饭吗？",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Would you like to",
+          "note": ""
+        },
+        {
+          "phrase": "come over",
+          "note": "come over（来家里，过来做客）。想象朋友从他那边来到你这边。"
+        },
+        {
+          "phrase": "for dinner?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "come over",
+      "recallBlanks": [
+        "come",
+        "over"
+      ]
+    },
+    {
+      "id": "phrase-catch-up-with",
+      "text": "It was great to catch up with old friends.",
+      "meaning": "跟老朋友们聊聊近况真开心。",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "It was great to",
+          "note": ""
+        },
+        {
+          "phrase": "catch up with",
+          "note": "catch up with（和某人叙旧，聊聊近况）。把没见面这段时间落下的消息都补回来。"
+        },
+        {
+          "phrase": "old friends.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "catch up with",
+      "recallBlanks": [
+        "catch",
+        "up",
+        "with"
+      ]
+    },
+    {
+      "id": "phrase-get-used-to",
+      "text": "It took me a while to get used to the noise.",
+      "meaning": "我过了一阵子才习惯这里的噪声。",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "It took me a while to",
+          "note": ""
+        },
+        {
+          "phrase": "get used to",
+          "note": "get used to（逐渐习惯）。从不适应到觉得平常，强调这个变化过程。"
+        },
+        {
+          "phrase": "the noise.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "get used to",
+      "recallBlanks": [
+        "get",
+        "used",
+        "to"
+      ]
+    },
+    {
+      "id": "phrase-on-my-way",
+      "text": "I'm on my way to the station now.",
+      "meaning": "我现在正在去车站的路上。",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "I'm",
+          "note": ""
+        },
+        {
+          "phrase": "on my way",
+          "note": "on my way（在路上，正在赶来）。想象自己已经出门，正朝目的地走。"
+        },
+        {
+          "phrase": "to the station now.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "on my way",
+      "recallBlanks": [
+        "on",
+        "my",
+        "way"
+      ]
+    },
+    {
+      "id": "phrase-look-for",
+      "text": "Can you help me look for my keys?",
+      "meaning": "你能帮我找一下钥匙吗？",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "Can you help me",
+          "note": ""
+        },
+        {
+          "phrase": "look for",
+          "note": "look for（寻找）。带着一个明确的目标四处看。"
+        },
+        {
+          "phrase": "my keys?",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "look for",
+      "recallBlanks": [
+        "look",
+        "for"
+      ]
+    },
+    {
+      "id": "phrase-take-it-easy",
+      "text": "I'm going to take it easy this weekend.",
+      "meaning": "这个周末我打算好好放松一下。",
+      "contextTag": "日常口语",
+      "scene": "daily",
+      "chunks": [
+        {
+          "phrase": "I'm going to",
+          "note": ""
+        },
+        {
+          "phrase": "take it easy",
+          "note": "take it easy（放松一下，别太累）。想象把紧绷的肩膀放松，慢下来休息一下。"
+        },
+        {
+          "phrase": "this weekend.",
+          "note": ""
+        }
+      ],
+      "recallPhrase": "take it easy",
+      "recallBlanks": [
+        "take",
+        "it",
+        "easy"
+      ]
+    }
+  ]
+}

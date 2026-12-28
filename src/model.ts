@@ -5,7 +5,9 @@ export interface Item {
   text: string
   meaning: string
   contextTag: string
+  scene?: 'tech' | 'daily'
   chunks: { phrase: string; note: string }[]
+  recallPhrase?: string
   recallBlanks: string[]
 }
 export interface Song {
@@ -314,9 +316,11 @@ export function blanks(item: Item, level: Level = 2) {
   const words = wordsOf(item.text)
   if (level === 1) return []
   if (level === 4) return words
-  const targets = words.filter((m) =>
-    item.recallBlanks.some((w) => w.toLowerCase() === m[0].toLowerCase()),
-  )
+  const phrase = item.recallPhrase
+  const startIndex = phrase ? item.text.indexOf(phrase) : 0
+  const targets = phrase
+    ? words.filter(m => m.index >= startIndex && m.index < startIndex + phrase.length)
+    : words.filter(m => item.recallBlanks.some(w => w.toLowerCase() === m[0].toLowerCase()))
   if (level === 2 || !targets.length) return targets
   // Expand a target into a whole chunk. For one-word chunks, use
   // another phrase so L3 always asks for more words when possible.

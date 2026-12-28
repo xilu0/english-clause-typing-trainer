@@ -16,11 +16,11 @@ import {
   Focus,
   Github,
   Headphones,
+  House,
   Info,
   Keyboard as Keys,
   Layers3,
   ListFilter,
-  MessagesSquare,
   Monitor,
   Music2,
   PanelLeft,
@@ -71,8 +71,7 @@ const SharePanel = lazy(async () => ({ default: (await import('./components/Shar
 const SongForm = lazy(() => import('./components/SongForm'))
 const About = lazy(() => import('./components/About'))
 const GrammarLessons = lazy(() => import('./components/GrammarLessons'))
-const PhrasePractice = lazy(() => import('./components/PhrasePractice'))
-type Page = 'practice' | 'phrases' | 'grammar' | 'stats' | 'about'
+type Page = 'practice' | 'grammar' | 'stats' | 'about'
 type Modal = 'account' | 'settings' | 'modules' | 'share' | 'song' | WeChatCode
 const builtInItems = curriculum.modules.flatMap((m) => m.items)
 const autoAdvanceDelayMs = 1200
@@ -153,22 +152,7 @@ function Workspace({ account }: { account: Account }) {
   ], [s.songs])
   const items = useMemo(() => modules.flatMap((m) => m.items), [modules])
   const [grammarVisited, setGrammarVisited] = useState(false)
-  const [page, setPage] = useState<Page>(() => {
-    try {
-      if (sessionStorage.getItem('clause-studio.phrases') === 'active') return 'phrases'
-    } catch {
-      // Practice also works when browser storage is unavailable.
-    }
-    return 'practice'
-  })
-  useEffect(() => {
-    try {
-      if (page === 'phrases') sessionStorage.setItem('clause-studio.phrases', 'active')
-      else sessionStorage.removeItem('clause-studio.phrases')
-    } catch {
-      // The tab will open the default page after a reload.
-    }
-  }, [page])
+  const [page, setPage] = useState<Page>('practice')
   const [modal, setModal] = useState<Modal | null>(store.firstLogin && store.guest ? 'account' : null)
   const [notice, setNotice] = useState(store.notice)
   const [bad, setBad] = useState(false)
@@ -621,13 +605,11 @@ function Workspace({ account }: { account: Account }) {
   let offset = 0
   const pageLabels = {
     practice: 'PRACTICE WORKSPACE',
-    phrases: 'PHRASAL VERBS & CHUNKS',
     stats: 'LEARNING PROGRESS',
     about: 'ABOUT CLAUSE STUDIO',
   }
   const pageTitles = {
     practice: '语块练习台',
-    phrases: '常用短语练习',
     grammar: '语法概念',
     stats: '学习统计',
     about: '关于句练',
@@ -661,19 +643,6 @@ function Workspace({ account }: { account: Account }) {
             >
               <Keys />
               练习台
-            </button>
-            <button
-              className={page === 'phrases' ? 'active' : ''}
-              aria-current={page === 'phrases' ? 'page' : undefined}
-              onClick={() => {
-                pause()
-                ttsService.stop()
-                setPage('phrases')
-                if (page === 'phrases') focus()
-              }}
-            >
-              <MessagesSquare />
-              常用短语
             </button>
             <button
               className={page === 'grammar' ? 'active' : ''}
@@ -847,7 +816,8 @@ function Workspace({ account }: { account: Account }) {
                       {label} {pad(idx + 1)} <em>/ {pad(sequence.length)}</em>
                     </span>
                     <span className="scene">
-                      {mod.categoryId === 'music' ? <Music2 size={12} /> : <Monitor size={12} />}
+                      {mod.categoryId === 'music' ? <Music2 size={12} /> :
+                        item.scene === 'daily' ? <House size={12} /> : <Monitor size={12} />}
                       {item.contextTag}
                     </span>
                     {round && !round.review && <select aria-label="每轮题数（更改后重新开始）"
@@ -1090,11 +1060,6 @@ function Workspace({ account }: { account: Account }) {
               </>}
             </div>
           </div>
-        ) : page === 'phrases' ? (
-          <Suspense fallback={<p role="status">正在加载常用短语…</p>}>
-            <PhrasePractice field={field} storageKey={account.key + ':phrases'} settings={cfg}
-              paused={!!modal} toggleKeyboard={() => setting('keyboard', !cfg.keyboard)} />
-          </Suspense>
         ) : page === 'stats' ? (
           <section className="stats-grid">
             <div className="panel stats practice-stats">

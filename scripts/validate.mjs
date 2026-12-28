@@ -32,6 +32,7 @@ function checkCategories(categories, parent = '') {
 }
 checkCategories(data.categories)
 
+const phraseKeys = new Set()
 const ids = new Set()
 function checkId(id) {
   if (ids.has(id)) throw Error('Duplicate ID: ' + id)
@@ -52,6 +53,19 @@ for (const [index, module] of data.modules.entries()) {
     const words = item.text.toLowerCase().match(/[a-z]+(?:'[a-z]+)*/g) ?? []
     if (item.recallBlanks.some((w) => !words.includes(w.toLowerCase())))
       throw Error('Unknown recall word: ' + item.id)
+    if (module.id === 'common-phrases' && !item.recallPhrase)
+      throw Error('Missing recall phrase: ' + item.id)
+    if (item.recallPhrase) {
+      const phrase = item.recallPhrase
+      const chunk = item.chunks.find(c => c.phrase.replace(/[.,!?]+$/, '') === phrase)
+      const text = item.text.toLowerCase()
+      const key = phrase.toLowerCase()
+      if (!chunk?.note.trim() || item.recallBlanks.join(' ') !== phrase ||
+          text.indexOf(key) !== text.lastIndexOf(key))
+        throw Error('Expected one annotated phrase matching the recall words: ' + item.id)
+      if (phraseKeys.has(key)) throw Error('Duplicate phrase: ' + phrase)
+      phraseKeys.add(key)
+    }
   }
 }
 const grammar = read('grammar.json')
@@ -93,16 +107,6 @@ for (const id of categoryIds) {
   if (!grammar.lessons.some((lesson) => lesson.categoryId === id))
     throw Error('Empty grammar category: ' + id)
 }
-const phrases = read('phrases.json')
-checkSchema(phrases, 'phrases.schema.json')
-const phraseKeys = new Set()
-for (const { phrase, example } of phrases) {
-  if (phraseKeys.has(phrase.toLowerCase())) throw Error('Duplicate phrase: ' + phrase)
-  phraseKeys.add(phrase.toLowerCase())
-  const matches = [...example.matchAll(new RegExp('(?<![a-z])' + phrase + '(?![a-z])', 'gi'))]
-  if (matches.length !== 1 || matches[0][0] !== phrase || example.indexOf(phrase) !== matches[0].index)
-    throw Error('Expected one exact phrase in example: ' + phrase)
-}
 console.log(
   'Validated ' +
     data.modules.length +
@@ -110,5 +114,5 @@ console.log(
     data.modules.flatMap((m) => m.items).length +
     ' exercises, ' +
     grammar.lessons.length +
-    ' grammar lessons, and ' + phrases.length + ' phrases.',
+    ' grammar lessons, and ' + phraseKeys.size + ' phrases.',
 )

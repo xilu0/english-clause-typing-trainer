@@ -30,6 +30,7 @@
         { "id": "basics", "title": "综合练习" }
       ]
     },
+    { "id": "phrases", "title": "短语" },
     { "id": "job-description", "title": "JD（岗位描述）" },
     { "id": "resume", "title": "简历" },
     { "id": "interview", "title": "面试" },
@@ -59,6 +60,7 @@
     "technology/security-tools/semgrep.json",
     "technology/security-tools/falco.json",
     "technology/security-tools/crowdsec.json",
+    "phrases/common-phrases.json",
     "job-description/jd-sre.json",
     "job-description/jd-devops.json",
     "job-description/jd-devsecops.json",

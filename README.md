@@ -52,18 +52,11 @@ Accuracy counts all character attempts. Correcting a mistake keeps the original 
 
 ### Common phrases
 
-Open **常用短语** and choose all phrases, work and DevOps, daily conversation, or review. In **语境跟打**, type the whole sentence. In **挖空回忆**, type only the missing phrase.
+Open **练习台 → 学习模块 → 短语 → 常用短语**. On mobile, tap **切换模块** to open the module picker. The 30 examples cover work, DevOps, and daily conversations.
 
-| Shortcut | Action in phrase practice |
-| --- | --- |
-| Tab | Toggle the memory tip or show and hide word initials |
-| F2 | Show or hide the full answer in recall mode |
-| Esc | Start a new attempt |
-| Enter | Continue after an exact match |
+Type the full sentence in all three practice modes. At L2, only the target phrase is hidden. Turn on **语块** to see the meaning and memory tip during guided typing or after you finish the sentence.
 
-A typo or a full answer reveal adds the phrase to **待复习**. A fresh attempt without either marks it **已掌握**. Initials are allowed. The error count keeps all typing mistakes. Phrase progress stays in this browser, separate from cloud sync and JSON backups.
-
-To add a phrase, edit [phrases.json](src/data/phrases.json). The phrase text is its storage key. Use it exactly once in the example, with matching capitalization. Run `npm run validate` to check the data.
+The module uses shared review, statistics, JSON backups, and account sync. Progress starts fresh. The browser keeps any records from the old phrase page.
 
 ### Smart practice and focus
 
@@ -95,11 +88,12 @@ When adding a module, list its path relative to `src/data/curriculum/` in the `m
 - Give each module and item a unique, permanent ID. Progress uses item IDs. Keep existing IDs when appending new material. Give a replacement exercise a new ID.
 - Use `categories` to define the topics in the module picker. Give each topic a unique ID and title. Add subtopics under `children`.
 - Set `categoryId` to a topic ID. Set the title, card subtitle (`category`), description, and scene (`tech`, `daily`, or `both`).
-- Add 8–25 items per module, except for songs. For songs, use one file per song in `music/` with `categoryId` set to `music`. Include at least one line. Give each repeated line its own ID.
+- Add 8–25 items per module. The [common phrases module](src/data/curriculum/phrases/common-phrases.json) allows up to 30. For songs, use one file per song in `music/` with `categoryId` set to `music`. Include at least one line. Give each repeated line its own ID.
 - For each grammar concept in `src/data/grammar.json`, set `practiceModuleId` to a dedicated module ID. Match the Chinese title and category. Include 10–25 exercises. The mixed review modules in `grammar/basics/` stay separate.
 - Write a short English target using printable ASCII punctuation and ordinary spaces. Add a natural Chinese meaning and a context tag.
 - Split the target into ordered chunks. Joining the phrases with one space must reproduce the exact target. Include punctuation in the phrase. Write a Chinese note for the main teaching point. Other notes may be empty.
-- Choose whole target words for `recallBlanks`. Matching ignores case and masks all occurrences. A hint reveals one occurrence.
+- Choose whole target words for `recallBlanks`. By default, matching ignores case and masks all occurrences. A hint reveals one occurrence.
+- In the common phrases module, set `recallPhrase` to the exact phrase without punctuation. Use it once as a separate chunk. Include its meaning and memory tip in the note. List its words in order in `recallBlanks`. L2 hides only those words within the phrase.
 - For paired practice, place the technical sentence immediately before its daily-life partner. Use the same grammar pattern in both sentences.
 
 Run these checks after editing.
